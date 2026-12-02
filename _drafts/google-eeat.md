@@ -45,7 +45,7 @@ L'expertise peut être formelle (diplômes, certifications, parcours professionn
 
 L'autorité mesure la reconnaissance qu'un auteur ou un site reçoit de la part d'autres acteurs reconnus de son domaine. C'est une forme de réputation externe : est-ce que d'autres experts vous citent, vous mentionnent, vous recommandent ?
 
-Les **backlinks** depuis des sites de référence dans votre secteur sont l'un des signaux les plus forts d'autorité. Mais l'autorité se construit aussi à travers les mentions sur des médias reconnus, les interviews, les collaborations avec d'autres experts. C'est directement lié à la [stratégie de netlinking](/blog/netlinking-backlinks-pagerank).
+Les **backlinks** depuis des sites de référence dans votre secteur sont l'un des signaux les plus forts d'autorité. Mais l'autorité se construit aussi à travers les mentions sur des médias reconnus, les interviews, les collaborations avec d'autres experts. C'est directement lié à la [stratégie de netlinking](/netlinking-relations-presse).
 
 ### Fiabilité (Trustworthiness)
 

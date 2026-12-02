@@ -73,7 +73,7 @@ const nextConfig = {
       { source: '/consultant-seo-nice', destination: '/consultant-seo-a-distance', statusCode: 301 },
       { source: '/blog/consultant-seo-nice', destination: '/consultant-seo-a-distance', statusCode: 301 },
       // Fusions de l'audit SEO de novembre 2026
-      { source: '/blog/netlinking-avance', destination: '/blog/netlinking-backlinks-pagerank', statusCode: 301 },
+      { source: '/blog/netlinking-avance', destination: '/netlinking-relations-presse', statusCode: 301 },
       { source: '/blog/optimiser-liens-internes', destination: '/blog/cocon-semantique-maillage-interne', statusCode: 301 },
       // Pages IA et No Code transférées vers Audiaa (décision GEO, phase 2)
       {

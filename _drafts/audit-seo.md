@@ -168,6 +168,8 @@ Comparez vos liens à ceux de 3 à 5 concurrents qui sortent devant vous. Les si
 
 Les réseaux de sites créés pour vendre des liens, les échanges de liens en masse, les liens payés sans attribut `rel="sponsored"` ou `nofollow`, les liens « réalisé par » dans le pied de page de dizaines de sites. Google les classe comme spam de liens (même source).
 
+Pour obtenir de nouveaux liens et des articles dans la presse locale, une fois l'audit fait : [netlinking et relations presse](/netlinking-relations-presse).
+
 ## Que corriger en premier ?
 
 Commencez par ce qui empêche Google de voir vos pages, finissez par ce qui les rend plus fortes.

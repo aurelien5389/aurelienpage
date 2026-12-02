@@ -54,7 +54,7 @@ Sans chaleur, la pâte ne lève pas. Sans liens entrants, même le meilleur cont
 
 La popularité SEO couvre : l'acquisition de backlinks (liens entrants depuis d'autres sites), la construction de l'autorité de domaine, et les signaux de réputation externe (mentions, citations, partages).
 
-Google interprète un lien depuis un site reconnu comme un "vote de confiance". Plus votre site reçoit de liens de qualité, plus il est perçu comme une référence dans son domaine. C'est le principe du PageRank, l'algorithme fondateur de Google. Voir l'article sur le [netlinking et les backlinks](/blog/netlinking-backlinks-pagerank).
+Google interprète un lien depuis un site reconnu comme un "vote de confiance". Plus votre site reçoit de liens de qualité, plus il est perçu comme une référence dans son domaine. C'est le principe du PageRank, l'algorithme fondateur de Google. Voir l'article sur le [netlinking et les relations presse](/netlinking-relations-presse).
 
 ## SEO vs SEA : quelle différence ?
 

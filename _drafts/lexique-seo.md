@@ -29,7 +29,7 @@ Mesure de la crédibilité et de l'influence d'un site ou d'une page aux yeux de
 ## B
 
 **Backlink**
-Lien entrant depuis un site externe vers votre site. C'est l'un des signaux de popularité les plus importants pour Google. Un backlink depuis un site d'autorité reconnu dans votre secteur vaut bien plus que des dizaines de liens depuis des sites de faible qualité. Voir l'article sur le [netlinking et les backlinks](/blog/netlinking-backlinks-pagerank).
+Lien entrant depuis un site externe vers votre site. C'est l'un des signaux de popularité les plus importants pour Google. Un backlink depuis un site d'autorité reconnu dans votre secteur vaut bien plus que des dizaines de liens depuis des sites de faible qualité. Voir l'article sur le [netlinking et les relations presse](/netlinking-relations-presse).
 
 **Balise canonique**
 Balise HTML (`<link rel="canonical">`) qui indique à Google quelle est la version de référence d'une page parmi plusieurs URLs similaires ou dupliquées. Indispensable pour éviter les problèmes de contenu dupliqué. Voir l'article complet sur la [balise canonique](/blog/balise-canonique).
@@ -162,7 +162,7 @@ Balise HTML qui donne des instructions aux robots de recherche : `index/noindex`
 ## N
 
 **Netlinking**
-Stratégie visant à obtenir des liens entrants (backlinks) depuis d'autres sites pour renforcer l'autorité d'un domaine. Comprend le link building, les relations presse, le linkbaiting et les partenariats éditoriaux. Voir l'article sur le [netlinking et les backlinks](/blog/netlinking-backlinks-pagerank).
+Stratégie visant à obtenir des liens entrants (backlinks) depuis d'autres sites pour renforcer l'autorité d'un domaine. Comprend le link building, les relations presse, le linkbaiting et les partenariats éditoriaux. Voir l'article sur le [netlinking et les relations presse](/netlinking-relations-presse).
 
 **Nofollow**
 Attribut HTML (`rel="nofollow"`) qui indique aux robots de ne pas suivre un lien et de ne pas lui transférer de PageRank. Utilisé typiquement sur les liens payants, les commentaires utilisateurs et les liens externes non cautionnés.

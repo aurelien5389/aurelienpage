@@ -158,9 +158,9 @@ export const COCONS: Cocon[] = [
       { href: '/reponses/combien-de-temps-resultats-seo', label: 'Combien de temps pour voir les résultats du SEO ?' },
       { href: '/blog/mesurer-visibilite-geo', label: 'Comment savoir si ChatGPT cite votre entreprise ?' },
       { href: '/reponses/difference-audit-seo-audit-geo', label: 'Quelle différence entre un audit SEO et un audit GEO ?' },
+      { href: '/netlinking-relations-presse', label: 'Netlinking et relations presse' },
       // Redirigés au lot 3 (A_REDIRIGER_LOT_3) : gardés dans le dossier pour leur propre maillage, jamais affichés
       { href: '/blog/reporting-seo-kpis', label: 'Reporting SEO mensuel : les KPIs qui comptent' },
-      { href: '/blog/netlinking-backlinks-pagerank', label: 'Netlinking et backlinks : construire son autorité' },
       { href: '/blog/tendances-seo-2026', label: 'Tendances SEO : ce qui compte vraiment' },
       { href: '/blog/erreurs-seo-frequentes', label: 'Les 10 erreurs SEO les plus fréquentes' },
       { href: '/blog/10-secrets-seo', label: '10 techniques SEO sous-exploitées' },
@@ -212,7 +212,6 @@ export const COCONS: Cocon[] = [
 // À vider une fois les 301 en ligne (lib/redirections.ts prend alors le relais).
 export const A_REDIRIGER_LOT_3 = new Set<string>([
   '/blog/reporting-seo-kpis',
-  '/blog/netlinking-backlinks-pagerank',
   '/blog/tendances-seo-2026',
   '/zones-intervention',
 ])

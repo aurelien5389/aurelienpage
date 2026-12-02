@@ -86,6 +86,10 @@ const REGLE_3_MOIS =
 const GOOGLE_ADS_PRIX =
   "Suivi : 290 € par mois jusqu'à 1 500 € de budget publicitaire par mois, 450 € par mois de 1 500 à 4 000 €. Le budget publicitaire est en plus, payé directement à Google."
 
+// Liens et presse : offre à côté de l'échelle (refonte/textes-netlinking.md)
+const LIENS_PRESSE =
+  "**Liens et presse** : un plan à 390 €, puis une campagne à 390 € par mois, sans engagement. Frais extérieurs (articles sponsorisés, diffusion de communiqué) en plus, payés directement par vous, sans marge. [Netlinking et relations presse](/netlinking-relations-presse)"
+
 const PAR_OU: [string, string][] = [
   ['« Je ne sais pas si mon site a un problème. »', 'Le diagnostic offert, puis le relevé à 190 € si une mesure écrite vous rassure'],
   ['« Je sais que je ne sors pas sur Google ni dans les IA, je veux savoir pourquoi. »', "L'audit SEO et GEO à 790 €"],
@@ -95,6 +99,10 @@ const PAR_OU: [string, string][] = [
     "Google Ads : mise en place offerte avec au moins 3 mois de suivi, puis 290 € par mois jusqu'à 1 500 € de budget publicitaire par mois, budget en plus",
   ],
   ['« Je veux que mon équipe sache le faire. »', 'La formation à 890 € la journée'],
+  [
+    '« Il me faut des liens et des articles de presse. »',
+    'Le [plan liens et presse](/netlinking-relations-presse) à 390 €, puis la campagne à 390 € par mois, frais extérieurs en plus',
+  ],
 ]
 
 const NE_FAIS_PAS = [
@@ -129,6 +137,7 @@ const OFFRES_LISTE = [
   { name: 'Relevé de visibilité', path: '/prestations/consultant-seo-geo#releve' },
   { name: 'Audit SEO et GEO', path: '/prestations/consultant-seo-geo' },
   { name: 'Accompagnement SEO mensuel', path: '/accompagnement-seo' },
+  { name: 'Netlinking et relations presse', path: '/netlinking-relations-presse' },
   { name: 'Publicité Google Ads', path: '/consultant-google-ads' },
   { name: 'Formation SEO et GEO', path: '/formation-seo' },
 ]
@@ -236,6 +245,9 @@ export default function PrestationsPage() {
                 </li>
               ))}
             </ol>
+            <p className={styles.hubTexte}>
+              {md(LIENS_PRESSE, 'liens-presse')}
+            </p>
             <p className={styles.hubMention}>{TVA}</p>
             <p className={styles.hubMention}>{LANCEMENT}</p>
           </div>

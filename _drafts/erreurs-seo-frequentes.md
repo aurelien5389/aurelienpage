@@ -72,7 +72,7 @@ Le contenu seul ne suffit pas à construire de l'autorité. Les backlinks, les l
 
 La plupart des petits sites n'ont aucune stratégie de netlinking : pas de démarche de prospection, pas de linkbaiting, pas de relations avec d'autres acteurs de leur secteur.
 
-**Comment éviter cette erreur :** commencez par le contenu conçu pour attirer des liens naturels (études originales, outils, guides de référence), puis envisagez une démarche de sensibilisation ciblée auprès de sites complémentaires. L'article sur le [netlinking et les backlinks](/blog/netlinking-backlinks-pagerank) pose les bases de la stratégie.
+**Comment éviter cette erreur :** commencez par le contenu conçu pour attirer des liens naturels (études originales, outils, guides de référence), puis envisagez une démarche de sensibilisation ciblée auprès de sites complémentaires. L'article sur le [netlinking et les relations presse](/netlinking-relations-presse) pose les bases de la stratégie.
 
 ## 9. Ne pas utiliser Google Search Console
 

@@ -169,7 +169,7 @@ const BLOG_RELATED: Record<string, InternalLink[]> = {
     { href: '/blog/audit-seo', label: 'Audit SEO : méthode complète' },
     { href: '/blog/seo-technique-core-web-vitals', label: 'SEO technique : les fondations indispensables' },
     { href: '/blog/seo-on-page-optimisation', label: 'SEO on-page : éléments clés à optimiser' },
-    { href: '/blog/netlinking-backlinks-pagerank', label: 'Netlinking et backlinks : construire votre autorité' },
+    { href: '/netlinking-relations-presse', label: 'Netlinking et relations presse' },
     { href: '/blog/choisir-mots-cles-seo', label: 'Comment choisir les bons mots-clés ?' },
     { href: '/blog/analyse-logs-seo', label: 'Analyse de logs SEO : comprendre Googlebot' },
   ],
@@ -185,13 +185,6 @@ const BLOG_RELATED: Record<string, InternalLink[]> = {
     { href: '/blog/choisir-mots-cles-seo', label: 'Comment choisir les bons mots-clés ?' },
     { href: '/blog/fonctionnement-moteurs-recherche', label: 'Comment fonctionnent les moteurs de recherche ?' },
     { href: '/blog/seo-on-page-optimisation', label: 'SEO on-page : éléments clés à optimiser' },
-  ],
-  'netlinking-backlinks-pagerank': [
-    { href: '/accompagnement-seo', label: 'Accompagnement SEO mensuel' },
-    { href: '/blog/cocon-semantique-maillage-interne', label: 'Cocon sémantique et maillage interne' },
-    { href: '/blog/audit-seo', label: 'Audit SEO : méthode complète' },
-    { href: '/blog/google-eeat', label: 'Google EEAT : définition et amélioration' },
-    { href: '/prestations/consultant-seo-geo', label: 'Prestations SEO & GEO · Aurélien PAGE' },
   ],
   'geo-ia-search-ai-overviews': [
     { href: '/reponses/difference-ai-overviews-ai-mode', label: "Réponse : AI Overviews ou AI Mode, quelle différence ?" },
@@ -215,7 +208,7 @@ const BLOG_RELATED: Record<string, InternalLink[]> = {
   'google-eeat': [
     { href: '/blog/geo-ia-search-ai-overviews', label: 'Comment apparaître dans les AI Overviews de Google ?' },
     { href: '/blog/strategie-contenu-seo', label: 'Stratégie de contenu SEO' },
-    { href: '/blog/netlinking-backlinks-pagerank', label: 'Netlinking et backlinks : construire votre autorité' },
+    { href: '/netlinking-relations-presse', label: 'Netlinking et relations presse' },
     { href: '/prestations/consultant-seo-geo', label: 'Prestations SEO & GEO · Aurélien PAGE' },
   ],
   'fonctionnement-moteurs-recherche': [
