@@ -12,6 +12,27 @@ export interface InternalLink {
 // Les liens du même dossier sont déjà dans CoconNav ; BlogPostLayout les retire de cette liste.
 // Clé = slug de l'article (/blog/[slug]). Les questions finissent par « ? ».
 const BLOG_RELATED: Record<string, InternalLink[]> = {
+  // Dossier « Organismes de formation » : vers la publicité, le GEO et l'audit
+  'remplir-session-formation': [
+    { href: '/blog/google-ads-ou-seo', label: 'Google Ads ou SEO : par quoi commencer ?' },
+    { href: '/blog/optimiser-fiche-google-business-profile', label: 'Comment optimiser sa fiche Google Business Profile ?' },
+  ],
+  'publicite-organisme-formation-cpf': [
+    { href: '/consultant-google-ads', label: 'Consultant Google Ads : mise en place et suivi' },
+    { href: '/blog/suivi-conversions-google-ads', label: 'Comment vérifier le suivi des conversions Google Ads ?' },
+  ],
+  'organisme-formation-cite-par-ia': [
+    { href: '/blog/mesurer-visibilite-geo', label: 'Comment mesurer la visibilité de sa marque dans les IA ?' },
+    { href: '/blog/structurer-contenu-geo', label: 'Comment rédiger un contenu que les IA reprennent ?' },
+  ],
+  'mesurer-demandes-devis-formation': [
+    { href: '/blog/suivi-conversions-google-ads', label: 'Comment vérifier le suivi des conversions Google Ads ?' },
+    { href: '/accompagnement-seo', label: 'Accompagnement SEO mensuel : suivi local ou complet' },
+  ],
+  'fiche-formation-seo': [
+    { href: '/blog/structurer-contenu-geo', label: 'Comment rédiger un contenu que les IA reprennent ?' },
+    { href: '/prestations/consultant-seo-geo', label: "Audit SEO et GEO : ce qu'il contient, ce qu'il coûte" },
+  ],
   // Dossier « Audit et suivi SEO » : vers les tarifs, le GEO et le netlinking
   'audit-seo': [
     { href: '/reponses/combien-coute-un-audit-seo', label: 'Combien coûte un audit SEO ?' },

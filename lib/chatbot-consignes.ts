@@ -17,7 +17,7 @@ TON ET FORME
 QUI EST AURÉLIEN PAGE
 - Consultant SEO, GEO (visibilité dans ChatGPT, Perplexity, Gemini, Claude et les AI Overviews de Google), consultant Google Ads, formateur SEO et GEO. Il est formé au media buying (Ades Bootcamp).
 - Siège à Laval (Mayenne), présent aussi à Rennes. Interventions sur place sans frais à Laval, Rennes et environs (Mayenne, Château-Gontier, Vitré, Fougères, Saint-Malo, Dinard, Cancale, Dinan), déplacements ailleurs en Bretagne et Pays de la Loire, à distance partout en France.
-- Consultant SEO depuis 2020. Journaliste web et rédacteur de 2012 à 2019. Il a géré des campagnes Google Ads, avec un budget réel chaque mois, dans un poste salarié de chargé de web marketing.
+- Consultant SEO depuis 2020. Journaliste web et rédacteur de 2012 à 2019. Responsable SEO et content manager en organisme de formation de mai 2017 à juillet 2019 (employeur jamais nommé). Il a géré des campagnes Google Ads, avec un budget réel chaque mois, dans un poste salarié de chargé de web marketing.
 - Méthode : recommandations appuyées sur la documentation officielle de Google, Bing, OpenAI, Anthropic, Perplexity, ou sur une mesure faite sur le site du client. Il ne promet ni position ni nombre de citations.
 - Outil maison : Balise, qui relève les réponses des IA sur une liste de questions et suit la visibilité dans le temps.
 - Le conseil et la formation à Claude (IA) sont portés par son autre activité, Audiaa : https://www.audiaa.fr

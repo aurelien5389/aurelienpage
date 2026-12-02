@@ -33,6 +33,11 @@ const PARCOURS = [
     texte: "Rédaction pour le web, calendrier éditorial, encadrement d'une équipe de rédacteurs, optimisation des contenus pour Google.",
   },
   {
+    periode: 'Mai 2017 à juillet 2019',
+    role: 'Responsable SEO et content manager, en organisme de formation',
+    texte: 'Référencement du site et des fiches formation, contenus, calendrier éditorial.',
+  },
+  {
     periode: 'Depuis 2020',
     role: 'Consultant SEO',
     texte: 'Audits SEO, stratégies de contenu, tableaux de bord de suivi.',
@@ -40,7 +45,7 @@ const PARCOURS = [
   {
     periode: 'Depuis 2024',
     role: 'Chargé de web marketing salarié, en organisme de formation',
-    texte: 'Plus de 5 ans en organisme de formation au total. Google Ads géré avec un vrai budget, pages d’arrivée, suivi des conversions, reporting. En parallèle : consultant SEO et GEO.',
+    texte: 'Plus de 5 ans en organisme de formation au total, avec le poste de 2017 à 2019. Google Ads géré avec un vrai budget, pages d’arrivée, suivi des conversions, reporting. En parallèle : consultant SEO et GEO.',
   },
   {
     // À CONFIRMER par Aurélien : libellé de la période (brief : freelance à temps plein au 1er janvier 2027).

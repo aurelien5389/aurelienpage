@@ -87,6 +87,21 @@ const DOSSIERS: Dossier[] = [
       prix: true,
     },
   },
+  {
+    id: 'organismes',
+    titre: 'Organismes de formation',
+    articles: [
+      { href: '/blog/remplir-session-formation', label: 'Comment remplir une session de formation sans démarchage ?' },
+      { href: '/blog/publicite-organisme-formation-cpf', label: "Publicité d'un organisme de formation : que peut-on écrire sur le CPF ?" },
+      { href: '/blog/fiche-formation-seo', label: 'Fiche formation : quelle structure pour sortir sur Google et être cité par les IA ?' },
+      { href: '/blog/organisme-formation-cite-par-ia', label: 'Pourquoi les IA ne citent-elles pas votre organisme de formation ?' },
+      { href: '/blog/mesurer-demandes-devis-formation', label: "Comment mesurer les demandes de devis d'un organisme de formation ?" },
+    ],
+    encart: {
+      texte: "Vous dirigez un organisme de formation ? Session Complète, mon offre dédiée, travaille vos formations une par une, sur Google, dans les IA et en Google Ads.",
+      lien: { href: '/organismes-de-formation', label: 'Voir Session Complète' },
+    },
+  },
 ]
 
 // Publicité : une ligne de renvoi sous les dossiers, pas un dossier (01-positionnement.md, partie 7)

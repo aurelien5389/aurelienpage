@@ -54,7 +54,7 @@ const SRC_L6352_12 = 'https://code.travail.gouv.fr/code-du-travail/l6352-12'
 const SRC_L6352_13 = 'https://code.travail.gouv.fr/code-du-travail/l6352-13'
 const SRC_CGU_MCF =
   "https://of.moncompteformation.gouv.fr/espace-public/sites/of/files/2026-10/Conditions-generales-d'utilisation_V16.pdf"
-const SRC_REFERENTIEL = 'https://www.francecompetences.fr/app/uploads/2021/03/guide-lecture-referentiel-qualite.pdf'
+const SRC_REFERENTIEL = 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038591641'
 const SRC_QUALIOPI = 'https://pays-de-la-loire.dreets.gouv.fr/sites/pays-de-la-loire.dreets.gouv.fr/IMG/pdf/qualiopi.pdf'
 const SRC_RAPPORT_AN = 'https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L16B0278.html'
 const SRC_TVA_EXONERATION = 'https://entreprendre.service-public.gouv.fr/vosdroits/F32231'
@@ -256,7 +256,7 @@ const REGLES: { regle: string; touche: string; source: string }[] = [
   {
     regle: 'Diffuser des indicateurs de résultats chiffrés, adaptés à vos formations et à vos publics',
     touche: 'Où et comment les afficher sur vos fiches',
-    source: `[Référentiel national qualité, indicateur 2 (guide de lecture)](${SRC_REFERENTIEL})`,
+    source: `[Référentiel national qualité, indicateur 2 (version du 1er novembre 2026)](${SRC_REFERENTIEL})`,
   },
   {
     regle: "Le logo Qualiopi toujours accompagné de la mention des catégories d'actions couvertes par votre certification",
@@ -266,7 +266,7 @@ const REGLES: { regle: string; touche: string; source: string }[] = [
 ]
 
 const ATOUTS = [
-  "**Le terrain.** Plus de 5 ans comme chargé de web marketing en organisme de formation. Je sais ce qu'est une session à remplir, une fiche formation à mettre à jour, une demande intra à rappeler vite.",
+  "**Le terrain.** Plus de 5 ans en organisme de formation : responsable SEO et content manager de 2017 à 2019, chargé de web marketing depuis 2024. Je sais ce qu'est une session à remplir, une fiche formation à mettre à jour, une demande intra à rappeler vite.",
   "**Le référencement**, SEO et GEO, avec une méthode sourcée et un outil de mesure que j'ai construit.",
   "**L'écriture.** Journaliste web et rédacteur de 2012 à 2019. Une fiche formation, c'est d'abord un texte qu'on comprend.",
   '**Google Ads**, géré avec un vrai budget, et formé au media buying (Ades Bootcamp).',
