@@ -32,18 +32,14 @@ const data: OffreData = {
   h1: 'Consultant Google Ads pour les PME de Rennes et de Laval (Mayenne)',
   resume:
     'Je mets en place votre compte Google Ads pour 600 €, puis je le suis pour 350 € par mois, jusqu\'à 1 500 € de budget publicitaire mensuel. Le budget publicitaire n\'est pas compris : vous le payez directement à Google, sur votre propre compte. Sans durée minimale, préavis d\'un mois.',
-  telephone: false,
   sousBouton: 'Vous avez déjà un compte ? Nous l\'ouvrons ensemble pendant les 30 minutes.',
-  secondaire: { href: '/contact?besoin=google-ads#formulaire', label: 'Écrire en deux lignes' },
-  illustration: {
-    nom: 'google-ads',
-    alt: "Dessin : Aurélien Page et un menuisier, assis à l'établi de son atelier, regardent ensemble un tableau de bord sur un ordinateur portable.",
-  },
+  secondaire: { href: '/contact?besoin=google-ads#ecrire', label: 'Écrire en deux lignes' },
   carte: {
     titre: 'Consultant Google Ads',
     groupes: [
       {
         titre: 'Mes honoraires',
+        tva: true,
         lignes: [
           { label: 'Mise en place', prix: '600 €', detail: 'une fois' },
           { label: 'Suivi', prix: '350 € par mois', detail: "budget publicitaire jusqu'à 1 500 € par mois" },
@@ -55,6 +51,7 @@ const data: OffreData = {
         lignes: [{ label: 'Budget publicitaire', prix: 'À part', detail: 'payé directement à Google, sur votre propre compte' }],
       },
     ],
+    releve: false,
   },
   blocs: [
     {
@@ -71,6 +68,7 @@ const data: OffreData = {
           ['Suivi, compte plus gros', '**550 € par mois**', 'Même contenu, budget publicitaire de 1 500 à 4 000 € par mois. Au-delà, je vous oriente vers une équipe dimensionnée pour ce budget.'],
         ],
       },
+      coches: true,
       liste: [
         "Sans durée minimale. Préavis d'un mois pour arrêter.",
         'Honoraires fixes, jamais un pourcentage du budget.',
@@ -103,14 +101,27 @@ const data: OffreData = {
       type: 'section',
       id: 'suivi',
       titre: 'Que contient le suivi mensuel ?',
+      coches: true,
       liste: [
         '**Un compte** Google Ads.',
         '**Optimisations chaque semaine** : recherches réelles qui ont déclenché vos annonces, mots-clés à exclure, enchères, annonces à tester.',
         '**Tableau de bord Looker Studio** consultable à tout moment, compris dans le prix.',
         '**Rapport mensuel et appel de 30 minutes** : ce qui a été dépensé, ce qui a été obtenu en demandes mesurées, ce qui change le mois suivant.',
       ],
-      suite: ["**Prix** : 350 € par mois jusqu'à 1 500 € de budget publicitaire mensuel ; 550 € par mois de 1 500 à 4 000 €."],
+      suite: [
+        "**Tarif du suivi** : 350 € par mois jusqu'à 1 500 € de budget publicitaire mensuel ; 550 € par mois de 1 500 à 4 000 €. Le tarif ne dépend jamais de ce que vous dépensez au-delà.",
+      ],
       tva: true,
+      scene: {
+        illustration: {
+          nom: 'google-ads',
+          alt: "Dessin : Aurélien Page et un menuisier, assis à l'établi de son atelier, regardent ensemble un tableau de bord sur un ordinateur portable.",
+        },
+        titre: 'Le tableau de bord, regardé ensemble',
+        texte:
+          'Chaque mois, nous ouvrons votre tableau de bord : ce qui a été dépensé, les demandes mesurées, ce qui change ensuite. Le compte reste à votre nom.',
+        lien: { href: '#mesure', label: 'Comment je mesure les demandes ?' },
+      },
     },
     {
       type: 'section',
@@ -128,7 +139,7 @@ const data: OffreData = {
         {
           titre: 'Pas pour vous si',
           liste: [
-            'votre budget publicitaire est sous 500 € par mois : à ce niveau, mes 350 € d\'honoraires représentent 70 % de la dépense. Je vous le dis au diagnostic, et je vous oriente peut-être vers le référencement ou le relevé de visibilité ;',
+            'votre budget publicitaire est sous 500 € par mois : à ce niveau, mes 350 € d\'honoraires équivalent à 70 % de votre budget publicitaire. Je vous le dis au diagnostic, et je vous oriente peut-être vers le référencement ou le relevé de visibilité ;',
             "vous vendez surtout en ligne un large catalogue de produits : ce n'est pas l'offre que je propose ;",
             'vous attendez un résultat garanti : personne ne peut le promettre honnêtement avant d\'avoir vu votre marché.',
           ],
@@ -143,7 +154,7 @@ const data: OffreData = {
         `Google n'impose pas de minimum : vous fixez un budget quotidien moyen par campagne ([Aide Google Ads](${SRC.googleAdsBudget.href})). Une campagne peut dépenser jusqu'à deux fois ce budget un jour donné, dans la limite de 30,4 fois ce budget sur un mois (même source).`,
         'Je conseille au moins 500 € par mois pour une activité locale. En dessous, il y a souvent trop peu de clics pour savoir ce qui marche.',
         'Ce budget s\'ajoute à mes honoraires. Il est payé à Google, pas à moi.',
-        'Le détail : [Quel budget Google Ads par mois pour une PME ?](/reponses/budget-minimum-google-ads)',
+        'Le détail : [Quel budget minimum pour une campagne Google Ads ?](/reponses/budget-minimum-google-ads)',
       ],
     },
     {
@@ -170,7 +181,7 @@ const data: OffreData = {
       id: 'consultant-ou-agence',
       titre: 'Consultant Google Ads ou agence ?',
       paragraphes: [
-        'Une agence Google Ads réunit souvent plusieurs personnes et plusieurs plateformes. Avec moi, la personne qui règle votre compte est celle qui vous appelle chaque mois. Mes prix sont affichés, sans durée minimale, et le compte reste à votre nom. Pour plusieurs comptes ou un gros catalogue en ligne, une agence répondra mieux.',
+        'Une agence Google Ads réunit souvent plusieurs personnes et plusieurs plateformes. Avec un freelance Google Ads comme moi, la personne qui règle votre compte est celle qui vous appelle chaque mois. Mes prix sont affichés, sans durée minimale, et le compte reste à votre nom. Pour plusieurs comptes ou un gros catalogue en ligne, une agence répondra mieux.',
       ],
     },
     {
@@ -178,7 +189,7 @@ const data: OffreData = {
       id: 'parcours',
       titre: 'Quelle expérience de Google Ads ?',
       paragraphes: [
-        "J'ai géré Google Ads avec un vrai budget dans un poste salarié de responsable marketing. Je suis formé au media buying (Ades Bootcamp). Je travaille aussi le référencement depuis 2020 : je sais quelles recherches valent un clic payé et lesquelles se gagnent en naturel.",
+        "J'ai géré des campagnes Google Ads, avec un budget réel chaque mois, dans un poste salarié de responsable marketing. Je suis formé au media buying (Ades Bootcamp). Je travaille aussi le référencement depuis 2020 : je sais quelles recherches valent un clic payé et lesquelles se gagnent en naturel.",
         // À fournir : premier cas client en publicité, avec accord écrit de publication.
         '[Mon parcours](/a-propos)',
       ],
@@ -211,7 +222,7 @@ const data: OffreData = {
     },
     {
       q: 'Quelle expérience avez-vous de Google Ads ?',
-      a: "J'ai géré Google Ads avec un vrai budget dans un poste salarié de responsable marketing, et je suis formé au media buying (Ades Bootcamp). Je travaille aussi le référencement naturel depuis 2020. Je n'affiche pas encore de cas client en publicité : le premier sera publié avec l'accord écrit du client. Le diagnostic offert permet de juger sur votre propre compte.",
+      a: "J'ai géré des campagnes Google Ads, avec un budget réel chaque mois, dans un poste salarié de responsable marketing. Je suis formé au media buying (Ades Bootcamp). Je travaille aussi le référencement naturel depuis 2020. Je n'affiche pas encore de cas client en publicité : le premier sera publié avec l'accord écrit du client. Le diagnostic offert permet de juger sur votre propre compte.",
     },
     {
       q: 'Faut-il choisir entre Google Ads et le référencement ?',
@@ -219,7 +230,7 @@ const data: OffreData = {
     },
   ],
   liens: [
-    { href: '/reponses/budget-minimum-google-ads', label: 'Quel budget Google Ads par mois pour une PME ?' },
+    { href: '/reponses/budget-minimum-google-ads', label: 'Quel budget minimum pour une campagne Google Ads ?' },
     { href: '/accompagnement-seo', label: 'Accompagnement SEO mensuel : 650 € ou 1 200 € par mois' },
     { href: '/consultant-seo-rennes', label: 'Consultant SEO à Rennes' },
   ],

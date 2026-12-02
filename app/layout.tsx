@@ -4,6 +4,8 @@ import Script from 'next/script'
 import MobileCta from '@/components/MobileCta'
 import SourceTracker from '@/components/SourceTracker'
 import Consentement from '@/components/Consentement'
+import LienEvitement from '@/components/LienEvitement'
+import { GA_ID } from '@/lib/consentement'
 import './globals.css'
 
 // Polices auto-hébergées (licence SIL Open Font, fichiers dans app/fonts)
@@ -23,16 +25,16 @@ const corps = localFont({
     { path: './fonts/AtkinsonHyperlegible-latin-700.woff2', weight: '700', style: 'normal' },
   ],
   variable: '--font-corps',
-  display: 'optional',
+  display: 'swap',
 })
 
 const siteUrl = 'https://aurelienpage.fr'
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: 'Aurélien PAGE · Consultant SEO, GEO et SEA à Laval et Rennes',
+  title: 'Consultant SEO et GEO à Laval et Rennes · Aurélien Page',
   description:
-    'Consultant SEO, GEO et SEA à Laval et Rennes : être trouvé sur Google et cité par ChatGPT, Perplexity et les AI Overviews. Audits, accompagnement, Google Ads, formations. Diagnostic offert.',
+    'Consultant SEO, GEO et Google Ads entre Rennes et Laval : être trouvé sur Google et cité par les IA. Prix affichés, diagnostic offert de 30 minutes.',
   authors: [{ name: 'Aurélien PAGE' }],
   creator: 'Aurélien PAGE',
   icons: {
@@ -48,15 +50,15 @@ export const metadata: Metadata = {
     locale: 'fr_FR',
     url: siteUrl,
     siteName: 'Aurélien PAGE',
-    title: 'Aurélien PAGE · Consultant SEO, GEO et SEA à Laval et Rennes',
+    title: 'Consultant SEO et GEO à Laval et Rennes · Aurélien Page',
     description:
-      "J'aide les entreprises à être trouvées sur Google et citées par les IA : audits SEO et GEO, accompagnement, Google Ads, formations. Laval, Rennes et à distance.",
+      "J'aide les PME à être trouvées sur Google et citées par les IA : relevé, audit, suivi mensuel, Google Ads, formation. Prix affichés.",
     images: [
       {
         url: '/og-default.png',
         width: 1200,
         height: 630,
-        alt: 'Aurélien PAGE, consultant SEO & Marketing Digital · Rennes',
+        alt: 'Aurélien Page, consultant SEO, GEO et Google Ads à Laval et Rennes',
       },
     ],
   },
@@ -76,9 +78,6 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     },
   },
-  alternates: {
-    canonical: siteUrl,
-  },
 }
 
 export default function RootLayout({
@@ -96,11 +95,12 @@ export default function RootLayout({
             en tête de file garantit que les événements envoyés avant le chargement partent bien. */}
         <script
           dangerouslySetInnerHTML={{
-            __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','${'G-ZVYC2J060V'}');`,
+            __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','${GA_ID}');`,
           }}
         />
       </head>
       <body>
+        <LienEvitement />
         {/* Google Analytics : chargé seulement après consentement (components/Consentement.tsx) */}
         {/* Données structurées : un seul graphe JSON-LD par page, rendu par chaque page (lib/schema.ts, pageGraph) */}
         {children}

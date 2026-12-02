@@ -1,0 +1,17 @@
+.lien {
+  position: absolute;
+  left: 12px;
+  top: -100px;
+  z-index: 100;
+  padding: 10px 16px;
+  background: var(--color-encre);
+  color: var(--color-fond);
+  font-weight: 700;
+  border-radius: 8px;
+  text-decoration: none;
+}
+.lien:focus {
+  top: 12px;
+  outline: 3px solid var(--color-signal);
+  outline-offset: 2px;
+}

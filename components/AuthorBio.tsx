@@ -3,11 +3,12 @@ import Link from 'next/link'
 import Icon from '@/components/Icon'
 import styles from './AuthorBio.module.css'
 
+// Parcours repris de PARCOURS (lib/fiche-commun.ts) : consultant SEO depuis 2020, journaliste web de 2012 à 2019
 const BADGES = [
-  'SEO et SEA depuis 2020',
-  'SEO · SEA · GEO',
+  'Consultant SEO depuis 2020',
+  'SEO · GEO · Google Ads',
   'Formation SEO et GEO',
-  'Rennes · Remote',
+  'Rennes · Laval',
 ]
 
 export default function AuthorBio() {
@@ -29,15 +30,18 @@ export default function AuthorBio() {
           </div>
 
           <p className={styles.bioRole}>
-            Consultant SEO, GEO et SEA · Formateur SEO et GEO · Rennes
+            Consultant SEO et Google Ads · Formation SEO et GEO · Rennes et Laval
           </p>
 
           <p className={styles.bioTexte}>
-            Je fais du SEO et du SEA depuis 2020, en agence, pour un groupe de presse professionnelle et en
-            freelance. Avant cela, j&apos;ai été journaliste web et rédacteur de 2012 à 2019. Je mesure la
-            visibilité des sites dans les IA (ChatGPT, Perplexity, Gemini, Claude, AI Overviews) avec Balise,
-            un outil que j&apos;ai construit. L&apos;IA appliquée et le No Code sont portés
-            par <a href="https://www.audiaa.fr" className={styles.bioLien}>Audiaa</a>, l&apos;agence que j&apos;ai fondée.
+            Je travaille le SEO depuis 2020. Avant cela, j&apos;ai été journaliste web et rédacteur de 2012 à
+            2019 : écrire des contenus que l&apos;on lit et que l&apos;on reprend, c&apos;est mon premier métier. Je
+            mesure la visibilité des sites dans les IA (ChatGPT, Perplexity, Gemini, Claude, AI Overviews) avec
+            Balise, un outil que j&apos;ai construit.
+          </p>
+          <p className={styles.bioTexte}>
+            Conseil et formation à Claude :{' '}
+            <a href="https://www.audiaa.fr" className={styles.bioLien}>Audiaa</a>.
           </p>
 
           <div className={styles.bioBadges}>

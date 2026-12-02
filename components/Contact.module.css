@@ -81,7 +81,8 @@
   min-width: 0;
   min-height: 48px;
   padding: 12px 14px;
-  border: 1.5px solid var(--color-bord);
+  /* Contour des champs : #7d8b9b, contraste 3,4:1 sur la surface (seuil 3:1 des éléments d'interface) */
+  border: 1.5px solid #7d8b9b;
   border-radius: var(--rayon-s);
   background: var(--color-surface);
   color: var(--color-encre);
@@ -90,7 +91,8 @@
 }
 
 .champ::placeholder {
-  color: #6b7a8c;
+  color: var(--color-encre-2);
+  opacity: 1;
 }
 
 .champ:hover {
@@ -144,7 +146,7 @@
   align-items: center;
   min-height: 44px;
   padding: 8px 14px;
-  border: 1.5px solid var(--color-bord);
+  border: 1.5px solid #7d8b9b;
   border-radius: 999px;
   background: var(--color-surface);
   color: var(--color-encre);

@@ -379,9 +379,13 @@
     align-self: stretch;
     margin: 0;
   }
+  /* En-tête collant de 72 px + 16 px d'air : la carte tient dans la fenêtre, sinon elle défile seule */
   .offreAsideInner {
     position: sticky;
-    top: 96px;
+    top: 88px;
+    max-height: calc(100vh - 72px - 2rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
   }
 }
 
@@ -427,8 +431,13 @@
   color: var(--color-encre-2);
 }
 
+/* Sous le bouton : « Écrire en deux lignes » et le téléphone, en liens */
 .offreSecondaire {
-  margin: 0.25rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 1.5rem;
+  margin: 0.5rem 0 0;
 }
 
 .offrePresence {
@@ -441,11 +450,7 @@
   margin-top: 1rem;
 }
 
-/* Colonne collante : dessin et carte de prix */
-.offreAsideDessin {
-  margin-bottom: 1rem;
-}
-
+/* Colonne collante : la carte de prix seule */
 .carte {
   padding: 20px;
   border: 1px solid var(--color-bord);
@@ -460,10 +465,11 @@
   color: var(--color-encre-2);
 }
 
+/* Deux blocs (page publicité : honoraires, budget Google) séparés d'un filet encre */
 .carteGroupe + .carteGroupe {
-  margin-top: 1rem;
-  padding-top: 1rem;
-  border-top: 1px solid var(--color-bord);
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--color-encre);
 }
 
 .carteGroupeTitre {
@@ -512,6 +518,32 @@
   color: var(--color-encre-2);
 }
 
+/* Pied de carte : bouton bordé (le jaune reste au bouton du premier écran), lien vers le relevé */
+.cartePied {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--color-bord);
+}
+
+.carteBouton {
+  width: 100%;
+  justify-content: center;
+  text-align: center;
+}
+
+.carteLien {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  font-weight: 700;
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* Sommaire : liste sur bureau, replié sur mobile */
 .offreSommaireBureau {
   display: none;
@@ -552,8 +584,19 @@
   color: var(--color-encre);
 }
 
-.offreIllustration {
-  margin: 0 0 1.25rem;
+/* Tableau à colonnes : défile au besoin sur une largeur intermédiaire */
+.offreTableWrap {
+  overflow-x: auto;
+  margin: 1rem 0 1.25rem;
+}
+
+.offreTableWrap:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.offreTableWrap .offreTableCartes {
+  min-width: 34rem;
 }
 
 /* Tableau à deux colonnes (libellé, valeur) : pas de défilement horizontal */
@@ -561,8 +604,134 @@
   margin: 1rem 0 1.25rem;
 }
 
-.offreTableLignes :global(.tableau) th {
+.offreTableLignes .offreTableDeux th {
   width: 30%;
+}
+
+/* Prix : police des titres, chiffres tabulaires */
+.celPrix,
+.lignePrix td {
+  font-family: var(--font-titre), sans-serif;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-encre);
+}
+
+/* Sous 640 px : chaque ligne devient une carte, le libellé de colonne devant chaque valeur */
+@media (max-width: 639px) {
+  .offreTableWrap {
+    overflow-x: visible;
+  }
+  .offreTableWrap .offreTableCartes {
+    min-width: 0;
+  }
+  .offreTableCartes thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+  .offreTableCartes,
+  .offreTableCartes tbody,
+  .offreTableCartes tr,
+  .offreTableCartes th,
+  .offreTableCartes td {
+    display: block;
+    width: auto;
+  }
+  .offreTableCartes tr {
+    margin-bottom: 12px;
+    padding: 4px 16px;
+    border: 1px solid var(--color-bord);
+    border-radius: var(--rayon-s);
+    background: var(--color-surface);
+  }
+  .offreTableCartes th,
+  .offreTableCartes td {
+    padding: 10px 0;
+  }
+  .offreTableCartes tr > :last-child {
+    border-bottom: 0;
+  }
+  .offreTableCartes td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: 2px;
+    font-family: var(--font-corps), sans-serif;
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: var(--color-encre-2);
+  }
+  .offreTableLignes .offreTableDeux,
+  .offreTableDeux tbody,
+  .offreTableDeux tr,
+  .offreTableDeux th,
+  .offreTableDeux td {
+    display: block;
+    width: auto;
+  }
+  .offreTableLignes .offreTableDeux th {
+    width: auto;
+    padding-bottom: 0;
+    border-bottom: 0;
+  }
+}
+
+/* Listes de contenu : puces coche encre */
+.listeCoches {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+  line-height: 1.6;
+  color: var(--color-encre-2);
+}
+
+.listeCoches li {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.coche {
+  flex: none;
+  margin-top: 3px;
+  color: var(--color-encre);
+  stroke-width: 2.25;
+}
+
+.listeCoches strong {
+  color: var(--color-encre);
+}
+
+/* Scène : dessin et texte court dans son tiers droit (composant Illustration) */
+.scene {
+  margin-top: 2rem;
+}
+
+.sceneTitre {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-titre), sans-serif;
+  font-weight: 700;
+  font-size: 1.125rem;
+  line-height: 1.3;
+  color: var(--color-encre);
+}
+
+.sceneTexte {
+  margin: 0 0 0.25rem;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--color-encre-2);
+}
+
+.sceneTexte a {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .offreLienBorde {
@@ -643,6 +812,29 @@
   .finalInner {
     grid-template-columns: minmax(0, 1fr) auto;
     align-items: center;
+  }
+}
+
+/* Dessin du diagnostic : à partir de 1 100 px seulement, recadré sur ses trois quarts gauches (pas de blanc à droite) */
+.finalDessin {
+  display: none;
+}
+
+@media (min-width: 1100px) {
+  .finalInner {
+    grid-template-columns: 16rem minmax(0, 1fr) auto;
+    column-gap: 3rem;
+  }
+  .finalDessin {
+    display: block;
+    overflow: hidden;
+    border-radius: var(--rayon-s);
+    background: var(--color-fond);
+  }
+  .finalDessin img {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: 0% 50%;
   }
 }
 

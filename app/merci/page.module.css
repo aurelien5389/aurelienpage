@@ -19,7 +19,8 @@
   color: var(--color-encre);
 }
 
-.h1:focus {
+.h1:focus,
+.h1[tabindex='-1']:focus {
   outline: none;
 }
 
@@ -75,4 +76,13 @@
   .h1 {
     font-size: 40px;
   }
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
 }

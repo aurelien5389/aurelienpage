@@ -14,7 +14,7 @@ const draft = parseDraft(FILENAME)
 
 export const metadata: Metadata = {
   title: seoTitle(draft.title!),
-  description: draft.metaDescription || `Consultant SEO freelance à Laval. Audit SEO, optimisation technique, stratégie GEO. Devis gratuit.`,
+  description: draft.metaDescription || `Consultant SEO et GEO à Laval (Mayenne). Audit SEO et GEO à 1 500 €, suivi dès 650 € par mois.`,
   alternates: { canonical: `https://aurelienpage.fr${SLUG}` },
   ...robotsFor(SLUG),
   openGraph: {

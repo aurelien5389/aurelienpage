@@ -3,13 +3,13 @@ import { seoTitle } from '@/lib/titles'
 import FicheLayout, { type FicheData } from '@/components/FicheLayout'
 import { getContentDates } from '@/lib/content-dates'
 import { REGIONS, villesLiens } from '@/lib/zones'
-import { SRC, PARCOURS, BALISE, METHODE, DIAGNOSTIC, DEMARRAGE, FINANCEMENT_CONSEIL, TARIF_ZONE, OUTILS_ZONE } from '@/lib/fiche-commun'
+import { SRC, PARCOURS, BALISE, METHODE, DIAGNOSTIC, DEMARRAGE, FINANCEMENT_CONSEIL, TARIF_ZONE, OUTILS_ZONE, offrePrix, offreMensuelle } from '@/lib/fiche-commun'
 
 const PATH = '/consultant-seo-a-distance'
 const URL = `https://aurelienpage.fr${PATH}`
 const TITLE = 'Consultant SEO à distance : audit et suivi SEO et GEO partout en France · Aurélien PAGE'
 const DESCRIPTION =
-  "Consultant SEO et GEO freelance à distance, pour Paris, Lyon, Bordeaux, Lille, Toulouse et toute la France. Audit de 800 à 2 500 €, suivi dès 500 € par mois, en visioconférence. Diagnostic offert."
+  "Consultant SEO et GEO freelance à distance, pour Paris, Lyon, Bordeaux, Lille, Toulouse et toute la France. Audit 1 500 €, suivi dès 650 € par mois, en visioconférence. Diagnostic offert."
 const REGION = REGIONS.find((r) => r.id === 'distance')!
 
 export const metadata: Metadata = {
@@ -25,12 +25,12 @@ const data: FicheData = {
   nom: 'À distance',
   h1: 'Consultant SEO à distance, partout en France',
   resume:
-    "**Un consultant SEO à distance, est-ce efficace ?** Oui : un audit SEO et GEO se fait sur vos données, pas dans vos locaux. Je suis **consultant SEO et GEO freelance basé à Laval et à Rennes** et j'accompagne à distance des entreprises de **Paris, Lyon, Bordeaux, Lille, Toulouse** et de toute la France. Audit de 800 à 2 500 €, suivi mensuel de 500 à 2 000 €, mêmes livrables que sur place.",
+    "**Un consultant SEO à distance, est-ce efficace ?** Oui : un audit SEO et GEO se fait sur vos données, pas dans vos locaux. Je suis **consultant SEO et GEO freelance basé à Laval et à Rennes** et j'accompagne à distance des entreprises de **Paris, Lyon, Bordeaux, Lille, Toulouse** et de toute la France. Relevé de visibilité 390 €, audit 1 500 €, suivi mensuel 650 € ou 1 200 € par mois, mêmes livrables que sur place. TVA non applicable, article 293 B du CGI.",
   identite: [
-    { label: 'Public', valeur: 'PME, e-commerce, organismes de formation, médias, sites de services, partout en France' },
+    { label: 'Public', valeur: 'PME, e-commerce, médias, sites de services, partout en France' },
     { label: 'Prérequis', valeur: 'Un site en ligne et un accès à la Google Search Console (je vous guide pour le donner)' },
-    { label: 'Format', valeur: 'Visioconférence, documents partagés, accès en lecture à vos outils. Déplacement ponctuel possible sur devis, frais compris' },
-    { label: 'Tarif', valeur: TARIF_ZONE },
+    { label: 'Format', valeur: 'Visioconférence, documents partagés, accès en lecture à vos outils. Déplacement ponctuel possible, frais de déplacement en plus' },
+    { label: 'Prix', valeur: TARIF_ZONE },
     { label: 'Financement', valeur: FINANCEMENT_CONSEIL },
     { label: 'Livrables', valeur: "Rapport d'audit, relevé de visibilité dans les IA, plan d'action classé par impact, reporting mensuel" },
   ],
@@ -56,7 +56,7 @@ const data: FicheData = {
     },
     {
       titre: 'Audit SEO et GEO',
-      duree: 'selon la taille du site, précisée dans le devis',
+      duree: 'délai annoncé pendant le diagnostic',
       livrable: 'rapport d’audit et relevé de visibilité dans les IA',
       texte: 'Exploration, indexation, accès des robots de Google, de Bing et des IA, mots-clés, contenus, relevé de qui est cité par les IA sur les questions de vos clients.',
     },
@@ -77,7 +77,7 @@ const data: FicheData = {
   outils: OUTILS_ZONE,
   modalites: [
     DIAGNOSTIC,
-    'Devis détaillé envoyé après le diagnostic. Aucun frais de déplacement, sauf rencontre sur place demandée.',
+    'Proposition écrite après le diagnostic, au prix affiché. Aucun frais de déplacement, sauf rencontre sur place demandée.',
     DEMARRAGE,
   ],
   zones: { titre: 'Villes avec une page dédiée', liens: villesLiens(REGION) },
@@ -88,7 +88,7 @@ const data: FicheData = {
     },
     {
       q: 'Vous déplacez-vous à Paris ou à Lyon ?',
-      a: "Ponctuellement, sur devis, frais compris : pour une restitution devant un comité, une formation en présentiel ou un atelier. La plupart des missions se déroulent entièrement à distance.",
+      a: "Ponctuellement, avec des frais de déplacement en plus : pour une restitution devant un comité, une formation en présentiel ou un atelier. La plupart des missions se déroulent entièrement à distance.",
     },
     {
       q: 'Comment travaille-t-on au quotidien avec un consultant à distance ?',
@@ -96,7 +96,7 @@ const data: FicheData = {
     },
   ],
   liens: [
-    { href: '/consultant-seo-freelance', label: 'Consultant SEO freelance : tarifs et déroulé' },
+    { href: '/consultant-seo-freelance', label: 'Consultant SEO freelance : prix et déroulé' },
     { href: '/prestations/audit-geo', label: 'Audit GEO : votre visibilité dans les IA' },
     { href: '/accompagnement-seo', label: 'Accompagnement SEO mensuel' },
     { href: '/blog/choisir-consultant-seo-geo', label: 'Comment choisir un consultant SEO ou GEO ?' },
@@ -109,6 +109,12 @@ const data: FicheData = {
     name: 'Consultant SEO et GEO à distance',
     serviceType: 'Audit et accompagnement SEO et GEO',
     areaServed: { '@type': 'Country', name: 'France' },
+    offers: [
+      offrePrix('Relevé de visibilité', 390),
+      offrePrix('Audit SEO et GEO', 1500),
+      offreMensuelle('Suivi SEO mensuel, premier niveau', 650),
+      offreMensuelle('Suivi SEO mensuel, second niveau', 1200),
+    ],
   },
   dates: getContentDates([`app${PATH}/page.tsx`]),
 }

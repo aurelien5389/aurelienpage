@@ -17,11 +17,16 @@
   }
 
   // --- Styles (charte aurelienpage : navy #14263A, cyan #0B6E8C, off-white) ---
+  // Bulle réduite (48 px) près du bord. Sous 1 024 px, elle remonte au-dessus de la barre d'action mobile
+  // quand celle-ci est visible (<html data-barre-mobile="visible">, posé par components/MobileCta.tsx).
+  // Partout, elle s'efface tant qu'un lien, un bouton ou un champ se trouve dessous (voir eviterBoutons).
   var css = ''
-    + '.ap-chat-bulle{position:fixed;bottom:24px;right:24px;width:56px;height:56px;border-radius:50%;background:#14263A;border:2px solid #FFCF3F;cursor:pointer;box-shadow:0 8px 24px rgba(20,38,58,.35);display:flex;align-items:center;justify-content:center;z-index:9998;transition:transform .15s ease}'
+    + '.ap-chat-bulle{position:fixed;bottom:16px;right:16px;width:48px;height:48px;border-radius:50%;background:#14263A;border:2px solid #FFCF3F;cursor:pointer;box-shadow:0 6px 18px rgba(20,38,58,.3);display:flex;align-items:center;justify-content:center;z-index:9998;transition:transform .15s ease,bottom .3s cubic-bezier(.22,1,.36,1),opacity .2s ease,visibility .2s}'
     + '.ap-chat-bulle:hover{transform:translateY(-2px)}'
-    + '.ap-chat-bulle svg{width:28px;height:28px;fill:#FFCF3F}'
-    + '.ap-chat-panneau{position:fixed;bottom:96px;right:24px;width:360px;max-width:calc(100vw - 32px);height:520px;max-height:calc(100vh - 130px);background:#fff;border-radius:16px;box-shadow:0 20px 50px rgba(15,27,45,.3);display:none;flex-direction:column;overflow:hidden;z-index:9999;font-family:Inter,system-ui,sans-serif}'
+    + '.ap-chat-bulle svg{width:24px;height:24px;fill:#FFCF3F}'
+    + '.ap-chat-bulle.ap-chat-efface{opacity:0;visibility:hidden;pointer-events:none}'
+    + '@media(max-width:1023px){html[data-barre-mobile="visible"] .ap-chat-bulle{bottom:calc(84px + env(safe-area-inset-bottom))}html[data-barre-mobile="visible"] .ap-chat-panneau{bottom:calc(144px + env(safe-area-inset-bottom))}}'
+    + '.ap-chat-panneau{position:fixed;bottom:76px;right:16px;width:360px;max-width:calc(100vw - 32px);height:520px;max-height:calc(100vh - 170px);background:#fff;border-radius:16px;box-shadow:0 20px 50px rgba(15,27,45,.3);display:none;flex-direction:column;overflow:hidden;z-index:9999;font-family:Inter,system-ui,sans-serif}'
     + '.ap-chat-panneau.est-ouvert{display:flex}'
     + '.ap-chat-entete{background:#14263A;color:#F5F8FA;padding:16px 18px;font-family:"Space Grotesk",Inter,sans-serif}'
     + '.ap-chat-entete strong{display:block;font-size:15px;font-weight:600}'
@@ -40,7 +45,7 @@
     + '.ap-chat-pied button:disabled{opacity:.5;cursor:default}'
     + '.ap-chat-pied button svg{width:18px;height:18px;fill:#14263A}'
     + '.ap-points{align-self:flex-start;background:#fff;border:1px solid #d7e0ea;border-radius:14px;padding:12px 14px}'
-    + '.ap-points span{display:inline-block;width:6px;height:6px;margin:0 2px;background:#415468;border-radius:50%;animation:ap-pulse 1.2s infinite}@media(max-width:899px){.ap-chat-bulle,.ap-chat-panneau{display:none!important}}'
+    + '.ap-points span{display:inline-block;width:6px;height:6px;margin:0 2px;background:#415468;border-radius:50%;animation:ap-pulse 1.2s infinite}'
     + '.ap-points span:nth-child(2){animation-delay:.2s}.ap-points span:nth-child(3){animation-delay:.4s}'
     + '@keyframes ap-pulse{0%,60%,100%{opacity:.3}30%{opacity:1}}';
 
@@ -103,6 +108,50 @@
       input.focus();
     }
   });
+
+  // La bulle ne recouvre jamais un élément cliquable : si un lien, un bouton ou un champ passe dessous
+  // (défilement, redimensionnement, barre mobile), elle s'efface jusqu'à ce que la place soit libre.
+  var INTERACTIFS = 'a[href],button,input,select,textarea,label,summary,[role="button"],[tabindex]:not([tabindex="-1"])';
+  var verifPrevue = false;
+  function eviterBoutons() {
+    verifPrevue = false;
+    if (panneau.classList.contains('est-ouvert') || document.activeElement === bulle) {
+      bulle.classList.remove('ap-chat-efface');
+      return;
+    }
+    var r = bulle.getBoundingClientRect();
+    if (!r.width) return;
+    var points = [
+      [r.left + r.width / 2, r.top + r.height / 2],
+      [r.left + 4, r.top + 4], [r.right - 4, r.top + 4],
+      [r.left + 4, r.bottom - 4], [r.right - 4, r.bottom - 4]
+    ];
+    var gene = points.some(function (pt) {
+      var pile = document.elementsFromPoint(pt[0], pt[1]);
+      for (var i = 0; i < pile.length; i++) {
+        var el = pile[i];
+        if (el === bulle || bulle.contains(el) || panneau.contains(el)) continue;
+        return !!(el.closest && el.closest(INTERACTIFS));
+      }
+      return false;
+    });
+    bulle.classList.toggle('ap-chat-efface', gene);
+  }
+  function prevoirVerif() {
+    if (verifPrevue) return;
+    verifPrevue = true;
+    requestAnimationFrame(eviterBoutons);
+  }
+  window.addEventListener('scroll', prevoirVerif, { passive: true });
+  window.addEventListener('resize', prevoirVerif);
+  // La barre mobile apparaît ou disparaît : nouvelle vérification une fois la bulle déplacée
+  if ('MutationObserver' in window) {
+    new MutationObserver(function () { setTimeout(prevoirVerif, 350); })
+      .observe(document.documentElement, { attributes: true, attributeFilter: ['data-barre-mobile'] });
+  }
+  bulle.addEventListener('blur', prevoirVerif);
+  bulle.addEventListener('click', prevoirVerif);
+  setTimeout(prevoirVerif, 500);
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();

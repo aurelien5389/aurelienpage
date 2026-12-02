@@ -235,8 +235,8 @@ summary:focus-visible,
   font-size: 17px;
 }
 
-/* Barre d'action mobile fixe (MobileCta) : elle ne doit pas masquer le bas de page */
-@media (max-width: 899px) {
+/* Barre d'action mobile fixe (MobileCta, sous 1 024 px) : elle ne doit pas masquer le bas de page */
+@media (max-width: 1023px) {
   body {
     padding-bottom: 72px;
   }

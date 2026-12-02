@@ -79,8 +79,20 @@
   font-size: 16px;
 }
 
+/* Bouton d'en-tête en style secondaire (contour encre, fond surface) : jamais deux boutons jaunes à l'écran */
+.navContact,
+.ctaTablette {
+  background: var(--color-surface);
+}
+.navContact:hover,
+.ctaTablette:hover {
+  background: var(--color-pale);
+}
+
 .navTel {
-  display: none;
+  display: inline-flex;
+  justify-content: center;
+  min-width: 44px;
   align-items: center;
   gap: 6px;
   min-height: 44px;
@@ -101,6 +113,11 @@
 
 .navTel :global(.ico) {
   color: var(--color-accent);
+}
+
+/* Numéro masqué sous 1 360 px : l'icône seule porte l'aria-label */
+.navTelNumero {
+  display: none;
 }
 
 .telMobile {
@@ -167,12 +184,33 @@
 
 .menuContact {
   margin-top: 24px;
+  margin-bottom: 16px;
   width: 100%;
 }
 
+/* Téléphone en lien (pas en bouton), avec la note de rappel */
 .menuTel {
-  margin-top: 12px;
-  width: 100%;
+  margin-top: 20px;
+  padding: 0 8px;
+}
+
+.menuTelLien {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  font-weight: 700;
+  font-size: 20px;
+  color: var(--color-accent);
+  font-variant-numeric: tabular-nums;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.menuTelNote {
+  margin: 4px 0 0;
+  font-size: 16px;
+  color: var(--color-encre-2);
 }
 
 @media (min-width: 640px) {
@@ -210,8 +248,8 @@
 
 /* Le numéro en clair seulement quand la barre a la place de l'afficher sur une ligne */
 @media (min-width: 1360px) {
-  .navTel {
-    display: inline-flex;
+  .navTelNumero {
+    display: inline;
   }
 }
 

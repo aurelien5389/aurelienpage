@@ -3,13 +3,13 @@ import { seoTitle } from '@/lib/titles'
 import FicheLayout, { type FicheData } from '@/components/FicheLayout'
 import { getContentDates } from '@/lib/content-dates'
 import { REGIONS, villesLiens } from '@/lib/zones'
-import { SRC, PARCOURS, BALISE, METHODE, DIAGNOSTIC, DEMARRAGE, FINANCEMENT_CONSEIL, DEROULE_ZONE, TARIF_ZONE, OUTILS_ZONE } from '@/lib/fiche-commun'
+import { SRC, PARCOURS, BALISE, METHODE, DIAGNOSTIC, DEMARRAGE, FINANCEMENT_CONSEIL, DEROULE_ZONE, TARIF_ZONE, OUTILS_ZONE, offrePrix, offreMensuelle } from '@/lib/fiche-commun'
 
 const PATH = '/consultant-seo-pays-de-la-loire'
 const URL = `https://aurelienpage.fr${PATH}`
 const TITLE = 'Consultant SEO et GEO en Pays de la Loire : Laval, Nantes, Angers, Le Mans · Aurélien PAGE'
 const DESCRIPTION =
-  "Consultant SEO et GEO avec siège à Laval : sans frais en Mayenne, en déplacement à Nantes, Angers, Le Mans, Cholet, Saumur et La Baule. Audit de 800 à 2 500 €, suivi dès 500 € par mois."
+  "Consultant SEO et GEO avec siège à Laval : sans frais en Mayenne, en déplacement à Nantes, Angers, Le Mans, Cholet, Saumur et La Baule. Audit 1 500 €, suivi dès 650 € par mois."
 const REGION = REGIONS.find((r) => r.id === 'pays-de-la-loire')!
 
 export const metadata: Metadata = {
@@ -25,14 +25,14 @@ const data: FicheData = {
   nom: 'Pays de la Loire',
   h1: 'Consultant SEO en Pays de la Loire',
   resume:
-    "**Quel consultant SEO en Pays de la Loire ?** Je suis **consultant SEO et GEO, avec mon siège à Laval** et une présence à Rennes. J'interviens **sans frais à Laval, Mayenne et Château-Gontier**, et je me déplace à **Nantes, Saint-Nazaire, La Baule, Angers, Cholet, Saumur et Le Mans** pour les moments clés d'une mission, frais de déplacement en supplément. Audit SEO et GEO de 800 à 2 500 €, suivi mensuel de 500 à 2 000 €. Premier échange : un diagnostic offert de 30 minutes.",
+    "**Quel consultant SEO en Pays de la Loire ?** Je suis **consultant SEO et GEO, avec mon siège à Laval** et une présence à Rennes. J'interviens **sans frais à Laval, Mayenne et Château-Gontier**, et je me déplace à **Nantes, Saint-Nazaire, La Baule, Angers, Cholet, Saumur et Le Mans** pour les moments clés d'une mission, frais de déplacement en supplément. Relevé de visibilité 390 €, audit SEO et GEO 1 500 €, suivi mensuel 650 € ou 1 200 € par mois. TVA non applicable, article 293 B du CGI. Premier échange : un diagnostic offert de 30 minutes.",
   identite: [
-    { label: 'Public', valeur: 'Entreprises ligériennes : PME industrielles et de services, e-commerce, organismes de formation, cabinets' },
+    { label: 'Public', valeur: 'Entreprises ligériennes : PME industrielles et de services, e-commerce, cabinets' },
     { label: 'Prérequis', valeur: 'Un site en ligne' },
     { label: 'Sans frais de déplacement', valeur: '[Laval](/consultant-seo-laval) (siège), [Mayenne](/consultant-seo-mayenne), [Château-Gontier](/consultant-seo-chateau-gontier) et la Mayenne' },
-    { label: 'Avec déplacement', valeur: '[Nantes](/consultant-seo-nantes), Saint-Nazaire, La Baule, [Angers](/consultant-seo-angers), Cholet, Saumur, [Le Mans](/consultant-seo-le-mans) : frais au réel, précisés dans le devis' },
-    { label: 'Format', valeur: 'Travail courant à distance ; diagnostic, restitution et ateliers sur place, frais de déplacement au réel précisés dans le devis' },
-    { label: 'Tarif', valeur: TARIF_ZONE },
+    { label: 'Avec déplacement', valeur: '[Nantes](/consultant-seo-nantes), Saint-Nazaire, La Baule, [Angers](/consultant-seo-angers), Cholet, Saumur, [Le Mans](/consultant-seo-le-mans) : frais de déplacement au réel, annoncés avant la mission' },
+    { label: 'Format', valeur: 'Travail courant à distance ; diagnostic, restitution et ateliers sur place, frais de déplacement au réel, annoncés avant la mission' },
+    { label: 'Prix', valeur: TARIF_ZONE },
     { label: 'Financement', valeur: FINANCEMENT_CONSEIL },
     { label: 'Livrables', valeur: "Rapport d'audit, relevé de visibilité dans les IA, plan d'action, reporting mensuel" },
   ],
@@ -48,14 +48,14 @@ const data: FicheData = {
   outils: OUTILS_ZONE,
   modalites: [
     DIAGNOSTIC,
-    'Devis détaillé, frais de déplacement compris, envoyé après le diagnostic.',
+    'Proposition écrite après le diagnostic, au prix affiché, frais de déplacement compris.',
     DEMARRAGE,
   ],
   zones: { titre: 'Villes des Pays de la Loire avec une page dédiée', liens: villesLiens(REGION) },
   faq: [
     {
       q: 'Vous déplacez-vous à Nantes ?',
-      a: "Oui, pour le diagnostic, la restitution ou un atelier, avec des frais de déplacement ajoutés au devis, au réel. Le travail courant se fait à distance.",
+      a: "Oui, pour le diagnostic, la restitution ou un atelier, avec des frais de déplacement en plus, au réel. Le travail courant se fait à distance.",
     },
     {
       q: 'Pourquoi ne pas choisir un consultant installé à Nantes ou à Angers ?',
@@ -63,7 +63,7 @@ const data: FicheData = {
     },
     {
       q: 'Les frais de déplacement changent-ils le prix de l’audit ?',
-      a: "Non. Le prix de l'audit dépend de la taille du site (800 à 2 500 €). Les frais de déplacement s'ajoutent à part, au réel, et seulement pour les rencontres sur place que vous demandez.",
+      a: "Non. L'audit coûte 1 500 €, où que vous soyez. Les frais de déplacement s'ajoutent à part, au réel, et seulement pour les rencontres sur place que vous demandez.",
     },
   ],
   liens: [
@@ -83,6 +83,12 @@ const data: FicheData = {
     name: 'Consultant SEO et GEO en Pays de la Loire',
     serviceType: 'Audit et accompagnement SEO et GEO',
     areaServed: [{ '@type': 'AdministrativeArea', name: 'Pays de la Loire' }, ...REGION.villes.map((v) => ({ '@type': 'City', name: v.nom }))],
+    offers: [
+      offrePrix('Relevé de visibilité', 390),
+      offrePrix('Audit SEO et GEO', 1500),
+      offreMensuelle('Suivi SEO mensuel, premier niveau', 650),
+      offreMensuelle('Suivi SEO mensuel, second niveau', 1200),
+    ],
   },
   dates: getContentDates([`app${PATH}/page.tsx`]),
 }

@@ -14,7 +14,7 @@ import styles from './page.module.css'
 
 const TITLE = seoTitle('Contact et diagnostic offert de 30 minutes')
 const DESCRIPTION =
-  'Réservez un diagnostic offert de 30 minutes, appelez ou écrivez. Réponse sous 48 h. Consultant SEO et Google Ads basé entre Rennes et Laval.'
+  'Réservez un diagnostic offert de 30 minutes, appelez ou écrivez. Réponse sous 48 h. Consultant SEO et Google Ads basé entre Rennes et Laval.'
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -31,7 +31,7 @@ const DIAGNOSTIC = [
 
 const ETAPES = [
   "Je lis votre demande et je regarde votre site si vous l'avez indiqué.",
-  'Je vous réponds sous 48 h ouvrées, par e-mail ou par téléphone si vous avez laissé un numéro.',
+  'Je vous réponds sous 48 h ouvrées, par e-mail ou par téléphone si vous avez laissé un numéro.',
   "Si c'est utile, nous fixons un appel de 30 minutes. Sinon, je vous le dis, et je vous oriente.",
 ]
 
@@ -45,7 +45,7 @@ export default function ContactPage() {
     <>
       <Header />
       <JsonLd schema={pageGraph(breadcrumbSchema([{ name: 'Contact', path: '/contact' }]))} />
-      <main className={styles.contactPageMain}>
+      <main id="contenu" className={styles.contactPageMain}>
         <div className={styles.fil}>
           <div className={styles.filInner}>
             <nav aria-label="Fil d'Ariane" className={styles.filNav}>
@@ -59,11 +59,17 @@ export default function ContactPage() {
         <div className={styles.inner}>
           <header className={styles.entete}>
             <h1 className={styles.h1}>Parlons de votre visibilité</h1>
-            <p className={styles.sousTitre}>Deux façons de commencer. Réponse sous 48 h ouvrées.</p>
+            <p className={styles.sousTitre}>Deux façons de commencer. Réponse sous 48&nbsp;h ouvrées.</p>
           </header>
 
-          {/* Bloc principal : diagnostic offert (la fenêtre Calendly s'ouvre au clic, voir SourceTracker) */}
+          {/* Bloc principal : diagnostic offert (la fenêtre Calendly s'ouvre au clic, voir SourceTracker).
+              Dessin en scène : à partir de 1 100 px, le texte se pose dans le tiers droit vide du dessin. */}
           <section className={styles.diagnostic} aria-labelledby="diagnostic-titre">
+            <Illustration
+              nom="diagnostic-offert"
+              alt="Dessin : Aurélien Page, casque sur les oreilles, échange en visio avec une boulangère pendant un diagnostic de 30 minutes. Il prend des notes."
+              sizes="(min-width: 1120px) 1072px, 100vw"
+            >
             <div className={styles.diagnosticTexte}>
               <h2 id="diagnostic-titre" className={styles.h2}>Le diagnostic offert de 30 minutes</h2>
               <ul className={styles.liste}>
@@ -78,19 +84,15 @@ export default function ContactPage() {
                 En visio ou par téléphone. Vous choisissez le créneau. Vous avez un compte Google Ads ? Nous
                 pouvons l&apos;ouvrir ensemble.
               </p>
-              <a href={CALENDLY_URL} className="btn btn-primaire">
+              <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className={`btn btn-primaire ${styles.boutonDiag}`} data-cta-principal>
                 Réserver mon diagnostic offert <Icon name="arrow" size={18} />
+                <span className={styles.masque}> (ouvre le calendrier de réservation)</span>
               </a>
               <p className={styles.mention}>
                 Le calendrier est fourni par Calendly, chargé seulement quand vous cliquez.
               </p>
             </div>
-            <Illustration
-              nom="diagnostic-offert"
-              alt="Dessin : Aurélien Page, casque sur les oreilles, échange en visio avec une boulangère pendant un diagnostic de 30 minutes. Il prend des notes."
-              sizes="(min-width: 900px) 560px, 100vw"
-              className={styles.dessin}
-            />
+            </Illustration>
           </section>
 
           <div className={styles.grille}>
@@ -106,7 +108,7 @@ export default function ContactPage() {
                     <div>
                       <a href={CONTACT.telHref} className={styles.coordLien}>{CONTACT.telAffiche}</a>
                       {noteRappel && (
-                        <p className={styles.coordNote}>Je rappelle sous 24 h si je suis en rendez-vous.</p>
+                        <p className={styles.coordNote}>Je rappelle sous 24&nbsp;h si je suis en rendez-vous.</p>
                       )}
                     </div>
                   </li>

@@ -2,13 +2,13 @@ import type { Metadata } from 'next'
 import { seoTitle } from '@/lib/titles'
 import FicheLayout, { type FicheData } from '@/components/FicheLayout'
 import { getContentDates } from '@/lib/content-dates'
-import { SRC, PARCOURS, BALISE, METHODE, DIAGNOSTIC, DEMARRAGE, FINANCEMENT_CONSEIL, PROVIDER_AREA } from '@/lib/fiche-commun'
+import { SRC, PARCOURS, BALISE, METHODE, DIAGNOSTIC, DEMARRAGE, FINANCEMENT_CONSEIL, PROVIDER_AREA, TVA, offrePrix } from '@/lib/fiche-commun'
 
 const PATH = '/prestations/audit-geo'
 const URL = `https://aurelienpage.fr${PATH}`
-const TITLE = 'Audit GEO : votre visibilité dans ChatGPT, Perplexity et les AI Overviews · Aurélien PAGE'
+const TITLE = 'Audit GEO et relevé de visibilité dans les IA, 390 €'
 const DESCRIPTION =
-  "Audit GEO : les IA vous citent-elles ? Relevé des réponses, part de voix, sites cités, plan d'action. Inclus dans l'audit SEO et GEO, de 800 à 2 500 €."
+  "ChatGPT, Perplexity et Gemini citent-ils votre entreprise ? Relevé à 390 € : 20 recherches locales, 10 questions aux IA, 3 concurrents, 5 actions."
 
 export const metadata: Metadata = {
   title: seoTitle(TITLE),
@@ -19,19 +19,19 @@ export const metadata: Metadata = {
 
 const data: FicheData = {
   path: PATH,
-  parent: { name: 'Prestations', path: '/prestations' },
+  parent: { name: 'Offres', path: '/prestations' },
   nom: 'Audit GEO',
   h1: 'Audit GEO',
   resume:
-    "L'**audit GEO** mesure si ChatGPT, Perplexity, Gemini, Claude et les AI Overviews de Google citent votre site quand on leur pose les questions de vos clients, et qui ils citent à votre place. Je le réalise dans le cadre d'un **audit SEO et GEO, de 800 à 2 500 €** selon la taille du site, depuis Laval et Rennes ou à distance.",
+    "L'**audit GEO** mesure si ChatGPT, Perplexity, Gemini, Claude et les AI Overviews de Google citent votre site quand on leur pose les questions de vos clients, et qui ils citent à votre place. Pour un premier regard, le **relevé de visibilité coûte 390 €** : vos positions sur 20 recherches locales, votre fiche Google, ce que 3 IA répondent sur 10 questions de vos clients, 3 concurrents, 5 actions classées. PDF et appel de 30 minutes, sous 5 jours ouvrés. L'audit complet est compris dans l'**audit SEO et GEO à 1 500 €**, depuis Laval et Rennes ou à distance. TVA non applicable, article 293 B du CGI.",
   identite: [
-    { label: 'Public', valeur: 'Entreprises B2B, PME, organismes de formation, sites de services ou e-commerce qui veulent être recommandés par les IA' },
+    { label: 'Public', valeur: 'Entreprises B2B, PME, sites de services ou e-commerce qui veulent être recommandés par les IA' },
     { label: 'Prérequis', valeur: 'Un site en ligne et une liste de vos offres principales. Les questions de vos clients sont construites ensemble' },
-    { label: 'Durée', valeur: "Selon le nombre de questions et la taille du site, précisée dans le devis" },
+    { label: 'Durée', valeur: "Relevé : 5 jours ouvrés. Audit : délai annoncé pendant le diagnostic" },
     { label: 'Format', valeur: 'À distance, restitution en visioconférence ou sur place à Rennes' },
     {
-      label: 'Tarif',
-      valeur: "**Inclus dans l'audit SEO et GEO : 800 à 2 500 €** selon la taille du site. L'audit GEO n'est pas vendu seul",
+      label: 'Prix',
+      valeur: `**Relevé de visibilité : 390 €**, déduit de l'audit commandé dans les 30 jours. **Audit SEO et GEO : 1 500 €**, audit GEO compris. ${TVA}`,
     },
     { label: 'Financement', valeur: FINANCEMENT_CONSEIL },
     {
@@ -88,7 +88,7 @@ const data: FicheData = {
   outils: ['Balise', 'ChatGPT', 'Perplexity', 'Gemini', 'Claude', 'Google Search Console', 'Screaming Frog'],
   modalites: [
     DIAGNOSTIC,
-    "Devis de l'audit SEO et GEO envoyé après le diagnostic, avant toute intervention.",
+    "Proposition écrite après le diagnostic, au prix affiché, avant toute intervention.",
     DEMARRAGE,
   ],
   faq: [
@@ -130,12 +130,10 @@ const data: FicheData = {
     serviceType: 'Audit de visibilité dans les moteurs de réponse IA',
     areaServed: PROVIDER_AREA,
     isRelatedTo: { '@type': 'Service', name: 'Consultant SEO et GEO', url: 'https://aurelienpage.fr/prestations/consultant-seo-geo' },
-    offers: {
-      '@type': 'Offer',
-      name: "Audit SEO et GEO (inclut l'audit GEO)",
-      priceCurrency: 'EUR',
-      priceSpecification: { '@type': 'PriceSpecification', minPrice: 800, maxPrice: 2500, priceCurrency: 'EUR' },
-    },
+    offers: [
+      offrePrix('Relevé de visibilité', 390),
+      offrePrix("Audit SEO et GEO (inclut l'audit GEO)", 1500),
+    ],
   },
   dates: getContentDates([`app${PATH}/page.tsx`]),
 }

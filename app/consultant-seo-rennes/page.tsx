@@ -26,10 +26,11 @@ const data: OffreData = {
   path: PATH,
   parent: { name: 'Consultant SEO', path: '/prestations/consultant-seo-geo' },
   nom: 'Rennes',
-  etiquette: 'Rennes · Ille-et-Vilaine · rendez-vous sans frais de déplacement',
+  etiquette: 'Référencement · Google et IA',
   h1: 'Consultant SEO freelance à Rennes',
   resume:
     "Consultant SEO à Rennes, je réalise l'audit SEO et GEO de votre site pour 1 500 €, puis un suivi à 650 € ou 1 200 € par mois si vous le souhaitez. Le but : sortir quand un client tape votre métier et « Rennes » sur Google, ou pose la question à une IA. Premier échange : un diagnostic offert de 30 minutes.",
+  secondaire: { href: '/contact?besoin=seo-geo#ecrire', label: 'Écrire en deux lignes' },
   presence:
     'Basé entre Rennes et Laval (siège à Laval, Mayenne). Rendez-vous dans vos locaux à Rennes et en Ille-et-Vilaine, sans frais de déplacement.',
   carte: {
@@ -57,9 +58,9 @@ const data: OffreData = {
           ['Diagnostic', '30 minutes en visio ou par téléphone, 2 ou 3 actions prioritaires', 'sous 48 h ouvrées après votre demande', 'Offert'],
           [
             '[Relevé de visibilité](/prestations/consultant-seo-geo#releve)',
-            'Positions sur 20 recherches locales, fiche Google, réponses de 3 IA sur 10 questions, comparaison avec 3 concurrents, 5 actions classées. PDF et appel de 30 minutes',
+            "Positions sur 20 recherches locales, fiche Google, réponses de 3 IA sur 10 questions, comparaison avec 3 concurrents, 5 actions classées. PDF et appel de 30 minutes. Déduit de l'audit commandé sous 30 jours",
             '5 jours ouvrés',
-            "390 €, déduit de l'audit commandé sous 30 jours",
+            '390 €',
           ],
           // À confirmer : délai de livraison de l'audit (« annoncé au diagnostic » en attendant)
           [
@@ -81,16 +82,15 @@ const data: OffreData = {
         'TVA non applicable, article 293 B du CGI.',
         '[Ce qui fait varier le prix d\'une prestation SEO, et les repères du marché](/cout-prestation-seo)',
       ],
-      encart: {
-        titre: 'Pas prêt pour un audit ? Commencez par le relevé à 390 €.',
-        paragraphes: [
-          'En 5 jours ouvrés, vous savez où vous sortez sur 20 recherches de vos clients rennais, si votre fiche Google est complète, et ce que répondent 3 IA sur 10 questions. Vous recevez 5 actions classées par priorité. Si vous commandez l\'audit dans les 30 jours, les 390 € sont déduits.',
-        ],
-        lien: { href: '/contact?besoin=releve#formulaire', label: 'Commander le relevé à 390 €' },
+      scene: {
         illustration: {
           nom: 'releve-visibilite',
           alt: "Dessin : Aurélien Page surligne un rapport, entouré de feuilles imprimées : une carte de recherche locale, un classement et des réponses d'IA. Par la fenêtre, des maisons à colombages de Rennes.",
         },
+        titre: 'Pas prêt pour un audit ? Commencez par le relevé à 390 €.',
+        texte:
+          "En 5 jours ouvrés : vos positions sur 20 recherches rennaises, votre fiche Google, les réponses de 3 IA et 5 actions classées. Déduit de l'audit commandé sous 30 jours.",
+        lien: { href: '/contact?besoin=releve#ecrire', label: 'Commander le relevé à 390 €' },
       },
     },
     {
@@ -179,7 +179,7 @@ const data: OffreData = {
     {
       type: 'qui-repond',
       texte:
-        "Aurélien Page, consultant SEO depuis 2020, ancien journaliste web. J'ai fait mes études à Rennes (IEP de Rennes et Université Rennes 1) et j'y travaille aujourd'hui, avec mon siège à Laval (Mayenne). Chaque recommandation s'appuie sur une source officielle ou sur une mesure faite sur votre site. Pour mesurer les citations dans les IA, j'utilise Balise, un outil que j'ai construit.",
+        "Aurélien Page, consultant SEO depuis 2020, ancien journaliste web. J'ai fait mes études à Rennes (IEP de Rennes et Université Rennes 1) et j'y interviens sans frais de déplacement, avec mon siège à Laval (Mayenne). Chaque recommandation s'appuie sur une source officielle ou sur une mesure faite sur votre site. Pour mesurer les citations dans les IA, j'utilise Balise, un outil que j'ai construit.",
     },
     // Bloc « Ce que d'autres en disent » masqué tant qu'aucune preuve n'existe.
     // À fournir : avis Google de la fiche Google Business Profile, deux ou trois avis nommés.

@@ -150,10 +150,19 @@ export default function MentionsLegales() {
                     pouvez le modifier à tout moment avec le lien « Gérer les cookies » en bas de chaque page.
                   </p>
                   <p>
-                    Le site garde aussi, le temps de votre visite seulement, la page d&apos;entrée de votre
-                    visite (stockage de session du navigateur) et l&apos;historique de l&apos;assistant de
-                    discussion. Ces informations restent dans votre navigateur ; la page d&apos;entrée n&apos;est
-                    transmise que si vous envoyez le formulaire de contact.
+                    Si vous acceptez, le site garde aussi dans votre navigateur, le temps de votre visite
+                    seulement (stockage de session), l&apos;origine de votre visite : site d&apos;où vous venez,
+                    source de campagne, identifiant de clic d&apos;une annonce Google et page d&apos;entrée. Ces
+                    informations ne sont transmises que si vous envoyez le formulaire de contact. Sans votre
+                    accord, rien n&apos;est gardé et votre demande arrive sans ces informations. Le formulaire
+                    transmet aussi, si vous la remplissez, votre réponse à « Comment m&apos;avez-vous connu ? ».
+                    L&apos;historique de l&apos;assistant de discussion reste dans votre navigateur le temps de la visite.
+                  </p>
+                  <p>
+                    Prise de rendez-vous : le calendrier de réservation est fourni par Calendly (Calendly LLC,
+                    États-Unis). Il ne se charge que lorsque vous cliquez sur un bouton de réservation ; Calendly
+                    peut alors déposer ses propres cookies, nécessaires à la réservation. L&apos;origine de votre
+                    visite est ajoutée au lien de réservation seulement si vous avez accepté la mesure d&apos;audience.
                   </p>
                 </div>
               </div>

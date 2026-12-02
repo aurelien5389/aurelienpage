@@ -3,13 +3,13 @@ import { seoTitle } from '@/lib/titles'
 import FicheLayout, { type FicheData } from '@/components/FicheLayout'
 import { getContentDates } from '@/lib/content-dates'
 import { REGIONS, villesLiens } from '@/lib/zones'
-import { SRC, PARCOURS, BALISE, METHODE, DIAGNOSTIC, DEMARRAGE, FINANCEMENT_CONSEIL, DEROULE_ZONE, TARIF_ZONE, OUTILS_ZONE } from '@/lib/fiche-commun'
+import { SRC, PARCOURS, BALISE, METHODE, DIAGNOSTIC, DEMARRAGE, FINANCEMENT_CONSEIL, DEROULE_ZONE, TARIF_ZONE, OUTILS_ZONE, offrePrix, offreMensuelle } from '@/lib/fiche-commun'
 
 const PATH = '/consultant-seo-bretagne'
 const URL = `https://aurelienpage.fr${PATH}`
 const TITLE = 'Consultant SEO et GEO en Bretagne : Rennes, Saint-Malo, Vitré, Brest · Aurélien PAGE'
 const DESCRIPTION =
-  "Consultant SEO et GEO présent à Rennes (siège à Laval), en déplacement dans toute la Bretagne. Audit SEO et GEO de 800 à 2 500 €, suivi mensuel dès 500 €. Diagnostic offert de 30 minutes."
+  "Consultant SEO et GEO présent à Rennes (siège à Laval), en déplacement dans toute la Bretagne. Audit SEO et GEO 1 500 €, suivi mensuel dès 650 €. Diagnostic offert de 30 minutes."
 const REGION = REGIONS.find((r) => r.id === 'bretagne')!
 
 export const metadata: Metadata = {
@@ -25,13 +25,13 @@ const data: FicheData = {
   nom: 'Bretagne',
   h1: 'Consultant SEO en Bretagne',
   resume:
-    "**Quel consultant SEO en Bretagne ?** Je suis **consultant SEO et GEO**, présent à Rennes, avec mon siège à Laval. Je me déplace **sans frais à Rennes, Vitré, Fougères, Saint-Malo, Dinard, Cancale et Dinan**, et **avec frais à Saint-Brieuc, Lannion, Vannes, Lorient, Quimper et Brest**. Audit SEO et GEO de 800 à 2 500 € selon la taille du site, suivi mensuel de 500 à 2 000 €. Premier échange : un diagnostic offert de 30 minutes.",
+    "**Quel consultant SEO en Bretagne ?** Je suis **consultant SEO et GEO**, présent à Rennes, avec mon siège à Laval. Je me déplace **sans frais à Rennes, Vitré, Fougères, Saint-Malo, Dinard, Cancale et Dinan**, et **avec frais à Saint-Brieuc, Lannion, Vannes, Lorient, Quimper et Brest**. Relevé de visibilité 390 €, audit SEO et GEO 1 500 €, suivi mensuel 650 € ou 1 200 € par mois. TVA non applicable, article 293 B du CGI. Premier échange : un diagnostic offert de 30 minutes.",
   identite: [
-    { label: 'Public', valeur: 'Entreprises bretonnes : PME, commerces et e-commerce, organismes de formation, cabinets, tourisme, collectivités' },
+    { label: 'Public', valeur: 'Entreprises bretonnes : PME, commerces et e-commerce, cabinets, tourisme, collectivités' },
     { label: 'Prérequis', valeur: 'Un site en ligne' },
     { label: 'Sans frais de déplacement', valeur: '[Rennes](/consultant-seo-rennes), [Vitré](/consultant-seo-vitre), [Fougères](/consultant-seo-fougeres), [Saint-Malo](/consultant-seo-saint-malo), [Dinard](/consultant-seo-dinard), Cancale, Dinan' },
-    { label: 'Avec déplacement', valeur: 'Saint-Brieuc, Lannion, [Vannes](/consultant-seo-vannes), Lorient, Quimper, [Brest](/consultant-seo-brest) : frais au réel, précisés dans le devis' },
-    { label: 'Tarif', valeur: TARIF_ZONE },
+    { label: 'Avec déplacement', valeur: 'Saint-Brieuc, Lannion, [Vannes](/consultant-seo-vannes), Lorient, Quimper, [Brest](/consultant-seo-brest) : frais de déplacement au réel, annoncés avant la mission' },
+    { label: 'Prix', valeur: TARIF_ZONE },
     { label: 'Financement', valeur: FINANCEMENT_CONSEIL },
     { label: 'Livrables', valeur: "Rapport d'audit, relevé de visibilité dans les IA, plan d'action, reporting mensuel" },
   ],
@@ -47,14 +47,14 @@ const data: FicheData = {
   outils: OUTILS_ZONE,
   modalites: [
     DIAGNOSTIC,
-    'Rencontre possible à Rennes, ou dans vos locaux en Bretagne, frais de déplacement indiqués dans le devis hors de la zone sans frais.',
+    "Rencontre possible à Rennes, ou dans vos locaux en Bretagne, frais de déplacement annoncés à l'avance hors de la zone sans frais.",
     DEMARRAGE,
   ],
   zones: { titre: 'Villes bretonnes avec une page dédiée', liens: villesLiens(REGION) },
   faq: [
     {
       q: 'Vous déplacez-vous à Brest ou à Quimper ?',
-      a: "Oui, pour le diagnostic, la restitution ou un atelier, avec des frais de déplacement ajoutés au devis, au réel. Le travail courant de l'audit et du suivi se fait à distance.",
+      a: "Oui, pour le diagnostic, la restitution ou un atelier, avec des frais de déplacement en plus, au réel. Le travail courant de l'audit et du suivi se fait à distance.",
     },
     {
       q: 'Faut-il un consultant breton pour travailler le SEO local en Bretagne ?',
@@ -62,7 +62,7 @@ const data: FicheData = {
     },
     {
       q: 'Quel budget prévoir pour le SEO d’une entreprise bretonne ?',
-      a: "Un audit SEO et GEO coûte de 800 à 2 500 € selon la taille du site, un suivi mensuel de 500 à 2 000 €. Le détail est dans [combien coûte un audit SEO](/reponses/combien-coute-un-audit-seo).",
+      a: "Le relevé de visibilité coûte 390 €, l'audit SEO et GEO 1 500 €, le suivi mensuel 650 € ou 1 200 € par mois. TVA non applicable, article 293 B du CGI. Les prix du marché sont comparés dans [combien coûte un audit SEO](/reponses/combien-coute-un-audit-seo).",
     },
   ],
   liens: [
@@ -79,6 +79,12 @@ const data: FicheData = {
     name: 'Consultant SEO et GEO en Bretagne',
     serviceType: 'Audit et accompagnement SEO et GEO',
     areaServed: [{ '@type': 'AdministrativeArea', name: 'Bretagne' }, ...REGION.villes.map((v) => ({ '@type': 'City', name: v.nom }))],
+    offers: [
+      offrePrix('Relevé de visibilité', 390),
+      offrePrix('Audit SEO et GEO', 1500),
+      offreMensuelle('Suivi SEO mensuel, premier niveau', 650),
+      offreMensuelle('Suivi SEO mensuel, second niveau', 1200),
+    ],
   },
   dates: getContentDates([`app${PATH}/page.tsx`]),
 }

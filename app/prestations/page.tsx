@@ -9,60 +9,63 @@ import { breadcrumbSchema, pageGraph } from '@/lib/schema'
 import Icon, { type IconName } from '@/components/Icon'
 import styles from './page.module.css'
 
+const DESCRIPTION =
+  "Relevé de visibilité 390 €, audit SEO et GEO 1 500 €, suivi dès 650 € par mois, Google Ads, formation. Ce que contient chaque offre."
+
 export const metadata: Metadata = {
-  title: seoTitle('Prestations · SEO, GEO, SEA et formation'),
-  description:
-    "SEO et GEO, audit GEO, accompagnement mensuel, Google Ads, chef de projet digital, formations SEO et GEO. Freelance à Rennes.",
+  title: seoTitle('Offres : SEO, GEO et Google Ads'),
+  description: DESCRIPTION,
   alternates: { canonical: 'https://aurelienpage.fr/prestations' },
   openGraph: {
-    title: seoTitle('Prestations · SEO, GEO, SEA et formation'),
-    description: "SEO et GEO, audit GEO, accompagnement mensuel, Google Ads, chef de projet digital, formations SEO et GEO. Freelance à Rennes.",
+    title: seoTitle('Offres : SEO, GEO et Google Ads'),
+    description: DESCRIPTION,
     url: 'https://aurelienpage.fr/prestations',
   },
 }
 
-const PRESTATIONS: { icone: IconName; title: string; pitch: string; href: string }[] = [
+// Prix du brief du 02/12/2026 (refonte/06-plan-de-refonte.md, partie 5)
+const PRESTATIONS: { icone: IconName; title: string; prix: string; pitch: string; href: string }[] = [
   {
     icone: 'search',
-    title: 'Consultant SEO & GEO',
-    pitch: "Audit, stratégie, cocons sémantiques, optimisation GEO pour les moteurs IA. Une visibilité organique qui dure.",
+    title: 'Consultant SEO et GEO',
+    prix: 'Audit 1 500 €, suivi dès 650 € par mois',
+    pitch: "Être trouvé sur Google et cité par les IA quand un client cherche votre métier, à Rennes, à Laval ou à distance.",
     href: '/prestations/consultant-seo-geo',
   },
   {
-    icone: 'megaphone',
-    title: 'Traffic Manager (SEA)',
-    pitch: "Campagnes Google Ads mises en place et suivies pour les PME locales : 600 €, puis 350 € par mois. Budget publicitaire payé directement à Google.",
-    href: '/consultant-google-ads',
-  },
-  {
     icone: 'sparkles',
-    title: 'Audit GEO',
-    pitch: "Les IA vous citent-elles ? Relevé des réponses de ChatGPT, Perplexity, Gemini et Google, part de voix, plan d'action.",
+    title: 'Relevé de visibilité',
+    prix: '390 €',
+    pitch: "20 recherches locales, votre fiche Google, 10 questions posées à 3 IA, 3 concurrents, 5 actions. PDF et appel de 30 minutes. Déduit de l'audit commandé dans les 30 jours.",
     href: '/prestations/audit-geo',
   },
   {
+    icone: 'file',
+    title: 'Audit SEO et GEO',
+    prix: '1 500 €',
+    pitch: "Technique, contenus, mots-clés, fiche Google et citations dans les IA. Un plan d'action classé par impact et par effort.",
+    href: '/prestations/consultant-seo-geo#audit',
+  },
+  {
     icone: 'chart',
-    title: 'Accompagnement SEO mensuel',
-    pitch: "Un consultant SEO au mois : optimisations, contenus, suivi des positions et des citations dans les IA.",
+    title: 'Suivi SEO mensuel',
+    prix: '650 € ou 1 200 € par mois',
+    pitch: "Je fais le travail chaque mois : optimisations, contenus, suivi des positions et des citations dans les IA.",
     href: '/accompagnement-seo',
   },
   {
-    icone: 'folder',
-    title: 'Chef de Projet Digital',
-    pitch: "Coordination de projets web transversaux : refonte, migration SEO, déploiement d'outils. Du diagnostic à l'exécution.",
-    href: '/prestations/chef-de-projet-digital',
+    icone: 'megaphone',
+    title: 'Consultant Google Ads',
+    prix: '600 €, puis dès 350 € par mois',
+    pitch: "Mise en place du compte, puis suivi chaque semaine. Budget publicitaire en plus, payé directement à Google.",
+    href: '/consultant-google-ads',
   },
   {
     icone: 'cap',
-    title: 'Formation SEO',
-    pitch: "Modules de 2 à 4 heures sur votre site, en individuel ou en équipe, à Rennes ou à distance.",
+    title: 'Formation SEO et GEO',
+    prix: '1 200 € la journée',
+    pitch: "Une journée dans vos locaux, sur votre site, pour un groupe jusqu'à 6 personnes.",
     href: '/formation-seo',
-  },
-  {
-    icone: 'cap',
-    title: 'Formation GEO',
-    pitch: "Former votre équipe marketing à écrire des contenus que les IA citent, et à mesurer le résultat.",
-    href: '/formation-geo',
   },
 ]
 
@@ -70,22 +73,22 @@ export default function PrestationsPage() {
   return (
     <>
       <Header />
-      <JsonLd schema={pageGraph(breadcrumbSchema([{ name: 'Prestations', path: '/prestations' }]))} />
+      <JsonLd schema={pageGraph(breadcrumbSchema([{ name: 'Offres', path: '/prestations' }]))} />
       <main className={styles.hubMain}>
         {/* Hero */}
         <section className={styles.hubHero}>
           <div className={styles.hubInner}>
             <div className={styles.hubHeroBloc}>
               <p className={styles.hubEyebrow}>
-                Prestations
+                Offres
               </p>
               <h1 className={styles.hubH1}>
-                SEO, GEO, SEA et formation
+                Mes offres : SEO, GEO, Google Ads et formation
               </h1>
               <p className={styles.hubChapo}>
-                Être trouvé sur Google, cité par les IA et visible en publicité : je travaille ces leviers ensemble.
-                Mission ponctuelle, accompagnement mensuel ou formation. Pour l&apos;IA appliquée, le No Code et l&apos;automatisation, voir{' '}
-                <a href="https://www.audiaa.fr" className={styles.hubLienAudiaa}>Audiaa</a>, l&apos;agence que j&apos;ai fondée.
+                Être trouvé sur Google, cité par les IA et visible en publicité. Chaque offre a un prix connu
+                d&apos;avance. Conseil et formation à Claude :{' '}
+                <a href="https://www.audiaa.fr" className={styles.hubLienAudiaa}>Audiaa</a>.
               </p>
             </div>
             <DiagnosticCTA variant="banner" />
@@ -103,6 +106,9 @@ export default function PrestationsPage() {
                     {p.title}
                   </h2>
                   <p className={styles.hubCartePitch}>
+                    <strong>{p.prix}</strong>
+                  </p>
+                  <p className={styles.hubCartePitch}>
                     {p.pitch}
                   </p>
                   <span className={styles.hubCarteLien}>
@@ -111,6 +117,7 @@ export default function PrestationsPage() {
                 </Link>
               ))}
             </div>
+            <p className={styles.hubCartePitch}>TVA non applicable, article 293 B du CGI.</p>
           </div>
         </section>
 
@@ -121,11 +128,11 @@ export default function PrestationsPage() {
               Vous avez un projet en tête ?
             </h2>
             <p className={styles.hubFinalChapo}>
-              Décrivez-moi votre contexte. Je vous propose une approche adaptée, sans jargon.
+              Décrivez-moi votre contexte en deux lignes. Je vous dis quelle offre convient, et à quel prix.
             </p>
             <div className={styles.hubFinalActions}>
-              <Link href="/#contact" className={styles.hubBtnPrim}>
-                Me contacter
+              <Link href="/contact" className={styles.hubBtnPrim}>
+                Écrire en deux lignes
               </Link>
               <a
                 href="https://linkedin.com/in/aurelienpage"

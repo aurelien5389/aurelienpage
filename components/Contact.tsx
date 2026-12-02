@@ -14,7 +14,7 @@ import styles from './Contact.module.css'
 
 export const BESOINS = [
   { value: 'seo-geo', label: 'Être mieux trouvé sur Google et les IA' },
-  { value: 'google-ads', label: 'Des demandes vite avec Google Ads' },
+  { value: 'google-ads', label: 'Publicité Google Ads' },
   { value: 'releve', label: 'Le relevé de visibilité à 390 €' },
   { value: 'formation', label: 'Former mon équipe' },
   { value: 'autre', label: 'Autre chose' },
@@ -154,8 +154,14 @@ export default function Contact() {
         suivre('generate_lead', { methode: 'formulaire', besoin: valeurs.besoin })
         // Ancien événement clé GA4, gardé en parallèle pour ne pas casser l'historique
         suivre('formulaire_contact')
+        // Prénom transmis à /merci hors de l'URL (ni historique, ni journaux, ni outils de mesure)
         const prenom = valeurs.name.trim().split(/\s+/)[0] || ''
-        router.push(prenom ? `/merci?prenom=${encodeURIComponent(prenom)}` : '/merci')
+        try {
+          if (prenom) sessionStorage.setItem('ap_merci_prenom', prenom.slice(0, 30))
+        } catch {
+          // stockage indisponible : /merci s'affiche sans prénom
+        }
+        router.push('/merci')
         return
       }
       let robot = false
@@ -203,8 +209,9 @@ export default function Contact() {
         noValidate
         className={styles.formulaire}
       >
-        {/* Résumé unique des erreurs : seule zone annoncée (role="alert") */}
-        <div role="alert" ref={resumeRef} tabIndex={-1} className={afficherResume ? styles.resume : undefined}>
+        {/* Résumé unique des erreurs. Pas de role="alert" : le focus y est déplacé à chaque envoi refusé,
+            ce qui le fait lire une seule fois (une alerte en plus le ferait lire deux fois). */}
+        <div ref={resumeRef} tabIndex={-1} className={afficherResume ? styles.resume : undefined}>
           {resume.length > 0 && (
             <>
               <p className={styles.resumeTitre}>
@@ -238,11 +245,13 @@ export default function Contact() {
 
         <fieldset
           className={styles.besoin}
+          role="radiogroup"
+          aria-labelledby="besoin-legende"
           aria-required="true"
           aria-invalid={erreurs.besoin ? true : undefined}
           aria-describedby={decrit('besoin')}
         >
-          <legend className={styles.champLabel}>Votre besoin</legend>
+          <legend id="besoin-legende" className={styles.champLabel}>Votre besoin</legend>
           <div className={styles.pastilles}>
             {BESOINS.map((b) => (
               <label key={b.value} className={styles.pastille}>
@@ -269,7 +278,7 @@ export default function Contact() {
             name="name"
             type="text"
             autoComplete="name"
-            placeholder="Camille Martin"
+            placeholder="Ex. : Camille Martin"
             aria-required="true"
             aria-invalid={erreurs.name ? true : undefined}
             aria-describedby={decrit('name')}
@@ -287,7 +296,7 @@ export default function Contact() {
             name="email"
             type="email"
             autoComplete="email"
-            placeholder="camille@votre-entreprise.fr"
+            placeholder="Ex. : camille@votre-entreprise.fr"
             aria-required="true"
             aria-invalid={erreurs.email ? true : undefined}
             aria-describedby={decrit('email')}
@@ -309,7 +318,7 @@ export default function Contact() {
             type="url"
             inputMode="url"
             autoComplete="url"
-            placeholder="votre-site.fr"
+            placeholder="Ex. : votre-site.fr"
             aria-invalid={erreurs.site ? true : undefined}
             aria-describedby={decrit('site', true)}
             value={valeurs.site}
@@ -346,7 +355,7 @@ export default function Contact() {
             id="message"
             name="message"
             rows={3}
-            placeholder="Deux lignes suffisent : votre activité, votre ville, ce que vous voulez obtenir."
+            placeholder="Ex. : boulangerie à Laval, je veux être trouvée sur Google et dans les IA. Deux lignes suffisent."
             aria-invalid={erreurs.message ? true : undefined}
             aria-describedby={decrit('message')}
             value={valeurs.message}
@@ -392,7 +401,7 @@ export default function Contact() {
             {etat === 'loading' ? 'Envoi en cours…' : 'Envoyer ma demande'}
           </button>
           <p className={styles.sousBouton}>
-            Réponse sous 48 h ouvrées, depuis {CONTACT.email}. Vos données servent seulement à vous répondre.
+            Réponse sous 48&nbsp;h ouvrées, depuis {CONTACT.email}. Vos données servent seulement à vous répondre.
           </p>
           <p className={styles.donnees}>
             Je conserve votre message le temps de vous répondre et de suivre notre échange, au plus 3 ans après

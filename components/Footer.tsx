@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { GererCookies } from '@/components/Consentement'
 import AvailabilityBadge from '@/components/AvailabilityBadge'
+import { CONTACT } from '@/config/contact'
 import styles from './Footer.module.css'
 
 // Pied de page de la refonte 2027 (refonte/04-ux.md, partie 3.3) : seules les pages gardées.
@@ -8,8 +9,8 @@ import styles from './Footer.module.css'
 const FOOTER_LINKS = {
   prestations: [
     { href: '/prestations/consultant-seo-geo', label: 'Consultant SEO et GEO' },
-    { href: '/prestations/consultant-seo-geo#releve', label: 'Relevé de visibilité' },
-    { href: '/accompagnement-seo', label: 'Suivi SEO mensuel' },
+    { href: '/prestations/consultant-seo-geo#releve', label: 'Relevé de visibilité à 390 €' },
+    { href: '/accompagnement-seo', label: 'Accompagnement SEO mensuel' },
     { href: '/consultant-google-ads', label: 'Consultant Google Ads' },
     { href: '/formation-seo', label: 'Formation SEO et GEO' },
     { href: '/prestations', label: 'Toutes les offres' },
@@ -73,9 +74,22 @@ export default function Footer() {
           </nav>
         </div>
 
+        <div className={styles.piedContact}>
+          <p className={styles.piedColTitre}>Contact</p>
+          <ul className={styles.piedContactListe}>
+            <li>
+              <a href={CONTACT.telHref} className={styles.piedLien}>{CONTACT.telAffiche}</a>
+            </li>
+            <li>
+              <a href={`mailto:${CONTACT.email}`} className={styles.piedLien}>{CONTACT.email}</a>
+            </li>
+          </ul>
+        </div>
+
         <div className={styles.piedBas}>
           <div className={styles.piedCopyGroupe}>
             <p className={styles.piedCopy}>© {new Date().getFullYear()} Aurélien Page · Basé entre Rennes et Laval, siège à Laval (Mayenne) · TVA non applicable, article 293 B du CGI</p>
+            <p className={styles.piedCopy}>Aurélien Page, entrepreneur individuel · SIRET 823&nbsp;524&nbsp;731&nbsp;00036</p>
             <p className={styles.piedCopy}>
               Conseil et formation à Claude :{' '}
               <a href="https://www.audiaa.fr" className={styles.piedLienBas}>Audiaa</a>
@@ -83,8 +97,9 @@ export default function Footer() {
             <AvailabilityBadge />
           </div>
           <div className={styles.piedReseaux}>
-            <a href="https://linkedin.com/in/aurelienpage" target="_blank" rel="noopener noreferrer" className={styles.piedLienBas}>
+            <a href="https://www.linkedin.com/in/aurelienpage" target="_blank" rel="noopener noreferrer" className={styles.piedLienBas}>
               LinkedIn
+              <span className={styles.srOnly}> (nouvel onglet)</span>
             </a>
             <Link href="/mentions-legales" className={styles.piedLienBas}>Mentions légales</Link>
             <GererCookies className={styles.piedLienBas} />

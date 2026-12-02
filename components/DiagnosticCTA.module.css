@@ -1,9 +1,12 @@
 /* Appel à l'action « diagnostic offert » : bandeau sombre, encart clair, ligne compacte. Unités px. */
 
+/* Bloc diagnostic unique (variante section) : fond papier, dessin « diagnostic offert » à côté du texte.
+   Le papier du dessin est au ton du fond : le dessin se fond dans la page. Un seul bouton jaune. */
 .diagSection {
-  background: var(--color-sombre);
-  color: var(--color-sombre-texte);
-  padding: 56px 16px;
+  background: var(--color-fond);
+  border-top: 1.5px solid var(--color-encre);
+  color: var(--color-encre);
+  padding: 48px 16px 56px;
 }
 
 .diagSectionInner {
@@ -14,22 +17,37 @@
   align-items: center;
 }
 
+/* Dessin recadré sur ses deux tiers dessinés (le tiers droit du fichier est vide) */
+.diagDessin {
+  max-width: 560px;
+}
+
+.diagDessin img {
+  aspect-ratio: 32 / 27;
+  object-fit: cover;
+  object-position: 0% 50%;
+}
+
+.diagTexte {
+  min-width: 0;
+}
+
 .diagSectionTitre {
   margin: 0 0 8px;
   font-size: 30px;
   line-height: 1.15;
-  color: #ffffff;
+  color: var(--color-encre);
 }
 
 .diagSectionSous {
   margin: 0 0 18px;
   font-size: 18px;
-  color: var(--color-sombre-texte);
+  color: var(--color-encre-2);
 }
 
 .diagListe {
   list-style: none;
-  margin: 0;
+  margin: 0 0 24px;
   padding: 0;
   display: grid;
   gap: 8px;
@@ -40,10 +58,11 @@
   gap: 10px;
   align-items: flex-start;
   font-size: 17px;
+  color: var(--color-encre);
 }
 
 .diagPoint :global(.ico) {
-  color: var(--color-sombre-lien);
+  color: var(--color-accent);
   margin-top: 3px;
 }
 
@@ -55,22 +74,56 @@
 
 .diagMention {
   font-size: 15px;
-  color: var(--color-sombre-texte);
+  color: var(--color-encre-2);
+  font-variant-numeric: tabular-nums;
 }
 
-.diagEcrire {
+.diagSecondaires {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
+}
+
+.diagLien {
   display: inline-flex;
   align-items: center;
+  gap: 8px;
   min-height: 44px;
   font-weight: 700;
   font-size: 17px;
-  color: var(--color-sombre-lien);
+  color: var(--color-accent);
   text-decoration: underline;
   text-underline-offset: 3px;
+  font-variant-numeric: tabular-nums;
 }
 
-.diagEcrire:hover {
-  color: #ffffff;
+.diagLien:hover {
+  color: var(--color-accent-fonce);
+}
+
+.diagTva {
+  margin: 0;
+  font-size: 14px;
+  color: var(--color-encre-2);
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Bouton en pleine largeur sur petit écran */
+@media (max-width: 639px) {
+  .diagSectionActions {
+    justify-items: stretch;
+  }
+  .diagBouton {
+    width: 100%;
+  }
 }
 
 .diagBandeau {
@@ -115,13 +168,22 @@
   color: var(--color-encre-2);
 }
 
-@media (min-width: 900px) {
+@media (min-width: 640px) {
   .diagSection {
     padding: 64px 24px;
   }
+}
+
+@media (min-width: 900px) {
+  .diagSection {
+    padding: 80px 24px;
+  }
   .diagSectionInner {
-    grid-template-columns: 1fr auto;
+    grid-template-columns: 1fr 1fr;
     gap: 48px;
+  }
+  .diagDessin {
+    max-width: none;
   }
   .diagSectionTitre {
     font-size: 36px;

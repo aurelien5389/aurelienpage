@@ -35,5 +35,9 @@
     width: 31%;
     margin: 0;
     transform: translateY(-50%);
+    /* Fond papier léger : le texte reste lisible si un trait du dessin passe dessous */
+    padding: 16px 18px;
+    background: color-mix(in srgb, var(--color-fond) 90%, transparent);
+    border-radius: 12px;
   }
 }

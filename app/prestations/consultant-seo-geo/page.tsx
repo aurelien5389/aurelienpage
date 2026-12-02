@@ -24,9 +24,11 @@ const data: OffreData = {
   path: PATH,
   parent: { name: 'Offres', path: '/prestations' },
   nom: 'Consultant SEO et GEO',
+  etiquette: 'Référencement · Google et IA',
   h1: 'Consultant SEO et GEO',
   resume:
     'Mon audit SEO et GEO coûte 1 500 €. Je cherche ce qui empêche Google de trouver votre site, et ce qui empêche ChatGPT, Perplexity, Gemini ou les AI Overviews de vous citer (on parle de GEO). Vous recevez un plan d\'action classé par priorité. Basé entre Rennes et Laval, je travaille sur place ou à distance.',
+  secondaire: { href: '/contact?besoin=seo-geo#ecrire', label: 'Écrire en deux lignes' },
   carte: {
     titre: 'Consultant SEO et GEO',
     groupes: [
@@ -71,13 +73,10 @@ const data: OffreData = {
       type: 'section',
       id: 'releve',
       titre: 'Le relevé de visibilité à 390 €',
-      illustration: {
-        nom: 'releve-visibilite',
-        alt: "Dessin : Aurélien Page surligne un rapport, entouré de feuilles imprimées : une carte de recherche locale, un classement et des réponses d'IA. Par la fenêtre, des maisons à colombages.",
-      },
       chapeau:
         'Le relevé de visibilité coûte 390 €. Je vérifie vos positions sur 20 recherches locales, votre fiche Google, et ce que 3 IA répondent sur 10 questions de vos clients. Je vous compare à 3 concurrents. Vous recevez un PDF, 5 actions classées par priorité et un appel de 30 minutes, sous 5 jours ouvrés.',
       // À confirmer : contenu exact du relevé, délai de 5 jours ouvrés, paiement à la commande.
+      coches: true,
       groupes: [
         {
           titre: 'Ce que vous recevez',
@@ -97,8 +96,17 @@ const data: OffreData = {
         '**Pour qui** : une entreprise qui veut une mesure avant de s\'engager sur un audit.',
         '**Différence avec le diagnostic** : le diagnostic offert est un échange de 30 minutes ; le relevé est une mesure écrite.',
       ],
-      lien: { href: '/contact?besoin=releve#formulaire', label: 'Commander le relevé à 390 €' },
       tva: true,
+      scene: {
+        illustration: {
+          nom: 'releve-visibilite',
+          alt: "Dessin : Aurélien Page surligne un rapport, entouré de feuilles imprimées : une carte de recherche locale, un classement et des réponses d'IA. Par la fenêtre, des maisons à colombages.",
+        },
+        titre: 'Une mesure écrite, avant de vous engager',
+        texte:
+          "Vous savez où vous sortez sur Google et dans les IA, face à 3 concurrents, et par quoi commencer. Écrivez-moi en deux lignes : je vous réponds sous 48 h ouvrées.",
+        lien: { href: '/contact?besoin=releve#ecrire', label: 'Commander le relevé à 390 €' },
+      },
     },
     { type: 'bandeau', texte: 'Audit ou relevé ? On le décide ensemble en 30 minutes.' },
     {

@@ -32,10 +32,9 @@ const PARCOURS = [
     texte: "Rédaction pour le web, calendrier éditorial, encadrement d'une équipe de rédacteurs, optimisation des contenus pour Google.",
   },
   {
-    // À CONFIRMER par Aurélien : « sites média à fort trafic » (repris du code actuel, sans le contexte « en agence »).
     periode: 'Depuis 2020',
     role: 'Consultant SEO',
-    texte: 'Audits SEO, stratégies de contenu, SEO de sites média à fort trafic, tableaux de bord de suivi.',
+    texte: 'Audits SEO, stratégies de contenu, tableaux de bord de suivi.',
   },
   {
     periode: 'Depuis 2024',
@@ -62,7 +61,7 @@ const NE_FAIS_PAS = [
   'Je ne promets ni position sur Google, ni citation par une IA, ni nombre de contacts en publicité.',
   'Je n’impose pas de contrat annuel : tous mes suivis se résilient avec un préavis d’un mois.',
   'Je ne garde pas vos comptes : Google Ads, Google Analytics et vos tableaux de bord restent à votre nom.',
-  'Je ne travaille pas avec une équipe cachée : je fais le travail moi-même. Pour un très gros volume de contenus, je vous conseillerai plutôt une agence.',
+  'Je ne suis pas une agence : je travaille seul. Pas d’équipe cachée, je fais le travail moi-même. Pour un très gros volume de contenus, je vous conseillerai plutôt une agence.',
 ]
 
 export default function AProposPage() {
@@ -80,40 +79,44 @@ export default function AProposPage() {
     <>
       <Header />
       <JsonLd schema={pageGraph(profile, breadcrumbSchema([{ name: 'À propos', path: PATH }]))} />
-      <main className={styles.apMain}>
+      <main id="contenu" className={styles.apMain}>
         <div className={styles.apInner}>
           <nav aria-label="Fil d'Ariane" className={styles.fil}>
             <Link href="/" className={styles.filLien}>Accueil</Link>
             <span aria-hidden="true">›</span>
             <span className={styles.filActuel}>À propos</span>
           </nav>
+        </div>
 
-          <header className={styles.apEntete}>
-            <h1 className={styles.apH1}>Aurélien Page, consultant SEO et Google Ads entre Rennes et Laval</h1>
-            <p className={styles.apResume}>
-              Aurélien Page, consultant SEO et Google Ads basé entre Rennes et Laval (siège à Laval, Mayenne).
-              J&apos;aide les PME locales à être trouvées sur Google, citées par les IA comme ChatGPT ou Perplexity, et à
-              obtenir des demandes par Google Ads.
-            </p>
-            <div className={styles.apActions}>
-              <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="btn btn-primaire" data-cta-principal>
-                Réserver mon diagnostic offert
-                <span className={styles.srOnly}> (ouvre Calendly dans un nouvel onglet)</span>
-              </a>
-            </div>
-            <p className={styles.apMaj}>
-              Mis à jour en <time dateTime={dates.modified}>{formatMonthYear(dates.modified)}</time>
-            </p>
-          </header>
+        {/* Dessin en scène : à partir de 1 100 px, le texte se pose dans le tiers droit vide du dessin */}
+        <div className={styles.apScene}>
+          <Illustration
+            nom="a-propos"
+            alt="Dessin à l'encre et à l'aquarelle : Aurélien Page à son bureau, carnet et ordinateur ouverts, devant une carte où deux repères reliés par un pointillé marquent Rennes et Laval."
+            prioritaire
+            sizes="(min-width: 1120px) 1120px, 100vw"
+          >
+            <header className={styles.apEntete}>
+              <h1 className={styles.apH1}>Aurélien Page, consultant SEO et Google Ads entre Rennes et Laval</h1>
+              <p className={styles.apResume}>
+                Aurélien Page, consultant SEO et Google Ads basé entre Rennes et Laval (siège à Laval, Mayenne).
+                J&apos;aide les PME locales à être trouvées sur Google, citées par les IA comme ChatGPT ou Perplexity, et
+                à obtenir des demandes par Google Ads.
+              </p>
+              <div className={styles.apActions}>
+                <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="btn btn-primaire" data-cta-principal>
+                  Réserver mon diagnostic offert
+                  <span className={styles.srOnly}> (ouvre le calendrier de réservation)</span>
+                </a>
+              </div>
+              <p className={styles.apMaj}>
+                Mis à jour en <time dateTime={dates.modified}>{formatMonthYear(dates.modified)}</time>
+              </p>
+            </header>
+          </Illustration>
+        </div>
 
-          <div className={styles.apDessin}>
-            <Illustration
-              nom="a-propos"
-              alt="Dessin à l'encre et à l'aquarelle : Aurélien Page à son bureau, carnet et ordinateur ouverts, devant une carte où deux repères reliés par un pointillé marquent Rennes et Laval."
-              prioritaire
-              sizes="(min-width: 768px) 736px, 100vw"
-            />
-          </div>
+        <div className={styles.apInner}>
 
           <section className={styles.apSection}>
             <h2 className={styles.apH2}>Quel est mon parcours ?</h2>
@@ -147,7 +150,7 @@ export default function AProposPage() {
           </section>
 
           <section className={styles.apSection}>
-            <h2 className={styles.apH2}>Vous êtes une agence ?</h2>
+            <h2 className={styles.apH2}>Vous êtes une agence et cherchez un renfort ?</h2>
             <p className={styles.apPara}>
               Je travaille aussi en renfort pour des agences, comme consultant SEO ou comme media buyer sur Google Ads,
               sans toucher à votre relation client. Écrivez-moi en deux lignes.

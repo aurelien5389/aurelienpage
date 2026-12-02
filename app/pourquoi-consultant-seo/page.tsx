@@ -6,7 +6,6 @@ import Footer from '@/components/Footer'
 import DiagnosticCTA, { CALENDLY_URL } from '@/components/DiagnosticCTA'
 import Icon from '@/components/Icon'
 import { CONTACT } from '@/config/contact'
-import { availability } from '@/config/availability'
 import JsonLd from '@/components/JsonLd'
 import MarkdownRenderer from '@/components/MarkdownRenderer'
 import { parseDraft } from '@/lib/draft-parser'
@@ -53,7 +52,7 @@ const schema = {
 const RELATED_LINKS = [
   { href: '/blog/audit-seo', label: 'Audit SEO : méthode complète' },
   { href: '/cout-prestation-seo', label: 'Combien coûte une prestation SEO ?' },
-  { href: '/prestations/consultant-seo-geo', label: 'Consultant SEO & GEO : mes prestations' },
+  { href: '/prestations/consultant-seo-geo', label: 'Consultant SEO et GEO : audit et suivi' },
   { href: '/blog/geo-ia-search-ai-overviews', label: 'GEO : optimiser pour la recherche IA' },
 ]
 
@@ -70,7 +69,7 @@ export default function Page() {
               <Link href="/" className={styles.artFilLien}>Accueil</Link>
               <span aria-hidden="true">›</span>
               <Link href="/prestations/consultant-seo-geo" className={styles.artFilLien}>
-                Consultant SEO & GEO
+                Consultant SEO et GEO
               </Link>
               <span aria-hidden="true">›</span>
               <span className={styles.artFilActuel}>Pourquoi un consultant SEO</span>
@@ -87,15 +86,15 @@ export default function Page() {
             <div className={styles.artActions} data-cta-principal>
               <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="btn btn-primaire">
                 Réserver mon diagnostic offert
-                <span className={styles.srOnly}> (ouvre Calendly dans un nouvel onglet)</span>
+                <span className={styles.srOnly}> (ouvre le calendrier de réservation)</span>
               </a>
               <a href={CONTACT.telHref} className="btn btn-secondaire">
                 <Icon name="phone" size={18} /> {CONTACT.telAffiche}
               </a>
             </div>
             <p className={styles.artReassurance}>
-              30 min · Visio ou téléphone · Gratuit{availability.reponseSous ? ` · ${availability.reponseSous}` : ''} ·{' '}
-              <Link href="/cout-prestation-seo" className={styles.artMajLien}>Voir les tarifs</Link>
+              30 min · visio ou téléphone · offert · réponse sous 48 h ouvrées ·{' '}
+              <Link href="/cout-prestation-seo" className={styles.artMajLien}>Voir les prix</Link>
             </p>
           </div>
         </section>

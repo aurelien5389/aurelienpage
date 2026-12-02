@@ -1,4 +1,4 @@
-/* Barre d'action fixe en bas d'écran, mobile seulement : Appeler · Réserver. */
+/* Barre d'action fixe en bas d'écran, sous 1 024 px : Écrire · Réserver. */
 
 .fixe {
   position: fixed;
@@ -25,6 +25,28 @@
   width: 100%;
   padding: 0 12px;
   font-size: 16px;
+  white-space: nowrap;
+}
+
+.icone {
+  display: inline-flex;
+}
+
+/* Sous 400 px : libellé court « Réserver 30 min », sans icône, pour tenir sur une ligne à 375 px */
+@media (max-width: 399px) {
+  .icone,
+  .long {
+    display: none;
+  }
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
 }
 
 .appeler {

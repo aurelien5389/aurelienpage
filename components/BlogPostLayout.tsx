@@ -14,7 +14,6 @@ import { SITE_URL, personRef, breadcrumbSchema, pageGraph, faqNode, type Crumb }
 import { extractFaq } from '@/lib/draft-parser'
 import { formatMonthYear, type ContentDates } from '@/lib/content-dates'
 import { CONTACT } from '@/config/contact'
-import { availability } from '@/config/availability'
 import styles from './BlogPostLayout.module.css'
 
 interface Props {
@@ -103,14 +102,14 @@ export default function BlogPostLayout({ h1, body, slug, relatedLinks: allRelate
                   <div className={styles.blogActions} data-cta-principal>
                     <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="btn btn-primaire">
                       Réserver mon diagnostic offert
-                      <span className={styles.srOnly}> (ouvre Calendly dans un nouvel onglet)</span>
+                      <span className={styles.srOnly}> (ouvre le calendrier de réservation)</span>
                     </a>
                     <a href={CONTACT.telHref} className="btn btn-secondaire">
                       <Icon name="phone" size={18} /> {CONTACT.telAffiche}
                     </a>
                   </div>
                   <p className={styles.blogReassurance}>
-                    30 min · Visio ou téléphone · Gratuit{availability.reponseSous ? ` · ${availability.reponseSous}` : ''}
+                    30 min · visio ou téléphone · offert · réponse sous 48 h ouvrées
                   </p>
                 </>
               )}

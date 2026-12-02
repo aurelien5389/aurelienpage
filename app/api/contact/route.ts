@@ -36,7 +36,7 @@ const contactSchema = z.object({
 
 const BESOIN_LABELS: Record<string, string> = {
   'seo-geo': 'Être mieux trouvé sur Google et les IA',
-  'google-ads': 'Des demandes vite avec Google Ads',
+  'google-ads': 'Publicité Google Ads',
   releve: 'Le relevé de visibilité à 390 €',
   formation: 'Former mon équipe',
   autre: 'Autre chose',

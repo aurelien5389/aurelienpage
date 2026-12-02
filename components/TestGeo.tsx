@@ -102,7 +102,7 @@ export default function TestGeo({ villeParDefaut = 'Laval' }: { villeParDefaut?:
             </p>
             <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="btn btn-primaire">
               Réserver mon diagnostic offert
-              <span className={styles.srOnly}> (ouvre Calendly dans un nouvel onglet)</span>
+              <span className={styles.srOnly}> (ouvre le calendrier de réservation)</span>
             </a>
           </div>
         </li>

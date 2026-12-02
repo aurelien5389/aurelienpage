@@ -2,11 +2,10 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
-import { CALENDLY_URL } from '@/components/DiagnosticCTA'
+import DiagnosticCTA, { CALENDLY_URL, REASSURANCE } from '@/components/DiagnosticCTA'
 import TestGeo from '@/components/TestGeo'
 import Icon from '@/components/Icon'
 import Illustration from '@/components/Illustration'
-import AccueilBandeauFinal from '@/components/AccueilBandeauFinal'
 import JsonLd from '@/components/JsonLd'
 import { renderInline } from '@/components/MarkdownRenderer'
 import { pageGraph, faqNode, webPageNode } from '@/lib/schema'
@@ -27,7 +26,6 @@ export const metadata: Metadata = {
   openGraph: { title: TITLE, description: DESCRIPTION, url: 'https://aurelienpage.fr' },
 }
 
-const REASSURANCE = '30 min · visio ou téléphone · offert · réponse sous 48 h ouvrées'
 const MENTION_TVA = 'TVA non applicable, article 293 B du CGI.'
 
 const PREUVES: { titre: string; texte: string }[] = [
@@ -37,25 +35,28 @@ const PREUVES: { titre: string; texte: string }[] = [
   { titre: 'Ancien journaliste web,', texte: 'consultant SEO depuis 2020.' },
 ]
 
-const OFFRES: { demande: string; offre: string; prix: string; lien: string; href: string }[] = [
+// Prix : espaces insécables entre les chiffres et devant « € », pour qu'un prix ne se coupe jamais
+const OFFRES: { demande: string; offre: string; prix: string; detail?: string; lien: string; href: string }[] = [
   {
     demande: 'Je veux savoir pourquoi je ne sors pas sur Google ni dans les IA.',
     offre: 'Audit SEO et GEO : ce qui bloque, et quoi faire d’abord',
-    prix: '1 500 €',
+    prix: '1 500 €',
     lien: 'Voir l’audit SEO et GEO',
     href: '/prestations/consultant-seo-geo',
   },
   {
     demande: 'Je veux quelqu’un qui suive mon site chaque mois.',
     offre: 'Accompagnement SEO mensuel, sans engagement annuel',
-    prix: '650 € ou 1 200 € par mois',
+    prix: '650 € ou 1 200 €',
+    detail: 'par mois',
     lien: 'Voir l’accompagnement',
     href: '/accompagnement-seo',
   },
   {
     demande: 'Je veux des demandes dès le mois prochain.',
     offre: 'Publicité Google Ads, mise en place puis suivi',
-    prix: '600 €, puis dès 350 € par mois, budget publicitaire en plus',
+    prix: '600 €',
+    detail: 'de mise en place, puis dès 350 € par mois. Budget publicitaire en plus, payé à Google.',
     lien: 'Voir l’offre Google Ads',
     href: '/consultant-google-ads',
   },
@@ -122,7 +123,7 @@ export default function HomePage() {
     <>
       <Header />
       <JsonLd schema={graph} />
-      <main>
+      <main id="contenu">
         {/* 1. Héros */}
         <section className={styles.hero} aria-labelledby="h1">
           <div className={styles.heroInner}>
@@ -133,7 +134,7 @@ export default function HomePage() {
               </p>
               <h1 id="h1" className={styles.h1}>
                 <span className={styles.h1Signature}>Aurélien Page, consultant SEO et GEO à Laval et Rennes</span>
-                <span className={styles.srOnly}> : </span>
+                <span className={styles.srOnly}>. </span>
                 <span className={styles.h1Accroche}>
                   Vos clients posent la question. <span className={`surligne ${styles.surligneFort}`}>Soyez dans la réponse.</span>
                 </span>
@@ -146,7 +147,7 @@ export default function HomePage() {
               <div className={styles.actions}>
                 <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="btn btn-primaire" data-cta-principal>
                   Réserver mon diagnostic offert
-                  <span className={styles.srOnly}> (ouvre Calendly dans un nouvel onglet)</span>
+                  <span className={styles.srOnly}> (ouvre le calendrier de réservation)</span>
                 </a>
                 <Link href="/contact#formulaire" className="lien-fleche">
                   Écrire en deux lignes <Icon name="arrow" size={18} />
@@ -190,10 +191,14 @@ export default function HomePage() {
             <ul className={styles.demandes}>
               {OFFRES.map((o, i) => (
                 <li key={o.href} className={styles.demande}>
-                  <p className={styles.demandeTexte}>« {o.demande} »</p>
+                  {/* La demande dans la voix du client : bulle client (DESIGN.md) */}
+                  <p className={styles.demandeTexte}>«{' '}{o.demande}{' '}»</p>
                   <div className={styles.demandeOffre}>
                     <p className={styles.offreNom}>{o.offre}</p>
-                    <p className={styles.offrePrix}>{o.prix}</p>
+                    <p className={styles.offrePrix}>
+                      <span className={styles.offrePrixMontant}>{o.prix}</span>
+                      {o.detail && <span className={styles.offrePrixDetail}> {o.detail}</span>}
+                    </p>
                     <Link href={o.href} className="lien-fleche">
                       {o.lien} <Icon name="arrow" size={18} />
                     </Link>
@@ -314,8 +319,8 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* 8. Bandeau final, variante accueil */}
-        <AccueilBandeauFinal />
+        {/* 8. Bloc diagnostic, le même que sur les autres pages (dessin, trois coches, bouton, message, téléphone) */}
+        <DiagnosticCTA variant="section" mentionTva />
       </main>
       <Footer />
     </>

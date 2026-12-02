@@ -69,7 +69,11 @@ export interface FicheData {
   dates: ContentDates
 }
 
-const md = (s: string, key: string | number) => renderInline(s, key)
+// Espaces insécables : entre un nombre et « € » ou « % », et dans les milliers (« 1 200 »)
+export const insecables = (s: string) =>
+  s.replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00A0').replace(/(\d) (?=[€%])/g, '$1\u00A0')
+
+const md = (s: string, key: string | number) => renderInline(insecables(s), key)
 
 export default function FicheLayout({ data }: { data: FicheData }) {
   const url = `${SITE_URL}${data.path}`
@@ -97,7 +101,7 @@ export default function FicheLayout({ data }: { data: FicheData }) {
     <>
       <Header />
       <JsonLd schema={pageGraph(page, mainSchema, faqNode(data.faq), crumbs, ...(data.noeuds || []))} />
-      <main className={styles.ficheMain}>
+      <main id="contenu" className={styles.ficheMain}>
         <div className={styles.fil}>
           <nav aria-label="Fil d'Ariane" className={styles.filNav}>
             <Link href="/" className={styles.filLien}>Accueil</Link>
@@ -119,7 +123,7 @@ export default function FicheLayout({ data }: { data: FicheData }) {
             <div className={styles.ficheActions} data-cta-principal>
               <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="btn btn-primaire">
                 Réserver mon diagnostic offert
-                <span className={styles.srOnly}> (ouvre Calendly dans un nouvel onglet)</span>
+                <span className={styles.srOnly}> (ouvre le calendrier de réservation)</span>
               </a>
               <a href={CONTACT.telHref} className="btn btn-secondaire">
                 <Icon name="phone" size={18} /> {CONTACT.telAffiche}
@@ -347,17 +351,20 @@ export default function FicheLayout({ data }: { data: FicheData }) {
 
 /* ==========================================================================
    Gabarit d'offre de la refonte 2027 (refonte/04-ux.md, parties 4.2 et 4.3)
-   Premier écran court (H1, prix, bouton), carte de prix dans une colonne
-   collante sur bureau, blocs dans l'ordre donné par la page, bandeau au
-   milieu, FAQ, trois liens, bandeau final. Un seul bouton jaune par écran.
+   Premier écran court (H1, prix, bouton), carte de prix seule dans une
+   colonne collante sur bureau, dessins en « scènes » dans le corps de page,
+   bandeau au milieu, FAQ, trois liens, bandeau final. Un seul bouton jaune
+   par écran : le bouton de la carte de prix est bordé.
    ========================================================================== */
 
 const REASSURANCE = '30 min · visio ou téléphone · offert · réponse sous 48 h ouvrées'
 const LISTE_FINALE = [
   'Où vous en êtes sur Google et dans les IA',
   "Les deux ou trois actions qui comptent d'abord",
-  'Si un audit ou la publicité vous serait utile, et à quel prix',
+  'Si un relevé ou un audit vous serait utile, et à quel prix',
 ]
+const ECRIRE_DEFAUT: OffreLien = { href: '/contact?besoin=seo-geo#ecrire', label: 'Écrire en deux lignes' }
+const RELEVE_HREF = '/prestations/consultant-seo-geo#releve'
 
 export interface OffreLien {
   href: string
@@ -369,6 +376,17 @@ export interface OffreIllustration {
   alt: string
 }
 
+/**
+ * Scène : le dessin en pleine largeur de colonne ; à partir de 1 100 px, le texte se pose
+ * dans son tiers droit vide (composant Illustration). Texte court, 35 mots au plus.
+ */
+export interface OffreScene {
+  illustration: OffreIllustration
+  titre: string
+  texte: string
+  lien?: OffreLien
+}
+
 export interface OffreSection {
   type: 'section'
   /** Ancre HTML, unique dans la page */
@@ -378,6 +396,8 @@ export interface OffreSection {
   paragraphes?: string[]
   liste?: string[]
   numerotee?: boolean
+  /** Puces coche encre, pour les listes de contenu (« Ce que vous recevez », engagements) */
+  coches?: boolean
   /** Listes titrées (H3), par exemple « Pour vous si » et « Pas pour vous si » */
   groupes?: { titre: string; liste: string[] }[]
   /** Sans colonnes : tableau à deux colonnes, la première en en-tête de ligne */
@@ -387,9 +407,10 @@ export interface OffreSection {
   lien?: OffreLien
   /** Mention TVA sous le bloc de prix */
   tva?: boolean
-  illustration?: OffreIllustration
-  /** Encart en H3 à la fin de la section (ex. relevé sur la page Rennes) */
-  encart?: { titre: string; paragraphes: string[]; lien?: OffreLien; illustration?: OffreIllustration }
+  /** Encart en H3 à la fin de la section */
+  encart?: { titre: string; paragraphes: string[]; lien?: OffreLien }
+  /** Dessin et texte court, en fin de section */
+  scene?: OffreScene
 }
 
 export interface OffreDeroule {
@@ -413,7 +434,10 @@ export type OffreBloc = OffreSection | OffreDeroule | OffreBandeau | OffreQuiRep
 
 export interface OffreCarte {
   titre: string
-  groupes: { titre?: string; lignes: { label: string; prix: string; detail?: string }[] }[]
+  /** Un groupe par bloc, séparés d'un filet. `tva` : mention TVA sous ce groupe (sinon en fin de carte). */
+  groupes: { titre?: string; tva?: boolean; lignes: { label: string; prix: string; detail?: string }[] }[]
+  /** Lien secondaire vers le relevé à 390 € en pied de carte (offres SEO). Par défaut : oui. */
+  releve?: boolean
 }
 
 export interface OffreData {
@@ -421,22 +445,18 @@ export interface OffreData {
   parent: Crumb
   /** Nom court pour le fil d'Ariane */
   nom: string
-  /** Étiquette au-dessus du H1 (lieu ou famille d'offre) */
+  /** Étiquette de famille au-dessus du H1 (« Référencement · Google et IA », « Publicité Google… ») */
   etiquette?: string
   /** Bulle « Je veux… » au-dessus du H1, dans la voix du client */
   accroche?: string
   h1: string
   /** Résumé de 40 à 60 mots, prix ferme dans la première phrase */
   resume: string
-  /** Lien téléphone à côté du bouton principal (par défaut : oui) */
-  telephone?: boolean
   sousBouton?: string
-  /** Action secondaire en lien texte (« Écrire en deux lignes ») */
+  /** Action secondaire en lien texte sous le bouton (par défaut : « Écrire en deux lignes », besoin seo-geo) */
   secondaire?: OffreLien
   /** Phrase de présence réelle (pages de lieu) */
   presence?: string
-  /** Dessin de la colonne collante */
-  illustration?: OffreIllustration
   carte: OffreCarte
   blocs: OffreBloc[]
   faq: { q: string; a: string }[]
@@ -451,73 +471,111 @@ export interface OffreData {
   dates: ContentDates
 }
 
-function BoutonDiagnostic({ sombre = false }: { sombre?: boolean }) {
+function BoutonDiagnostic({ variante = 'primaire', className = '' }: { variante?: 'primaire' | 'sombre' | 'secondaire'; className?: string }) {
   return (
-    <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className={`btn ${sombre ? 'btn-sombre' : 'btn-primaire'}`}>
+    <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className={`btn btn-${variante} ${className}`}>
       Réserver mon diagnostic offert
-      <span className={styles.srOnly}> (ouvre Calendly dans un nouvel onglet)</span>
+      <span className={styles.srOnly}> (ouvre le calendrier de réservation)</span>
     </a>
   )
 }
 
-function OffreTable({ id, tableau }: { id: string; tableau: NonNullable<OffreSection['tableau']> }) {
+const estPrix = (s: string | undefined) => !!s && /^prix$/i.test(s.trim())
+
+function OffreTable({ id, titre, tableau }: { id: string; titre: string; tableau: NonNullable<OffreSection['tableau']> }) {
   const cell = (c: string, i: number, j: number) => md(c, `${id}-t-${i}-${j}`)
+  const colonnes = tableau.colonnes
+  const colPrix = colonnes ? colonnes.findIndex(estPrix) : -1
+  const table = (
+    <table className={`tableau ${colonnes ? styles.offreTableCartes : styles.offreTableDeux}`}>
+      {colonnes && (
+        <thead>
+          <tr>
+            {colonnes.map((c, j) =>
+              c ? <th key={j} scope="col">{c}</th> : <td key={j} aria-hidden="true" />,
+            )}
+          </tr>
+        </thead>
+      )}
+      <tbody>
+        {tableau.lignes.map((ligne, i) => (
+          <tr key={i} className={estPrix(ligne[0]) ? styles.lignePrix : undefined}>
+            {ligne.map((c, j) =>
+              j === 0 ? (
+                <th key={j} scope="row">{cell(c, i, j)}</th>
+              ) : (
+                <td key={j} data-label={colonnes?.[j] || undefined} className={j === colPrix ? styles.celPrix : undefined}>
+                  {cell(c, i, j)}
+                </td>
+              ),
+            )}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  )
+  // Tableau à colonnes : défile sur une largeur intermédiaire, devient une pile de cartes sous 640 px
+  if (colonnes)
+    return (
+      <div className={styles.offreTableWrap} tabIndex={0} role="region" aria-label={`Tableau : ${titre}`}>
+        {table}
+      </div>
+    )
+  return <div className={styles.offreTableLignes}>{table}</div>
+}
+
+function OffreListe({ items, prefixe, numerotee, coches }: { items: string[]; prefixe: string; numerotee?: boolean; coches?: boolean }) {
+  if (coches)
+    return (
+      <ul className={styles.listeCoches}>
+        {items.map((l, i) => (
+          <li key={i}>
+            <Icon name="check" size={20} className={styles.coche} />
+            <span>{md(l, `${prefixe}-${i}`)}</span>
+          </li>
+        ))}
+      </ul>
+    )
+  const Liste = numerotee ? 'ol' : 'ul'
   return (
-    <div className={tableau.colonnes ? styles.ficheTableWrap : styles.offreTableLignes}>
-      <table className="tableau">
-        {tableau.colonnes && (
-          <thead>
-            <tr>
-              {tableau.colonnes.map((c, j) =>
-                c ? <th key={j} scope="col">{c}</th> : <td key={j} aria-hidden="true" />,
-              )}
-            </tr>
-          </thead>
+    <Liste className={styles.ficheListe}>
+      {items.map((l, i) => (
+        <li key={i}>{md(l, `${prefixe}-${i}`)}</li>
+      ))}
+    </Liste>
+  )
+}
+
+function OffreSceneBloc({ scene, id }: { scene: OffreScene; id: string }) {
+  return (
+    <div className={styles.scene}>
+      <Illustration nom={scene.illustration.nom} alt={scene.illustration.alt} sizes="(min-width: 1100px) 46rem, 100vw">
+        <h3 className={styles.sceneTitre}>{scene.titre}</h3>
+        <p className={styles.sceneTexte}>{md(scene.texte, `${id}-scene`)}</p>
+        {scene.lien && (
+          <Link href={scene.lien.href} className="lien-fleche">
+            {scene.lien.label} <Icon name="arrow" size={18} />
+          </Link>
         )}
-        <tbody>
-          {tableau.lignes.map((ligne, i) => (
-            <tr key={i}>
-              {ligne.map((c, j) =>
-                j === 0 ? <th key={j} scope="row">{cell(c, i, j)}</th> : <td key={j}>{cell(c, i, j)}</td>,
-              )}
-            </tr>
-          ))}
-        </tbody>
-      </table>
+      </Illustration>
     </div>
   )
 }
 
 function OffreSectionBloc({ sec }: { sec: OffreSection }) {
-  const Liste = sec.numerotee ? 'ol' : 'ul'
   return (
     <section aria-labelledby={sec.id} className={styles.ficheBloc}>
       <h2 id={sec.id} className={styles.ficheH2}>{sec.titre}</h2>
-      {sec.illustration && (
-        <div className={styles.offreIllustration}>
-          <Illustration nom={sec.illustration.nom} alt={sec.illustration.alt} sizes="(min-width: 1100px) 46rem, 100vw" />
-        </div>
-      )}
       {sec.chapeau && <p className={styles.offreChapeau}>{md(sec.chapeau, `${sec.id}-ch`)}</p>}
       {(sec.paragraphes ?? []).map((p, i) => (
         <p key={i} className={styles.fichePara}>{md(p, `${sec.id}-p-${i}`)}</p>
       ))}
-      {sec.tableau && <OffreTable id={sec.id} tableau={sec.tableau} />}
-      {sec.liste && (
-        <Liste className={styles.ficheListe}>
-          {sec.liste.map((l, i) => (
-            <li key={i}>{md(l, `${sec.id}-l-${i}`)}</li>
-          ))}
-        </Liste>
-      )}
+      {sec.tableau && <OffreTable id={sec.id} titre={sec.titre} tableau={sec.tableau} />}
+      {sec.liste && <OffreListe items={sec.liste} prefixe={`${sec.id}-l`} numerotee={sec.numerotee} coches={sec.coches} />}
       {(sec.groupes ?? []).map((g, gi) => (
         <div key={g.titre}>
           <h3 className={styles.ficheH3}>{g.titre}</h3>
-          <ul className={styles.ficheListe}>
-            {g.liste.map((l, i) => (
-              <li key={i}>{md(l, `${sec.id}-g-${gi}-${i}`)}</li>
-            ))}
-          </ul>
+          <OffreListe items={g.liste} prefixe={`${sec.id}-g-${gi}`} coches={sec.coches} />
         </div>
       ))}
       {(sec.suite ?? []).map((p, i) => (
@@ -531,11 +589,6 @@ function OffreSectionBloc({ sec }: { sec: OffreSection }) {
       {sec.tva && <p className={styles.offreTva}>{TVA}</p>}
       {sec.encart && (
         <div className={styles.offreEncart}>
-          {sec.encart.illustration && (
-            <div className={styles.offreIllustration}>
-              <Illustration nom={sec.encart.illustration.nom} alt={sec.encart.illustration.alt} sizes="(min-width: 1100px) 46rem, 100vw" />
-            </div>
-          )}
           <h3 className={styles.ficheH3}>{sec.encart.titre}</h3>
           {sec.encart.paragraphes.map((p, i) => (
             <p key={i} className={styles.fichePara}>{md(p, `${sec.id}-e-${i}`)}</p>
@@ -547,7 +600,43 @@ function OffreSectionBloc({ sec }: { sec: OffreSection }) {
           )}
         </div>
       )}
+      {sec.scene && <OffreSceneBloc scene={sec.scene} id={sec.id} />}
     </section>
+  )
+}
+
+function CartePrix({ carte }: { carte: OffreCarte }) {
+  const tvaParGroupe = carte.groupes.some((g) => g.tva)
+  return (
+    <div className={styles.carte}>
+      <p className={styles.carteTitre}>{carte.titre}</p>
+      {carte.groupes.map((g, gi) => (
+        <div key={gi} className={styles.carteGroupe}>
+          {g.titre && <p className={styles.carteGroupeTitre}>{g.titre}</p>}
+          <dl className={styles.carteLignes}>
+            {g.lignes.map((l) => (
+              <div key={l.label} className={styles.carteLigne}>
+                <dt>{l.label}</dt>
+                <dd>
+                  <span className={styles.cartePrix}>{insecables(l.prix)}</span>
+                  {l.detail && <span className={styles.carteDetail}>{insecables(l.detail)}</span>}
+                </dd>
+              </div>
+            ))}
+          </dl>
+          {g.tva && <p className={styles.carteTva}>{TVA}</p>}
+        </div>
+      ))}
+      {!tvaParGroupe && <p className={styles.carteTva}>{TVA}</p>}
+      <div className={styles.cartePied}>
+        <BoutonDiagnostic variante="secondaire" className={styles.carteBouton} />
+        {carte.releve !== false && (
+          <Link href={RELEVE_HREF} className={styles.carteLien}>
+            {insecables('Commencer par le relevé à 390 €')}
+          </Link>
+        )}
+      </div>
+    </div>
   )
 }
 
@@ -562,6 +651,7 @@ export function OffreLayout({ data }: { data: OffreData }) {
   }
   const page = webPageNode(data.path, data.h1, data.dates, { mainEntity: { '@id': `${url}#offre` } })
   const crumbs = breadcrumbSchema([data.parent, { name: data.nom, path: data.path }])
+  const ecrire = data.secondaire ?? ECRIRE_DEFAUT
   const sommaire = [
     ...data.blocs.flatMap((b) => (b.type === 'section' || b.type === 'deroule' ? [{ id: b.id, titre: b.titre }] : [])),
     { id: 'faq', titre: 'Questions fréquentes' },
@@ -580,7 +670,7 @@ export function OffreLayout({ data }: { data: OffreData }) {
     <>
       <Header />
       <JsonLd schema={pageGraph(page, mainSchema, faqNode(data.faq), crumbs, ...(data.noeuds || []))} />
-      <main className={styles.ficheMain}>
+      <main id="contenu" className={styles.ficheMain}>
         <div className={styles.offreFil}>
           <nav aria-label="Fil d'Ariane" className={styles.filNav}>
             <Link href="/" className={styles.filLien}>Accueil</Link>
@@ -592,7 +682,7 @@ export function OffreLayout({ data }: { data: OffreData }) {
         </div>
 
         <div className={styles.offreGrille}>
-          {/* Premier écran : étiquette, H1, résumé avec le prix, bouton principal */}
+          {/* Premier écran : étiquette, H1, résumé avec le prix, bouton principal, écrire, téléphone */}
           <header className={styles.offreEntete}>
             {data.etiquette && <p className={styles.offreEtiquette}>{data.etiquette}</p>}
             {data.accroche && <p className={styles.offreBulle}>{data.accroche}</p>}
@@ -600,20 +690,16 @@ export function OffreLayout({ data }: { data: OffreData }) {
             <p className={styles.ficheResume}>{md(data.resume, 'resume')}</p>
             <div className={styles.ficheActions} data-cta-principal>
               <BoutonDiagnostic />
-              {data.telephone !== false && (
-                <a href={CONTACT.telHref} className={styles.offreTel}>
-                  <Icon name="phone" size={18} /> {CONTACT.telAffiche}
-                </a>
-              )}
             </div>
             {data.sousBouton && <p className={styles.offreSousBouton}>{data.sousBouton}</p>}
-            {data.secondaire && (
-              <p className={styles.offreSecondaire}>
-                <Link href={data.secondaire.href} className="lien-fleche">
-                  {data.secondaire.label} <Icon name="arrow" size={18} />
-                </Link>
-              </p>
-            )}
+            <p className={styles.offreSecondaire}>
+              <Link href={ecrire.href} className="lien-fleche">
+                {ecrire.label} <Icon name="arrow" size={18} />
+              </Link>
+              <a href={CONTACT.telHref} className={styles.offreTel}>
+                <Icon name="phone" size={18} /> {CONTACT.telAffiche}
+              </a>
+            </p>
             <p className={styles.ficheReassurance}>{REASSURANCE}</p>
             {data.presence && <p className={styles.offrePresence}>{data.presence}</p>}
             <p className={styles.ficheMaj}>
@@ -621,34 +707,10 @@ export function OffreLayout({ data }: { data: OffreData }) {
             </p>
           </header>
 
-          {/* Colonne collante sur bureau : dessin et carte de prix. Sous 1 100 px, elle suit le résumé. */}
+          {/* Colonne collante sur bureau : la carte de prix seule. Sous 1 100 px, elle suit le premier écran. */}
           <aside className={styles.offreAside} aria-label="Prix">
             <div className={styles.offreAsideInner}>
-              {data.illustration && (
-                <div className={styles.offreAsideDessin}>
-                  <Illustration nom={data.illustration.nom} alt={data.illustration.alt} prioritaire sizes="(min-width: 1100px) 20rem, 100vw" />
-                </div>
-              )}
-              <div className={styles.carte}>
-                <p className={styles.carteTitre}>{data.carte.titre}</p>
-                {data.carte.groupes.map((g, gi) => (
-                  <div key={gi} className={styles.carteGroupe}>
-                    {g.titre && <p className={styles.carteGroupeTitre}>{g.titre}</p>}
-                    <dl className={styles.carteLignes}>
-                      {g.lignes.map((l) => (
-                        <div key={l.label} className={styles.carteLigne}>
-                          <dt>{l.label}</dt>
-                          <dd>
-                            <span className={styles.cartePrix}>{l.prix}</span>
-                            {l.detail && <span className={styles.carteDetail}>{l.detail}</span>}
-                          </dd>
-                        </div>
-                      ))}
-                    </dl>
-                  </div>
-                ))}
-                <p className={styles.carteTva}>{TVA}</p>
-              </div>
+              <CartePrix carte={data.carte} />
             </div>
           </aside>
 
@@ -667,7 +729,7 @@ export function OffreLayout({ data }: { data: OffreData }) {
               if (b.type === 'bandeau')
                 return (
                   <div key={`bandeau-${i}`} className={styles.offreBandeau}>
-                    <p className={styles.offreBandeauTexte}>{b.texte}</p>
+                    <p className={styles.offreBandeauTexte}>{insecables(b.texte)}</p>
                     <BoutonDiagnostic />
                   </div>
                 )
@@ -718,7 +780,7 @@ export function OffreLayout({ data }: { data: OffreData }) {
               <ul className={styles.ficheListe}>
                 {data.liens.map((l) => (
                   <li key={l.href}>
-                    <Link href={l.href} className={styles.ficheLien}>{l.label}</Link>
+                    <Link href={l.href} className={styles.ficheLien}>{insecables(l.label)}</Link>
                   </li>
                 ))}
               </ul>
@@ -727,9 +789,16 @@ export function OffreLayout({ data }: { data: OffreData }) {
           </article>
         </div>
 
-        {/* Bandeau final commun (refonte/textes-lot-1.md, partie 8.4) */}
+        {/* Bandeau final commun (refonte/textes-lot-1.md, partie 8.4). Dessin à partir de 1 100 px seulement. */}
         <section className={styles.final} aria-labelledby="final-titre">
           <div className={styles.finalInner}>
+            <div className={styles.finalDessin}>
+              <Illustration
+                nom="diagnostic-offert"
+                alt="Dessin : Aurélien Page échange en visio avec une commerçante pendant un diagnostic de 30 minutes."
+                sizes="16rem"
+              />
+            </div>
             <div>
               <h2 id="final-titre" className={styles.finalTitre}>On en parle 30 minutes ?</h2>
               <p className={styles.finalSous}>Un échange offert, en visio ou par téléphone, pour savoir par quoi commencer.</p>
@@ -743,9 +812,9 @@ export function OffreLayout({ data }: { data: OffreData }) {
               </ul>
             </div>
             <div className={styles.finalActions}>
-              <BoutonDiagnostic sombre />
+              <BoutonDiagnostic variante="sombre" />
               <p className={styles.finalReassurance}>{REASSURANCE}</p>
-              <Link href="/contact#formulaire" className={styles.finalLien}>Écrire en deux lignes</Link>
+              <Link href={ecrire.href} className={styles.finalLien}>{ecrire.label}</Link>
             </div>
           </div>
         </section>

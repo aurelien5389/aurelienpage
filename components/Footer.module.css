@@ -37,6 +37,36 @@
 
 .piedVilles {
   grid-template-columns: 1fr 1fr;
+  column-gap: 24px;
+}
+
+/* Coordonnées : téléphone et e-mail en liens */
+.piedContact {
+  margin-top: 32px;
+}
+
+.piedContactListe {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 32px;
+}
+
+.piedContactListe .piedLien {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
 }
 
 .piedLien {
@@ -79,14 +109,15 @@
 .piedReseaux {
   display: flex;
   flex-wrap: wrap;
-  gap: 4px 8px;
+  gap: 4px 24px;
 }
 
+/* Sans retrait horizontal : les liens du bas s'alignent sur les colonnes du pied */
 .piedLienBas {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  padding: 0 8px;
+  padding: 0;
   color: var(--color-sombre-texte);
   text-decoration: none;
 }

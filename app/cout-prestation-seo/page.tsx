@@ -13,15 +13,15 @@ import { breadcrumbSchema, pageGraph, personRef, faqNode, webPageNode } from '@/
 import { CALENDLY_URL } from '@/components/DiagnosticCTA'
 import Icon from '@/components/Icon'
 import { CONTACT } from '@/config/contact'
-import { availability } from '@/config/availability'
+import { offrePrix, offreMensuelle } from '@/lib/fiche-commun'
 import styles from './page.module.css'
 
 const PATH = '/cout-prestation-seo'
 const SLUG = 'cout-prestation-seo'
 const draft = parseDraft(`${SLUG}.md`)
-const TITLE = "Tarif d'un consultant SEO : mes prix et les repères du marché"
+const TITLE = "Tarif d'un consultant SEO : mes prix et ceux du marché"
 const DESCRIPTION =
-  "Mes tarifs SEO et GEO : audit de 800 à 2 500 €, accompagnement mensuel de 500 à 2 000 €, formation dès 300 €. Et les repères du marché : tarif jour moyen, prix d'un audit, freelance ou agence."
+  "Combien coûte un consultant SEO ? Mes prix fermes (relevé 390 €, audit 1 500 €, suivi dès 650 € par mois) et les repères du marché, freelance ou agence."
 
 export const metadata: Metadata = {
   title: seoTitle(TITLE),
@@ -30,39 +30,23 @@ export const metadata: Metadata = {
   openGraph: { title: seoTitle(TITLE), description: DESCRIPTION, url: `https://aurelienpage.fr${PATH}` },
 }
 
-// Offres balisées = tarifs visibles sur la page (aucun prix « marché »)
+// Offres balisées = prix d'Aurélien visibles sur la page (aucun prix « marché »)
 const schemaService = {
   '@type': 'Service',
   '@id': `https://aurelienpage.fr${PATH}#offre`,
-  name: 'Prestations SEO et GEO · Aurélien PAGE',
-  serviceType: 'Référencement naturel (SEO) et GEO',
+  name: 'Prestations SEO, GEO et Google Ads · Aurélien Page',
+  serviceType: 'Référencement naturel (SEO), GEO et Google Ads',
   provider: personRef,
   areaServed: { '@type': 'Country', name: 'France' },
   offers: [
-    {
-      '@type': 'Offer',
-      name: 'Audit SEO et GEO',
-      priceCurrency: 'EUR',
-      priceSpecification: { '@type': 'PriceSpecification', minPrice: 800, maxPrice: 2500, priceCurrency: 'EUR' },
-    },
-    {
-      '@type': 'Offer',
-      name: 'Accompagnement SEO mensuel',
-      priceCurrency: 'EUR',
-      priceSpecification: { '@type': 'UnitPriceSpecification', minPrice: 500, maxPrice: 2000, priceCurrency: 'EUR', unitText: 'mois' },
-    },
-    {
-      '@type': 'Offer',
-      name: 'Rédaction d’un article de blog SEO',
-      priceCurrency: 'EUR',
-      priceSpecification: { '@type': 'PriceSpecification', minPrice: 150, maxPrice: 350, priceCurrency: 'EUR' },
-    },
-    {
-      '@type': 'Offer',
-      name: 'Formation SEO ou GEO',
-      priceCurrency: 'EUR',
-      priceSpecification: { '@type': 'PriceSpecification', minPrice: 300, maxPrice: 900, priceCurrency: 'EUR' },
-    },
+    offrePrix('Relevé de visibilité', 390),
+    offrePrix('Audit SEO et GEO', 1500),
+    offreMensuelle('Suivi SEO mensuel, premier niveau', 650),
+    offreMensuelle('Suivi SEO mensuel, second niveau', 1200),
+    offrePrix('Google Ads : mise en place', 600),
+    offreMensuelle('Google Ads : suivi, budget jusqu’à 1 500 € par mois', 350),
+    offreMensuelle('Google Ads : suivi, budget de 1 500 à 4 000 € par mois', 550),
+    offrePrix('Formation SEO et GEO, la journée, groupe jusqu’à 6 personnes', 1200),
   ],
 }
 
@@ -71,7 +55,8 @@ const RELATED_LINKS = [
   { href: '/consultant-seo-freelance', label: 'Combien coûte un consultant SEO freelance ?' },
   { href: '/accompagnement-seo', label: 'Accompagnement SEO mensuel' },
   { href: '/pourquoi-consultant-seo', label: 'Pourquoi faire appel à un consultant SEO ?' },
-  { href: '/prestations/consultant-seo-geo', label: 'Consultant SEO & GEO : mes prestations' },
+  { href: '/prestations/consultant-seo-geo', label: 'Consultant SEO et GEO : audit et suivi' },
+  { href: '/prestations', label: 'Toutes les offres et leurs prix' },
 ]
 
 export default function Page() {
@@ -95,7 +80,7 @@ export default function Page() {
               <Link href="/" className={styles.artFilLien}>Accueil</Link>
               <span aria-hidden="true">›</span>
               <Link href="/prestations/consultant-seo-geo" className={styles.artFilLien}>
-                Consultant SEO & GEO
+                Consultant SEO et GEO
               </Link>
               <span aria-hidden="true">›</span>
               <span className={styles.artFilActuel}>Tarifs SEO</span>
@@ -114,14 +99,14 @@ export default function Page() {
             <div className={styles.artActions} data-cta-principal>
               <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="btn btn-primaire">
                 Réserver mon diagnostic offert
-                <span className={styles.srOnly}> (ouvre Calendly dans un nouvel onglet)</span>
+                <span className={styles.srOnly}> (ouvre le calendrier de réservation)</span>
               </a>
               <a href={CONTACT.telHref} className="btn btn-secondaire">
                 <Icon name="phone" size={18} /> {CONTACT.telAffiche}
               </a>
             </div>
             <p className={styles.artReassurance}>
-              30 min · Visio ou téléphone · Gratuit{availability.reponseSous ? ` · ${availability.reponseSous}` : ''}
+              30 min · visio ou téléphone · offert · réponse sous 48 h ouvrées
             </p>
           </div>
         </section>

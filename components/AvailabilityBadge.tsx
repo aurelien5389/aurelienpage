@@ -7,15 +7,15 @@ export default function AvailabilityBadge() {
 
   return (
     <Link
-      href="/#contact"
+      href="/contact"
       className={styles.badgeDispo}
-      title="Réserver un diagnostic gratuit →"
+      title="Réserver mon diagnostic offert"
     >
       <span className={styles.dispoPastille} aria-hidden="true">
         <span className={styles.dispoOnde} />
         <span className={styles.dispoCoeur} />
       </span>
-      <span className={styles.dispoLabel}>{availability.label}</span>
+      <span className={styles.dispoLabel}>Disponible pour de nouveaux projets</span>
     </Link>
   )
 }

@@ -28,10 +28,8 @@ const data: OffreData = {
   h1: 'Accompagnement SEO mensuel',
   resume:
     'Mon accompagnement SEO mensuel coûte 650 € ou 1 200 € par mois, sans engagement annuel. Chaque mois, je travaille sur votre site, vos contenus et votre fiche Google, je relève ce que les IA disent de vous, puis je vous rends compte. Un seul interlocuteur, depuis Rennes et Laval ou à distance.',
-  illustration: {
-    nom: 'suivi-mensuel',
-    alt: "Dessin : Aurélien Page fait le point du mois avec deux personnes d'une petite entreprise, autour d'une table couverte d'un planning coché et d'un graphique. Par la fenêtre, les remparts de Saint-Malo et la mer.",
-  },
+  etiquette: 'Référencement · Google et IA',
+  secondaire: { href: '/contact?besoin=seo-geo#ecrire', label: 'Écrire en deux lignes' },
   carte: {
     titre: 'Accompagnement SEO mensuel',
     groupes: [
@@ -58,10 +56,9 @@ const data: OffreData = {
           ['Prix', '**650 € par mois**', '**1 200 € par mois**'],
           [
             'Pour qui',
-            'Site vitrine jusqu\'à 50 pages environ, clientèle locale (une ville, un département)',
+            "Site vitrine de PME jusqu'à 50 pages environ, clientèle locale (une ville, un département)",
             "Site jusqu'à 200 pages environ, plusieurs services ou plusieurs villes, concurrence forte",
           ],
-          ['Temps consacré', 'Environ 1,5 jour par mois', 'Environ 3 jours par mois'],
           [
             'Technique',
             "Surveillance de la Search Console, erreurs d'exploration et d'indexation corrigées ou signalées à votre prestataire",
@@ -120,6 +117,16 @@ const data: OffreData = {
         '**Actions menées**, datées, pour relier une évolution à sa cause.',
         '**Plan du mois suivant.**',
       ],
+      scene: {
+        illustration: {
+          nom: 'suivi-mensuel',
+          alt: "Dessin : Aurélien Page fait le point du mois avec deux personnes d'une petite entreprise, autour d'une table couverte d'un planning coché et d'un graphique. Par la fenêtre, les remparts de Saint-Malo et la mer.",
+        },
+        titre: 'Le point du mois, chez vous ou en visio',
+        texte:
+          'Nous lisons le rapport ensemble et fixons le mois suivant. En visio, ou dans vos locaux à Rennes, à [Laval](/consultant-seo-laval) et alentour.',
+        lien: { href: '/consultant-seo-rennes', label: 'Consultant SEO à Rennes' },
+      },
     },
     {
       type: 'section',
@@ -141,7 +148,7 @@ const data: OffreData = {
           titre: 'Point de départ',
           duree: "selon l'offre choisie",
           livrable: 'audit (1 500 €) ou relevé (390 €)',
-          texte: "Ce qui bloque, ce qui compte, dans quel ordre. Voir l'[audit SEO et GEO](/prestations/consultant-seo-geo).",
+          texte: "Ce qui bloque, ce qui compte, dans quel ordre. Voir l'[audit SEO et GEO](/prestations/consultant-seo-geo) et la réponse à [Combien coûte un audit SEO ?](/reponses/combien-coute-un-audit-seo)",
         },
         {
           titre: 'Plan',
@@ -179,7 +186,7 @@ const data: OffreData = {
     },
     {
       q: 'Quelle différence entre le suivi local et le suivi complet ?',
-      a: 'Le suivi local, à 650 € par mois, couvre la surveillance technique, une page reprise ou créée par mois, la fiche Google et 10 questions suivies dans les IA. Le suivi complet, à 1 200 € par mois, double le temps consacré : deux pages créées et deux reprises, des démarches de mentions locales, 20 questions suivies et une réunion mensuelle d\'une heure.',
+      a: 'Le suivi local, à 650 € par mois, couvre la surveillance technique, une page reprise ou créée par mois, la fiche Google et 10 questions suivies dans les IA. Le suivi complet, à 1 200 € par mois, va plus loin : deux pages créées et deux reprises, des démarches de mentions locales, 20 questions suivies et une réunion mensuelle d\'une heure.',
     },
     {
       q: 'Y a-t-il un engagement de durée ?',
@@ -201,8 +208,7 @@ const data: OffreData = {
   liens: [
     { href: '/reponses/combien-de-temps-resultats-seo', label: 'Combien de temps pour voir les résultats du SEO ?' },
     { href: '/prestations/consultant-seo-geo', label: 'Audit SEO et GEO : le point de départ' },
-    { href: '/consultant-seo-rennes', label: 'Consultant SEO à Rennes' },
-    { href: '/consultant-seo-laval', label: 'Consultant SEO à Laval' },
+    { href: '/reponses/combien-coute-un-audit-seo', label: 'Combien coûte un audit SEO ?' },
   ],
   renvoi:
     'Vous voulez aussi des demandes rapides ? Le suivi Google Ads s\'ajoute au prix affiché, sans remise : [consultant Google Ads](/consultant-google-ads).',

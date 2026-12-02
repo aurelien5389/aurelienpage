@@ -6,13 +6,13 @@ import { EVT_ACCEPTE, EVT_REFUSE, lireChoix } from '@/lib/consentement'
 // Source des visites, mesure des demandes et prise de rendez-vous.
 // 1. Source de la visite (référent, utm_source, gclid, page d'entrée) : relevée en mémoire au premier
 //    chargement, écrite dans le navigateur (sessionStorage) SEULEMENT après « Accepter » (article 82).
-//    Sans accord, elle reste en mémoire le temps de la navigation sur le site et n'est transmise que si
-//    le visiteur envoie le formulaire de contact.
+//    Sans accord, elle n'est ni écrite ni transmise : la demande arrive sans source (plan, arbitrage C8).
 // 2. Si la source est une IA (ChatGPT, Perplexity, Gemini, Claude, Copilot) : événement « source_ia ».
 //    Les événements partent dans la file gtag ; ils ne sont envoyés que si GA4 est chargé (après accord).
 // 3. Liens Calendly : UTM ajoutés, puis ouverture de la fenêtre Calendly sur la page. Le script Calendly
 //    n'est chargé qu'à ce clic. Rendez-vous confirmé : « generate_lead » (methode=calendly).
-//    Sans JavaScript, ou si le script ne charge pas, le lien ouvre Calendly dans un nouvel onglet.
+//    Sans JavaScript, le lien ouvre Calendly normalement ; si le script ne charge pas en 4 s, Calendly
+//    s'ouvre dans le même onglet (une ouverture d'onglet hors du clic serait bloquée par le navigateur).
 // 4. Demandes comptées : « clic_telephone », « clic_email », « clic_calendly » (ici),
 //    « generate_lead » et « formulaire_contact » (Contact.tsx), « ressources_email » (RessourcesEmail.tsx).
 
@@ -63,7 +63,8 @@ export function lireSource(): Source {
   } catch {
     // stockage indisponible
   }
-  return memoire || { referrer: '', utmSource: '', landing: '', gclid: '' }
+  // Source jamais transmise sans accord (C8) : rien n'est lu en mémoire
+  return { referrer: '', utmSource: '', landing: '', gclid: '' }
 }
 
 /** Hôte de l'IA d'origine (ex. « chatgpt.com »), ou chaîne vide */
@@ -147,7 +148,13 @@ export default function SourceTracker() {
     } catch {
       // stockage indisponible
     }
-    if (!dejaStocke && lireChoix() === 'accepte') ecrire(memoire)
+    // Nouvelle arrivée par une annonce ou un lien marqué dans le même onglet : la source est mise à jour
+    const params = new URLSearchParams(window.location.search)
+    const nouvelleSource = params.has('gclid') || params.has('utm_source')
+    if (nouvelleSource && !premiere) {
+      memoire = { referrer: document.referrer || '', utmSource: params.get('utm_source') || '', landing: window.location.pathname, gclid: params.get('gclid') || '' }
+    }
+    if ((!dejaStocke || nouvelleSource) && lireChoix() === 'accepte') ecrire(memoire!)
 
     const onAccepte = () => {
       try {
@@ -159,8 +166,8 @@ export default function SourceTracker() {
     window.addEventListener(EVT_ACCEPTE, onAccepte)
     window.addEventListener(EVT_REFUSE, effacer)
 
-    const { referrer, utmSource } = lireSource()
-    const ia = sourceIa(referrer, utmSource)
+    // Détection d'une visite venue d'une IA : en mémoire ; l'événement ne part que si GA4 est chargé (après accord)
+    const ia = sourceIa(memoire!.referrer, memoire!.utmSource)
     if (ia && premiere && !dejaStocke) {
       gtag('event', 'source_ia', { ia_source: ia, page_location: window.location.href })
     }
@@ -200,9 +207,27 @@ export default function SourceTracker() {
       // Clic avec une touche de modification (nouvel onglet volontaire) : comportement normal du lien
       if (ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.button !== 0) return
       ev.preventDefault()
+      lien.setAttribute('aria-busy', 'true')
+      let fini = false
+      const repli = window.setTimeout(() => {
+        if (fini) return
+        fini = true
+        window.location.href = url
+      }, 4000)
       chargerCalendly()
-        .then(() => window.Calendly?.initPopupWidget({ url }))
-        .catch(() => window.open(url, '_blank', 'noopener'))
+        .then(() => {
+          if (fini) return
+          fini = true
+          window.clearTimeout(repli)
+          window.Calendly?.initPopupWidget({ url })
+        })
+        .catch(() => {
+          if (fini) return
+          fini = true
+          window.clearTimeout(repli)
+          window.location.href = url
+        })
+        .finally(() => lien.removeAttribute('aria-busy'))
     }
     document.addEventListener('click', onClick, true)
     return () => {
