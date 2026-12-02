@@ -36,13 +36,16 @@ const PREUVES: { titre: string; texte: string }[] = [
 ]
 
 // Prix : espaces insécables entre les chiffres et devant « € », pour qu'un prix ne se coupe jamais
-const OFFRES: { demande: string; offre: string; prix: string; detail?: string; lien: string; href: string }[] = [
+// Une carte par besoin, chacune avec son dessin (refonte/illustrations) : le dessin montre le travail réel.
+const OFFRES: { demande: string; offre: string; prix: string; detail?: string; lien: string; href: string; dessin: string; alt: string }[] = [
   {
     demande: 'Je veux savoir pourquoi je ne sors pas sur Google ni dans les IA.',
     offre: 'Audit SEO et GEO : ce qui bloque, et quoi faire d’abord',
     prix: '1 500 €',
     lien: 'Voir l’audit SEO et GEO',
     href: '/prestations/consultant-seo-geo',
+    dessin: 'releve-visibilite',
+    alt: "Dessin : Aurélien Page surligne un rapport de visibilité, avec une carte, un classement et des réponses d'IA.",
   },
   {
     demande: 'Je veux quelqu’un qui suive mon site chaque mois.',
@@ -51,6 +54,8 @@ const OFFRES: { demande: string; offre: string; prix: string; detail?: string; l
     detail: 'par mois',
     lien: 'Voir l’accompagnement',
     href: '/accompagnement-seo',
+    dessin: 'suivi-mensuel',
+    alt: 'Dessin : point mensuel autour d’une table avec une petite équipe, un rapport et une tablette.',
   },
   {
     demande: 'Je veux des demandes dès le mois prochain.',
@@ -59,6 +64,18 @@ const OFFRES: { demande: string; offre: string; prix: string; detail?: string; l
     detail: 'de mise en place, puis dès 350 € par mois. Budget publicitaire en plus, payé à Google.',
     lien: 'Voir l’offre Google Ads',
     href: '/consultant-google-ads',
+    dessin: 'google-ads',
+    alt: 'Dessin : Aurélien Page et un menuisier regardent ensemble un tableau de bord sur un ordinateur, dans l’atelier.',
+  },
+  {
+    demande: 'Je veux que mon équipe sache le faire elle-même.',
+    offre: 'Formation SEO et GEO dans vos locaux, sur votre site',
+    prix: '1 200 €',
+    detail: 'la journée, jusqu’à 6 personnes',
+    lien: 'Voir la formation SEO et GEO',
+    href: '/formation-seo',
+    dessin: 'atelier-seo-geo',
+    alt: 'Dessin : Aurélien Page anime un atelier SEO et GEO au tableau devant cinq participants.',
   },
 ]
 
@@ -188,20 +205,23 @@ export default function HomePage() {
           <div className={styles.inner}>
             <h2 id="commencer" className={styles.h2}>Par où commencer ?</h2>
             <p className={styles.sous}>Dites-moi ce que vous voulez obtenir. Chaque demande a son offre et son prix.</p>
-            <ul className={styles.demandes}>
+            <ul className={styles.cartes}>
               {OFFRES.map((o, i) => (
-                <li key={o.href} className={styles.demande}>
-                  {/* La demande dans la voix du client : bulle client (DESIGN.md) */}
-                  <p className={styles.demandeTexte}>«{' '}{o.demande}{' '}»</p>
-                  <div className={styles.demandeOffre}>
+                <li key={o.href} className={styles.carte}>
+                  <picture className={styles.carteDessin}>
+                    <source type="image/avif" srcSet={`/illustrations/${o.dessin}-640.avif 640w, /illustrations/${o.dessin}-960.avif 960w`} sizes="(min-width: 768px) 520px, 100vw" />
+                    <source type="image/webp" srcSet={`/illustrations/${o.dessin}-640.webp 640w, /illustrations/${o.dessin}-960.webp 960w`} sizes="(min-width: 768px) 520px, 100vw" />
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={`/illustrations/${o.dessin}-640.webp`} alt={o.alt} width={640} height={360} loading="lazy" decoding="async" />
+                  </picture>
+                  <div className={styles.carteCorps}>
+                    {/* La demande dans la voix du client : bulle client (DESIGN.md) */}
+                    <p className={styles.demandeTexte}>«{' '}{o.demande}{' '}»</p>
                     <p className={styles.offreNom}>{o.offre}</p>
                     <p className={styles.offrePrix}>
                       <span className={styles.offrePrixMontant}>{o.prix}</span>
                       {o.detail && <span className={styles.offrePrixDetail}> {o.detail}</span>}
                     </p>
-                    <Link href={o.href} className="lien-fleche">
-                      {o.lien} <Icon name="arrow" size={18} />
-                    </Link>
                     {i === 0 && (
                       <p className={styles.releve}>
                         Pour commencer plus petit : le relevé de visibilité à 390 €, déduit de l&apos;audit si vous le
@@ -211,30 +231,16 @@ export default function HomePage() {
                         </Link>
                       </p>
                     )}
+                    <Link href={o.href} className={`lien-fleche ${styles.carteLien}`}>
+                      {o.lien} <Icon name="arrow" size={18} />
+                    </Link>
                   </div>
                 </li>
               ))}
             </ul>
 
-            <div className={styles.formation}>
-              <div className={styles.formationDessin}>
-                <Illustration
-                  nom="atelier-geo"
-                  alt="Dessin : Aurélien Page anime un atelier devant un écran qui affiche une réponse d'IA, face à quatre participants."
-                  sizes="(min-width: 640px) 240px, 100vw"
-                />
-              </div>
-              <p className={styles.formationTexte}>
-                Former votre équipe : formation SEO et GEO, 1 200 € la journée, jusqu&apos;à 6 personnes, dans vos
-                locaux.{' '}
-                <Link href="/formation-seo" className="lien-fleche">
-                  Voir la formation SEO et GEO <Icon name="arrow" size={18} />
-                </Link>
-              </p>
-            </div>
-
             <Link href="/prestations" className={`lien-fleche ${styles.lienFin}`}>
-              Toutes les offres et leurs prix <Icon name="arrow" size={18} />
+              Toutes les offres <Icon name="arrow" size={18} />
             </Link>
             <p className={styles.mentionTva}>{MENTION_TVA}</p>
           </div>

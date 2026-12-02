@@ -462,3 +462,56 @@
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+/* ---------- Par où commencer ? : une carte illustrée par besoin ---------- */
+.cartes {
+  display: grid;
+  gap: 24px;
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+}
+@media (min-width: 768px) {
+  .cartes {
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+  }
+}
+.carte {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--color-surface);
+  border: 1.5px solid var(--color-bord);
+  border-radius: 16px;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+.carte:hover {
+  border-color: var(--color-encre);
+  transform: translateY(-2px);
+}
+/* Le dessin occupe ses deux tiers gauches (le tiers droit est vide) : recadrage 4:3 calé à gauche */
+.carteDessin img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: 0% 50%;
+  background: var(--color-fond);
+}
+.carteCorps {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px 22px 24px;
+}
+.carteCorps .demandeTexte {
+  margin-top: -44px;
+  position: relative;
+}
+.carteLien {
+  margin-top: auto;
+  padding-top: 4px;
+}
