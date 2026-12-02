@@ -9,7 +9,7 @@ import type { InternalLink } from '@/lib/internal-links'
 
 export interface Cocon {
   id: string
-  famille: 'GEO' | 'SEO'
+  famille: 'GEO' | 'SEO' | 'Publicité'
   titre: string
   mere: InternalLink
   pages: InternalLink[]
@@ -39,7 +39,7 @@ export const COCONS: Cocon[] = [
     famille: 'GEO',
     titre: 'Être cité par les IA',
     // Mère : la réponse qui absorbe /blog/chatgpt-search-geo au lot 3
-    mere: { href: '/reponses/comment-etre-cite-par-chatgpt-et-perplexity', label: 'Comment être cité par ChatGPT et Perplexity ?' },
+    mere: { href: '/reponses/comment-etre-cite-par-chatgpt-et-perplexity', label: 'Comment être cité par ChatGPT, Perplexity et Claude ?' },
     pages: [
       { href: '/blog/structurer-contenu-geo', label: 'Comment rédiger un contenu que les IA reprennent ?' },
       { href: '/reponses/robots-ia-faut-il-les-bloquer', label: "Quels robots d'IA explorent mon site ?" },
@@ -75,6 +75,7 @@ export const COCONS: Cocon[] = [
       { href: '/blog/mesurer-visibilite-geo', label: 'Comment savoir si ChatGPT cite votre entreprise ?' },
       { href: '/reponses/difference-audit-seo-audit-geo', label: 'Quelle différence entre un audit SEO et un audit GEO ?' },
       { href: '/netlinking-relations-presse', label: 'Netlinking : achat de liens et de citations pour les IA' },
+      { href: '/redaction-web', label: 'Rédaction web SEO : pages de service et articles' },
     ],
     fiche: { href: '/accompagnement-seo', label: 'Accompagnement SEO mensuel' },
     local: { href: '/consultant-seo-rennes', label: 'Consultant SEO à Rennes' },
@@ -89,13 +90,27 @@ export const COCONS: Cocon[] = [
       { href: '/blog/entreprise-absente-google-chatgpt', label: "Pourquoi mon entreprise n'apparaît pas sur Google ni dans ChatGPT ?" },
       { href: '/consultant-seo-rennes', label: 'Consultant SEO à Rennes' },
       { href: '/consultant-geo-rennes', label: 'Consultant GEO à Rennes' },
+      { href: '/consultant-seo-vitre', label: 'Consultant SEO à Vitré' },
+      { href: '/consultant-seo-fougeres', label: 'Consultant SEO à Fougères' },
       { href: '/consultant-seo-laval', label: 'Consultant SEO à Laval' },
+      { href: '/consultant-seo-mayenne', label: 'Consultant SEO à Mayenne' },
+      { href: '/consultant-seo-chateau-gontier', label: 'Consultant SEO à Château-Gontier' },
       { href: '/consultant-seo-saint-malo', label: 'Consultant SEO à Saint-Malo' },
       { href: '/consultant-seo-dinard', label: 'Consultant SEO à Dinard' },
       { href: '/consultant-seo-bretagne', label: 'Consultant SEO en Bretagne' },
       { href: '/consultant-seo-a-distance', label: 'Consultant SEO à distance, partout en France' },
     ],
     fiche: { href: '/prestations/consultant-seo-geo', label: 'Consultant SEO et GEO' },
+    local: { href: '/consultant-seo-rennes', label: 'Consultant SEO à Rennes' },
+  },
+  {
+    // Dossier prévu par 05-seo-geo.md (partie 5.3) ; les articles publicité du plan éditorial s'y ajouteront.
+    id: 'publicite-google',
+    famille: 'Publicité',
+    titre: 'Publicité Google',
+    mere: { href: '/reponses/budget-minimum-google-ads', label: 'Quel budget minimum pour Google Ads ?' },
+    pages: [],
+    fiche: { href: '/consultant-google-ads', label: 'Consultant Google Ads' },
     local: { href: '/consultant-seo-rennes', label: 'Consultant SEO à Rennes' },
   },
 ]

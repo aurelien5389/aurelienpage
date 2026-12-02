@@ -38,7 +38,7 @@ Le problème n'est donc pas l'IA. C'est le volume sans valeur.`,
 
 Google demande aussi que l'auteur soit identifiable, et met en garde contre les faux profils : photos générées, noms inventés, titres inexistants ([Google Search Central](${S.googleHelpful.href})).
 
-Ce que j'observe sur les sites que je suis : les IA qui citent des sources, comme Perplexity ou ChatGPT, reprennent plus volontiers des pages qui apportent un fait, une expérience ou une source que l'on ne trouve pas ailleurs. Un texte généré sans relecture n'apporte rien de tel.`,
+Ce que j'observe sur les sites que je gère : les IA qui citent des sources, comme Perplexity ou ChatGPT, reprennent plus volontiers des pages qui apportent un fait, une expérience ou une source que l'on ne trouve pas ailleurs. Un texte généré sans relecture n'apporte rien de tel.`,
     },
   ],
   tableau: {

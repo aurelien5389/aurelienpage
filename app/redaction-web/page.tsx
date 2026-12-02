@@ -74,8 +74,8 @@ const data: OffreData = {
       id: 'longueur',
       titre: 'Combien de mots doit faire un article SEO ?',
       paragraphes: [
-        `Aucun nombre fixe. Google le dit dans ses conseils aux rédacteurs : il n'a pas de nombre de mots préféré, et écrire pour atteindre un nombre de mots est un mauvais signe ([Google Search Central](${GOOGLE_CONTENU_UTILE})). Un article doit répondre complètement à sa question, puis s'arrêter. Une définition tient en 300 mots ; un guide de méthode peut en demander 2 000.`,
-        "Pour savoir si un texte est trop court ou trop long, regardez le lecteur, pas le compteur. **Trop court** : la page reçoit des impressions dans la Search Console mais peu de clics, ou il manque un exemple, une étape, une source. **Trop long** : la réponse arrive tard, noyée dans l'introduction. Les IA, elles, reprennent des passages : ce que j'observe sur les sites que je suis, c'est qu'un texte long et dilué est moins cité qu'un texte qui répond net en tête, puis développe.",
+        `Aucun nombre fixe. Google le dit dans ses conseils aux rédacteurs : il n'a pas de nombre de mots préféré, et écrire pour atteindre un nombre de mots est un mauvais signe ([Google Search Central](${GOOGLE_CONTENU_UTILE})). Un article doit répondre complètement à sa question, puis s'arrêter. Une définition tient en quelques centaines de mots ; un guide de méthode en demande davantage.`,
+        "Pour savoir si un texte est trop court ou trop long, regardez le lecteur, pas le compteur. **Trop court** : la page reçoit des impressions dans la Search Console mais peu de clics, ou il manque un exemple, une étape, une source. **Trop long** : la réponse arrive tard, noyée dans l'introduction. Les IA, elles, reprennent des passages : ce que j'observe sur les sites que je gère, c'est qu'un texte long et dilué est moins cité qu'un texte qui répond net en tête, puis développe.",
       ],
     },
     {
@@ -138,7 +138,7 @@ const data: OffreData = {
   faq: [
     {
       q: 'Quel est votre tarif pour un article de blog ?',
-      a: "Je ne vends pas d'article à l'unité. La rédaction est comprise dans l'accompagnement SEO mensuel : une page par mois dans le suivi local, à 390 € par mois ; dans le suivi complet, à 790 € par mois, cette page plus 2 contenus nouveaux et 2 pages améliorées par mois. Sans engagement, préavis d'un mois. TVA non applicable, article 293 B du CGI.",
+      a: "Je ne vends pas d'article à l'unité. La rédaction est comprise dans l'accompagnement SEO mensuel : une page par mois dans le suivi local, à 390 € par mois ; dans le suivi complet, à 790 € par mois, cette page plus 2 contenus nouveaux et 2 pages améliorées par mois. Sans engagement, préavis d'un mois. TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027.",
     },
     {
       q: 'Combien de mots doit faire un article SEO ?',
@@ -162,7 +162,7 @@ const data: OffreData = {
     },
     {
       q: 'La rédaction suffit-elle pour être cité par les IA ?',
-      a: "Non. Il faut aussi que les robots des IA accèdent au site, et que vos pages soient indexées par Google et par Bing. C'est l'objet de l'audit SEO et GEO, à 790 €. La rédaction vient ensuite, dans le suivi mensuel, sur les questions où les IA citent vos concurrents plutôt que vous.",
+      a: "Non. Il faut aussi que les robots des IA accèdent au site, et que vos pages soient indexées par Google et par Bing. C'est l'objet de l'audit SEO et GEO. La rédaction vient ensuite, dans le suivi mensuel, sur les questions où les IA citent vos concurrents plutôt que vous.",
     },
     {
       q: 'Travaillez-vous sur place ou à distance ?',

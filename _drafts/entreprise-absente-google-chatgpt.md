@@ -55,7 +55,7 @@ Le test : lisez les premières lignes de votre page d'accueil et de vos pages de
 
 ## La question déclenche-t-elle une recherche dans ChatGPT ?
 
-Pas toujours, et sans recherche il n'y a pas de citation. Ce que j'observe sur les sites que je suis : sur une question de définition ou de culture générale, ChatGPT répond souvent de mémoire, sans afficher de source. Sur une question qui cite un métier, une ville, un prix ou une marque, il cherche beaucoup plus volontiers.
+Pas toujours, et sans recherche il n'y a pas de citation. Ce que j'observe sur les sites que je gère : sur une question de définition ou de culture générale, ChatGPT répond souvent de mémoire, sans afficher de source. Sur une question qui cite un métier, une ville, un prix ou une marque, il cherche beaucoup plus volontiers.
 
 Le test : regardez si la réponse affiche des sources. Si elle n'en affiche aucune, votre absence ne dit rien de votre site. Concentrez-vous sur les questions où ChatGPT cite des sources, en général les questions de choix et de prix.
 
@@ -81,7 +81,7 @@ Une fois les corrections faites, ne jugez pas sur une seule recherche faite une 
 
 [[diagnostic]] Vous ne trouvez pas la cause ? En 30 minutes, nous regardons ensemble votre site, votre fiche Google et les réponses des IA.
 
-Pour une mesure écrite : le [relevé de visibilité à 190 €](/prestations/consultant-seo-geo#releve), TVA non applicable, article 293 B du CGI. Pour le détail du volet IA : l'[audit GEO](/prestations/audit-geo).
+Pour une mesure écrite : le [relevé de visibilité à 190 €](/prestations/consultant-seo-geo#releve). Pour le détail du volet IA : l'[audit GEO](/prestations/audit-geo), le volet GEO de l'audit SEO et GEO à 790 €. TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027.
 
 ## Questions fréquentes
 

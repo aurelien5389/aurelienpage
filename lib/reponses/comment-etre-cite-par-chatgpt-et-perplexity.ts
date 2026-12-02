@@ -3,9 +3,9 @@ import { S } from './sources'
 
 const r: Reponse = {
   slug: 'comment-etre-cite-par-chatgpt-et-perplexity',
-  question: 'Comment être cité par ChatGPT et Perplexity ?',
+  question: 'Comment être cité par ChatGPT, Perplexity et Claude ?',
   theme: 'Moteurs et IA',
-  titre: 'Comment être cité par ChatGPT et Perplexity ?',
+  titre: 'Comment être cité par ChatGPT, Perplexity et Claude ?',
   metaDescription:
     "Pour être cité par ChatGPT et Perplexity : laisser passer OAI-SearchBot et PerplexityBot, être indexé par Bing et Google, répondre directement, citer ses sources, mesurer. Méthode sourcée.",
   reponse:
@@ -18,7 +18,7 @@ const r: Reponse = {
 - **ChatGPT** cherche avec **OAI-SearchBot**. OpenAI indique que ce robot sert à faire apparaître les sites dans les fonctions de recherche de ChatGPT, et qu'un site qui le bloque n'apparaît plus dans les réponses de recherche, sauf comme simple lien ([OpenAI](${S.openai.href})). Bloquer GPTBot, le robot d'entraînement, n'a pas cet effet : OpenAI précise que les deux réglages sont indépendants.
 - **Perplexity** cherche avec **PerplexityBot**. Perplexity écrit que ce robot sert à faire apparaître et lier les sites dans ses résultats, qu'il ne collecte pas de contenu pour entraîner des modèles, et recommande de l'autoriser dans le robots.txt ([Perplexity](${S.perplexity.href})).
 
-Le robots.txt ne suffit pas. OpenAI demande de vérifier que l'hébergeur ou le CDN laisse passer le trafic venant des adresses IP qu'il publie ([Aide OpenAI](${S.openaiSearch.href})), et Perplexity signale qu'un pare-feu applicatif peut exiger de mettre ses robots en liste blanche ([Perplexity](${S.perplexity.href})). Ce que j'observe sur les sites que je suis : une protection anti-robots bloque parfois ces visiteurs sans que personne ne l'ait décidé. La liste complète des robots est dans [quels robots d'IA explorent mon site](/reponses/robots-ia-faut-il-les-bloquer).`,
+Le robots.txt ne suffit pas. OpenAI demande de vérifier que l'hébergeur ou le CDN laisse passer le trafic venant des adresses IP qu'il publie ([Aide OpenAI](${S.openaiSearch.href})), et Perplexity signale qu'un pare-feu applicatif peut exiger de mettre ses robots en liste blanche ([Perplexity](${S.perplexity.href})). Ce que j'observe sur les sites que je gère : une protection anti-robots bloque parfois ces visiteurs sans que personne ne l'ait décidé. La liste complète des robots est dans [quels robots d'IA explorent mon site](/reponses/robots-ia-faut-il-les-bloquer).`,
     },
     {
       h2: 'Vos pages sont-elles indexées par Google et par Bing ?',
@@ -38,7 +38,7 @@ Côté Google, rien de spécial : pour apparaître dans les AI Overviews et le A
       h2: 'Quel format de page les IA reprennent-elles ?',
       corps: `Des passages qui répondent, sourcés et signés. L'article de recherche qui a donné son nom au GEO a testé plusieurs façons de réécrire une page pour un moteur génératif. Les méthodes qui ajoutent des **citations de sources**, des **citations textuelles** et des **statistiques** ont amélioré la visibilité des pages jusqu'à 40 % sur le banc d'essai des auteurs (GEO-bench), tandis que le **bourrage de mots-clés** n'apportait « peu ou pas d'amélioration » ([Aggarwal et al., arXiv](${S.arxivGeo.href})).
 
-Ce que j'applique sur chaque page de ce site, et ce que je retrouve sur les pages citées à la place de mes clients :
+Ce que j'applique sur chaque page de ce site, et ce que l'on retrouve sur les pages que les IA citent :
 
 - **La réponse arrive tout de suite**, en 40 à 60 mots sous le titre. L'IA reprend un passage, pas une page.
 - **Chaque intertitre pose une question**, et la première phrase y répond. La section se comprend seule.
@@ -53,7 +53,7 @@ La méthode complète est dans [comment rédiger un contenu que les IA reprennen
     },
     {
       h2: "Faut-il être présent sur d'autres sites ?",
-      corps: `Oui, parce que les IA ne citent pas que les sites des prestataires. Ce que j'observe sur les sites que je suis : pour une question du type « quel prestataire choisir », ChatGPT et Perplexity citent souvent des comparatifs, des annuaires professionnels, des articles de presse ou des forums, avant les sites des prestataires eux-mêmes.
+      corps: `Oui, parce que les IA ne citent pas que les sites des prestataires. Ce que j'observe sur les sites que je gère : pour une question du type « quel prestataire choisir », ChatGPT et Perplexity citent souvent des comparatifs, des annuaires professionnels, des articles de presse ou des forums, avant les sites des prestataires eux-mêmes.
 
 Relevez les sites cités à votre place sur vos questions. S'ils publient des listes ou des comparatifs, demandez à y figurer avec une fiche exacte. S'il s'agit de médias, proposez-leur un fait ou une expérience qu'ils ne trouvent pas ailleurs. Une présence cohérente sur ces sites renforce aussi ce que les IA savent de vous quand elles rédigent une réponse.`,
     },

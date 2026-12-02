@@ -94,6 +94,7 @@ const data: OffreData = {
       suite: [
         "**Ce qui n'est compris dans aucun des deux** : la refonte du site, la publicité, les outils payants à votre nom.",
         "**Achat de liens** : aucun des deux suivis n'inclut d'achat de liens ou d'articles. Pour acheter des liens et des citations pour les IA sur les plateformes de netlinking, voir [netlinking : achat de liens et de citations](/netlinking-relations-presse).",
+        "**Rédaction** : j'écris les pages et contenus du mois à partir de vos informations, et vous les validez avant publication. La méthode : [rédaction web SEO](/redaction-web).",
         '**Point de départ** : un audit SEO et GEO à 790 €, ou au moins le relevé de visibilité à 190 € pour un site vitrine local. Le premier mois sert à fixer le plan avec vous.',
         "**Engagement** : sans engagement, préavis d'un mois. Je vous conseille 3 mois de suivi pour juger des premiers effets, sans vous y obliger.",
       ],
@@ -230,6 +231,7 @@ const data: OffreData = {
     { href: '/reponses/combien-de-temps-resultats-seo', label: 'Combien de temps pour voir les résultats du SEO ?' },
     { href: '/prestations/consultant-seo-geo', label: 'Audit SEO et GEO : le point de départ' },
     { href: '/reponses/combien-coute-un-audit-seo', label: 'Combien coûte un audit SEO ?' },
+    { href: '/redaction-web', label: 'Rédaction web SEO : pages de service et articles' },
   ],
   renvoi:
     'Vous voulez aussi des demandes rapides ? Le suivi Google Ads, dès 290 € par mois, s\'ajoute au prix affiché, sans remise (par exemple 390 € + 290 € = 680 € par mois, ou 790 € + 290 € = 1 080 € par mois) : [consultant Google Ads](/consultant-google-ads).',

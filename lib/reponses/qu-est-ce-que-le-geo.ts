@@ -25,7 +25,7 @@ Chez Google, les AI Overviews et le AI Mode peuvent lancer plusieurs recherches 
 
 Les autres IA ont leurs propres robots de recherche. OpenAI précise qu'un site qui bloque **OAI-SearchBot** n'apparaît pas dans les réponses de recherche de ChatGPT ([OpenAI](${S.openai.href})). Perplexity utilise **PerplexityBot** pour faire apparaître et lier les sites dans ses résultats ([Perplexity](${S.perplexity.href})), Anthropic utilise **Claude-SearchBot** ([Anthropic](${S.anthropic.href})). Copilot s'appuie sur l'index de Bing, qui propose ses propres réglages pour les réponses générées ([Bing](${S.bingChat.href})).
 
-Une fois la page trouvée, l'IA en extrait des passages. Ce que j'observe sur les sites que je suis : les pages citées donnent une réponse directe dès le début, sourcent leurs affirmations et montrent qui les a écrites.`,
+Une fois la page trouvée, l'IA en extrait des passages. Ce que j'observe sur les sites que je gère : les pages citées donnent une réponse directe dès le début, sourcent leurs affirmations et montrent qui les a écrites.`,
     },
     {
       h2: "Qu'est-ce qui change par rapport au SEO ?",

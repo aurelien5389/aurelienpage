@@ -35,7 +35,7 @@ Google recommande le format **JSON-LD**, le plus simple à mettre en place et à
       h2: 'Quelles erreurs éviter ?',
       corps: `Les trois que je rencontre le plus. D'abord, baliser un contenu **absent de la page** : une FAQ en JSON-LD que le visiteur ne voit pas, un prix qui n'est affiché nulle part. Ensuite, des informations **contradictoires** : un tarif dans le balisage, un autre dans le texte. Enfin, des données structurées **injectées uniquement par JavaScript** sans vérifier qu'elles sont lues : Google sait lire le JSON-LD ajouté dynamiquement ([Google Search Central](${S.googleStructured.href})), mais d'autres robots ne lancent pas toujours le JavaScript.
 
-Ce que j'observe sur les sites que je suis : le plus utile pour les IA n'est pas le balisage en lui-même, c'est la **cohérence** entre le balisage, le texte de la page et ce que les autres sites disent de vous.`,
+Ce que j'observe sur les sites que je gère : le plus utile pour les IA n'est pas le balisage en lui-même, c'est la **cohérence** entre le balisage, le texte de la page et ce que les autres sites disent de vous.`,
     },
   ],
   tableau: {

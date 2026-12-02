@@ -6,7 +6,7 @@ meta-description: "Pas de tableau de bord officiel pour les citations dans ChatG
 
 # Comment mesurer la visibilité de sa marque dans les IA ?
 
-C'est la première question que l'on me pose sur le GEO : « Comment je sais si ça marche ? » En SEO, j'ouvre la Search Console et je lui montre ses positions. Pour ChatGPT ou Perplexity, il n'y a rien à ouvrir. Aucun éditeur ne fournit aux sites un relevé des réponses qui les citent.
+C'est la première question que l'on me pose sur le GEO : « Comment je sais si ça marche ? » En SEO, la Search Console montre les positions. Pour ChatGPT ou Perplexity, il n'y a rien à ouvrir. Aucun éditeur ne fournit aux sites un relevé des réponses qui les citent.
 
 **En bref :** on mesure la visibilité dans les IA en posant soi-même, à intervalles réguliers, une liste fixe de questions à ChatGPT, Perplexity, Gemini, Claude et Google, puis en relevant qui est cité. On en tire une **part de voix**, qu'on suit dans le temps et qu'on complète par deux signaux indirects : le taux de clic dans la Search Console et les visites venues des IA.
 
@@ -99,7 +99,7 @@ Ce canal ne compte pas tout :
 - **Les visites sans référent** (lien copié, ouvert depuis une application) tombent en accès direct.
 - **Les assistants absents de la liste de Google** tombent en général dans les sites référents. Google ne publie pas cette liste en entier.
 
-Pour tout regrouper, créez un **groupe de canaux personnalisé** (Administration, Affichage des données, Groupes de canaux) avec un canal « IA » dont la condition porte sur la source : chatgpt, perplexity, claude, gemini, copilot. Placez-le **avant le canal Site référent** : Google applique le premier canal dont la visite remplit les conditions ([Google Analytics](https://support.google.com/analytics/answer/13051316?hl=fr)). Ce que j'observe sur les sites que je suis : les liens cités par ChatGPT arrivent souvent avec un paramètre utm_source=chatgpt.com, ce qui aide à les retrouver même sans référent.
+Pour tout regrouper, créez un **groupe de canaux personnalisé** (Administration, Affichage des données, Groupes de canaux) avec un canal « IA » dont la condition porte sur la source : chatgpt, perplexity, claude, gemini, copilot. Placez-le **avant le canal Site référent** : Google applique le premier canal dont la visite remplit les conditions ([Google Analytics](https://support.google.com/analytics/answer/13051316?hl=fr)). Ce que j'observe sur les sites que je gère : les liens cités par ChatGPT arrivent souvent avec un paramètre utm_source=chatgpt.com, ce qui aide à les retrouver même sans référent.
 
 Gardez en tête la limite : le trafic mesure les clics, pas les citations. Une IA peut vous citer sans que personne ne clique. C'est pourquoi la part de voix reste la mesure centrale.
 
@@ -169,4 +169,4 @@ Comptez quelques heures pour la liste de questions et les vérifications techniq
 - [Aide Google Analytics : groupe de canaux par défaut](https://support.google.com/analytics/answer/9756891?hl=fr)
 - [Aide Google Analytics : groupes de canaux personnalisés](https://support.google.com/analytics/answer/13051316?hl=fr)
 
-Si vous voulez une mesure complète, avec l'analyse des pages gagnantes et un plan d'action, c'est l'objet de l'[audit GEO](/prestations/audit-geo).
+Si vous voulez une mesure complète, avec l'analyse des pages gagnantes et un plan d'action, c'est l'objet de l'[audit GEO](/prestations/audit-geo), le volet GEO de mon audit SEO et GEO.

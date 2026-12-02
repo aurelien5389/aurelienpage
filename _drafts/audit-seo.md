@@ -26,7 +26,7 @@ L'audit n'est pas une fin en soi : il débouche sur un **plan d'actions prioris�
 - Avant un rachat ou une migration de domaine (due diligence SEO)
 - En routine annuelle pour les sites matures (monitoring de la santé SEO)
 
-> Vous préférez que je le fasse pour vous ? Mon audit SEO et GEO coûte 790 €, prix ferme, plan d'action et restitution compris. Pour commencer plus petit : le relevé de visibilité à 190 €.
+> Vous préférez que je le fasse pour vous ? Mon audit SEO et GEO coûte 790 €, prix ferme, plan d'action et restitution compris. Pour commencer plus petit : le relevé de visibilité à 190 €. TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027.
 >
 > [Réserver mon diagnostic offert](https://calendly.com/aurelienpage89/diagnostic-offert-30-min) · [Voir l'audit SEO et GEO](/prestations/consultant-seo-geo)
 >
@@ -74,7 +74,7 @@ L'audit des données structurées (schema.org) vérifie si les implémentations 
 
 ### 2. L'audit de contenu
 
-Le contenu est le cœur de votre site aux yeux de Google. L'audit de contenu évalue si vos pages répondent efficacement aux intentions de recherche de vos cibles, et si elles sont utiles et fiables.
+Le contenu est le cœur de votre site aux yeux de Google. L'audit de contenu évalue si vos pages répondent efficacement aux intentions de recherche de vos cibles, et si elles sont utiles et fiables. Pour écrire ou reprendre ces pages : [rédaction web SEO](/redaction-web).
 
 **Inventaire et état des lieux**
 
@@ -214,7 +214,7 @@ Il ajoute deux contrôles. L'accès des robots propres aux IA (OAI-SearchBot, Cl
 ## Questions fréquentes
 
 **Combien coûte un audit SEO ?**
-Sur le marché, un audit SEO va de 350 € à 2 500 € chez les consultants freelances de Rennes, et de 600 € à 6 000 € hors taxes dans les agences (relevés du 6 novembre 2026). Mon audit SEO et GEO coûte 790 €, prix ferme, avec un plan d'action classé et une restitution en réunion. TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027.
+Sur le marché, un audit SEO va de 350 € à 2 500 € chez les consultants freelances de Rennes, et de 600 € à 6 000 € hors taxes dans les agences ([SeoMix](https://www.seomix.fr/combien-coute-un-audit-seo/), [SEO Monkey](https://www.seo-monkey.fr/tarif-audit-seo/), relevés du 6 novembre 2026 ; détail : [combien coûte une prestation SEO ?](/cout-prestation-seo)). Mon audit SEO et GEO coûte 790 €, prix ferme, avec un plan d'action classé et une restitution en réunion. TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027.
 
 **Peut-on faire un audit SEO soi-même ?**
 Oui, en partie. La Search Console, gratuite, montre les pages non indexées, les recherches qui vous affichent et les liens que Google connaît. Un outil d'exploration du site repère les erreurs, les redirections et les pages orphelines. Le plus difficile reste de classer les actions par effet et par effort : c'est là qu'un regard extérieur est le plus utile.

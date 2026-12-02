@@ -14,7 +14,7 @@ meta-description: "Consultant SEO et GEO à Saint-Malo : être trouvé sur Googl
 
 Deux choses comptent : votre **fiche Google Business Profile** et ce que le web dit de vous. Google indique que le classement local repose sur la pertinence, la distance et la notoriété, et que les avis et les informations complètes y contribuent ([Aide Google Business Profile](https://support.google.com/business/answer/7091?hl=fr)).
 
-Les IA, elles, citent des pages : votre site, mais aussi les guides, les sites d'avis et les articles qui parlent de vous. Ce que j'observe sur les sites que je suis : un établissement bien décrit sur son propre site, avec des informations précises (prix, horaires, accès, spécialités), a plus de chances d'être repris qu'un site qui se contente de belles photos. J'ai détaillé cette logique dans [comment une entreprise locale peut être recommandée par les IA](/blog/entreprise-locale-recommandee-par-ia).
+Les IA, elles, citent des pages : votre site, mais aussi les guides, les sites d'avis et les articles qui parlent de vous. Ce que j'observe sur les sites que je gère : un établissement bien décrit sur son propre site, avec des informations précises (prix, horaires, accès, spécialités), a plus de chances d'être repris qu'un site qui se contente de belles photos. J'ai détaillé cette logique dans [comment une entreprise locale peut être recommandée par les IA](/blog/entreprise-locale-recommandee-par-ia).
 
 ## Quelles questions vos clients posent-ils ?
 

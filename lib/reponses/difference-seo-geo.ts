@@ -25,7 +25,7 @@ Trois points s'ajoutent quand même :
 
 - **D'autres robots.** ChatGPT, Claude et Perplexity utilisent leurs propres robots de recherche : OAI-SearchBot, Claude-SearchBot, PerplexityBot ([OpenAI](${S.openai.href}), [Anthropic](${S.anthropic.href}), [Perplexity](${S.perplexity.href})). Un site bien classé sur Google peut leur être fermé sans le savoir. Côté Copilot, Bing propose des réglages propres aux réponses générées ([Bing](${S.bingChat.href})).
 - **Le passage plutôt que la page.** L'IA reprend un paragraphe, une définition, une ligne de tableau. Chaque bloc doit se comprendre seul.
-- **La réputation hors de votre site.** Ce que j'observe sur les sites que je suis : les IA citent aussi des comparatifs, des annuaires et des forums. Être mentionné ailleurs compte.`,
+- **La réputation hors de votre site.** Ce que j'observe sur les sites que je gère : les IA citent aussi des comparatifs, des annuaires et des forums. Être mentionné ailleurs compte.`,
     },
     {
       h2: 'Comment mesure-t-on les résultats ?',

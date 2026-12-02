@@ -11,6 +11,7 @@ const FOOTER_LINKS = {
     { href: '/prestations/consultant-seo-geo', label: 'Consultant SEO et GEO' },
     { href: '/prestations/consultant-seo-geo#releve', label: 'Relevé de visibilité à 190 €' },
     { href: '/accompagnement-seo', label: 'Accompagnement SEO mensuel' },
+    { href: '/redaction-web', label: 'Rédaction web SEO' },
     { href: '/netlinking-relations-presse', label: 'Netlinking : liens et citations IA' },
     { href: '/consultant-google-ads', label: 'Consultant Google Ads' },
     { href: '/formation-seo', label: 'Formation SEO et GEO' },

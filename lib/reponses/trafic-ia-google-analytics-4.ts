@@ -25,7 +25,7 @@ Vous n'avez rien à installer. Le rapport **Acquisition de trafic** affiche ce c
 2. **Les visites sans référent.** Un lien copié dans un e-mail, ouvert depuis une application ou depuis certains navigateurs arrive sans site d'origine. GA4 le classe alors en **accès direct**, qui regroupe les sources « (direct) » ([Google Analytics](${S.ga4Canaux.href})).
 3. **Les assistants absents de la liste de Google.** Google ne publie pas cette liste en entier. Si Perplexity ou Claude n'apparaissent pas dans votre canal « Assistant IA », regardez s'ils tombent dans les sites référents.
 
-Ce que j'observe sur les sites que je suis : les liens cités par ChatGPT arrivent souvent avec un paramètre **utm_source=chatgpt.com** dans l'adresse, ce qui aide à les retrouver même quand le référent manque.`,
+Ce que j'observe sur les sites que je gère : les liens cités par ChatGPT arrivent souvent avec un paramètre **utm_source=chatgpt.com** dans l'adresse, ce qui aide à les retrouver même quand le référent manque.`,
     },
     {
       h2: 'Comment créer votre propre canal IA dans GA4 ?',

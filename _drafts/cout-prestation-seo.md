@@ -22,7 +22,7 @@ Les mêmes prix pour tous, sur chaque page d'offre. Google conseille de demander
 
 **Formation SEO et GEO** : 890 € la journée, dans vos locaux et sur votre site, pour un groupe jusqu'à 6 personnes. [Voir la formation](/formation-seo)
 
-**Publicité Google Ads**, si vous en ajoutez : mise en place offerte si vous gardez le suivi au moins 3 mois (sinon 290 €), puis 290 € par mois jusqu'à 1 500 € de budget publicitaire par mois, 450 € par mois de 1 500 à 4 000 €. Le budget publicitaire n'est pas compris : vous le payez directement à Google. Détail sur la page [consultant Google Ads](/consultant-google-ads).
+**Publicité Google Ads**, si vous en ajoutez : mise en place offerte si vous gardez le suivi au moins 3 mois (sinon 290 €), puis 290 € par mois jusqu'à 1 500 € de budget publicitaire par mois, 450 € par mois de 1 500 à 4 000 €. Le budget publicitaire n'est pas compris : vous le payez directement à Google. Détail sur la page [consultant Google Ads](/consultant-google-ads) ; pour fixer ce budget : [quel budget minimum pour Google Ads ?](/reponses/budget-minimum-google-ads)
 
 **Liens et citations pour les IA** (achat d'articles sponsorisés et de mentions sur les plateformes de netlinking) : plan à 390 €, puis campagne à 390 € par mois, sans engagement. Le prix des articles s'ajoute et vous le payez directement à la plateforme ou au site, sans marge. Détail sur la page [netlinking : achat de liens et de citations pour les IA](/netlinking-relations-presse).
 

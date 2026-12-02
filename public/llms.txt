@@ -48,7 +48,7 @@ Autres pages de lieu :
 - [Quelle différence entre SEO et GEO ?](https://aurelienpage.fr/reponses/difference-seo-geo): objectifs, techniques et mesures comparés.
 - [Audit SEO ou audit GEO ?](https://aurelienpage.fr/reponses/difference-audit-seo-audit-geo): ce que contrôle chaque audit.
 - [Combien coûte un audit SEO ?](https://aurelienpage.fr/reponses/combien-coute-un-audit-seo): mon audit SEO et GEO à 790 €, ce qu'il contient, ce qui fait varier les prix du marché.
-- [Comment être cité par ChatGPT et Perplexity ?](https://aurelienpage.fr/reponses/comment-etre-cite-par-chatgpt-et-perplexity): accès des robots, indexation Bing et Google, format des pages, mesure.
+- [Comment être cité par ChatGPT, Perplexity et Claude ?](https://aurelienpage.fr/reponses/comment-etre-cite-par-chatgpt-et-perplexity): accès des robots, indexation Bing et Google, format des pages, mesure.
 - [Quels robots d'IA explorent mon site ?](https://aurelienpage.fr/reponses/robots-ia-faut-il-les-bloquer): rôle de chaque robot et lesquels bloquer.
 - [Le contenu IA est-il pénalisé par Google ?](https://aurelienpage.fr/reponses/contenu-ia-penalise-par-google): ce que disent les règles de Google.
 - [AI Overviews ou AI Mode ?](https://aurelienpage.fr/reponses/difference-ai-overviews-ai-mode): usages, sources et mesure, d'après Google.

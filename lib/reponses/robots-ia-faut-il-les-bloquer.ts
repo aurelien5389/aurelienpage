@@ -54,9 +54,9 @@ Mon conseil pour un site d'entreprise qui cherche des clients : tout autoriser. 
 
 ${EXEMPLE_ROBOTS}
 
-Trois limites à connaître. Les robots qui agissent pour un utilisateur ne suivent pas toujours le robots.txt : OpenAI indique que ses règles « peuvent ne pas s'appliquer » à ChatGPT-User, et Perplexity que Perplexity-User les ignore en général ([OpenAI](${S.openai.href}), [Perplexity](${S.perplexity.href})). Anthropic prévient que le blocage par adresse IP peut ne pas fonctionner de façon fiable ([Anthropic](${S.anthropic.href})). Enfin, vérifiez le pare-feu de votre hébergeur : ce que j'observe sur les sites que je suis, c'est qu'une protection anti-robots peut bloquer ces visiteurs sans que le robots.txt y soit pour rien.
+Trois limites à connaître. Les robots qui agissent pour un utilisateur ne suivent pas toujours le robots.txt : OpenAI indique que ses règles « peuvent ne pas s'appliquer » à ChatGPT-User, et Perplexity que Perplexity-User les ignore en général ([OpenAI](${S.openai.href}), [Perplexity](${S.perplexity.href})). Anthropic prévient que le blocage par adresse IP peut ne pas fonctionner de façon fiable ([Anthropic](${S.anthropic.href})). Enfin, vérifiez le pare-feu de votre hébergeur : ce que j'observe sur les sites que je gère, c'est qu'une protection anti-robots peut bloquer ces visiteurs sans que le robots.txt y soit pour rien.
 
-Pour tout bloquer, passez les six robots de l'exemple en Disallow : le site disparaît alors des réponses de ChatGPT, de Claude et de Perplexity. Ne bloquez jamais Googlebot, qui vous retirerait de Google entier.
+Pour tout bloquer, passez les six robots de l'exemple en Disallow. Leurs robots de recherche ne pourront plus explorer le site. OpenAI précise qu'un site qui bloque OAI-SearchBot peut encore apparaître dans ChatGPT comme simple lien, et les robots qui agissent pour un utilisateur peuvent passer outre. Ne bloquez jamais Googlebot, qui vous retirerait de Google entier.
 
 Après chaque modification, quatre contrôles :
 

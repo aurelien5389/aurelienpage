@@ -166,7 +166,7 @@ export default function RessourcesPage() {
             </ul>
           </section>
 
-          {(['GEO', 'SEO'] as const).map((famille) => (
+          {(['GEO', 'SEO', 'Publicité'] as const).map((famille) => (
             <section key={famille} aria-labelledby={`dossiers-${famille}`} className={styles.resSection}>
               <h2 id={`dossiers-${famille}`} className={styles.resH2}>Dossiers {famille}</h2>
               <div className={styles.resDossiers}>

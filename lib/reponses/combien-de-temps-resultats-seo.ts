@@ -25,7 +25,7 @@ Méfiez-vous donc de toute promesse de délai précis. Google conseille d'ailleu
 - **Moyen** : réécrire une page, renforcer le maillage interne, publier une page qui répond mieux à une question. Il faut que Google la réexplore puis la compare.
 - **Lent** : gagner en notoriété, obtenir des liens d'autres sites, construire une rubrique complète sur un sujet. Ces effets s'accumulent sur des mois.
 
-Ce que j'observe sur les sites que je suis : un site neuf ou peu exploré met plus de temps à réagir qu'un site déjà bien visité par les robots.`,
+Ce que j'observe sur les sites que je gère : un site neuf ou peu exploré met plus de temps à réagir qu'un site déjà bien visité par les robots.`,
     },
     {
       h2: 'Comment mesurer sans se tromper ?',

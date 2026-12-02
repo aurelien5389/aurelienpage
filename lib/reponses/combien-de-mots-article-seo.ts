@@ -29,7 +29,7 @@ Regardez aussi les pages qui répondent déjà à la question : non pour copier 
     },
     {
       h2: 'Les textes longs sont-ils mieux repris par les IA ?',
-      corps: `Pas forcément. Les IA reprennent des **passages** : une définition, un paragraphe, une ligne de tableau. Ce que j'observe sur les sites que je suis : un texte long et dilué est moins cité qu'un texte qui donne une réponse nette en tête, puis la développe.
+      corps: `Pas forcément. Les IA reprennent des **passages** : une définition, un paragraphe, une ligne de tableau. Ce que j'observe sur les sites que je gère : un texte long et dilué est moins cité qu'un texte qui donne une réponse nette en tête, puis la développe.
 
 C'est pourquoi les pages de la rubrique [réponses](/reponses) de ce site commencent par une réponse de 40 à 60 mots, compréhensible seule, avant tout développement. La longueur totale suit ensuite la complexité du sujet.`,
     },

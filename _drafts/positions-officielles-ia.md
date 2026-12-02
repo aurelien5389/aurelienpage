@@ -1,6 +1,6 @@
 ---
 slug: "/ressources/positions-officielles-ia"
-title: "GEO : les positions officielles de Google, OpenAI et Anthropic"
+title: "GEO : positions officielles de Google, OpenAI et Anthropic"
 meta-description: "Les positions officielles des éditeurs d'IA sur les sites web : robots, conditions pour être cité, contenus rédigés avec l'IA, llms.txt, mesure. Chaque point avec sa source."
 ---
 

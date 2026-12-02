@@ -23,7 +23,7 @@ C'est la position de Google, juge et partie. Elle porte sur l'ensemble du web : 
       h2: 'Quels sites sont les plus exposés ?',
       corps: `Ceux dont le trafic repose sur des réponses courtes. Une AI Overview sert à saisir vite l'idée principale d'un sujet ([Google Search Central](${S.googleIa.href})). Si votre page répond à une définition ou à une question simple, l'internaute peut obtenir l'information principale sans cliquer.
 
-Ce que j'observe sur les sites que je suis : les pages de définition et de questions générales sont les plus touchées ; les pages de service, de prix, de comparaison détaillée ou d'expérience vécue le sont moins, car l'internaute a une décision à prendre.
+Ce que j'observe sur les sites que je gère : les pages de définition et de questions générales sont les plus touchées ; les pages de service, de prix, de comparaison détaillée ou d'expérience vécue le sont moins, car l'internaute a une décision à prendre.
 
 L'enjeu change alors de nature : sur ces requêtes, être **cité** dans la réponse devient aussi important qu'être cliqué. C'est l'objet du GEO : voir [qu'est-ce que le GEO](/reponses/qu-est-ce-que-le-geo).`,
     },

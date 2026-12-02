@@ -16,7 +16,7 @@ const BLOG_RELATED: Record<string, InternalLink[]> = {
   ],
   'ia-search-moteurs-reponses': [
     { href: '/reponses/difference-seo-geo', label: 'Quelle différence entre SEO et GEO ?' },
-    { href: '/reponses/comment-etre-cite-par-chatgpt-et-perplexity', label: 'Comment être cité par ChatGPT et Perplexity ?' },
+    { href: '/reponses/comment-etre-cite-par-chatgpt-et-perplexity', label: 'Comment être cité par ChatGPT, Perplexity et Claude ?' },
     { href: '/reponses/difference-ai-overviews-ai-mode', label: 'Quelle différence entre AI Overviews et AI Mode ?' },
     { href: '/reponses/robots-ia-faut-il-les-bloquer', label: "Réponse : quels robots d'IA explorent mon site ?" },
   ],
@@ -29,12 +29,12 @@ const BLOG_RELATED: Record<string, InternalLink[]> = {
   ],
   'mesurer-visibilite-geo': [
     { href: '/reponses/part-de-voix-dans-les-ia', label: "Réponse : qu'est-ce que la part de voix dans les IA ?" },
-    { href: '/reponses/comment-etre-cite-par-chatgpt-et-perplexity', label: 'Comment être cité par ChatGPT et Perplexity ?' },
+    { href: '/reponses/comment-etre-cite-par-chatgpt-et-perplexity', label: 'Comment être cité par ChatGPT, Perplexity et Claude ?' },
     { href: '/prestations/audit-geo', label: 'Audit GEO : relevé des réponses des IA et part de voix' },
     { href: '/blog/structurer-contenu-geo', label: 'Comment rédiger un contenu que les IA reprennent ?' },
   ],
   'structurer-contenu-geo': [
-    { href: '/reponses/comment-etre-cite-par-chatgpt-et-perplexity', label: 'Comment être cité par ChatGPT et Perplexity ?' },
+    { href: '/reponses/comment-etre-cite-par-chatgpt-et-perplexity', label: 'Comment être cité par ChatGPT, Perplexity et Claude ?' },
     { href: '/reponses/difference-seo-geo', label: 'Quelle différence entre SEO et GEO ?' },
     { href: '/blog/mesurer-visibilite-geo', label: 'Comment mesurer la visibilité de sa marque dans les IA ?' },
     { href: '/blog/ia-search-moteurs-reponses', label: 'Adapter sa stratégie SEO à la recherche par IA' },
@@ -103,7 +103,7 @@ const NEARBY_CITIES: Record<string, InternalLink[]> = {
 }
 
 export const LOCAL_BLOG_LINKS: InternalLink[] = [
-  { href: '/blog/entreprise-locale-recommandee-par-ia', label: 'Comment une entreprise locale peut-elle être recommandée par les IA ?' },
+  { href: '/blog/entreprise-locale-recommandee-par-ia', label: 'Comment être trouvé sur Google Maps et cité par les IA ?' },
   { href: '/prestations/consultant-seo-geo', label: 'Prestations SEO & GEO · Aurélien PAGE' },
   { href: '/reponses/combien-coute-un-audit-seo', label: 'Combien coûte un audit SEO ?' },
   { href: '/accompagnement-seo', label: 'Accompagnement SEO mensuel' },

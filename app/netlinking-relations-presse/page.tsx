@@ -284,7 +284,7 @@ const data: OffreData = {
   liens: [
     { href: '/accompagnement-seo', label: 'Accompagnement SEO mensuel' },
     { href: '/blog/audit-seo', label: 'Audit SEO : la méthode, liens entrants compris' },
-    { href: '/reponses/comment-etre-cite-par-chatgpt-et-perplexity', label: 'Comment être cité par ChatGPT et Perplexity ?' },
+    { href: '/reponses/comment-etre-cite-par-chatgpt-et-perplexity', label: 'Comment être cité par ChatGPT, Perplexity et Claude ?' },
     { href: '/pourquoi-consultant-seo', label: 'Consultant SEO ou agence : comment choisir ?' },
   ],
   renvoi:

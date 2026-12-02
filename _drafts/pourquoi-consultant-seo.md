@@ -65,7 +65,7 @@ Elles reprennent celles que Google recommande dans sa documentation ([Google Sea
 
 ## Que doit savoir faire un consultant GEO en plus ?
 
-1. **Contrôler l'accès des robots des IA**, distincts de Googlebot : OAI-SearchBot pour ChatGPT, Claude-SearchBot pour Claude, PerplexityBot pour Perplexity. Bloquer l'un d'eux retire le site des réponses de l'IA concernée ([OpenAI](https://developers.openai.com/api/docs/bots)). Le détail : [robots d'IA, que faut-il autoriser ?](/reponses/robots-ia-faut-il-les-bloquer)
+1. **Contrôler l'accès des robots des IA**, distincts de Googlebot : OAI-SearchBot pour ChatGPT, Claude-SearchBot pour Claude, PerplexityBot pour Perplexity. OpenAI indique qu'un site qui bloque OAI-SearchBot n'apparaît pas dans les réponses de recherche de ChatGPT, sauf comme simple lien ([OpenAI](https://developers.openai.com/api/docs/bots)). Le détail : [robots d'IA, que faut-il autoriser ?](/reponses/robots-ia-faut-il-les-bloquer)
 2. **Mesurer votre présence dans les réponses**, sur une liste fixe de questions, IA par IA. C'est la [part de voix](/reponses/part-de-voix-dans-les-ia).
 3. **Écrire ou reprendre des pages que les IA citent** : réponse directe, sources, auteur identifié.
 
@@ -75,11 +75,11 @@ Demandez la liste des questions suivies et la méthode de relevé. S'il ne peut 
 
 Pas forcément. Un audit se fait sur vos données, pas dans vos locaux. La proximité compte pour la relation : un diagnostic en face à face, une restitution devant votre équipe, une formation. Si ces moments comptent pour vous, choisissez quelqu'un qui peut venir.
 
-Je suis basé entre Rennes et Laval (siège à Laval, Mayenne). Je viens sans frais en Ille-et-Vilaine et en Mayenne, et je travaille à distance ailleurs. Pages : [Rennes](/consultant-seo-rennes) · [Laval (Mayenne)](/consultant-seo-laval) · [Saint-Malo et Dinard](/consultant-seo-saint-malo) · [Bretagne](/consultant-seo-bretagne) · [À distance](/consultant-seo-a-distance)
+Je suis basé entre Rennes et Laval (siège à Laval, Mayenne). Je viens sans frais en Ille-et-Vilaine et en Mayenne, et je travaille à distance ailleurs. Pages : [Rennes](/consultant-seo-rennes) · [Vitré](/consultant-seo-vitre) · [Fougères](/consultant-seo-fougeres) · [Saint-Malo](/consultant-seo-saint-malo) · [Dinard](/consultant-seo-dinard) · [Laval (Mayenne)](/consultant-seo-laval) · [Mayenne](/consultant-seo-mayenne) · [Château-Gontier](/consultant-seo-chateau-gontier) · [Bretagne](/consultant-seo-bretagne) · [À distance](/consultant-seo-a-distance)
 
 ## Combien coûte un consultant SEO, et une agence ?
 
-Les agences qui publient le prix de leurs audits annoncent de 600 € à 6 000 € hors taxes ([SeoMix](https://www.seomix.fr/combien-coute-un-audit-seo/), [SEO Monkey](https://www.seo-monkey.fr/tarif-audit-seo/), relevés le 6 novembre 2026). Les consultants freelances de Rennes affichent de 350 € à 2 500 € (relevé du 6 novembre 2026). Chez moi : audit SEO et GEO à 790 €, suivi à 390 € ou 790 € par mois, sans engagement. TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027.
+Les agences qui publient le prix de leurs audits annoncent de 600 € à 6 000 € hors taxes ([SeoMix](https://www.seomix.fr/combien-coute-un-audit-seo/), [SEO Monkey](https://www.seo-monkey.fr/tarif-audit-seo/), relevés le 6 novembre 2026). Les consultants freelances de Rennes affichent de 350 € à 2 500 € (relevé du 6 novembre 2026 ; détail : [combien coûte une prestation SEO ?](/cout-prestation-seo)). Chez moi : audit SEO et GEO à 790 €, suivi à 390 € ou 790 € par mois, sans engagement. TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027.
 
 Comparez des propositions qui décrivent les mêmes livrables. Un audit qui se limite à un export d'outil et un audit avec un plan d'action classé ne vendent pas la même chose.
 
@@ -102,7 +102,7 @@ Tous mes prix et les repères du marché : [combien coûte une prestation SEO ?]
 Pour un site de PME, un consultant SEO suffit souvent : un audit, un plan d'action, puis un suivi mensuel ou une équipe qui applique. Une agence convient mieux aux gros volumes de contenus, aux sites de milliers de pages, ou quand la refonte, le design et le référencement doivent passer par un seul prestataire. Le besoin décide, pas le statut.
 
 **Un consultant SEO coûte-t-il moins cher qu'une agence ?**
-Souvent, oui, parce qu'il facture son temps sans commercial, chef de projet ni locaux à couvrir. Les audits d'agences publiés vont de 600 € à 6 000 € hors taxes ; ceux des consultants rennais, de 350 € à 2 500 € (relevés du 6 novembre 2026). Comparez toujours à livrables égaux, et vérifiez si la TVA s'ajoute.
+Souvent, oui, parce qu'il facture son temps sans commercial, chef de projet ni locaux à couvrir. Les audits d'agences publiés vont de 600 € à 6 000 € hors taxes ; ceux des consultants rennais, de 350 € à 2 500 € (relevés du 6 novembre 2026 ; détail : [combien coûte une prestation SEO ?](/cout-prestation-seo)). Comparez toujours à livrables égaux, et vérifiez si la TVA s'ajoute.
 
 **Pourquoi faire appel à un consultant SEO ?**
 Pour savoir ce qui bloque votre site, dans quel ordre le corriger, et mesurer l'effet. Google conseille de faire appel à un expert le plus tôt possible, avant une refonte ou un lancement. Un consultant est utile aussi après une baisse de trafic, ou pour que votre entreprise soit citée par les IA comme ChatGPT ou Perplexity.

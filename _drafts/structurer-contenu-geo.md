@@ -20,9 +20,9 @@ Votre page n'est donc pas lue de haut en bas. Le moteur y cherche le paragraphe 
 
 En répondant d'abord, en expliquant ensuite. Comparez :
 
-> **Avant :** « La question du budget est complexe. De nombreux facteurs entrent en jeu, et chaque situation est différente… »
+> **Avant :** « La question de la longueur idéale est complexe. De nombreux facteurs entrent en jeu, et chaque article est différent… »
 
-> **Après :** « Un audit SEO et GEO coûte 790 €, prix ferme. Le prix comprend l'analyse technique, les contenus et le volet GEO. »
+> **Après :** « Google n'a pas de nombre de mots préféré. Un article doit répondre complètement à sa question, puis s'arrêter. »
 
 Le second paragraphe peut être repris tel quel. Trois règles pour y arriver :
 
@@ -49,7 +49,7 @@ En montrant qui parle et d'où viennent les faits. Google invite à se demander 
 Concrètement :
 
 - **Chaque chiffre a une source primaire**, avec un lien : documentation de Google, de Bing, d'OpenAI, texte officiel. Sinon, pas de chiffre. Un pourcentage inventé « pour illustrer » finit toujours par être repris comme un fait, ce qui nuit à votre crédibilité.
-- **Votre expérience est présentée comme telle** : « ce que j'observe sur les sites que je suis », sans chiffre que vous ne pourriez pas montrer.
+- **Votre expérience est présentée comme telle** : « ce que j'observe sur les sites que je gère », sans chiffre que vous ne pourriez pas montrer.
 - **L'auteur est identifié**, avec une présentation de son parcours, et la **date de mise à jour** est visible.
 - **Votre présentation est la même partout** : nom, métier, ville, sur votre site, LinkedIn et les annuaires.
 

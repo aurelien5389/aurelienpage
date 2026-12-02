@@ -14,7 +14,7 @@ Le relevé GEO commence toujours par la même difficulté : quelles questions po
 
 ## Comment choisir vos questions ?
 
-Trois règles, tirées de ce que j'observe sur les sites que je suis :
+Trois règles, tirées de ce que j'observe sur les sites que je gère :
 
 1. **Privilégiez les questions de choix et de prix.** Ce sont celles qui précèdent un achat, et celles où les IA cherchent sur le web et affichent des sources. Sur les questions de définition, elles répondent souvent de mémoire.
 2. **Écrivez comme vos clients parlent**, avec leurs mots, pas les vôtres. Relisez vos e-mails de demande de devis : les questions y sont déjà.

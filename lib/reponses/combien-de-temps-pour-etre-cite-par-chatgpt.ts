@@ -21,7 +21,7 @@ Une citation n'est pas une position stable. ChatGPT réécrit souvent la questio
       h2: 'Quelles conditions faut-il remplir d’abord ?',
       corps: `L'accès technique, avant tout. OpenAI demande d'autoriser **OAI-SearchBot** à explorer le site et de vérifier que l'hébergeur ou le CDN laisse passer le trafic venant de ses adresses IP publiées ([Aide OpenAI](${S.openaiSearch.href})). Un site qui bloque OAI-SearchBot n'apparaît pas dans les réponses de recherche ([OpenAI](${S.openai.href})).
 
-Viennent ensuite les conditions éditoriales. Ce que j'observe sur les sites que je suis : ChatGPT reprend des pages qui répondent directement à la question, citent leurs sources et montrent qui les a écrites. Une page vague ou commerciale a peu de chances d'être choisie face à une page qui répond.
+Viennent ensuite les conditions éditoriales. Ce que j'observe sur les sites que je gère : ChatGPT reprend des pages qui répondent directement à la question, citent leurs sources et montrent qui les a écrites. Une page vague ou commerciale a peu de chances d'être choisie face à une page qui répond.
 
 Enfin, votre présence ailleurs compte : comparatifs, annuaires professionnels, articles de presse, forums. ChatGPT cite des sources variées, pas seulement les sites des prestataires.`,
     },

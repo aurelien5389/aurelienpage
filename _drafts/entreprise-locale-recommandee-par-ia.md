@@ -1,10 +1,10 @@
 ---
 slug: "/blog/entreprise-locale-recommandee-par-ia"
-title: "Entreprise locale : être recommandée par les IA"
+title: "Être trouvé sur Google Maps et cité par les IA"
 meta-description: "Fiche Google Business Profile, pages par ville, avis, annuaires et presse locale : ce qui fait qu'une entreprise est recommandée par ChatGPT, Perplexity et les AI Overviews dans sa ville."
 ---
 
-# Comment une entreprise locale peut-elle être recommandée par les IA ?
+# Comment être trouvé sur Google Maps et cité par les IA ?
 
 Un client potentiel demande à ChatGPT : « Quel expert-comptable choisir à Vannes pour une petite entreprise ? ». La réponse cite trois cabinets, un annuaire professionnel et un article de presse locale. Votre cabinet, installé depuis dix ans, n'apparaît pas. Ce n'est pas une question d'ancienneté : c'est une question de traces sur le web.
 
@@ -16,7 +16,7 @@ Elles cherchent, puis elles citent. Quand ChatGPT cherche sur le web, il envoie 
 
 Pour les recherches locales, Google documente trois critères de classement : la **pertinence** de la fiche par rapport à la recherche, la **distance** avec la personne qui cherche, et la **proéminence**, c'est-à-dire la notoriété de l'établissement. Google précise que la proéminence tient compte des sites qui parlent de l'établissement et des avis reçus ([Google](https://support.google.com/business/answer/7091?hl=fr)).
 
-Ce que j'observe sur les sites que je suis : sur une question « quel prestataire à [ville] », les IA citent souvent des annuaires, des comparatifs et la presse locale, en plus des sites des entreprises. Votre présence sur ces sites compte donc autant que votre propre site.
+Ce que j'observe sur les sites que je gère : sur une question « quel prestataire à [ville] », les IA citent souvent des annuaires, des comparatifs et la presse locale, en plus des sites des entreprises. Votre présence sur ces sites compte donc autant que votre propre site.
 
 ## Votre fiche Google Business Profile est-elle complète ?
 
