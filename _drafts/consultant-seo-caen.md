@@ -63,7 +63,7 @@ Création et gestion de campagnes Search et Shopping. Le SEO et le SEA sont comp
 ## Questions fréquentes
 
 **Quel budget pour une stratégie SEO sérieuse à Caen ?**
-Un audit SEO et GEO coûte 1 500 €, prix ferme. Le suivi SEO mensuel coûte 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI. Je remets une proposition écrite avant toute intervention. Pour des repères complets, l'article sur le [coût d'une prestation SEO](/cout-prestation-seo) vous donnera une grille de lecture utile.
+Un audit SEO et GEO coûte 790 €, prix ferme. Le suivi SEO mensuel coûte 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027. Je remets une proposition écrite avant toute intervention. Pour des repères complets, l'article sur le [coût d'une prestation SEO](/cout-prestation-seo) vous donnera une grille de lecture utile.
 
 **Combien de temps avant des résultats visibles à Caen ?**
 Entre 3 et 6 mois pour les premières progressions mesurables sur les positions et le trafic. Caen est moins compétitive que Paris ou Lyon sur la plupart des requêtes locales, ce qui peut accélérer les résultats. Je vous donne une visibilité mensuelle sur les progrès dès le début.

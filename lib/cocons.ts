@@ -34,7 +34,7 @@ export const COCONS: Cocon[] = [
       { href: '/blog/lexique-geo', label: 'Lexique GEO : les termes de la recherche par IA' },
       { href: '/ressources/positions-officielles-ia', label: 'Ressource : ce que disent officiellement Google, OpenAI, Anthropic, Perplexity et Microsoft' },
     ],
-    fiche: { href: '/formation-geo', label: 'Formation GEO pour les équipes marketing' },
+    fiche: { href: '/formation-seo', label: 'Formation SEO et GEO pour les équipes marketing' },
     local: { href: '/consultant-geo-rennes', label: 'Consultant GEO à Rennes' },
   },
   {

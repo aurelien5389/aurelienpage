@@ -6,11 +6,12 @@ import Footer from '@/components/Footer'
 import DiagnosticCTA from '@/components/DiagnosticCTA'
 import JsonLd from '@/components/JsonLd'
 import { breadcrumbSchema, pageGraph } from '@/lib/schema'
+import { LANCEMENT } from '@/lib/fiche-commun'
 import Icon, { type IconName } from '@/components/Icon'
 import styles from './page.module.css'
 
 const DESCRIPTION =
-  "Relevé de visibilité 390 €, audit SEO et GEO 1 500 €, suivi dès 650 € par mois, Google Ads, formation. Ce que contient chaque offre."
+  "Relevé de visibilité 190 €, audit SEO et GEO 790 €, suivi dès 390 € par mois, Google Ads, formation. Ce que contient chaque offre."
 
 export const metadata: Metadata = {
   title: seoTitle('Offres : SEO, GEO et Google Ads'),
@@ -28,42 +29,42 @@ const PRESTATIONS: { icone: IconName; title: string; prix: string; pitch: string
   {
     icone: 'search',
     title: 'Consultant SEO et GEO',
-    prix: 'Audit 1 500 €, suivi dès 650 € par mois',
+    prix: 'Audit 790 €, suivi dès 390 € par mois',
     pitch: "Être trouvé sur Google et cité par les IA quand un client cherche votre métier, à Rennes, à Laval ou à distance.",
     href: '/prestations/consultant-seo-geo',
   },
   {
     icone: 'sparkles',
     title: 'Relevé de visibilité',
-    prix: '390 €',
+    prix: '190 €',
     pitch: "20 recherches locales, votre fiche Google, 10 questions posées à 3 IA, 3 concurrents, 5 actions. PDF et appel de 30 minutes. Déduit de l'audit commandé dans les 30 jours.",
     href: '/prestations/audit-geo',
   },
   {
     icone: 'file',
     title: 'Audit SEO et GEO',
-    prix: '1 500 €',
+    prix: '790 €',
     pitch: "Technique, contenus, mots-clés, fiche Google et citations dans les IA. Un plan d'action classé par impact et par effort.",
     href: '/prestations/consultant-seo-geo#audit',
   },
   {
     icone: 'chart',
     title: 'Suivi SEO mensuel',
-    prix: 'dès 650 € par mois',
-    pitch: "Je fais le travail chaque mois : optimisations, contenus, suivi des positions et des citations dans les IA. 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé.",
+    prix: 'dès 390 € par mois',
+    pitch: "Suivi local à 390 € par mois : fiche Google tenue à jour, une page créée ou réécrite chaque mois, contrôle technique, 15 recherches Google et 5 questions aux IA suivies, compte rendu et appel. Suivi complet à 790 € par mois, pour un site plus grand ou un marché plus disputé : en plus, 2 contenus nouveaux et 2 pages améliorées par mois, 3 heures de technique, liens locaux, rendez-vous de 45 minutes. Sans engagement.",
     href: '/accompagnement-seo',
   },
   {
     icone: 'megaphone',
     title: 'Consultant Google Ads',
-    prix: '600 €, puis dès 350 € par mois',
+    prix: 'Suivi dès 290 € par mois, mise en place offerte avec au moins 3 mois de suivi (sinon 290 €)',
     pitch: "Mise en place du compte, puis suivi chaque semaine. Budget publicitaire en plus, payé directement à Google.",
     href: '/consultant-google-ads',
   },
   {
     icone: 'cap',
     title: 'Formation SEO et GEO',
-    prix: '1 200 € la journée',
+    prix: '890 € la journée',
     pitch: "Une journée dans vos locaux, sur votre site, pour un groupe jusqu'à 6 personnes.",
     href: '/formation-seo',
   },
@@ -117,7 +118,7 @@ export default function PrestationsPage() {
                 </Link>
               ))}
             </div>
-            <p className={styles.hubCartePitch}>TVA non applicable, article 293 B du CGI.</p>
+            <p className={styles.hubCartePitch}>TVA non applicable, article 293 B du CGI. {LANCEMENT}</p>
           </div>
         </section>
 

@@ -54,7 +54,7 @@ Ce que j'observe sur les sites que je suis : les IA qui citent des sources, comm
   },
   sources: [S.googleGenAi, S.googleSpam, S.googleHelpful],
   fiche: {
-    href: '/formation-geo',
+    href: '/formation-seo',
     label: 'Formation GEO',
     texte:
       "Vous produisez des contenus avec l'IA et voulez qu'ils soient repris plutôt qu'ignorés ? Ma **formation GEO** apprend à votre équipe à écrire des pages que les IA citent.",

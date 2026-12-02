@@ -2,16 +2,16 @@ import type { Metadata } from 'next'
 import { seoTitle } from '@/lib/titles'
 import { OffreLayout, type OffreData } from '@/components/FicheLayout'
 import { getContentDates } from '@/lib/content-dates'
-import { SRC, PROVIDER_AREA, offrePrix, offreMensuelle } from '@/lib/fiche-commun'
+import { SRC, PROVIDER_AREA, offrePrix, offreMensuelle, SUIVI_LOCAL_DESCRIPTION, SUIVI_COMPLET_DESCRIPTION } from '@/lib/fiche-commun'
 
-// Page protégée : même adresse, même sujet. Porte la section #releve (relevé de visibilité à 390 €).
+// Page protégée : même adresse, même sujet. Porte la section #releve (relevé de visibilité à 190 €).
 // Textes : refonte/textes-lot-1.md, partie 4.
 
 const PATH = '/prestations/consultant-seo-geo'
 const URL = `https://aurelienpage.fr${PATH}`
-const TITLE = 'Consultant SEO et GEO : audit 1 500 €, suivi dès 650 €'
+const TITLE = 'Consultant SEO et GEO : audit 790 €, suivi dès 390 €'
 const DESCRIPTION =
-  'Audit SEO et GEO à 1 500 €, suivi mensuel dès 650 € par mois. Être trouvé sur Google et cité par ChatGPT, à Laval, Rennes ou à distance.'
+  'Audit SEO et GEO à 790 €, suivi mensuel dès 390 € par mois. Être trouvé sur Google et cité par ChatGPT, à Laval, Rennes ou à distance.'
 
 export const metadata: Metadata = {
   title: seoTitle(TITLE),
@@ -27,17 +27,17 @@ const data: OffreData = {
   etiquette: 'Référencement · Google et IA',
   h1: 'Consultant SEO et GEO',
   resume:
-    'Mon audit SEO et GEO coûte 1 500 €. Je cherche ce qui empêche Google de trouver votre site, et ce qui empêche ChatGPT, Perplexity, Gemini ou les AI Overviews de vous citer (on parle de GEO). Vous recevez un plan d\'action classé par priorité. Basé entre Rennes et Laval, je travaille sur place ou à distance.',
+    'Mon audit SEO et GEO coûte 790 €. Je cherche ce qui empêche Google de trouver votre site, et ce qui empêche ChatGPT, Perplexity, Gemini ou les AI Overviews de vous citer (on parle de GEO). Vous recevez un plan d\'action classé par priorité. Basé entre Rennes et Laval, je travaille sur place ou à distance.',
   secondaire: { href: '/contact?besoin=seo-geo#ecrire', label: 'Écrire en deux lignes' },
   carte: {
     titre: 'Consultant SEO et GEO',
     groupes: [
       {
         lignes: [
-          { label: 'Audit SEO et GEO', prix: '1 500 €', detail: 'prix ferme' },
-          { label: 'Relevé de visibilité', prix: '390 €', detail: "déduit de l'audit commandé dans les 30 jours" },
-          { label: 'Suivi mensuel, site vitrine local', prix: '650 €', detail: 'par mois' },
-          { label: 'Suivi mensuel, site plus grand ou marché plus disputé', prix: '1 200 €', detail: 'par mois' },
+          { label: 'Audit SEO et GEO', prix: '790 €', detail: 'prix ferme' },
+          { label: 'Relevé de visibilité', prix: '190 €', detail: "déduit de l'audit commandé dans les 30 jours" },
+          { label: 'Suivi local, site vitrine local', prix: '390 €', detail: 'par mois' },
+          { label: 'Suivi complet, site plus grand ou marché plus disputé', prix: '790 €', detail: 'par mois' },
         ],
       },
     ],
@@ -47,10 +47,10 @@ const data: OffreData = {
     {
       type: 'section',
       id: 'audit',
-      titre: "L'audit SEO et GEO : 1 500 €, ce qu'il contient",
+      titre: "L'audit SEO et GEO : 790 €, ce qu'il contient",
       tableau: {
         lignes: [
-          ['Prix', '1 500 €, prix ferme'],
+          ['Prix', '790 €, prix ferme'],
           [
             'Ce qui est compris',
             "Exploration et indexation du site ; vitesse et version mobile ; accès des robots de Google, de Bing et des IA ; recherches qui comptent pour votre activité et pages qui y répondent ; contenus manquants et maillage interne ; fiche Google et présence locale ; relevé des réponses de ChatGPT, Perplexity, Gemini et Google sur les questions de vos clients ; comparaison avec vos concurrents",
@@ -64,7 +64,7 @@ const data: OffreData = {
             'Livrable',
             "Rapport écrit, plan d'action classé par effet et par effort, relevé de visibilité dans les IA (questions posées, sites cités), restitution en réunion dans vos locaux ou en visio",
           ],
-          ['Ensuite', 'Suivi mensuel si vous le souhaitez : 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé, sans engagement annuel ([accompagnement SEO mensuel](/accompagnement-seo))'],
+          ['Ensuite', 'Suivi mensuel si vous le souhaitez : suivi local à 390 € par mois pour un site vitrine local, suivi complet à 790 € par mois pour un site plus grand ou un marché plus disputé, sans engagement, préavis d\'un mois ([accompagnement SEO mensuel](/accompagnement-seo))'],
         ],
       },
       tva: true,
@@ -72,9 +72,9 @@ const data: OffreData = {
     {
       type: 'section',
       id: 'releve',
-      titre: 'Le relevé de visibilité à 390 €',
+      titre: 'Le relevé de visibilité à 190 €',
       chapeau:
-        'Le relevé de visibilité coûte 390 €. Je vérifie vos positions sur 20 recherches locales, votre fiche Google, et ce que 3 IA répondent sur 10 questions de vos clients. Je vous compare à 3 concurrents. Vous recevez un PDF, 5 actions classées par priorité et un appel de 30 minutes, sous 5 jours ouvrés.',
+        'Le relevé de visibilité coûte 190 €. Je vérifie vos positions sur 20 recherches locales, votre fiche Google, et ce que 3 IA répondent sur 10 questions de vos clients. Je vous compare à 3 concurrents. Vous recevez un PDF, 5 actions classées par priorité et un appel de 30 minutes, sous 5 jours ouvrés.',
       // À confirmer : contenu exact du relevé, délai de 5 jours ouvrés, paiement à la commande.
       coches: true,
       groupes: [
@@ -92,7 +92,7 @@ const data: OffreData = {
       ],
       suite: [
         '**Délai** : 5 jours ouvrés après le paiement et la liste des recherches validée.',
-        "**Déduction** : si vous commandez l'audit SEO et GEO dans les 30 jours, les 390 € sont déduits. L'audit vous coûte alors 1 110 € de plus.",
+        "**Déduction** : si vous commandez l'audit SEO et GEO dans les 30 jours, les 190 € sont déduits. L'audit vous coûte alors 600 € de plus.",
         '**Pour qui** : une entreprise qui veut une mesure avant de s\'engager sur un audit.',
         '**Différence avec le diagnostic** : le diagnostic offert est un échange de 30 minutes ; le relevé est une mesure écrite.',
       ],
@@ -105,7 +105,7 @@ const data: OffreData = {
         titre: 'Une mesure écrite, avant de vous engager',
         texte:
           "Vous savez où vous sortez sur Google et dans les IA, face à 3 concurrents, et par quoi commencer. Écrivez-moi en deux lignes : je vous réponds sous 48 h ouvrées.",
-        lien: { href: '/contact?besoin=releve#ecrire', label: 'Commander le relevé à 390 €' },
+        lien: { href: '/contact?besoin=releve#ecrire', label: 'Commander le relevé à 190 €' },
       },
     },
     { type: 'bandeau', texte: 'Audit ou relevé ? On le décide ensemble en 30 minutes.' },
@@ -170,8 +170,8 @@ const data: OffreData = {
         {
           titre: 'Suivi mensuel (si vous le souhaitez)',
           duree: "chaque mois, préavis d'un mois",
-          livrable: 'rapport mensuel',
-          texte: 'Détail : [accompagnement SEO mensuel](/accompagnement-seo).',
+          livrable: 'compte rendu écrit chaque mois',
+          texte: 'Fiche Google, pages, contrôle technique, suivi des positions et des citations dans les IA. Détail des deux niveaux : [accompagnement SEO mensuel](/accompagnement-seo).',
         },
       ],
     },
@@ -187,15 +187,15 @@ const data: OffreData = {
   faq: [
     {
       q: 'Combien coûte un audit SEO et GEO ?',
-      a: 'Mon audit SEO et GEO coûte 1 500 €, prix ferme, TVA non applicable (article 293 B du CGI). Il comprend la technique, les contenus, les recherches, la présence locale, un relevé des réponses des IA et une restitution en réunion. Pour commencer plus petit, le relevé de visibilité coûte 390 €, déduit de l\'audit commandé dans les 30 jours.',
+      a: 'Mon audit SEO et GEO coûte 790 €, prix ferme, TVA non applicable (article 293 B du CGI). Il comprend la technique, les contenus, les recherches, la présence locale, un relevé des réponses des IA et une restitution en réunion. Pour commencer plus petit, le relevé de visibilité coûte 190 €, déduit de l\'audit commandé dans les 30 jours.',
     },
     {
       q: "Qu'est-ce qu'un relevé de visibilité ?",
-      a: 'Le relevé de visibilité est une mesure écrite, vendue 390 €. Je vérifie vos positions sur 20 recherches locales, votre fiche Google et les réponses de 3 IA à 10 questions de vos clients, puis je vous compare à 3 concurrents. Vous recevez un PDF, 5 actions classées et un appel de 30 minutes, sous 5 jours ouvrés.',
+      a: 'Le relevé de visibilité est une mesure écrite, vendue 190 €. Je vérifie vos positions sur 20 recherches locales, votre fiche Google et les réponses de 3 IA à 10 questions de vos clients, puis je vous compare à 3 concurrents. Vous recevez un PDF, 5 actions classées et un appel de 30 minutes, sous 5 jours ouvrés.',
     },
     {
       q: 'Quelle différence entre un audit SEO et un audit GEO ?',
-      a: "L'audit SEO regarde comment Google explore, comprend et classe vos pages. L'audit GEO regarde si les IA, comme ChatGPT ou Perplexity, vous citent quand on leur pose les questions de vos clients, et qui elles citent à votre place. Dans mon offre, les deux sont réunis dans un seul audit SEO et GEO, à 1 500 €.",
+      a: "L'audit SEO regarde comment Google explore, comprend et classe vos pages. L'audit GEO regarde si les IA, comme ChatGPT ou Perplexity, vous citent quand on leur pose les questions de vos clients, et qui elles citent à votre place. Dans mon offre, les deux sont réunis dans un seul audit SEO et GEO, à 790 €.",
     },
     {
       q: 'Pouvez-vous garantir que ChatGPT citera mon entreprise ?',
@@ -219,10 +219,10 @@ const data: OffreData = {
     serviceType: 'Audit et accompagnement SEO et GEO',
     areaServed: PROVIDER_AREA,
     offers: [
-      offrePrix('Relevé de visibilité', 390),
-      offrePrix('Audit SEO et GEO', 1500),
-      offreMensuelle('Suivi SEO mensuel, site vitrine local', 650),
-      offreMensuelle('Suivi SEO mensuel, site plus grand ou marché plus disputé', 1200),
+      offrePrix('Relevé de visibilité', 190),
+      offrePrix('Audit SEO et GEO', 790),
+      offreMensuelle('Suivi SEO local, site vitrine local', 390, SUIVI_LOCAL_DESCRIPTION),
+      offreMensuelle('Suivi SEO complet, site plus grand ou marché plus disputé', 790, SUIVI_COMPLET_DESCRIPTION),
     ],
   },
   dates: getContentDates([`app${PATH}/page.tsx`]),

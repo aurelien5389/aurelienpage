@@ -6,7 +6,7 @@ meta-description: "Comment ChatGPT et Perplexity trouvent leurs sources, les con
 
 # Comment se faire citer par ChatGPT et Perplexity ? La méthode pas à pas
 
-Une responsable marketing demande à ChatGPT quel prestataire choisir pour refaire le site de son entreprise. La réponse cite trois sources : un comparatif, un annuaire, un concurrent. Elle pose la même question à Perplexity : autres sources, même absence de votre nom. Votre site est pourtant en ligne, à jour, bien classé sur Google.
+Une directrice commerciale demande à ChatGPT quel prestataire choisir pour refaire le site de son entreprise. La réponse cite trois sources : un comparatif, un annuaire, un concurrent. Elle pose la même question à Perplexity : autres sources, même absence de votre nom. Votre site est pourtant en ligne, à jour, bien classé sur Google.
 
 **En bref :** pour être cité, il faut d'abord que les robots de recherche de ChatGPT et de Perplexity, **OAI-SearchBot** et **PerplexityBot**, accèdent à votre site. Ensuite, vos pages doivent répondre clairement aux questions posées, avec des sources et un auteur identifié. Aucun des deux ne garantit une place : on mesure, on corrige, on remesure.
 

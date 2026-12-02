@@ -181,7 +181,7 @@ const BLOG_RELATED: Record<string, InternalLink[]> = {
     { href: '/blog/strategie-contenu-seo', label: 'Stratégie de contenu SEO' },
   ],
   'serp-typologies-intentions-recherche': [
-    { href: '/consultant-google-ads', label: 'Consultant Google Ads : 600 € puis 350 € par mois' },
+    { href: '/consultant-google-ads', label: 'Consultant Google Ads : suivi dès 290 € par mois' },
     { href: '/blog/choisir-mots-cles-seo', label: 'Comment choisir les bons mots-clés ?' },
     { href: '/blog/fonctionnement-moteurs-recherche', label: 'Comment fonctionnent les moteurs de recherche ?' },
     { href: '/blog/seo-on-page-optimisation', label: 'SEO on-page : éléments clés à optimiser' },
@@ -264,7 +264,7 @@ const BLOG_RELATED: Record<string, InternalLink[]> = {
     { href: '/blog/chatgpt-search-geo', label: 'Comment être cité par ChatGPT et Perplexity ?' },
   ],
   'seo-startups': [
-    { href: '/consultant-google-ads', label: 'Consultant Google Ads : 600 € puis 350 € par mois' },
+    { href: '/consultant-google-ads', label: 'Consultant Google Ads : suivi dès 290 € par mois' },
     { href: '/blog/audit-seo', label: 'Audit SEO : méthode complète' },
     { href: '/blog/choisir-mots-cles-seo', label: 'Comment choisir les bons mots-clés ?' },
     { href: '/reponses/difference-seo-geo', label: 'Quelle différence entre SEO et GEO ?' },
@@ -317,7 +317,7 @@ const BLOG_RELATED: Record<string, InternalLink[]> = {
     { href: '/blog/lexique-seo', label: 'Lexique SEO : 50 termes expliqués' },
     { href: '/reponses/robots-ia-faut-il-les-bloquer', label: "Réponse : quels robots d'IA explorent mon site ?" },
     { href: '/blog/audit-geo-etape-par-etape', label: 'Comment faire un audit GEO de son site, étape par étape ?' },
-    { href: '/formation-geo', label: 'Formation GEO pour les équipes marketing' },
+    { href: '/formation-seo', label: 'Formation SEO et GEO pour les équipes marketing' },
   ],
   'chatgpt-search-geo': [
     { href: '/blog/site-absent-reponses-chatgpt', label: "Diagnostic : pourquoi mon site n'apparaît-il pas dans ChatGPT ?" },
@@ -331,7 +331,7 @@ const BLOG_RELATED: Record<string, InternalLink[]> = {
     { href: '/blog/google-eeat', label: 'Google EEAT : définition et amélioration' },
   ],
   'reporting-seo-kpis': [
-    { href: '/consultant-google-ads', label: 'Consultant Google Ads : 600 € puis 350 € par mois' },
+    { href: '/consultant-google-ads', label: 'Consultant Google Ads : suivi dès 290 € par mois' },
     { href: '/reponses/combien-de-temps-resultats-seo', label: "Réponse : combien de temps pour voir les résultats du SEO ?" },
     { href: '/blog/google-search-console', label: 'Google Search Console : guide complet' },
     { href: '/blog/audit-seo', label: 'Audit SEO : méthode complète' },

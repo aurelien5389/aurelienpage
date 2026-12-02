@@ -38,7 +38,7 @@ const PARCOURS = [
   },
   {
     periode: 'Depuis 2024',
-    role: 'Responsable marketing salarié',
+    role: 'Chargé de web marketing salarié',
     texte: 'Google Ads géré avec un vrai budget, pages d’arrivée, suivi des conversions, reporting. En parallèle : consultant SEO et GEO.',
   },
   {

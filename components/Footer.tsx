@@ -9,7 +9,7 @@ import styles from './Footer.module.css'
 const FOOTER_LINKS = {
   prestations: [
     { href: '/prestations/consultant-seo-geo', label: 'Consultant SEO et GEO' },
-    { href: '/prestations/consultant-seo-geo#releve', label: 'Relevé de visibilité à 390 €' },
+    { href: '/prestations/consultant-seo-geo#releve', label: 'Relevé de visibilité à 190 €' },
     { href: '/accompagnement-seo', label: 'Accompagnement SEO mensuel' },
     { href: '/consultant-google-ads', label: 'Consultant Google Ads' },
     { href: '/formation-seo', label: 'Formation SEO et GEO' },

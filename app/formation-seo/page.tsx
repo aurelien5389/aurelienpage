@@ -2,13 +2,13 @@ import type { Metadata } from 'next'
 import { seoTitle } from '@/lib/titles'
 import FicheLayout, { type FicheData } from '@/components/FicheLayout'
 import { getContentDates } from '@/lib/content-dates'
-import { SRC, PARCOURS, DEMARRAGE, FINANCEMENT_FORMATION, TVA, offrePrix } from '@/lib/fiche-commun'
+import { SRC, PARCOURS, DEMARRAGE, FINANCEMENT_FORMATION, LANCEMENT, TVA, offrePrix } from '@/lib/fiche-commun'
 
 const PATH = '/formation-seo'
 const URL = `https://aurelienpage.fr${PATH}`
-const TITLE = 'Formation SEO à Rennes et Laval, 1 200 € la journée'
+const TITLE = 'Formation SEO à Rennes et Laval, 890 € la journée'
 const DESCRIPTION =
-  "Une journée de formation SEO et GEO dans vos locaux, sur votre propre site, pour un groupe jusqu'à 6 personnes. 1 200 € le groupe, support remis."
+  "Une journée de formation SEO et GEO dans vos locaux, sur votre propre site, pour un groupe jusqu'à 6 personnes. 890 € le groupe, support remis."
 
 export const metadata: Metadata = {
   title: seoTitle(TITLE),
@@ -23,7 +23,7 @@ const data: FicheData = {
   nom: 'Formation SEO',
   h1: 'Formation SEO',
   resume:
-    "**Formation SEO et GEO** d'une journée, dans vos locaux, à Rennes, à Laval ou plus loin, pour un groupe jusqu'à 6 personnes. Elle s'appelle « Atelier SEO, GEO et moteurs d'IA » : fondamentaux, SEO technique, mots-clés et contenus, visibilité dans les IA, reporting, le tout sur votre propre site. **1 200 € la journée pour le groupe**, préparation sur votre site comprise. TVA non applicable, article 293 B du CGI. Non finançable par le CPF ni par un OPCO.",
+    "**Formation SEO et GEO** d'une journée, dans vos locaux, à Rennes, à Laval ou plus loin, pour un groupe jusqu'à 6 personnes. Elle s'appelle « Atelier SEO, GEO et moteurs d'IA » : fondamentaux, SEO technique, mots-clés et contenus, visibilité dans les IA, reporting, le tout sur votre propre site. **890 € la journée pour le groupe**, préparation sur votre site comprise. TVA non applicable, article 293 B du CGI. Non finançable par le CPF ni par un OPCO.",
   identite: [
     {
       label: 'Public',
@@ -38,7 +38,7 @@ const data: FicheData = {
     },
     {
       label: 'Prix',
-      valeur: `**1 200 € la journée (7 heures)**, prix par groupe jusqu'à 6 personnes, préparation sur votre site comprise. ${TVA}`,
+      valeur: `**890 € la journée (7 heures)**, prix par groupe jusqu'à 6 personnes, préparation sur votre site comprise. ${TVA} ${LANCEMENT}`,
     },
     { label: 'Financement', valeur: FINANCEMENT_FORMATION },
     { label: 'Livrables', valeur: "Supports (diaporama, ressources, listes de contrôle) envoyés après la journée, liste d'actions prioritaires sur votre site" },
@@ -95,17 +95,17 @@ const data: FicheData = {
   modalites: [
     'Premier contact : un **échange préalable de 15 minutes** pour caler le niveau et les objectifs.',
     "Programme construit en amont à partir d'un questionnaire, puis adapté à votre site.",
-    "Prix ferme : 1 200 € la journée pour le groupe, jusqu'à 6 personnes. TVA non applicable, article 293 B du CGI.",
+    "Prix ferme : 890 € la journée pour le groupe, jusqu'à 6 personnes. TVA non applicable, article 293 B du CGI.",
     DEMARRAGE,
   ],
   faq: [
     {
       q: 'Quelle formation SEO suivre à Rennes ou à Laval ?',
-      a: "Je propose une journée de formation SEO et GEO dans vos locaux, à Rennes, à Laval ou plus loin avec frais de déplacement. Elle se fait sur votre propre site : fondamentaux, technique, mots-clés et contenus, visibilité dans les IA, reporting. Le prix est de 1 200 € la journée pour un groupe jusqu'à 6 personnes. TVA non applicable, article 293 B du CGI.",
+      a: "Je propose une journée de formation SEO et GEO dans vos locaux, à Rennes, à Laval ou plus loin avec frais de déplacement. Elle se fait sur votre propre site : fondamentaux, technique, mots-clés et contenus, visibilité dans les IA, reporting. Le prix est de 890 € la journée pour un groupe jusqu'à 6 personnes. TVA non applicable, article 293 B du CGI.",
     },
     {
       q: 'Qui peut former une équipe marketing au SEO en intra-entreprise ?',
-      a: "Je forme des groupes jusqu'à 6 personnes, dans vos locaux. Le programme est construit en amont à partir d'un questionnaire, puis adapté à vos outils et à votre site. Le prix est le même quel que soit le nombre de participants : 1 200 € la journée.",
+      a: "Je forme des groupes jusqu'à 6 personnes, dans vos locaux. Le programme est construit en amont à partir d'un questionnaire, puis adapté à vos outils et à votre site. Le prix est le même quel que soit le nombre de participants : 890 € la journée.",
     },
     {
       q: 'Une formation SEO est-elle finançable par le CPF ou l\'OPCO ?',
@@ -134,7 +134,7 @@ const data: FicheData = {
     hasCourseInstance: [
       { '@type': 'CourseInstance', courseMode: 'onsite', location: 'Dans les locaux du client', courseWorkload: 'PT7H' },
     ],
-    offers: { ...offrePrix("Formation SEO et GEO, la journée, groupe jusqu'à 6 personnes", 1200), category: 'Paid' },
+    offers: { ...offrePrix("Formation SEO et GEO, la journée, groupe jusqu'à 6 personnes", 890), category: 'Paid' },
   },
   dates: getContentDates([`app${PATH}/page.tsx`]),
 }

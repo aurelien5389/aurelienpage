@@ -1,14 +1,14 @@
 ---
 slug: "/consultant-seo-brest"
 title: "Consultant SEO et GEO à Brest : PME, industrie, services · Aurélien PAGE"
-meta-description: "Consultant SEO et GEO pour les PME de Brest et du Finistère : être trouvé par vos clients B2B sur Google et dans ChatGPT. Audit à 1 500 €, travail à distance et sur place."
+meta-description: "Consultant SEO et GEO pour les PME de Brest et du Finistère : être trouvé par vos clients B2B sur Google et dans ChatGPT. Audit à 790 €, travail à distance et sur place."
 ---
 
 # Consultant SEO et GEO à Brest
 
 À Brest, beaucoup d'entreprises vendent à d'autres entreprises : sous-traitance industrielle, activités maritimes, ingénierie, services informatiques, formation. Leurs clients ne sont pas toujours dans le Finistère. Un acheteur à Nantes ou à Paris qui cherche un fournisseur commence souvent par une question à Google, et de plus en plus à une IA : « quelle entreprise peut [réaliser tel service] en Bretagne ? ». Si votre site ne répond pas clairement à cette question, d'autres noms sortent.
 
-**En bref :** je suis **consultant SEO et GEO**, basé à Rennes. J'aide les PME de Brest et du Finistère à être trouvées par leurs clients professionnels sur Google et dans les réponses de ChatGPT, Perplexity, Gemini et Claude. **Relevé de visibilité à 390 €, audit SEO et GEO à 1 500 €**. TVA non applicable, article 293 B du CGI. Le travail se fait à distance ; je viens à Brest pour les étapes où le face-à-face compte.
+**En bref :** je suis **consultant SEO et GEO**, basé à Rennes. J'aide les PME de Brest et du Finistère à être trouvées par leurs clients professionnels sur Google et dans les réponses de ChatGPT, Perplexity, Gemini et Claude. **Relevé de visibilité à 190 €, audit SEO et GEO à 790 €**. TVA non applicable, article 293 B du CGI. Le travail se fait à distance ; je viens à Brest pour les étapes où le face-à-face compte.
 
 ## Pourquoi le GEO compte pour une PME B2B ?
 
@@ -46,13 +46,13 @@ La ressource [questions à suivre dans les IA](/ressources/questions-geo-par-sec
 
 | Prestation | Prix |
 |---|---|
-| Relevé de visibilité | 390 € |
-| Audit SEO et GEO | 1 500 € |
-| Suivi SEO mensuel | 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé |
-| Google Ads | 600 € de mise en place, puis 350 € par mois jusqu'à 1 500 € de budget, 550 € par mois de 1 500 à 4 000 €, budget publicitaire en plus, payé directement à Google |
-| Formation SEO et GEO | 1 200 € la journée, groupe jusqu'à 6 personnes, dans vos locaux |
+| Relevé de visibilité | 190 € |
+| Audit SEO et GEO | 790 € |
+| Suivi SEO mensuel | 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé |
+| Google Ads | Mise en place offerte si vous prenez au moins 3 mois de suivi, sinon 290 € ; suivi 290 € par mois jusqu'à 1 500 € de budget, 450 € par mois de 1 500 à 4 000 €, budget publicitaire en plus, payé directement à Google |
+| Formation SEO et GEO | 890 € la journée, groupe jusqu'à 6 personnes, dans vos locaux |
 
-TVA non applicable, article 293 B du CGI. Les frais de déplacement à Brest sont facturés en plus, au réel, seulement si un déplacement est prévu.
+TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027. Les frais de déplacement à Brest sont facturés en plus, au réel, seulement si un déplacement est prévu.
 
 ## Questions fréquentes
 

@@ -1,7 +1,7 @@
 ---
 slug: "/accompagnement-seo"
 title: "Accompagnement SEO | Suivi mensuel par un consultant freelance · Aurélien PAGE"
-meta-description: "Accompagnement SEO mensuel avec un consultant freelance. Optimisation continue, reporting mensuel, interlocuteur unique. Sans contrat annuel imposé. Devis gratuit."
+meta-description: "Accompagnement SEO mensuel avec un consultant freelance. Optimisation continue, reporting mensuel, interlocuteur unique. Sans engagement, préavis d'un mois. Diagnostic offert."
 ---
 
 # Accompagnement SEO : suivi mensuel par un consultant freelance
@@ -71,7 +71,7 @@ Ce délai dépend de plusieurs facteurs : l'état de départ de votre site, la c
 Un accompagnement mensuel démarre à partir de 500 à 600 euros par mois selon le périmètre. Pour les sites plus complexes ou les secteurs très concurrentiels, le budget mensuel peut aller de 800 à 2 000 euros. Je fournis un devis détaillé avant toute intervention. Pour des repères complets, l'article sur le [coût d'une prestation SEO](/cout-prestation-seo) vous donnera une grille de lecture utile.
 
 **Y a-t-il un engagement de durée ?**
-Non. Pas de contrat annuel imposé. Je recommande un minimum de 6 mois pour observer des résultats significatifs, mais la relation est résiliable à tout moment avec un préavis d'un mois. La continuité repose sur les résultats, pas sur un engagement contractuel.
+Non. Sans engagement : je conseille 3 mois pour juger des premiers effets, sans vous y obliger, et le suivi est résiliable à tout moment avec un préavis d'un mois. La continuité repose sur les résultats, pas sur un engagement contractuel.
 
 **Intervenez-vous directement sur mon site ou transmettez-vous des recommandations ?**
 Les deux sont possibles selon votre organisation. Si vous avez une équipe technique, je transmets des recommandations précises et prêtes à implémenter. Si vous préférez que j'intervienne directement (accès CMS, accès FTP), c'est possible aussi. On définit ce point en amont.

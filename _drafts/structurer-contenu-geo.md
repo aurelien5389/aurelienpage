@@ -22,7 +22,7 @@ En répondant d'abord, en expliquant ensuite. Comparez :
 
 > **Avant :** « La question du budget est complexe. De nombreux facteurs entrent en jeu, et chaque situation est différente… »
 
-> **Après :** « Un audit SEO et GEO coûte 1 500 €, prix ferme. Le prix comprend l'analyse technique, les contenus et le volet GEO. »
+> **Après :** « Un audit SEO et GEO coûte 790 €, prix ferme. Le prix comprend l'analyse technique, les contenus et le volet GEO. »
 
 Le second paragraphe peut être repris tel quel. Trois règles pour y arriver :
 

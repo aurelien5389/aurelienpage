@@ -60,7 +60,7 @@ Restez sobre : ce fichier n'est pas un endroit pour placer des mots-clés. S'il 
   },
   sources: [S.llmstxt, S.googleIa, S.openai, S.anthropic, S.perplexity],
   fiche: {
-    href: '/formation-geo',
+    href: '/formation-seo',
     label: 'Formation GEO',
     texte:
       "Vous voulez que votre équipe sache trier ce qui compte vraiment pour les IA, et ce qui relève de la rumeur ? C'est l'objet de ma **formation GEO**.",

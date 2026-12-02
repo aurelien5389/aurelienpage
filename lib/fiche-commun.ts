@@ -44,11 +44,16 @@ export const DEROULE_ZONE = [
   },
 ]
 
-// Prix du brief du 02/12/2026 (refonte/_contexte.md, partie 2) : prix fermes, sans fourchette
+// Tarifs de lancement 2027 (grille du 02/12/2026) : prix fermes, sans fourchette
 export const TVA = 'TVA non applicable, article 293 B du CGI.'
 
+// Tarifs de lancement 2027 : 10 premiers clients ou jusqu'au 31 mars 2027, au premier des deux termes
+export const LANCEMENT =
+  "Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027."
+export const PRIX_VALIDE_JUSQUA = '2027-03-31'
+
 export const TARIF_ZONE =
-  "**Relevé de visibilité : 390 €. Audit SEO et GEO : 1 500 €. Suivi mensuel : 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé.** Formation SEO et GEO : 1 200 € la journée. Google Ads : 600 € de mise en place, puis dès 350 € par mois, budget publicitaire en plus, payé directement à Google. Le lieu ne change pas le prix ; seuls les éventuels frais de déplacement s'ajoutent. TVA non applicable, article 293 B du CGI"
+  "**Relevé de visibilité : 190 €. Audit SEO et GEO : 790 €. Suivi mensuel : 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé.** Formation SEO et GEO : 890 € la journée. Google Ads : mise en place offerte avec au moins 3 mois de suivi (sinon 290 €), puis dès 290 € par mois, budget publicitaire en plus, payé directement à Google. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027. Le lieu ne change pas le prix ; seuls les éventuels frais de déplacement s'ajoutent. TVA non applicable, article 293 B du CGI"
 
 export const OUTILS_ZONE = ['Google Search Console', 'Google Analytics 4', 'Screaming Frog', 'Semrush', 'Ahrefs', 'Looker Studio', 'Balise']
 
@@ -75,15 +80,23 @@ export const PROVIDER_AREA = { '@type': 'Country', name: 'France' }
 
 // Offres schema.org à prix fermes (données structurées des pages d'offre)
 export function offrePrix(name: string, price: number) {
-  return { '@type': 'Offer', name, price, priceCurrency: 'EUR' }
+  return { '@type': 'Offer', name, price, priceCurrency: 'EUR', priceValidUntil: PRIX_VALIDE_JUSQUA }
 }
 
-export function offreMensuelle(name: string, price: number) {
+// Contenu court des deux niveaux du suivi SEO (description des Offer, benchmark du 02/12/2026)
+export const SUIVI_LOCAL_DESCRIPTION =
+  'Fiche Google tenue à jour, une page de service ou de ville créée ou réécrite par mois, contrôle technique mensuel, suivi de 15 recherches Google et de 5 questions aux IA, compte rendu écrit et appel de 30 minutes.'
+export const SUIVI_COMPLET_DESCRIPTION =
+  'Tout le suivi local, plus 2 contenus nouveaux et 2 pages améliorées par mois, 3 heures de technique, suivi de 40 recherches Google et de 15 questions aux IA avec la part de voix, démarches de liens locaux, point trimestriel sur 3 concurrents, rendez-vous mensuel de 45 minutes et tableau de bord.'
+
+export function offreMensuelle(name: string, price: number, description?: string) {
   return {
     '@type': 'Offer',
     name,
+    ...(description ? { description } : {}),
     price,
     priceCurrency: 'EUR',
+    priceValidUntil: PRIX_VALIDE_JUSQUA,
     priceSpecification: { '@type': 'UnitPriceSpecification', price, priceCurrency: 'EUR', unitCode: 'MON', unitText: 'mois' },
   }
 }

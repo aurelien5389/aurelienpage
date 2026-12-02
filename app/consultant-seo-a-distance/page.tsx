@@ -9,7 +9,7 @@ const PATH = '/consultant-seo-a-distance'
 const URL = `https://aurelienpage.fr${PATH}`
 const TITLE = 'Consultant SEO à distance : audit et suivi SEO et GEO partout en France · Aurélien PAGE'
 const DESCRIPTION =
-  "Consultant SEO et GEO freelance à distance, pour Paris, Lyon, Bordeaux, Lille, Toulouse et toute la France. Audit 1 500 €, suivi dès 650 € par mois, en visioconférence. Diagnostic offert."
+  "Consultant SEO et GEO freelance à distance, pour Paris, Lyon, Bordeaux, Lille, Toulouse et toute la France. Audit 790 €, suivi dès 390 € par mois, en visioconférence. Diagnostic offert."
 const REGION = REGIONS.find((r) => r.id === 'distance')!
 
 export const metadata: Metadata = {
@@ -25,7 +25,7 @@ const data: FicheData = {
   nom: 'À distance',
   h1: 'Consultant SEO à distance, partout en France',
   resume:
-    "**Un consultant SEO à distance, est-ce efficace ?** Oui : un audit SEO et GEO se fait sur vos données, pas dans vos locaux. Je suis **consultant SEO et GEO freelance basé à Laval et à Rennes** et j'accompagne à distance des entreprises de **Paris, Lyon, Bordeaux, Lille, Toulouse** et de toute la France. Relevé de visibilité 390 €, audit 1 500 €, suivi mensuel 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé, mêmes livrables que sur place. TVA non applicable, article 293 B du CGI.",
+    "**Un consultant SEO à distance, est-ce efficace ?** Oui : un audit SEO et GEO se fait sur vos données, pas dans vos locaux. Je suis **consultant SEO et GEO freelance basé à Laval et à Rennes** et j'accompagne à distance des entreprises de **Paris, Lyon, Bordeaux, Lille, Toulouse** et de toute la France. Relevé de visibilité 190 €, audit 790 €, suivi mensuel 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé, mêmes livrables que sur place. TVA non applicable, article 293 B du CGI.",
   identite: [
     { label: 'Public', valeur: 'PME, e-commerce, médias, sites de services, partout en France' },
     { label: 'Prérequis', valeur: 'Un site en ligne et un accès à la Google Search Console (je vous guide pour le donner)' },
@@ -110,10 +110,10 @@ const data: FicheData = {
     serviceType: 'Audit et accompagnement SEO et GEO',
     areaServed: { '@type': 'Country', name: 'France' },
     offers: [
-      offrePrix('Relevé de visibilité', 390),
-      offrePrix('Audit SEO et GEO', 1500),
-      offreMensuelle('Suivi SEO mensuel, site vitrine local', 650),
-      offreMensuelle('Suivi SEO mensuel, site plus grand ou marché plus disputé', 1200),
+      offrePrix('Relevé de visibilité', 190),
+      offrePrix('Audit SEO et GEO', 790),
+      offreMensuelle('Suivi SEO mensuel, site vitrine local', 390),
+      offreMensuelle('Suivi SEO mensuel, site plus grand ou marché plus disputé', 790),
     ],
   },
   dates: getContentDates([`app${PATH}/page.tsx`]),

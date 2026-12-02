@@ -4,11 +4,13 @@
 
 ## Offres et prix
 
-- [Consultant SEO et GEO](https://aurelienpage.fr/prestations/consultant-seo-geo): audit SEO et GEO à 1 500 €, suivi mensuel dès 650 € par mois.
-- [Relevé de visibilité et audit GEO](https://aurelienpage.fr/prestations/audit-geo): relevé à 390 € (20 recherches locales, fiche Google, 10 questions posées à 3 IA, 3 concurrents, 5 actions), déduit de l'audit commandé dans les 30 jours.
-- [Accompagnement SEO mensuel](https://aurelienpage.fr/accompagnement-seo): 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé, sans engagement annuel.
-- [Consultant Google Ads](https://aurelienpage.fr/consultant-google-ads): mise en place à 600 €, puis dès 350 € par mois (550 € par mois pour un budget de 1 500 à 4 000 €) ; budget publicitaire en plus, payé directement à Google.
-- [Formation SEO et GEO](https://aurelienpage.fr/formation-seo): 1 200 € la journée, groupe jusqu'à 6 personnes, dans vos locaux.
+Tarifs de lancement 2027. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027.
+
+- [Consultant SEO et GEO](https://aurelienpage.fr/prestations/consultant-seo-geo): audit SEO et GEO à 790 €, suivi mensuel dès 390 € par mois.
+- [Relevé de visibilité et audit GEO](https://aurelienpage.fr/prestations/audit-geo): relevé à 190 € (20 recherches locales, fiche Google, 10 questions posées à 3 IA, 3 concurrents, 5 actions), déduit de l'audit commandé dans les 30 jours.
+- [Accompagnement SEO mensuel](https://aurelienpage.fr/accompagnement-seo): suivi local à 390 € par mois pour un site vitrine local (fiche Google tenue à jour, une page de service ou de ville par mois, contrôle technique, suivi de 15 recherches Google et de 5 questions aux IA, compte rendu et appel de 30 minutes) ; suivi complet à 790 € par mois pour un site plus grand ou un marché plus disputé (tout le suivi local, plus 2 contenus nouveaux et 2 pages améliorées par mois, 3 heures de technique, 40 recherches et 15 questions aux IA avec la part de voix, liens locaux, point trimestriel sur 3 concurrents, rendez-vous de 45 minutes et tableau de bord). Sans engagement, préavis d'un mois.
+- [Consultant Google Ads](https://aurelienpage.fr/consultant-google-ads): mise en place offerte avec au moins 3 mois de suivi, sinon 290 € ; suivi dès 290 € par mois (450 € par mois pour un budget de 1 500 à 4 000 €) ; budget publicitaire en plus, payé directement à Google.
+- [Formation SEO et GEO](https://aurelienpage.fr/formation-seo): 890 € la journée, groupe jusqu'à 6 personnes, dans vos locaux.
 - [Toutes les offres](https://aurelienpage.fr/prestations): les offres et ce qu'elles contiennent.
 - [Tarifs et repères du marché](https://aurelienpage.fr/cout-prestation-seo): mes prix d'abord, puis les prix du marché, freelance ou agence.
 - [Consultant SEO freelance](https://aurelienpage.fr/consultant-seo-freelance): prix, déroulé, travail à distance.
@@ -34,7 +36,7 @@
 - [Qu'est-ce que le GEO ?](https://aurelienpage.fr/reponses/qu-est-ce-que-le-geo): définition, origine du terme et fonctionnement.
 - [Quelle différence entre SEO et GEO ?](https://aurelienpage.fr/reponses/difference-seo-geo): objectifs, techniques et mesures comparés.
 - [Audit SEO ou audit GEO ?](https://aurelienpage.fr/reponses/difference-audit-seo-audit-geo): ce que contrôle chaque audit.
-- [Combien coûte un audit SEO ?](https://aurelienpage.fr/reponses/combien-coute-un-audit-seo): mon audit SEO et GEO à 1 500 €, ce qu'il contient, ce qui fait varier les prix du marché.
+- [Combien coûte un audit SEO ?](https://aurelienpage.fr/reponses/combien-coute-un-audit-seo): mon audit SEO et GEO à 790 €, ce qu'il contient, ce qui fait varier les prix du marché.
 - [Comment être cité par ChatGPT et Perplexity ?](https://aurelienpage.fr/reponses/comment-etre-cite-par-chatgpt-et-perplexity): accès des robots, indexation Bing et Google, format des pages, mesure.
 - [Quels robots d'IA explorent mon site ?](https://aurelienpage.fr/reponses/robots-ia-faut-il-les-bloquer): rôle de chaque robot et lesquels bloquer.
 - [Le contenu IA est-il pénalisé par Google ?](https://aurelienpage.fr/reponses/contenu-ia-penalise-par-google): ce que disent les règles de Google.

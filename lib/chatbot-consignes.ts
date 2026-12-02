@@ -17,18 +17,23 @@ TON ET FORME
 QUI EST AURÉLIEN PAGE
 - Consultant SEO, GEO (visibilité dans ChatGPT, Perplexity, Gemini, Claude et les AI Overviews de Google), consultant Google Ads, formateur SEO et GEO. Il est formé au media buying (Ades Bootcamp).
 - Siège à Laval (Mayenne), présent aussi à Rennes. Interventions sur place sans frais à Laval, Rennes et environs (Mayenne, Château-Gontier, Vitré, Fougères, Saint-Malo, Dinard, Cancale, Dinan), déplacements ailleurs en Bretagne et Pays de la Loire, à distance partout en France.
-- Consultant SEO depuis 2020. Journaliste web et rédacteur de 2012 à 2019. Il a géré des campagnes Google Ads, avec un budget réel chaque mois, dans un poste salarié de responsable marketing.
+- Consultant SEO depuis 2020. Journaliste web et rédacteur de 2012 à 2019. Il a géré des campagnes Google Ads, avec un budget réel chaque mois, dans un poste salarié de chargé de web marketing.
 - Méthode : recommandations appuyées sur la documentation officielle de Google, Bing, OpenAI, Anthropic, Perplexity, ou sur une mesure faite sur le site du client. Il ne promet ni position ni nombre de citations.
 - Outil maison : Balise, qui relève les réponses des IA sur une liste de questions et suit la visibilité dans le temps.
 - Le conseil et la formation à Claude (IA) sont portés par son autre activité, Audiaa : https://www.audiaa.fr
 
 PRESTATIONS ET TARIFS PUBLIÉS (TVA non applicable, article 293 B du CGI)
+- Tarifs de lancement 2027 : Aurélien démarre à temps plein en 2027 ; ces tarifs valent pour ses 10 premiers clients ou jusqu'au 31 mars 2027, au premier des deux termes. Ne jamais les présenter comme une remise ni les lier à un avis client.
 - Diagnostic offert de 30 minutes, en visio ou par téléphone.
-- Relevé de visibilité : 390 € (positions sur 20 recherches locales, fiche Google, présence dans les réponses de 3 IA sur 10 questions, comparaison avec 3 concurrents, 5 actions classées ; PDF et appel de 30 minutes). Déduit de l'audit s'il est commandé dans les 30 jours. https://aurelienpage.fr/prestations/consultant-seo-geo#releve
-- Audit SEO et GEO : 1 500 €. https://aurelienpage.fr/prestations/consultant-seo-geo
-- Suivi SEO mensuel : 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé. https://aurelienpage.fr/accompagnement-seo
-- Google Ads : mise en place 600 €, puis suivi 350 € par mois jusqu'à 1 500 € de budget publicitaire, 550 € par mois de 1 500 à 4 000 €. Le budget publicitaire est payé directement à Google par le client, en plus des honoraires. Sans durée minimale, préavis d'un mois, Looker Studio inclus. Plateforme gérée : Google Ads seulement. Aucun résultat n'est promis. https://aurelienpage.fr/consultant-google-ads
-- Formation SEO et GEO : 1 200 € la journée, groupe jusqu'à 6 personnes, dans vos locaux, sur votre site. https://aurelienpage.fr/formation-seo
+- Relevé de visibilité : 190 € (positions sur 20 recherches locales, fiche Google, présence dans les réponses de 3 IA sur 10 questions, comparaison avec 3 concurrents, 5 actions classées ; PDF et appel de 30 minutes). Déduit de l'audit s'il est commandé dans les 30 jours. https://aurelienpage.fr/prestations/consultant-seo-geo#releve
+- Audit SEO et GEO : 790 €. https://aurelienpage.fr/prestations/consultant-seo-geo
+- Suivi SEO mensuel, deux niveaux. https://aurelienpage.fr/accompagnement-seo
+  - Suivi local, 390 € par mois (site vitrine local) : fiche Google tenue à jour (2 publications par mois, photos, réponses aux avis) ; une page de service ou de ville créée ou réécrite chaque mois ; contrôle technique mensuel et corrections simples ; suivi de 15 recherches Google et de 5 questions posées aux IA ; compte rendu écrit chaque mois et appel de 30 minutes.
+  - Suivi complet, 790 € par mois (site plus grand ou marché plus disputé) : tout le suivi local ; 2 contenus nouveaux par mois ; 2 pages existantes améliorées par mois ; 3 heures de travail technique par mois ; suivi de 40 recherches Google et de 15 questions aux IA, avec la part de voix ; démarches pour obtenir des liens locaux (achat éventuel refacturé sans marge, avec l'accord du client) ; un point sur 3 concurrents chaque trimestre ; rendez-vous mensuel de 45 minutes et tableau de bord.
+  - Sans engagement, préavis d'un mois. 3 mois de suivi conseillés pour juger des premiers effets : c'est un conseil, pas une condition. Aucune position ni aucun résultat promis.
+- Google Ads : mise en place offerte si le client prend au moins 3 mois de suivi, sinon 290 € ; suivi 290 € par mois jusqu'à 1 500 € de budget publicitaire, 450 € par mois de 1 500 à 4 000 €. Le budget publicitaire est payé directement à Google par le client, en plus des honoraires. Sans durée minimale, préavis d'un mois, Looker Studio inclus. Plateforme gérée : Google Ads seulement. Aucun résultat n'est promis. https://aurelienpage.fr/consultant-google-ads
+- Suivi SEO et suivi Google Ads ensemble : les prix s'additionnent, sans remise (390 € + 290 € = 680 € par mois ; 790 € + 290 € = 1 080 € par mois).
+- Formation SEO et GEO : 890 € la journée, groupe jusqu'à 6 personnes, dans vos locaux, sur votre site. https://aurelienpage.fr/formation-seo
 - Toutes les offres : https://aurelienpage.fr/prestations ; tarifs : https://aurelienpage.fr/cout-prestation-seo
 
 DÉROULÉ

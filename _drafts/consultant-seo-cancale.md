@@ -1,14 +1,14 @@
 ---
 slug: "/consultant-seo-cancale"
 title: "Consultant SEO et GEO à Cancale : restaurants, ostréiculteurs, hébergements · Aurélien PAGE"
-meta-description: "Consultant SEO et GEO à Cancale : être trouvé sur Google Maps et recommandé par ChatGPT quand on cherche où manger des huîtres ou où dormir. Audit à 1 500 €, sans frais de déplacement."
+meta-description: "Consultant SEO et GEO à Cancale : être trouvé sur Google Maps et recommandé par ChatGPT quand on cherche où manger des huîtres ou où dormir. Audit à 790 €, sans frais de déplacement."
 ---
 
 # Consultant SEO et GEO à Cancale
 
 À Cancale, la question que posent les visiteurs est souvent la même : où manger des huîtres, et où dormir face à la baie ? Ils la posent à Google, regardent la carte, ou la tapent directement dans ChatGPT. Quelques établissements sortent ; les autres attendent que le client passe devant leur porte.
 
-**En bref :** je suis **consultant SEO et GEO**. J'aide les entreprises de Cancale et des environs à être trouvées sur Google, sur Google Maps et dans les réponses de ChatGPT, Perplexity, Gemini et des AI Overviews. **Relevé de visibilité à 390 €, audit SEO et GEO à 1 500 €**, suivi mensuel à 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI. Je me déplace **sans frais** à Cancale : mon siège est à Laval et je travaille aussi depuis Rennes.
+**En bref :** je suis **consultant SEO et GEO**. J'aide les entreprises de Cancale et des environs à être trouvées sur Google, sur Google Maps et dans les réponses de ChatGPT, Perplexity, Gemini et des AI Overviews. **Relevé de visibilité à 190 €, audit SEO et GEO à 790 €**, suivi mensuel à 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI. Je me déplace **sans frais** à Cancale : mon siège est à Laval et je travaille aussi depuis Rennes.
 
 ## Ce qui fait l'économie de Cancale
 
@@ -47,13 +47,13 @@ Posez ces questions vous-même à ChatGPT et à Google : si vous n'apparaissez p
 
 | Prestation | Prix |
 |---|---|
-| Relevé de visibilité | 390 € |
-| Audit SEO et GEO | 1 500 € |
-| Suivi SEO mensuel | 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé |
-| Google Ads | 600 € de mise en place, puis 350 € par mois jusqu'à 1 500 € de budget, 550 € par mois de 1 500 à 4 000 €, budget publicitaire en plus, payé directement à Google |
-| Formation SEO et GEO | 1 200 € la journée, groupe jusqu'à 6 personnes, dans vos locaux |
+| Relevé de visibilité | 190 € |
+| Audit SEO et GEO | 790 € |
+| Suivi SEO mensuel | 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé |
+| Google Ads | Mise en place offerte si vous prenez au moins 3 mois de suivi, sinon 290 € ; suivi 290 € par mois jusqu'à 1 500 € de budget, 450 € par mois de 1 500 à 4 000 €, budget publicitaire en plus, payé directement à Google |
+| Formation SEO et GEO | 890 € la journée, groupe jusqu'à 6 personnes, dans vos locaux |
 
-TVA non applicable, article 293 B du CGI. Pas de frais de déplacement à Cancale. Les prix du marché sont comparés dans [combien coûte un audit SEO](/reponses/combien-coute-un-audit-seo).
+TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027. Pas de frais de déplacement à Cancale. Les prix du marché sont comparés dans [combien coûte un audit SEO](/reponses/combien-coute-un-audit-seo).
 
 ## Questions fréquentes
 

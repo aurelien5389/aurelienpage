@@ -2,13 +2,13 @@ import type { Metadata } from 'next'
 import { seoTitle } from '@/lib/titles'
 import FicheLayout, { type FicheData } from '@/components/FicheLayout'
 import { getContentDates } from '@/lib/content-dates'
-import { SRC, PARCOURS, BALISE, METHODE, DIAGNOSTIC, DEMARRAGE, FINANCEMENT_CONSEIL, PROVIDER_AREA, TVA, offrePrix } from '@/lib/fiche-commun'
+import { SRC, PARCOURS, BALISE, METHODE, DIAGNOSTIC, DEMARRAGE, FINANCEMENT_CONSEIL, LANCEMENT, PROVIDER_AREA, TVA, offrePrix } from '@/lib/fiche-commun'
 
 const PATH = '/prestations/audit-geo'
 const URL = `https://aurelienpage.fr${PATH}`
-const TITLE = 'Audit GEO et relevé de visibilité dans les IA, 390 €'
+const TITLE = 'Audit GEO et relevé de visibilité dans les IA, 190 €'
 const DESCRIPTION =
-  "ChatGPT, Perplexity et Gemini citent-ils votre entreprise ? Relevé à 390 € : 20 recherches locales, 10 questions aux IA, 3 concurrents, 5 actions."
+  "ChatGPT, Perplexity et Gemini citent-ils votre entreprise ? Relevé à 190 € : 20 recherches locales, 10 questions aux IA, 3 concurrents, 5 actions."
 
 export const metadata: Metadata = {
   title: seoTitle(TITLE),
@@ -23,7 +23,7 @@ const data: FicheData = {
   nom: 'Audit GEO',
   h1: 'Audit GEO',
   resume:
-    "L'**audit GEO** mesure si ChatGPT, Perplexity, Gemini, Claude et les AI Overviews de Google citent votre site quand on leur pose les questions de vos clients, et qui ils citent à votre place. Pour un premier regard, le **relevé de visibilité coûte 390 €** : vos positions sur 20 recherches locales, votre fiche Google, ce que 3 IA répondent sur 10 questions de vos clients, 3 concurrents, 5 actions classées. PDF et appel de 30 minutes, sous 5 jours ouvrés. L'audit complet est compris dans l'**audit SEO et GEO à 1 500 €**, depuis Laval et Rennes ou à distance. TVA non applicable, article 293 B du CGI.",
+    "L'**audit GEO** mesure si ChatGPT, Perplexity, Gemini, Claude et les AI Overviews de Google citent votre site quand on leur pose les questions de vos clients, et qui ils citent à votre place. Pour un premier regard, le **relevé de visibilité coûte 190 €** : vos positions sur 20 recherches locales, votre fiche Google, ce que 3 IA répondent sur 10 questions de vos clients, 3 concurrents, 5 actions classées. PDF et appel de 30 minutes, sous 5 jours ouvrés. L'audit complet est compris dans l'**audit SEO et GEO à 790 €**, depuis Laval et Rennes ou à distance. TVA non applicable, article 293 B du CGI.",
   identite: [
     { label: 'Public', valeur: 'Entreprises B2B, PME, sites de services ou e-commerce qui veulent être recommandés par les IA' },
     { label: 'Prérequis', valeur: 'Un site en ligne et une liste de vos offres principales. Les questions de vos clients sont construites ensemble' },
@@ -31,7 +31,7 @@ const data: FicheData = {
     { label: 'Format', valeur: 'À distance, restitution en visioconférence ou sur place à Rennes' },
     {
       label: 'Prix',
-      valeur: `**Relevé de visibilité : 390 €**, déduit de l'audit commandé dans les 30 jours. **Audit SEO et GEO : 1 500 €**, audit GEO compris. ${TVA}`,
+      valeur: `**Relevé de visibilité : 190 €**, déduit de l'audit commandé dans les 30 jours. **Audit SEO et GEO : 790 €**, audit GEO compris. ${TVA} ${LANCEMENT}`,
     },
     { label: 'Financement', valeur: FINANCEMENT_CONSEIL },
     {
@@ -131,8 +131,8 @@ const data: FicheData = {
     areaServed: PROVIDER_AREA,
     isRelatedTo: { '@type': 'Service', name: 'Consultant SEO et GEO', url: 'https://aurelienpage.fr/prestations/consultant-seo-geo' },
     offers: [
-      offrePrix('Relevé de visibilité', 390),
-      offrePrix("Audit SEO et GEO (inclut l'audit GEO)", 1500),
+      offrePrix('Relevé de visibilité', 190),
+      offrePrix("Audit SEO et GEO (inclut l'audit GEO)", 790),
     ],
   },
   dates: getContentDates([`app${PATH}/page.tsx`]),

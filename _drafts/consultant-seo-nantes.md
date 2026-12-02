@@ -1,14 +1,14 @@
 ---
 slug: "/consultant-seo-nantes"
 title: "Consultant SEO et GEO à Nantes : audit, suivi, visibilité dans les IA · Aurélien PAGE"
-meta-description: "Consultant SEO et GEO pour les entreprises de Nantes : audit à 1 500 €, suivi mensuel, visibilité dans ChatGPT, Perplexity et Google. Basé à Rennes, sur place pour les étapes clés."
+meta-description: "Consultant SEO et GEO pour les entreprises de Nantes : audit à 790 €, suivi mensuel, visibilité dans ChatGPT, Perplexity et Google. Basé à Rennes, sur place pour les étapes clés."
 ---
 
 # Consultant SEO et GEO à Nantes
 
 Une entreprise nantaise qui cherche un prestataire SEO a l'embarras du choix : agences, freelances, studios web. Ses propres clients sont dans la même situation. Quand ils demandent à Google ou à ChatGPT « quel prestataire choisir à Nantes », la réponse ne cite que quelques noms. Mon travail consiste à faire en sorte que le vôtre en fasse partie.
 
-**En bref :** je suis **consultant SEO et GEO**, basé à Rennes. J'accompagne les entreprises de Nantes et de sa métropole pour être trouvées sur Google et citées par les IA (ChatGPT, Perplexity, Gemini, AI Overviews). **Relevé de visibilité à 390 €, audit SEO et GEO à 1 500 €**, puis suivi mensuel dès 650 € par mois si besoin. TVA non applicable, article 293 B du CGI. Je viens à Nantes pour le diagnostic et la restitution ; le reste se fait à distance.
+**En bref :** je suis **consultant SEO et GEO**, basé à Rennes. J'accompagne les entreprises de Nantes et de sa métropole pour être trouvées sur Google et citées par les IA (ChatGPT, Perplexity, Gemini, AI Overviews). **Relevé de visibilité à 190 €, audit SEO et GEO à 790 €**, puis suivi mensuel dès 390 € par mois si besoin. TVA non applicable, article 293 B du CGI. Je viens à Nantes pour le diagnostic et la restitution ; le reste se fait à distance.
 
 ## Pourquoi un consultant plutôt qu'une agence à Nantes ?
 
@@ -50,13 +50,13 @@ Le volet IA est détaillé sur la page [consultant GEO à Nantes](/consultant-ge
 
 | Prestation | Prix |
 |---|---|
-| Relevé de visibilité | 390 € |
-| Audit SEO et GEO | 1 500 € |
-| Suivi SEO mensuel | 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé |
-| Google Ads | 600 € de mise en place, puis 350 € par mois jusqu'à 1 500 € de budget, 550 € par mois de 1 500 à 4 000 €, budget publicitaire en plus, payé directement à Google |
-| Formation SEO et GEO | 1 200 € la journée, groupe jusqu'à 6 personnes, dans vos locaux |
+| Relevé de visibilité | 190 € |
+| Audit SEO et GEO | 790 € |
+| Suivi SEO mensuel | 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé |
+| Google Ads | Mise en place offerte si vous prenez au moins 3 mois de suivi, sinon 290 € ; suivi 290 € par mois jusqu'à 1 500 € de budget, 450 € par mois de 1 500 à 4 000 €, budget publicitaire en plus, payé directement à Google |
+| Formation SEO et GEO | 890 € la journée, groupe jusqu'à 6 personnes, dans vos locaux |
 
-TVA non applicable, article 293 B du CGI. Les frais de déplacement à Nantes sont facturés en plus, au réel. Les prix du marché sont comparés dans [combien coûte un audit SEO](/reponses/combien-coute-un-audit-seo).
+TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027. Les frais de déplacement à Nantes sont facturés en plus, au réel. Les prix du marché sont comparés dans [combien coûte un audit SEO](/reponses/combien-coute-un-audit-seo).
 
 ## Questions fréquentes
 

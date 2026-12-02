@@ -20,7 +20,7 @@ La **Google Search Console** (anciennement Google Webmaster Tools) est un outil 
 
 C'est à la fois un outil de diagnostic (que se passe-t-il sur mon site du point de vue de Google ?), un outil d'analyse (sur quelles requêtes je génère des impressions et des clics ?), et un outil de communication avec Google (soumettre un sitemap, demander l'indexation d'une page, signaler une migration).
 
-**Qui devrait l'utiliser ?** Tout le monde. Que vous soyez consultant SEO, responsable marketing d'une TPE, développeur web ou propriétaire d'un blog personnel, dès que vous avez un site et que vous voulez du trafic depuis Google, la Search Console est indispensable.
+**Qui devrait l'utiliser ?** Tout le monde. Que vous soyez consultant SEO, responsable du marketing d'une TPE, développeur web ou propriétaire d'un blog personnel, dès que vous avez un site et que vous voulez du trafic depuis Google, la Search Console est indispensable.
 
 ## Comment accéder à Google Search Console ?
 

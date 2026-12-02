@@ -13,7 +13,7 @@ import { SITE_URL, personRef, breadcrumbSchema, pageGraph, faqNode, webPageNode,
 import { formatMonthYear, type ContentDates } from '@/lib/content-dates'
 import { getCoconsDeFiche } from '@/lib/cocons'
 import Illustration, { type NomIllustration } from '@/components/Illustration'
-import { TVA } from '@/lib/fiche-commun'
+import { LANCEMENT, TVA } from '@/lib/fiche-commun'
 import styles from './FicheLayout.module.css'
 
 // Gabarit « fiche prestation ou formation » (10 blocs, voir GEO-REGLES.md).
@@ -436,7 +436,7 @@ export interface OffreCarte {
   titre: string
   /** Un groupe par bloc, séparés d'un filet. `tva` : mention TVA sous ce groupe (sinon en fin de carte). */
   groupes: { titre?: string; tva?: boolean; lignes: { label: string; prix: string; detail?: string }[] }[]
-  /** Lien secondaire vers le relevé à 390 € en pied de carte (offres SEO). Par défaut : oui. */
+  /** Lien secondaire vers le relevé à 190 € en pied de carte (offres SEO). Par défaut : oui. */
   releve?: boolean
 }
 
@@ -628,11 +628,12 @@ function CartePrix({ carte }: { carte: OffreCarte }) {
         </div>
       ))}
       {!tvaParGroupe && <p className={styles.carteTva}>{TVA}</p>}
+      <p className={styles.carteTva}>{LANCEMENT}</p>
       <div className={styles.cartePied}>
         <BoutonDiagnostic variante="secondaire" className={styles.carteBouton} />
         {carte.releve !== false && (
           <Link href={RELEVE_HREF} className={styles.carteLien}>
-            {insecables('Commencer par le relevé à 390 €')}
+            {insecables('Commencer par le relevé à 190 €')}
           </Link>
         )}
       </div>

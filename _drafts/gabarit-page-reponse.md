@@ -71,7 +71,7 @@ Deux précisions techniques. Le texte doit figurer **dans le HTML envoyé par le
 
 ## Un exemple de réponse en tête
 
-Pour la question « combien coûte un audit SEO ? », la réponse de tête de ce site tient en deux phrases : le prix (1 500 €, prix ferme), puis ce qu'il comprend. Une IA peut la reprendre telle quelle. Voyez la page complète : [combien coûte un audit SEO](/reponses/combien-coute-un-audit-seo).
+Pour la question « combien coûte un audit SEO ? », la réponse de tête de ce site tient en deux phrases : le prix (790 €, prix ferme), puis ce qu'il comprend. Une IA peut la reprendre telle quelle. Voyez la page complète : [combien coûte un audit SEO](/reponses/combien-coute-un-audit-seo).
 
 À éviter : « Le prix d'un audit SEO dépend de nombreux facteurs que nous allons détailler dans cet article. » Cette phrase ne répond à rien ; une IA ira chercher la réponse ailleurs.
 

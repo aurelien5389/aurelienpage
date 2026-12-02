@@ -9,7 +9,7 @@ const PATH = '/consultant-seo-pays-de-la-loire'
 const URL = `https://aurelienpage.fr${PATH}`
 const TITLE = 'Consultant SEO et GEO en Pays de la Loire : Laval, Nantes, Angers, Le Mans · Aurélien PAGE'
 const DESCRIPTION =
-  "Consultant SEO et GEO avec siège à Laval : sans frais en Mayenne, en déplacement à Nantes, Angers, Le Mans, Cholet, Saumur et La Baule. Audit 1 500 €, suivi dès 650 € par mois."
+  "Consultant SEO et GEO avec siège à Laval : sans frais en Mayenne, en déplacement à Nantes, Angers, Le Mans, Cholet, Saumur et La Baule. Audit 790 €, suivi dès 390 € par mois."
 const REGION = REGIONS.find((r) => r.id === 'pays-de-la-loire')!
 
 export const metadata: Metadata = {
@@ -25,7 +25,7 @@ const data: FicheData = {
   nom: 'Pays de la Loire',
   h1: 'Consultant SEO en Pays de la Loire',
   resume:
-    "**Quel consultant SEO en Pays de la Loire ?** Je suis **consultant SEO et GEO, avec mon siège à Laval** et une présence à Rennes. J'interviens **sans frais à Laval, Mayenne et Château-Gontier**, et je me déplace à **Nantes, Saint-Nazaire, La Baule, Angers, Cholet, Saumur et Le Mans** pour les moments clés d'une mission, frais de déplacement en supplément. Relevé de visibilité 390 €, audit SEO et GEO 1 500 €, suivi mensuel 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI. Premier échange : un diagnostic offert de 30 minutes.",
+    "**Quel consultant SEO en Pays de la Loire ?** Je suis **consultant SEO et GEO, avec mon siège à Laval** et une présence à Rennes. J'interviens **sans frais à Laval, Mayenne et Château-Gontier**, et je me déplace à **Nantes, Saint-Nazaire, La Baule, Angers, Cholet, Saumur et Le Mans** pour les moments clés d'une mission, frais de déplacement en supplément. Relevé de visibilité 190 €, audit SEO et GEO 790 €, suivi mensuel 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI. Premier échange : un diagnostic offert de 30 minutes.",
   identite: [
     { label: 'Public', valeur: 'Entreprises ligériennes : PME industrielles et de services, e-commerce, cabinets' },
     { label: 'Prérequis', valeur: 'Un site en ligne' },
@@ -63,7 +63,7 @@ const data: FicheData = {
     },
     {
       q: 'Les frais de déplacement changent-ils le prix de l’audit ?',
-      a: "Non. L'audit coûte 1 500 €, où que vous soyez. Les frais de déplacement s'ajoutent à part, au réel, et seulement pour les rencontres sur place que vous demandez.",
+      a: "Non. L'audit coûte 790 €, où que vous soyez. Les frais de déplacement s'ajoutent à part, au réel, et seulement pour les rencontres sur place que vous demandez.",
     },
   ],
   liens: [
@@ -84,10 +84,10 @@ const data: FicheData = {
     serviceType: 'Audit et accompagnement SEO et GEO',
     areaServed: [{ '@type': 'AdministrativeArea', name: 'Pays de la Loire' }, ...REGION.villes.map((v) => ({ '@type': 'City', name: v.nom }))],
     offers: [
-      offrePrix('Relevé de visibilité', 390),
-      offrePrix('Audit SEO et GEO', 1500),
-      offreMensuelle('Suivi SEO mensuel, site vitrine local', 650),
-      offreMensuelle('Suivi SEO mensuel, site plus grand ou marché plus disputé', 1200),
+      offrePrix('Relevé de visibilité', 190),
+      offrePrix('Audit SEO et GEO', 790),
+      offreMensuelle('Suivi SEO mensuel, site vitrine local', 390),
+      offreMensuelle('Suivi SEO mensuel, site plus grand ou marché plus disputé', 790),
     ],
   },
   dates: getContentDates([`app${PATH}/page.tsx`]),

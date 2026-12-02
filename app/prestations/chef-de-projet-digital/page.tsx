@@ -8,7 +8,7 @@ const PATH = '/prestations/chef-de-projet-digital'
 const URL = `https://aurelienpage.fr${PATH}`
 const TITLE = 'Chef de projet digital freelance à Rennes · Aurélien PAGE'
 const DESCRIPTION =
-  'Chef de projet digital freelance à Rennes : cadrage et pilotage de refontes, migrations SEO, coordination des prestataires, reporting. Volet SEO dans l’audit à 1 500 €.'
+  'Chef de projet digital freelance à Rennes : cadrage et pilotage de refontes, migrations SEO, coordination des prestataires, reporting. Volet SEO dans l’audit à 790 €.'
 
 export const metadata: Metadata = {
   title: seoTitle(TITLE),
@@ -23,13 +23,13 @@ const data: FicheData = {
   nom: 'Chef de projet digital',
   h1: 'Chef de projet digital',
   resume:
-    "**Chef de projet digital freelance** basé à Laval et à Rennes : je cadre et pilote vos projets web, de la refonte à la migration SEO, je coordonne prestataires et équipes internes et je mets en place le reporting. Pour les PME et les équipes sans chef de projet dédié. Le volet SEO d'une refonte se fait dans l'**audit SEO et GEO à 1 500 €**, puis dans le **suivi mensuel à 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé**. TVA non applicable, article 293 B du CGI.",
+    "**Chef de projet digital freelance** basé à Laval et à Rennes : je cadre et pilote vos projets web, de la refonte à la migration SEO, je coordonne prestataires et équipes internes et je mets en place le reporting. Pour les PME et les équipes sans chef de projet dédié. Le volet SEO d'une refonte se fait dans l'**audit SEO et GEO à 790 €**, puis dans le **suivi mensuel à 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé**. TVA non applicable, article 293 B du CGI.",
   identite: [
     { label: 'Public', valeur: 'PME, organisations en transformation digitale, équipes sans chef de projet dédié' },
     { label: 'Prérequis', valeur: 'Un projet identifié, même encore flou : le cadrage sert à le préciser' },
     { label: 'Durée', valeur: 'Selon le projet, annoncée pendant le diagnostic' },
     { label: 'Format', valeur: 'Sur place à Rennes et en déplacement, ou à distance' },
-    { label: 'Prix', valeur: "Le pilotage seul n'a pas de prix public. Le volet SEO d'une refonte (redirections, contenus repris, suivi de l'indexation) se fait dans l'audit SEO et GEO à 1 500 €, puis dans le suivi mensuel à 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI" },
+    { label: 'Prix', valeur: "Le pilotage seul n'a pas de prix public. Le volet SEO d'une refonte (redirections, contenus repris, suivi de l'indexation) se fait dans l'audit SEO et GEO à 790 €, puis dans le suivi mensuel à 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI" },
     { label: 'Financement', valeur: FINANCEMENT_CONSEIL },
     { label: 'Livrables', valeur: 'Note de cadrage, planning, comptes rendus de suivi, recette, tableau de bord des indicateurs' },
   ],
@@ -85,7 +85,7 @@ const data: FicheData = {
     },
     {
       q: 'Combien coûte un chef de projet digital freelance ?',
-      a: "Le pilotage seul n'a pas de prix public. Le volet SEO d'une refonte (redirections, contenus repris, suivi de l'indexation) se fait dans l'audit SEO et GEO à 1 500 €, puis dans le suivi mensuel à 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI.",
+      a: "Le pilotage seul n'a pas de prix public. Le volet SEO d'une refonte (redirections, contenus repris, suivi de l'indexation) se fait dans l'audit SEO et GEO à 790 €, puis dans le suivi mensuel à 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI.",
     },
     {
       q: 'Travaillez-vous en méthode agile ?',

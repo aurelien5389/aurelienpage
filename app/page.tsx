@@ -12,6 +12,7 @@ import { pageGraph, faqNode, webPageNode } from '@/lib/schema'
 import { getContentDates } from '@/lib/content-dates'
 import { seoTitle } from '@/lib/titles'
 import { FAQ_ACCUEIL } from '@/lib/faq-accueil'
+import { LANCEMENT } from '@/lib/fiche-commun'
 import styles from './page.module.css'
 
 // Accueil (URL protégée, sujet SEO et GEO). Textes : refonte 2027, lot 1, partie 1.
@@ -41,7 +42,7 @@ const OFFRES: { demande: string; offre: string; prix: string; detail?: string; l
   {
     demande: 'Je veux savoir pourquoi je ne sors pas sur Google ni dans les IA.',
     offre: 'Audit SEO et GEO : ce qui bloque, et quoi faire d’abord',
-    prix: '1 500 €',
+    prix: '790 €',
     lien: 'Voir l’audit SEO et GEO',
     href: '/prestations/consultant-seo-geo',
     dessin: 'releve-visibilite',
@@ -49,9 +50,9 @@ const OFFRES: { demande: string; offre: string; prix: string; detail?: string; l
   },
   {
     demande: 'Je veux quelqu’un qui suive mon site chaque mois.',
-    offre: 'Accompagnement SEO mensuel, sans engagement annuel',
-    prix: 'dès 650 €',
-    detail: 'par mois pour un site vitrine local, 1 200 € pour un site plus grand ou un marché plus disputé',
+    offre: 'Accompagnement SEO mensuel : fiche Google, une page par mois, sans engagement',
+    prix: 'dès 390 €',
+    detail: 'par mois pour un site vitrine local, 790 € pour un site plus grand ou un marché plus disputé',
     lien: 'Voir l’accompagnement',
     href: '/accompagnement-seo',
     dessin: 'suivi-mensuel',
@@ -60,8 +61,8 @@ const OFFRES: { demande: string; offre: string; prix: string; detail?: string; l
   {
     demande: 'Je veux des demandes dès le mois prochain.',
     offre: 'Publicité Google Ads, mise en place puis suivi',
-    prix: '600 €',
-    detail: 'de mise en place, puis dès 350 € par mois. Budget publicitaire en plus, payé à Google.',
+    prix: 'dès 290 €',
+    detail: 'par mois de suivi, mise en place offerte avec au moins 3 mois de suivi (sinon 290 €). Budget publicitaire en plus, payé à Google.',
     lien: 'Voir l’offre Google Ads',
     href: '/consultant-google-ads',
     dessin: 'google-ads',
@@ -70,7 +71,7 @@ const OFFRES: { demande: string; offre: string; prix: string; detail?: string; l
   {
     demande: 'Je veux que mon équipe sache le faire elle-même.',
     offre: 'Formation SEO et GEO dans vos locaux, sur votre site',
-    prix: '1 200 €',
+    prix: '890 €',
     detail: 'la journée, jusqu’à 6 personnes',
     lien: 'Voir la formation SEO et GEO',
     href: '/formation-seo',
@@ -90,19 +91,19 @@ const ETAPES: { titre: string; duree?: string; livrable: string; texte: string }
     titre: 'Relevé de visibilité (si vous voulez commencer petit)',
     duree: 'livré sous 5 jours ouvrés',
     livrable: 'PDF et appel de 30 minutes',
-    texte: '20 recherches locales, votre fiche Google, 10 questions posées à 3 IA, 3 concurrents comparés, 5 actions classées. 390 €.',
+    texte: '20 recherches locales, votre fiche Google, 10 questions posées à 3 IA, 3 concurrents comparés, 5 actions classées. 190 €.',
   },
   {
     titre: 'Audit SEO et GEO',
     duree: 'délai annoncé pendant le diagnostic offert',
     livrable: 'rapport et plan d’action classé',
-    texte: 'Technique, contenus, mots-clés, présence locale, citations dans les IA. Restitution en réunion. 1 500 €.',
+    texte: 'Technique, contenus, mots-clés, présence locale, citations dans les IA. Restitution en réunion. 790 €.',
   },
   {
     titre: 'Mise en œuvre ou suivi mensuel',
     duree: 'chaque mois, préavis d’un mois',
     livrable: 'rapport mensuel et appel',
-    texte: 'Vous appliquez seul, avec votre équipe, ou avec moi en suivi : 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé.',
+    texte: 'Vous appliquez seul, avec votre équipe, ou avec moi en suivi : 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé.',
   },
 ]
 
@@ -224,10 +225,10 @@ export default function HomePage() {
                     </p>
                     {i === 0 && (
                       <p className={styles.releve}>
-                        Pour commencer plus petit : le relevé de visibilité à 390 €, déduit de l&apos;audit si vous le
+                        Pour commencer plus petit : le relevé de visibilité à 190 €, déduit de l&apos;audit si vous le
                         commandez dans les 30 jours.{' '}
                         <Link href="/prestations/consultant-seo-geo#releve" className={styles.lienTexte}>
-                          Voir le relevé à 390 €
+                          Voir le relevé à 190 €
                         </Link>
                       </p>
                     )}
@@ -243,6 +244,7 @@ export default function HomePage() {
               Toutes les offres <Icon name="arrow" size={18} />
             </Link>
             <p className={styles.mentionTva}>{MENTION_TVA}</p>
+            <p className={styles.mentionTva}>{LANCEMENT}</p>
           </div>
         </section>
 

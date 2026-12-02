@@ -1,12 +1,12 @@
 ---
 slug: "/consultant-geo-rennes"
 title: "Consultant GEO freelance à Rennes : être cité par les IA"
-meta-description: "Consultant GEO freelance à Rennes, alternative à une agence GEO : accès des robots des IA, pages que ChatGPT et Perplexity citent, mesure avec Balise. Audit à 1 500 €."
+meta-description: "Consultant GEO freelance à Rennes, alternative à une agence GEO : accès des robots des IA, pages que ChatGPT et Perplexity citent, mesure avec Balise. Audit à 790 €."
 ---
 
 # Consultant GEO à Rennes
 
-**Quel consultant GEO pour être cité par ChatGPT et les IA ?** Je suis Aurélien Page, consultant SEO et GEO freelance, installé à Rennes, avec le siège de mon entreprise à [Laval](/consultant-geo-laval). Le **GEO (Generative Engine Optimization)** consiste à faire citer votre site dans les réponses de ChatGPT, Perplexity, Gemini, Claude et des AI Overviews de Google. Je le travaille dans le cadre de l'[audit SEO et GEO](/prestations/consultant-seo-geo), à 1 500 € (TVA non applicable, article 293 B du CGI), puis en suivi mensuel. Rendez-vous à Rennes et en Ille-et-Vilaine sans frais de déplacement.
+**Quel consultant GEO pour être cité par ChatGPT et les IA ?** Je suis Aurélien Page, consultant SEO et GEO freelance, installé à Rennes, avec le siège de mon entreprise à [Laval](/consultant-geo-laval). Le **GEO (Generative Engine Optimization)** consiste à faire citer votre site dans les réponses de ChatGPT, Perplexity, Gemini, Claude et des AI Overviews de Google. Je le travaille dans le cadre de l'[audit SEO et GEO](/prestations/consultant-seo-geo), à 790 € (TVA non applicable, article 293 B du CGI), puis en suivi mensuel. Rendez-vous à Rennes et en Ille-et-Vilaine sans frais de déplacement.
 
 ## Que fait un consultant GEO ?
 
@@ -73,7 +73,7 @@ Le détail de chaque étape, les livrables et les délais sont sur la fiche [con
 ## Questions fréquentes
 
 **Combien coûte une mission GEO ?**
-Le GEO est inclus dans l'audit SEO et GEO, à 1 500 €. Le suivi mensuel, qui combine SEO et GEO, coûte 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI. Je ne vends pas d'audit GEO seul : sans pages bien indexées, une IA a peu de matière à citer.
+Le GEO est inclus dans l'audit SEO et GEO, à 790 €. Le suivi mensuel, qui combine SEO et GEO, coûte 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027. Je ne vends pas d'audit GEO seul : sans pages bien indexées, une IA a peu de matière à citer.
 
 **Quelle est la différence entre le GEO et le SEO ?**
 Le SEO vise une position et un clic dans les résultats de Google. Le GEO vise une citation dans une réponse rédigée par une IA. Les fondations sont les mêmes (pages explorables, indexées, utiles) ; l'unité de travail change (le passage plutôt que la page) et la mesure aussi (part de voix plutôt que positions).
@@ -85,7 +85,7 @@ En posant régulièrement la même liste de questions aux IA et en relevant qui 
 Les deux, toujours ensemble. L'audit couvre le SEO technique, les contenus et la visibilité dans les IA, avec un seul plan d'action. Si votre SEO est déjà solide, la part GEO du travail est simplement plus importante.
 
 **Proposez-vous une formation GEO à Rennes ?**
-Oui, pour les équipes marketing et communication, dans vos locaux : robots des IA, écriture de pages citables, mesure de la part de voix. Comptez 1 200 € la journée, pour un groupe jusqu'à 6 personnes. TVA non applicable, article 293 B du CGI. Le programme est sur la fiche [formation GEO](/formation-geo).
+Oui, pour les équipes marketing et communication, dans vos locaux : robots des IA, écriture de pages citables, mesure de la part de voix. Comptez 890 € la journée, pour un groupe jusqu'à 6 personnes. TVA non applicable, article 293 B du CGI. Le programme est sur la fiche [formation GEO](/formation-geo).
 
 **Intervenez-vous ailleurs qu'à Rennes ?**
 Oui. Le GEO se travaille à distance comme le SEO. Je me déplace à Rennes et en Ille-et-Vilaine sans frais, et plus loin avec des frais de déplacement. La page [consultant SEO à Rennes](/consultant-seo-rennes) décrit l'intervention sur place.

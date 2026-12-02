@@ -1,14 +1,14 @@
 ---
 slug: "/consultant-seo-vannes"
 title: "Consultant SEO et GEO à Vannes et dans le Morbihan · Aurélien PAGE"
-meta-description: "Consultant SEO et GEO à Vannes : être trouvé sur Google et recommandé par les IA dans le Golfe du Morbihan. Audit à 1 500 €, sur place pour le diagnostic et la restitution."
+meta-description: "Consultant SEO et GEO à Vannes : être trouvé sur Google et recommandé par les IA dans le Golfe du Morbihan. Audit à 790 €, sur place pour le diagnostic et la restitution."
 ---
 
 # Consultant SEO et GEO à Vannes
 
 Autour de Vannes et du Golfe du Morbihan, beaucoup d'entreprises vivent de deux clientèles : les habitants à l'année et les visiteurs de passage. Les premiers comparent des artisans, des cabinets, des commerces. Les seconds cherchent où manger, quoi visiter, à qui louer. Dans les deux cas, la recherche commence de plus en plus par une question posée à Google ou à une IA.
 
-**En bref :** je suis **consultant SEO et GEO**, basé à Rennes. J'accompagne les entreprises de Vannes et du Morbihan pour apparaître sur Google, sur Google Maps et dans les réponses de ChatGPT, Perplexity et Gemini. **Relevé de visibilité à 390 €, audit SEO et GEO à 1 500 €**. TVA non applicable, article 293 B du CGI. Je viens à Vannes pour le diagnostic et la restitution ; le suivi se fait à distance.
+**En bref :** je suis **consultant SEO et GEO**, basé à Rennes. J'accompagne les entreprises de Vannes et du Morbihan pour apparaître sur Google, sur Google Maps et dans les réponses de ChatGPT, Perplexity et Gemini. **Relevé de visibilité à 190 €, audit SEO et GEO à 790 €**. TVA non applicable, article 293 B du CGI. Je viens à Vannes pour le diagnostic et la restitution ; le suivi se fait à distance.
 
 ## Quel est le vrai enjeu pour une entreprise vannetaise ?
 
@@ -47,13 +47,13 @@ Pour construire votre propre liste, utilisez la ressource [questions à suivre d
 
 | Prestation | Prix |
 |---|---|
-| Relevé de visibilité | 390 € |
-| Audit SEO et GEO | 1 500 € |
-| Suivi SEO mensuel | 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé |
-| Google Ads | 600 € de mise en place, puis 350 € par mois jusqu'à 1 500 € de budget, 550 € par mois de 1 500 à 4 000 €, budget publicitaire en plus, payé directement à Google |
-| Formation SEO et GEO | 1 200 € la journée, groupe jusqu'à 6 personnes, dans vos locaux |
+| Relevé de visibilité | 190 € |
+| Audit SEO et GEO | 790 € |
+| Suivi SEO mensuel | 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé |
+| Google Ads | Mise en place offerte si vous prenez au moins 3 mois de suivi, sinon 290 € ; suivi 290 € par mois jusqu'à 1 500 € de budget, 450 € par mois de 1 500 à 4 000 €, budget publicitaire en plus, payé directement à Google |
+| Formation SEO et GEO | 890 € la journée, groupe jusqu'à 6 personnes, dans vos locaux |
 
-TVA non applicable, article 293 B du CGI. Les frais de déplacement à Vannes sont facturés en plus, au réel.
+TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027. Les frais de déplacement à Vannes sont facturés en plus, au réel.
 
 ## Questions fréquentes
 

@@ -21,7 +21,7 @@ const SLUG = 'cout-prestation-seo'
 const draft = parseDraft(`${SLUG}.md`)
 const TITLE = "Tarif d'un consultant SEO : mes prix et ceux du marché"
 const DESCRIPTION =
-  "Combien coûte un consultant SEO ? Mes prix fermes (relevé 390 €, audit 1 500 €, suivi dès 650 € par mois) et les repères du marché, freelance ou agence."
+  "Combien coûte un consultant SEO ? Mes tarifs de lancement 2027 (relevé 190 €, audit 790 €, suivi dès 390 € par mois) et les repères du marché, freelance ou agence."
 
 export const metadata: Metadata = {
   title: seoTitle(TITLE),
@@ -39,14 +39,14 @@ const schemaService = {
   provider: personRef,
   areaServed: { '@type': 'Country', name: 'France' },
   offers: [
-    offrePrix('Relevé de visibilité', 390),
-    offrePrix('Audit SEO et GEO', 1500),
-    offreMensuelle('Suivi SEO mensuel, site vitrine local', 650),
-    offreMensuelle('Suivi SEO mensuel, site plus grand ou marché plus disputé', 1200),
-    offrePrix('Google Ads : mise en place', 600),
-    offreMensuelle('Google Ads : suivi, budget jusqu’à 1 500 € par mois', 350),
-    offreMensuelle('Google Ads : suivi, budget de 1 500 à 4 000 € par mois', 550),
-    offrePrix('Formation SEO et GEO, la journée, groupe jusqu’à 6 personnes', 1200),
+    offrePrix('Relevé de visibilité', 190),
+    offrePrix('Audit SEO et GEO', 790),
+    offreMensuelle('Suivi SEO mensuel, site vitrine local', 390),
+    offreMensuelle('Suivi SEO mensuel, site plus grand ou marché plus disputé', 790),
+    offrePrix('Google Ads : mise en place sans 3 mois de suivi (offerte avec au moins 3 mois de suivi)', 290),
+    offreMensuelle('Google Ads : suivi, budget jusqu’à 1 500 € par mois', 290),
+    offreMensuelle('Google Ads : suivi, budget de 1 500 à 4 000 € par mois', 450),
+    offrePrix('Formation SEO et GEO, la journée, groupe jusqu’à 6 personnes', 890),
   ],
 }
 

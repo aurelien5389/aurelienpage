@@ -15,7 +15,7 @@ import styles from './Contact.module.css'
 export const BESOINS = [
   { value: 'seo-geo', label: 'Être mieux trouvé sur Google et les IA' },
   { value: 'google-ads', label: 'Publicité Google Ads' },
-  { value: 'releve', label: 'Le relevé de visibilité à 390 €' },
+  { value: 'releve', label: 'Le relevé de visibilité à 190 €' },
   { value: 'formation', label: 'Former mon équipe' },
   { value: 'autre', label: 'Autre chose' },
 ] as const

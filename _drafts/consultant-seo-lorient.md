@@ -1,14 +1,14 @@
 ---
 slug: "/consultant-seo-lorient"
 title: "Consultant SEO et GEO à Lorient : pêche, nautisme, tourisme · Aurélien PAGE"
-meta-description: "Consultant SEO et GEO à Lorient : être trouvé sur Google et cité par les IA, pour la filière mer, le nautisme et le tourisme. Audit à 1 500 €, suivi dès 650 € par mois."
+meta-description: "Consultant SEO et GEO à Lorient : être trouvé sur Google et cité par les IA, pour la filière mer, le nautisme et le tourisme. Audit à 790 €, suivi dès 390 € par mois."
 ---
 
 # Consultant SEO et GEO à Lorient
 
 À Lorient, l'économie se lit depuis les quais : port de pêche, chantiers et équipementiers de la course au large, événements qui attirent des foules chaque été. Ce sont des métiers de spécialistes, souvent B2B, dont les clients cherchent des fournisseurs précis. Et une ville touristique où les visiteurs préparent leur séjour en posant des questions à une IA.
 
-**En bref :** je suis **consultant SEO et GEO**. J'aide les entreprises de Lorient et des environs à être trouvées sur Google, sur Google Maps et dans les réponses de ChatGPT, Perplexity, Gemini et des AI Overviews. **Relevé de visibilité à 390 €, audit SEO et GEO à 1 500 €**, suivi mensuel à 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI. Je viens à Lorient pour le diagnostic et la restitution, frais de déplacement en plus, au réel ; le travail courant se fait à distance.
+**En bref :** je suis **consultant SEO et GEO**. J'aide les entreprises de Lorient et des environs à être trouvées sur Google, sur Google Maps et dans les réponses de ChatGPT, Perplexity, Gemini et des AI Overviews. **Relevé de visibilité à 190 €, audit SEO et GEO à 790 €**, suivi mensuel à 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI. Je viens à Lorient pour le diagnostic et la restitution, frais de déplacement en plus, au réel ; le travail courant se fait à distance.
 
 ## Quel est le tissu économique de Lorient ?
 
@@ -47,13 +47,13 @@ Posez ces questions vous-même à ChatGPT et à Google : si vous n'apparaissez p
 
 | Prestation | Prix |
 |---|---|
-| Relevé de visibilité | 390 € |
-| Audit SEO et GEO | 1 500 € |
-| Suivi SEO mensuel | 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé |
-| Google Ads | 600 € de mise en place, puis 350 € par mois jusqu'à 1 500 € de budget, 550 € par mois de 1 500 à 4 000 €, budget publicitaire en plus, payé directement à Google |
-| Formation SEO et GEO | 1 200 € la journée, groupe jusqu'à 6 personnes, dans vos locaux |
+| Relevé de visibilité | 190 € |
+| Audit SEO et GEO | 790 € |
+| Suivi SEO mensuel | 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé |
+| Google Ads | Mise en place offerte si vous prenez au moins 3 mois de suivi, sinon 290 € ; suivi 290 € par mois jusqu'à 1 500 € de budget, 450 € par mois de 1 500 à 4 000 €, budget publicitaire en plus, payé directement à Google |
+| Formation SEO et GEO | 890 € la journée, groupe jusqu'à 6 personnes, dans vos locaux |
 
-TVA non applicable, article 293 B du CGI. Les frais de déplacement à Lorient sont facturés en plus, au réel, seulement si une rencontre sur place est prévue. Les prix du marché sont comparés dans [combien coûte un audit SEO](/reponses/combien-coute-un-audit-seo).
+TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027. Les frais de déplacement à Lorient sont facturés en plus, au réel, seulement si une rencontre sur place est prévue. Les prix du marché sont comparés dans [combien coûte un audit SEO](/reponses/combien-coute-un-audit-seo).
 
 ## Questions fréquentes
 

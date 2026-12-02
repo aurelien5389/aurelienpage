@@ -12,18 +12,18 @@ Cible : dirigeants et responsables marketing qui évaluent un budget SEO avant d
 
 # Combien coûte une prestation SEO ? Mes tarifs et les repères du marché
 
-Mes prix d'abord, les mêmes que sur chaque page d'offre : **relevé de visibilité à 390 €**, **audit SEO et GEO à 1 500 €**, **suivi mensuel à 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé**. **Google Ads : 600 € de mise en place, puis 350 € par mois** (550 € par mois pour un budget de 1 500 à 4 000 €), budget publicitaire en plus, payé directement à Google. **Formation SEO et GEO : 1 200 € la journée**, pour un groupe jusqu'à 6 personnes, dans vos locaux. Des prix fermes, connus d'avance. Chaque mission commence par un **diagnostic offert de 30 minutes**. Plus bas, les repères du marché, avec leurs sources : le tarif journalier moyen d'un consultant SEO, le prix d'un audit, l'écart entre freelance et agence.
+Mes prix d'abord, les tarifs de lancement 2027, les mêmes que sur chaque page d'offre : **relevé de visibilité à 190 €**, **audit SEO et GEO à 790 €**, **suivi mensuel à 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé**. **Google Ads : mise en place offerte avec au moins 3 mois de suivi (sinon 290 €), puis 290 € par mois** (450 € par mois pour un budget de 1 500 à 4 000 €), budget publicitaire en plus, payé directement à Google. **Formation SEO et GEO : 890 € la journée**, pour un groupe jusqu'à 6 personnes, dans vos locaux. Des prix fermes, connus d'avance. Chaque mission commence par un **diagnostic offert de 30 minutes**. Plus bas, les repères du marché, avec leurs sources : le tarif journalier moyen d'un consultant SEO, le prix d'un audit, l'écart entre freelance et agence.
 
 | Prestation | Prix | Ce que vous obtenez |
 |---|---|---|
 | Diagnostic de 30 minutes | Offert | Un premier regard sur votre site et les pistes à creuser |
-| Relevé de visibilité | 390 € | 20 recherches locales, votre fiche Google, 10 questions posées à 3 IA, 3 concurrents, 5 actions. PDF et appel de 30 minutes. Déduit de l'audit commandé dans les 30 jours |
-| Audit SEO et GEO | 1 500 € | Ce qui bloque, et un plan d'action classé par priorité |
-| Suivi mensuel | 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé | Les actions menées et suivies chaque mois, sans contrat annuel |
-| Google Ads | 600 €, puis 350 € par mois | Compte mis en place, puis suivi chaque semaine. 550 € par mois de 1 500 à 4 000 € de budget. Budget publicitaire en plus, payé directement à Google |
-| Formation SEO et GEO | 1 200 € la journée | Un groupe jusqu'à 6 personnes, formé dans vos locaux, sur votre propre site |
+| Relevé de visibilité | 190 € | 20 recherches locales, votre fiche Google, 10 questions posées à 3 IA, 3 concurrents, 5 actions. PDF et appel de 30 minutes. Déduit de l'audit commandé dans les 30 jours |
+| Audit SEO et GEO | 790 € | Ce qui bloque, et un plan d'action classé par priorité |
+| Suivi mensuel | Suivi local : 390 € par mois (site vitrine local). Suivi complet : 790 € par mois (site plus grand ou marché plus disputé) | Local : fiche Google, une page par mois, contrôle technique, 15 recherches et 5 questions aux IA suivies, compte rendu et appel. Complet : en plus, 2 contenus nouveaux et 2 pages améliorées par mois, 3 heures de technique, liens locaux, rendez-vous de 45 minutes. Sans engagement |
+| Google Ads | Mise en place offerte avec au moins 3 mois de suivi (sinon 290 €), puis 290 € par mois | Compte mis en place, puis suivi chaque semaine. 450 € par mois de 1 500 à 4 000 € de budget. Budget publicitaire en plus, payé directement à Google |
+| Formation SEO et GEO | 890 € la journée | Un groupe jusqu'à 6 personnes, formé dans vos locaux, sur votre propre site |
 
-TVA non applicable, article 293 B du CGI.
+TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027.
 
 ## Pourquoi publier ses tarifs ?
 
@@ -44,7 +44,7 @@ Deux sources, relevées le 6 novembre 2026.
 
 Par ville, Malt relève 528 € à Paris, 477 € à Lyon, 505 € à Marseille, 456 € à Bordeaux. Rennes n'y figure pas.
 
-**Mon relevé à Rennes.** J'ai lu les pages de huit consultants SEO freelances rennais qui publient leurs prix. Fourchettes constatées, telles qu'ils les affichent, hors taxes pour ceux qui facturent la TVA : journée de **400 à 650 €** ; audit de **350 à 2 500 €** ; suivi mensuel de **600 à 3 000 €** par mois, le haut de la fourchette incluant une refonte du site ; formation **900 € la journée**. Mon audit à 1 500 € et mon suivi à 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé sont dans ces fourchettes.
+**Mon relevé à Rennes.** J'ai lu les pages de huit consultants SEO freelances rennais qui publient leurs prix. Fourchettes constatées, telles qu'ils les affichent, hors taxes pour ceux qui facturent la TVA : journée de **400 à 650 €** ; audit de **350 à 2 500 €** ; suivi mensuel de **600 à 3 000 €** par mois, le haut de la fourchette incluant une refonte du site ; formation **900 € la journée**. Mon audit à 790 € est dans le bas de la fourchette. Mon suivi à 390 € par mois pour un site vitrine local est en dessous ; à 790 € par mois, le suivi d'un site plus grand ou d'un marché plus disputé y entre. Ce sont mes tarifs de lancement 2027.
 
 Ces chiffres sont des moyennes et des bornes, pas un prix juste : un consultant à 300 € par jour qui met trois jours fait le même travail qu'un consultant à 600 € qui en met un et demi. La bonne comparaison est le travail réellement fourni, écrit noir sur blanc avant de commencer.
 
@@ -69,17 +69,17 @@ L'écart ne vient pas de la qualité du travail, mais de la structure : une agen
 
 | Objectif | Ce qu'il faut | Budget chez moi | Durée raisonnable |
 |---|---|---|---|
-| Savoir où vous en êtes sur Google et dans les IA | Le relevé de visibilité | 390 € une fois | 5 jours ouvrés |
-| Savoir ce qui bloque et par quoi commencer | Un audit SEO et GEO, que vous appliquez vous-même ou avec votre équipe | 1 500 € une fois | 1 mois |
-| Être trouvé sur un marché local (Rennes, Laval, Saint-Malo…) | Audit, puis suivi : fiche Google, pages locales, quelques liens | 650 € par mois | 6 mois |
-| Gagner des positions sur un marché plus disputé | Audit, puis suivi complet : contenus réguliers, technique, liens, mesure dans les IA | 1 200 € par mois | 12 mois |
-| Rendre votre équipe autonome | Une journée de formation sur votre propre site, puis suivi léger si besoin | 1 200 € la journée | 1 à 2 mois |
+| Savoir où vous en êtes sur Google et dans les IA | Le relevé de visibilité | 190 € une fois | 5 jours ouvrés |
+| Savoir ce qui bloque et par quoi commencer | Un audit SEO et GEO, que vous appliquez vous-même ou avec votre équipe | 790 € une fois | 1 mois |
+| Être trouvé sur un marché local (Rennes, Laval, Saint-Malo…) | Audit, puis suivi local : fiche Google, une page de service ou de ville par mois, contrôle technique | 390 € par mois | 3 mois conseillés pour juger des premiers effets |
+| Gagner des positions sur un marché plus disputé | Audit, puis suivi complet : contenus réguliers, technique, liens locaux, mesure dans les IA | 790 € par mois | 3 mois conseillés pour juger des premiers effets |
+| Rendre votre équipe autonome | Une journée de formation sur votre propre site, puis suivi léger si besoin | 890 € la journée | 1 à 2 mois |
 
 TVA non applicable, article 293 B du CGI.
 
 ## Combien coûte un audit SEO et GEO ?
 
-**1 500 €.** L'audit couvre la technique (exploration, indexation, Core Web Vitals, accès des robots de Google, de Bing et des IA), les contenus et les mots-clés, et le volet GEO : relevé de qui est cité par ChatGPT, Perplexity, Gemini et Google sur les questions de vos clients. Le livrable est un plan d'action classé par impact et par effort. Pour commencer plus petit : le relevé de visibilité à 390 €, déduit de l'audit commandé dans les 30 jours.
+**790 €.** L'audit couvre la technique (exploration, indexation, Core Web Vitals, accès des robots de Google, de Bing et des IA), les contenus et les mots-clés, et le volet GEO : relevé de qui est cité par ChatGPT, Perplexity, Gemini et Google sur les questions de vos clients. Le livrable est un plan d'action classé par impact et par effort. Pour commencer plus petit : le relevé de visibilité à 190 €, déduit de l'audit commandé dans les 30 jours.
 
 Ce qui fait varier le prix sur le marché est détaillé dans [combien coûte un audit SEO](/reponses/combien-coute-un-audit-seo). Le relevé de visibilité dans les IA est présenté sur la page [audit GEO](/prestations/audit-geo).
 
@@ -87,12 +87,17 @@ Ce qui fait varier le prix sur le marché est détaillé dans [combien coûte un
 
 ## Combien coûte un accompagnement SEO mensuel ?
 
-**650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé**, sans contrat annuel imposé et résiliable avec un préavis d'un mois. Certains appellent cela un abonnement SEO ou un forfait SEO mensuel : le mot importe peu, le contenu du mois, oui. Chaque mois : optimisations, contenus ou briefs, suivi des positions et des citations dans les IA, reporting. Le suivi part d'un audit initial. Détails sur la page [accompagnement SEO mensuel](/accompagnement-seo).
+**390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé**, sans engagement, avec un préavis d'un mois. Certains appellent cela un abonnement SEO ou un forfait SEO mensuel : le mot importe peu, le contenu du mois, oui.
+
+- **Suivi local, 390 € par mois** : fiche Google tenue à jour (2 publications par mois, photos, réponses aux avis) ; une page de service ou de ville créée ou réécrite chaque mois ; contrôle technique mensuel et corrections simples ; suivi de 15 recherches Google et de 5 questions posées aux IA ; compte rendu écrit chaque mois et appel de 30 minutes.
+- **Suivi complet, 790 € par mois** : tout le suivi local ; 2 contenus nouveaux par mois ; 2 pages existantes améliorées par mois ; 3 heures de travail technique par mois ; suivi de 40 recherches Google et de 15 questions aux IA, avec la part de voix ; démarches pour obtenir des liens locaux (achat éventuel refacturé sans marge, avec votre accord) ; un point sur 3 concurrents chaque trimestre ; rendez-vous mensuel de 45 minutes et tableau de bord.
+
+Je vous conseille 3 mois de suivi pour juger des premiers effets, sans vous y obliger. Le suivi part d'un audit initial. Détails sur la page [accompagnement SEO mensuel](/accompagnement-seo).
 
 ## Formation et Google Ads
 
-- **Formation SEO et GEO** : une journée dans vos locaux, sur votre propre site, pour un groupe jusqu'à 6 personnes. **1 200 € la journée**, préparation comprise. Non finançable par le CPF ni par un OPCO : voir [une formation SEO est-elle finançable](/reponses/formation-seo-cpf-opco). Détails sur la page [formation SEO](/formation-seo).
-- **Google Ads** : **600 € de mise en place, puis 350 € par mois** pour un budget publicitaire jusqu'à 1 500 € par mois, 550 € par mois de 1 500 à 4 000 €. Le budget publicitaire s'ajoute et se paie directement à Google. Détails sur la page [consultant Google Ads](/consultant-google-ads).
+- **Formation SEO et GEO** : une journée dans vos locaux, sur votre propre site, pour un groupe jusqu'à 6 personnes. **890 € la journée**, préparation comprise. Non finançable par le CPF ni par un OPCO : voir [une formation SEO est-elle finançable](/reponses/formation-seo-cpf-opco). Détails sur la page [formation SEO](/formation-seo).
+- **Google Ads** : **mise en place offerte avec au moins 3 mois de suivi (sinon 290 €), puis 290 € par mois** pour un budget publicitaire jusqu'à 1 500 € par mois, 450 € par mois de 1 500 à 4 000 €. Le budget publicitaire s'ajoute et se paie directement à Google. Détails sur la page [consultant Google Ads](/consultant-google-ads).
 
 TVA non applicable, article 293 B du CGI.
 
@@ -100,8 +105,8 @@ TVA non applicable, article 293 B du CGI.
 
 | Critère | Ce qui compte | Effet chez moi |
 |---|---|---|
-| Taille du site | Nombre de pages à explorer, à analyser, à reprendre | Premier facteur de prix sur le marché ; mon audit reste à 1 500 € |
-| Périmètre du suivi | Pages à travailler, contenus à produire, concurrence sur vos requêtes | Fixe le niveau du suivi : 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé |
+| Taille du site | Nombre de pages à explorer, à analyser, à reprendre | Premier facteur de prix sur le marché ; mon audit reste à 790 € |
+| Périmètre du suivi | Pages à travailler, contenus à produire, concurrence sur vos requêtes | Fixe le niveau du suivi : 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé |
 | Volet GEO | Nombre de questions relevées dans les IA, analyse des sites cités à votre place | Inclus dans l'audit |
 | Lieu | Rennes, Laval et alentours sans frais ; plus loin, frais de déplacement au réel | Ne change pas le prix de la prestation |
 | Financement | Prestation de conseil, pas une formation | Non éligible au CPF ni aux OPCO |
@@ -109,7 +114,7 @@ TVA non applicable, article 293 B du CGI.
 ## Questions fréquentes
 
 **Faut-il un budget minimum pour commencer ?**
-Le relevé de visibilité, à 390 €, est le plus petit point de départ. L'audit SEO et GEO, à 1 500 €, dit ce qu'il faut faire, et vous pouvez l'appliquer seul. Le suivi mensuel commence à 650 € par mois. Une formation de votre équipe est souvent un bon usage d'un budget serré.
+Le relevé de visibilité, à 190 €, est le plus petit point de départ. L'audit SEO et GEO, à 790 €, dit ce qu'il faut faire, et vous pouvez l'appliquer seul. Le suivi mensuel commence à 390 € par mois. Une formation de votre équipe est souvent un bon usage d'un budget serré.
 
 **Le prix dépend-il des résultats ?**
 Non. Je ne promets ni position ni nombre de citations, et Google met en garde contre les prestataires qui garantissent un classement ([Google Search Central](https://developers.google.com/search/docs/fundamentals/do-i-need-seo)). Le prix dépend du travail à faire, et il est connu d'avance.

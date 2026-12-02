@@ -1,14 +1,14 @@
 ---
 slug: "/consultant-seo-dinan"
 title: "Consultant SEO et GEO à Dinan : artisans, tourisme, agroalimentaire · Aurélien PAGE"
-meta-description: "Consultant SEO et GEO à Dinan : être trouvé sur Google et cité par les IA, pour les artisans, commerces, hébergements et PME du pays de Dinan. Audit à 1 500 €, sans frais de déplacement."
+meta-description: "Consultant SEO et GEO à Dinan : être trouvé sur Google et cité par les IA, pour les artisans, commerces, hébergements et PME du pays de Dinan. Audit à 790 €, sans frais de déplacement."
 ---
 
 # Consultant SEO et GEO à Dinan
 
 Le pays de Dinan est fait en très grande majorité de petites entreprises : artisans, commerces, hébergements, producteurs. Pour elles, pas question de payer une agence pendant des années. Ce qu'il leur faut, c'est savoir précisément ce qui bloque leur visibilité sur Google et dans les IA, et le corriger.
 
-**En bref :** je suis **consultant SEO et GEO**. J'aide les entreprises de Dinan et des environs à être trouvées sur Google, sur Google Maps et dans les réponses de ChatGPT, Perplexity, Gemini et des AI Overviews. **Relevé de visibilité à 390 €, audit SEO et GEO à 1 500 €**, suivi mensuel à 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI. Je me déplace **sans frais** à Dinan : mon siège est à Laval et je travaille aussi depuis Rennes.
+**En bref :** je suis **consultant SEO et GEO**. J'aide les entreprises de Dinan et des environs à être trouvées sur Google, sur Google Maps et dans les réponses de ChatGPT, Perplexity, Gemini et des AI Overviews. **Relevé de visibilité à 190 €, audit SEO et GEO à 790 €**, suivi mensuel à 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI. Je me déplace **sans frais** à Dinan : mon siège est à Laval et je travaille aussi depuis Rennes.
 
 ## Quel est le tissu économique du pays de Dinan ?
 
@@ -47,18 +47,18 @@ Posez ces questions vous-même à ChatGPT et à Google : si vous n'apparaissez p
 
 | Prestation | Prix |
 |---|---|
-| Relevé de visibilité | 390 € |
-| Audit SEO et GEO | 1 500 € |
-| Suivi SEO mensuel | 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé |
-| Google Ads | 600 € de mise en place, puis 350 € par mois jusqu'à 1 500 € de budget, 550 € par mois de 1 500 à 4 000 €, budget publicitaire en plus, payé directement à Google |
-| Formation SEO et GEO | 1 200 € la journée, groupe jusqu'à 6 personnes, dans vos locaux |
+| Relevé de visibilité | 190 € |
+| Audit SEO et GEO | 790 € |
+| Suivi SEO mensuel | 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé |
+| Google Ads | Mise en place offerte si vous prenez au moins 3 mois de suivi, sinon 290 € ; suivi 290 € par mois jusqu'à 1 500 € de budget, 450 € par mois de 1 500 à 4 000 €, budget publicitaire en plus, payé directement à Google |
+| Formation SEO et GEO | 890 € la journée, groupe jusqu'à 6 personnes, dans vos locaux |
 
-TVA non applicable, article 293 B du CGI. Pas de frais de déplacement à Dinan. Les prix du marché sont comparés dans [combien coûte un audit SEO](/reponses/combien-coute-un-audit-seo).
+TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027. Pas de frais de déplacement à Dinan. Les prix du marché sont comparés dans [combien coûte un audit SEO](/reponses/combien-coute-un-audit-seo).
 
 ## Questions fréquentes
 
 **Je n'ai pas le budget d'un audit complet : que faire ?**
-Commencer par le relevé de visibilité (390 €) sur votre fiche Google et votre site, ou par la [checklist GEO](/ressources/checklist-geo) gratuite. L'audit vient ensuite, si le besoin est là.
+Commencer par le relevé de visibilité (190 €) sur votre fiche Google et votre site, ou par la [checklist GEO](/ressources/checklist-geo) gratuite. L'audit vient ensuite, si le besoin est là.
 
 **Intervenez-vous à Lanvallay et Taden ?**
 Oui, sans frais de déplacement.

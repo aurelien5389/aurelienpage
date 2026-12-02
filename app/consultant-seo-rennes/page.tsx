@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { seoTitle } from '@/lib/titles'
 import { OffreLayout, type OffreData } from '@/components/FicheLayout'
 import { getContentDates } from '@/lib/content-dates'
-import { SRC, offrePrix, offreMensuelle } from '@/lib/fiche-commun'
+import { SRC, offrePrix, offreMensuelle, SUIVI_LOCAL_DESCRIPTION, SUIVI_COMPLET_DESCRIPTION } from '@/lib/fiche-commun'
 import { S } from '@/lib/reponses/sources'
 import { rennesNode } from '@/lib/schema'
 
@@ -11,9 +11,9 @@ import { rennesNode } from '@/lib/schema'
 
 const PATH = '/consultant-seo-rennes'
 const URL = `https://aurelienpage.fr${PATH}`
-const TITLE = 'Consultant SEO freelance à Rennes, audit à 1 500 €'
+const TITLE = 'Consultant SEO freelance à Rennes, audit à 790 €'
 const DESCRIPTION =
-  'Consultant SEO à Rennes : audit SEO et GEO à 1 500 €, suivi dès 650 € par mois, rendez-vous sur place. Prix affichés, diagnostic offert de 30 minutes.'
+  'Consultant SEO à Rennes : audit SEO et GEO à 790 €, suivi dès 390 € par mois, rendez-vous sur place. Prix affichés, diagnostic offert de 30 minutes.'
 
 export const metadata: Metadata = {
   title: seoTitle(TITLE),
@@ -29,7 +29,7 @@ const data: OffreData = {
   etiquette: 'Référencement · Google et IA',
   h1: 'Consultant SEO freelance à Rennes',
   resume:
-    "Consultant SEO à Rennes, je réalise l'audit SEO et GEO de votre site pour 1 500 €, puis un suivi à 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé si vous le souhaitez. Le but : sortir quand un client tape votre métier et « Rennes » sur Google, ou pose la question à une IA. Premier échange : un diagnostic offert de 30 minutes.",
+    "Consultant SEO à Rennes, je réalise l'audit SEO et GEO de votre site pour 790 €, puis un suivi à 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé si vous le souhaitez. Le but : sortir quand un client tape votre métier et « Rennes » sur Google, ou pose la question à une IA. Premier échange : un diagnostic offert de 30 minutes.",
   secondaire: { href: '/contact?besoin=seo-geo#ecrire', label: 'Écrire en deux lignes' },
   presence:
     'Basé entre Rennes et Laval (siège à Laval, Mayenne). Rendez-vous dans vos locaux à Rennes et en Ille-et-Vilaine, sans frais de déplacement.',
@@ -39,10 +39,10 @@ const data: OffreData = {
       {
         lignes: [
           { label: 'Diagnostic', prix: 'Offert', detail: '30 minutes' },
-          { label: 'Relevé de visibilité', prix: '390 €', detail: "déduit de l'audit commandé sous 30 jours" },
-          { label: 'Audit SEO et GEO', prix: '1 500 €' },
-          { label: 'Suivi mensuel, site vitrine local', prix: '650 €', detail: 'par mois' },
-          { label: 'Suivi mensuel, site plus grand ou marché plus disputé', prix: '1 200 €', detail: 'par mois' },
+          { label: 'Relevé de visibilité', prix: '190 €', detail: "déduit de l'audit commandé sous 30 jours" },
+          { label: 'Audit SEO et GEO', prix: '790 €' },
+          { label: 'Suivi local, site vitrine local', prix: '390 €', detail: 'par mois' },
+          { label: 'Suivi complet, site plus grand ou marché plus disputé', prix: '790 €', detail: 'par mois' },
         ],
       },
     ],
@@ -61,19 +61,19 @@ const data: OffreData = {
             '[Relevé de visibilité](/prestations/consultant-seo-geo#releve)',
             "Positions sur 20 recherches locales, fiche Google, réponses de 3 IA sur 10 questions, comparaison avec 3 concurrents, 5 actions classées. PDF et appel de 30 minutes. Déduit de l'audit commandé sous 30 jours",
             '5 jours ouvrés',
-            '390 €',
+            '190 €',
           ],
           [
             '[Audit SEO et GEO](/prestations/consultant-seo-geo)',
             "Technique, contenus, mots-clés, présence locale, citations dans les IA, plan d'action classé. Restitution dans vos locaux ou en visio",
             'annoncé pendant le diagnostic offert, avant tout engagement',
-            '1 500 €',
+            '790 €',
           ],
           [
             '[Accompagnement SEO mensuel](/accompagnement-seo)',
             'Mise en œuvre, contenus, fiche Google, relevé des IA, rapport et appel chaque mois',
             "chaque mois, préavis d'un mois",
-            '650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé',
+            '390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé',
           ],
         ],
       },
@@ -87,10 +87,10 @@ const data: OffreData = {
           nom: 'releve-visibilite',
           alt: "Dessin : Aurélien Page surligne un rapport, entouré de feuilles imprimées : une carte de recherche locale, un classement et des réponses d'IA. Par la fenêtre, des maisons à colombages de Rennes.",
         },
-        titre: 'Pas prêt pour un audit ? Commencez par le relevé à 390 €.',
+        titre: 'Pas prêt pour un audit ? Commencez par le relevé à 190 €.',
         texte:
           "En 5 jours ouvrés : vos positions sur 20 recherches rennaises, votre fiche Google, les réponses de 3 IA et 5 actions classées. Déduit de l'audit commandé sous 30 jours.",
-        lien: { href: '/contact?besoin=releve#ecrire', label: 'Commander le relevé à 390 €' },
+        lien: { href: '/contact?besoin=releve#ecrire', label: 'Commander le relevé à 190 €' },
       },
     },
     {
@@ -170,8 +170,8 @@ const data: OffreData = {
         {
           titre: 'Suivi mensuel (si vous le souhaitez)',
           duree: "chaque mois, préavis d'un mois",
-          livrable: 'rapport mensuel et appel',
-          texte: 'Mise en œuvre, suivi des positions et des citations dans les IA. Détail : [accompagnement SEO mensuel](/accompagnement-seo).',
+          livrable: 'compte rendu écrit et appel ou rendez-vous',
+          texte: 'Fiche Google tenue à jour, une page de service ou de ville par mois, contrôle technique, suivi des positions et des citations dans les IA. Détail des deux niveaux : [accompagnement SEO mensuel](/accompagnement-seo).',
         },
       ],
     },
@@ -204,7 +204,7 @@ const data: OffreData = {
   faq: [
     {
       q: 'Combien coûte un consultant SEO à Rennes ?',
-      a: "Chez moi, l'audit SEO et GEO coûte 1 500 € et le suivi mensuel 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé, sans engagement annuel. Le relevé de visibilité, à 390 €, permet de commencer plus petit. Les rendez-vous à Rennes et en Ille-et-Vilaine sont sans frais de déplacement. TVA non applicable, article 293 B du CGI. Ces prix sont les mêmes partout.",
+      a: "Chez moi, l'audit SEO et GEO coûte 790 € et le suivi mensuel 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé, sans engagement. Le relevé de visibilité, à 190 €, permet de commencer plus petit. Les rendez-vous à Rennes et en Ille-et-Vilaine sont sans frais de déplacement. TVA non applicable, article 293 B du CGI. Ces prix sont les mêmes partout.",
     },
     {
       q: 'Quelle différence entre un consultant SEO et une agence SEO à Rennes ?',
@@ -212,7 +212,7 @@ const data: OffreData = {
     },
     {
       q: 'Proposez-vous un audit SEO gratuit à Rennes ?',
-      a: "Le premier échange est gratuit : un diagnostic de 30 minutes, en visio ou par téléphone, où je vous donne 2 ou 3 actions prioritaires. Ce n'est pas un audit. Le relevé de visibilité coûte 390 €. L'audit SEO et GEO complet, avec rapport, plan d'action et restitution dans vos locaux à Rennes, coûte 1 500 €.",
+      a: "Le premier échange est gratuit : un diagnostic de 30 minutes, en visio ou par téléphone, où je vous donne 2 ou 3 actions prioritaires. Ce n'est pas un audit. Le relevé de visibilité coûte 190 €. L'audit SEO et GEO complet, avec rapport, plan d'action et restitution dans vos locaux à Rennes, coûte 790 €.",
     },
     {
       q: 'Vous déplacez-vous dans nos locaux à Rennes ?',
@@ -220,19 +220,19 @@ const data: OffreData = {
     },
     {
       q: 'Travaillez-vous le SEO local et la fiche Google ?',
-      a: "Oui. Sur une recherche comme « métier + Rennes », Google classe les établissements selon la pertinence, la distance et la notoriété. Je vérifie donc votre fiche Google Business Profile, la cohérence de vos coordonnées sur les annuaires, vos pages locales et vos avis. Le relevé à 390 € et l'audit à 1 500 € couvrent ce volet quand votre activité en dépend.",
+      a: "Oui. Sur une recherche comme « métier + Rennes », Google classe les établissements selon la pertinence, la distance et la notoriété. Je vérifie donc votre fiche Google Business Profile, la cohérence de vos coordonnées sur les annuaires, vos pages locales et vos avis. Le relevé à 190 € et l'audit à 790 € couvrent ce volet quand votre activité en dépend.",
     },
     {
       q: 'Faites-vous aussi le GEO à Rennes ?',
-      a: "Oui. Le GEO consiste à être cité dans les réponses de ChatGPT, Perplexity, Gemini ou des AI Overviews de Google. Je pose aux IA les questions de vos clients rennais et je relève qui est cité, à quelle fréquence, et pourquoi. Ce relevé fait partie de l'audit SEO et GEO à 1 500 € et du relevé de visibilité à 390 €.",
+      a: "Oui. Le GEO consiste à être cité dans les réponses de ChatGPT, Perplexity, Gemini ou des AI Overviews de Google. Je pose aux IA les questions de vos clients rennais et je relève qui est cité, à quelle fréquence, et pourquoi. Ce relevé fait partie de l'audit SEO et GEO à 790 € et du relevé de visibilité à 190 €.",
     },
     {
       q: 'Combien de temps avant de voir des résultats ?',
-      a: "Cela dépend de l'action. Google indique qu'une modification peut agir en quelques heures ou en plusieurs mois, et conseille d'attendre quelques semaines avant de juger. Une correction technique se voit vite ; une page réécrite se juge après quelques semaines ; la notoriété locale se construit sur des mois. Je conseille six mois de suivi avant de conclure.",
+      a: "Cela dépend de l'action. Google indique qu'une modification peut agir en quelques heures ou en plusieurs mois, et conseille d'attendre quelques semaines avant de juger. Une correction technique se voit vite ; une page réécrite se juge après quelques semaines ; la notoriété locale se construit sur des mois. Je vous conseille 3 mois de suivi pour juger des premiers effets, sans vous y obliger.",
     },
   ],
   liens: [
-    { href: '/accompagnement-seo', label: 'Accompagnement SEO mensuel : dès 650 € par mois' },
+    { href: '/accompagnement-seo', label: 'Accompagnement SEO mensuel : dès 390 € par mois' },
     { href: '/reponses/combien-coute-un-audit-seo', label: 'Combien coûte un audit SEO ?' },
     { href: '/consultant-geo-rennes', label: 'Consultant GEO à Rennes : être cité par ChatGPT et les IA' },
   ],
@@ -246,10 +246,10 @@ const data: OffreData = {
       { '@type': 'AdministrativeArea', name: 'Ille-et-Vilaine' },
     ],
     offers: [
-      offrePrix('Relevé de visibilité', 390),
-      offrePrix('Audit SEO et GEO', 1500),
-      offreMensuelle('Suivi SEO mensuel, site vitrine local', 650),
-      offreMensuelle('Suivi SEO mensuel, site plus grand ou marché plus disputé', 1200),
+      offrePrix('Relevé de visibilité', 190),
+      offrePrix('Audit SEO et GEO', 790),
+      offreMensuelle('Suivi SEO local, site vitrine local', 390, SUIVI_LOCAL_DESCRIPTION),
+      offreMensuelle('Suivi SEO complet, site plus grand ou marché plus disputé', 790, SUIVI_COMPLET_DESCRIPTION),
     ],
   },
   noeuds: [rennesNode],

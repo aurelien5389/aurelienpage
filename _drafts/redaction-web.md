@@ -6,7 +6,7 @@ meta-description: "Rédacteur web SEO à Rennes, ancien journaliste web : articl
 
 # Rédaction web SEO, à Rennes ou à distance
 
-**Rédaction web SEO** par un consultant SEO et GEO installé à Rennes, journaliste web et rédacteur de 2012 à 2019. J'écris des articles de blog, des pages de service et des briefs pour vos rédacteurs, pensés pour être trouvés sur Google et repris par ChatGPT, Perplexity et les AI Overviews. La rédaction est comprise dans le [suivi SEO mensuel](/accompagnement-seo) (650 € ou 1 200 € par mois, selon le volume de contenus). La rédaction s'inscrit le plus souvent dans un [accompagnement SEO mensuel](/accompagnement-seo).
+**Rédaction web SEO** par un consultant SEO et GEO installé à Rennes, journaliste web et rédacteur de 2012 à 2019. J'écris des articles de blog, des pages de service et des briefs pour vos rédacteurs, pensés pour être trouvés sur Google et repris par ChatGPT, Perplexity et les AI Overviews. La rédaction est comprise dans le [suivi SEO mensuel](/accompagnement-seo) (390 € ou 790 € par mois, selon le volume de contenus). La rédaction s'inscrit le plus souvent dans un [accompagnement SEO mensuel](/accompagnement-seo).
 
 ## Qu'est-ce que la rédaction web SEO ?
 
@@ -51,7 +51,7 @@ Google demande que l'auteur d'un contenu soit identifiable et que l'usage de l'a
 ## Questions fréquentes
 
 **Quel est votre tarif pour un article de blog ?**
-La rédaction n'est pas vendue à l'article : elle est comprise dans le suivi SEO mensuel, à 650 € par mois pour un site vitrine local et 1 200 € par mois pour un site plus grand ou un marché plus disputé (TVA non applicable, article 293 B du CGI). Les clients en accompagnement mensuel ont un volume d'articles compris dans leur forfait.
+La rédaction n'est pas vendue à l'article : elle est comprise dans le suivi SEO mensuel, à 390 € par mois pour un site vitrine local et 790 € par mois pour un site plus grand ou un marché plus disputé (TVA non applicable, article 293 B du CGI). Les clients en accompagnement mensuel ont un volume d'articles compris dans leur forfait.
 
 **Rédigez-vous sur tous les sujets ?**
 Surtout sur le digital, le marketing, le SEO, la tech, le B2B et les services aux entreprises. Sur les sujets réglementés (santé, droit, finance), j'écris à partir de vos éléments et vous validez le fond avant publication. Ma formation en droit du numérique aide à lire vos sources, pas à les remplacer.

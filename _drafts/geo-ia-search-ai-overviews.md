@@ -49,7 +49,7 @@ Ce que j'applique sur les sites que je suis :
 
 Prenons une page de tarifs qui commence ainsi : « Le SEO est un investissement stratégique pour toute entreprise qui souhaite développer sa visibilité… ». Trois phrases plus loin, toujours aucun prix. Pour l'IA, rien à citer.
 
-Réécrite, la même page commence par : « Un audit SEO et GEO coûte 1 500 €, prix ferme. Le prix comprend l'analyse technique, les contenus et le volet GEO. » Puis un tableau par taille de site, puis les explications. Le premier paragraphe peut désormais être repris tel quel dans une réponse. C'est exactement ce que j'ai fait sur les fiches de ce site.
+Réécrite, la même page commence par : « Un audit SEO et GEO coûte 790 €, prix ferme. Le prix comprend l'analyse technique, les contenus et le volet GEO. » Puis un tableau par taille de site, puis les explications. Le premier paragraphe peut désormais être repris tel quel dans une réponse. C'est exactement ce que j'ai fait sur les fiches de ce site.
 
 ## Comment savoir si vous êtes cité ?
 
