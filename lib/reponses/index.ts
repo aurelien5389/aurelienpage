@@ -26,6 +26,8 @@ import coutAuditGeo from './combien-coute-un-audit-geo'
 import coutBacklink from './combien-coute-un-backlink'
 import tarifAds from './tarif-consultant-google-ads'
 import referencementLocal from './qu-est-ce-que-le-referencement-local'
+import netlinking from './qu-est-ce-que-le-netlinking'
+import attributsLiens from './lien-dofollow-nofollow-sponsored'
 
 export const REPONSES: Reponse[] = [
   quEstCeQueLeGeo,
@@ -36,6 +38,8 @@ export const REPONSES: Reponse[] = [
   coutSuivi,
   coutAuditGeo,
   coutBacklink,
+  netlinking,
+  attributsLiens,
   robotsIa,
   llmsTxt,
   contenuIa,

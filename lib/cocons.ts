@@ -152,7 +152,12 @@ export const COCONS: Cocon[] = [
     mere: { href: '/netlinking-relations-presse', label: 'Netlinking : achat de liens et de citations pour les IA' },
     pages: [
       { href: '/blog/audit-netlinking', label: 'Comment faire un audit netlinking ?' },
+      { href: '/reponses/qu-est-ce-que-le-netlinking', label: "Qu'est-ce que le netlinking ?" },
+      { href: '/blog/choisir-plateforme-netlinking', label: 'Comment choisir une plateforme de netlinking ?' },
+      { href: '/blog/acheter-backlinks-risques-google', label: 'Acheter des backlinks : quels risques avec Google ?' },
+      { href: '/blog/mentions-marque-citations-ia', label: 'Comment être cité dans les médias que reprennent les IA ?' },
       { href: '/reponses/combien-coute-un-backlink', label: 'Combien coûte un backlink ?' },
+      { href: '/reponses/lien-dofollow-nofollow-sponsored', label: 'Quelle différence entre un lien dofollow, nofollow et sponsored ?' },
     ],
     fiche: { href: '/netlinking-relations-presse', label: 'Netlinking : achat de liens et de citations pour les IA' },
     local: [RENNES, LAVAL],

@@ -12,6 +12,19 @@ export interface InternalLink {
 // Les liens du même dossier sont déjà dans CoconNav ; BlogPostLayout les retire de cette liste.
 // Clé = slug de l'article (/blog/[slug]). Les questions finissent par « ? ».
 const BLOG_RELATED: Record<string, InternalLink[]> = {
+  // Dossier « Netlinking et citations » : vers l'audit, le GEO et les tarifs
+  'choisir-plateforme-netlinking': [
+    { href: '/blog/audit-seo', label: 'Audit SEO : la méthode complète, étape par étape' },
+    { href: '/cout-prestation-seo', label: "Tarif d'un consultant SEO : mes prix et ceux du marché" },
+  ],
+  'acheter-backlinks-risques-google': [
+    { href: '/blog/audit-seo', label: 'Audit SEO : la méthode complète, étape par étape' },
+    { href: '/accompagnement-seo', label: 'Accompagnement SEO mensuel : suivi local ou complet' },
+  ],
+  'mentions-marque-citations-ia': [
+    { href: '/reponses/comment-etre-cite-par-chatgpt-et-perplexity', label: 'Comment être cité par ChatGPT, Perplexity et Claude ?' },
+    { href: '/prestations/audit-geo', label: 'Audit GEO : votre entreprise est-elle citée par les IA ?' },
+  ],
   // Dossier « Organismes de formation » : vers la publicité, le GEO et l'audit
   'remplir-session-formation': [
     { href: '/blog/google-ads-ou-seo', label: 'Google Ads ou SEO : par quoi commencer ?' },
