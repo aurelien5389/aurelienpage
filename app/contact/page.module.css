@@ -1,4 +1,4 @@
-/* Page /contact — fil d'Ariane au-dessus du composant Contact. */
+/* Page /contact : en-tête, diagnostic offert, formulaire (components/Contact), coordonnées, étapes. Unités px. */
 
 .contactPageMain {
   padding-top: 0;
@@ -36,12 +36,224 @@
   color: var(--color-off-white);
 }
 
+.inner {
+  max-width: 1120px;
+  margin-inline: auto;
+  padding: 32px 16px 64px;
+  display: grid;
+  gap: 40px;
+}
+
+.entete {
+  display: grid;
+  gap: 8px;
+}
+
+.h1 {
+  margin: 0;
+  font-size: 34px;
+  line-height: 1.15;
+  color: var(--color-encre);
+}
+
+.sousTitre {
+  margin: 0;
+  font-size: 18px;
+  color: var(--color-encre-2);
+}
+
+.h2 {
+  margin: 0;
+  font-size: 26px;
+  line-height: 1.2;
+  color: var(--color-encre);
+}
+
+.h3 {
+  margin: 0 0 14px;
+  font-size: 20px;
+  line-height: 1.25;
+  color: var(--color-encre);
+}
+
+/* Diagnostic offert */
+.diagnostic {
+  display: grid;
+  gap: 24px;
+  align-items: center;
+  padding: 24px 20px;
+  border-radius: var(--rayon);
+  background: var(--color-surface);
+  border: 1px solid var(--color-bord);
+}
+
+.diagnosticTexte {
+  display: grid;
+  gap: 14px;
+  justify-items: start;
+}
+
+.liste {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.point {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: 17px;
+  color: var(--color-encre);
+}
+
+.point :global(.ico) {
+  color: var(--color-accent);
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+.ligne {
+  margin: 0;
+  font-size: 17px;
+  color: var(--color-encre-2);
+}
+
+.mention {
+  margin: 0;
+  font-size: 14px;
+  color: var(--color-encre-2);
+}
+
+.dessin {
+  max-width: 560px;
+  justify-self: center;
+}
+
+/* Formulaire et colonne latérale */
+.grille {
+  display: grid;
+  gap: 40px;
+}
+
+.grille > * {
+  min-width: 0;
+}
+
+.cote {
+  display: grid;
+  gap: 20px;
+  align-content: start;
+}
+
+.carte {
+  padding: 22px 20px;
+  border: 1px solid var(--color-bord);
+  border-radius: var(--rayon);
+  background: var(--color-surface);
+}
+
+.coords {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 16px;
+}
+
+.coord {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  min-width: 0;
+}
+
+.coord :global(.ico) {
+  color: var(--color-accent);
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.coord > * {
+  min-width: 0;
+}
+
+.coordLien {
+  display: inline-block;
+  min-height: 32px;
+  font-weight: 700;
+  font-size: 17px;
+  color: var(--color-encre);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.coordLien:hover {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.coordNote,
+.coordTexte {
+  margin: 0;
+  font-size: 16px;
+  color: var(--color-encre-2);
+}
+
+.etapes {
+  margin: 0;
+  padding-left: 22px;
+  display: grid;
+  gap: 10px;
+  font-size: 16px;
+  color: var(--color-encre);
+}
+
+.masque {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 @media (min-width: 640px) {
-  .contactPageMain {
-    padding-top: 0;
-  }
   .filInner {
     padding-inline: 24px;
+  }
+  .inner {
+    padding-inline: 24px;
+  }
+  .diagnostic {
+    padding: 32px;
+  }
+}
+
+@media (min-width: 900px) {
+  .inner {
+    padding-top: 48px;
+    padding-bottom: 88px;
+    gap: 56px;
+  }
+  .h1 {
+    font-size: 42px;
+  }
+  .h2 {
+    font-size: 30px;
+  }
+  .diagnostic {
+    grid-template-columns: 1fr 1fr;
+  }
+  .grille {
+    grid-template-columns: 1.3fr 0.7fr;
+    gap: 48px;
   }
 }
 

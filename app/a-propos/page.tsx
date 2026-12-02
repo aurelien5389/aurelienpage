@@ -1,52 +1,68 @@
 import type { Metadata } from 'next'
-import { seoTitle } from '@/lib/titles'
-import Image from 'next/image'
 import Link from 'next/link'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
-import DiagnosticCTA from '@/components/DiagnosticCTA'
+import DiagnosticCTA, { CALENDLY_URL } from '@/components/DiagnosticCTA'
+import Illustration from '@/components/Illustration'
 import JsonLd from '@/components/JsonLd'
+import { CONTACT } from '@/config/contact'
 import { SITE_URL, PERSON_ID, breadcrumbSchema, pageGraph } from '@/lib/schema'
 import { getContentDates, formatMonthYear } from '@/lib/content-dates'
-import Icon from '@/components/Icon'
 import styles from './page.module.css'
 
+// Page auteur. Textes : refonte 2027, lot 1, partie 7. Porte le lien vers jesuisnumerique.fr : à garder.
 const PATH = '/a-propos'
-const TITLE = 'Aurélien Page, consultant SEO et GEO à Laval et Rennes'
+// Le title commence déjà par la marque : pas de seoTitle(), pour ne jamais la doubler.
+const TITLE = 'Aurélien Page, consultant SEO et Google Ads à Laval'
 const DESCRIPTION =
-  "Parcours, formations et méthode d'Aurélien Page, consultant SEO, GEO et SEA à Laval et Rennes, formateur SEO et GEO, fondateur d'Audiaa et créateur de Balise."
+  'Journaliste web puis consultant SEO depuis 2020, formé au media buying (Ades Bootcamp). Basé entre Rennes et Laval. Parcours, méthode et outils.'
 
 export const metadata: Metadata = {
-  title: seoTitle(TITLE),
+  title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: `${SITE_URL}${PATH}` },
-  openGraph: { title: seoTitle(TITLE), description: DESCRIPTION, url: `${SITE_URL}${PATH}`, type: 'profile' },
+  openGraph: { title: TITLE, description: DESCRIPTION, url: `${SITE_URL}${PATH}`, type: 'profile' },
 }
 
+// Le nom et le secteur de l'employeur ne figurent nulle part.
 const PARCOURS = [
   {
     periode: '2012 à 2019',
-    role: 'Journaliste web, rédacteur web et content manager',
-    texte: "Rédaction pour le web, calendrier éditorial, encadrement d'une équipe de rédacteurs, optimisation SEO des contenus.",
+    role: 'Journaliste web, rédacteur web et responsable de contenus',
+    texte: "Rédaction pour le web, calendrier éditorial, encadrement d'une équipe de rédacteurs, optimisation des contenus pour Google.",
   },
   {
-    periode: '2020 à 2024',
-    role: 'Consultant SEO et SEA, en agence, pour un groupe de presse professionnelle et en freelance',
-    texte: 'Audits SEO complets, stratégies de contenu, SEO de sites média à fort trafic, campagnes Google Ads et Meta Ads, tableaux de bord de suivi.',
+    // À CONFIRMER par Aurélien : « sites média à fort trafic » (repris du code actuel, sans le contexte « en agence »).
+    periode: 'Depuis 2020',
+    role: 'Consultant SEO',
+    texte: 'Audits SEO, stratégies de contenu, SEO de sites média à fort trafic, tableaux de bord de suivi.',
   },
   {
     periode: 'Depuis 2024',
-    role: 'Web marketing et contenu dans un organisme de formation, et missions de consultant',
-    texte: 'Stratégie SEO, campagnes Google Ads, landing pages, automatisations, reporting. En parallèle : consultant SEO, GEO et SEA, formateur, fondateur d’Audiaa.',
+    role: 'Responsable marketing salarié',
+    texte: 'Google Ads géré avec un vrai budget, pages d’arrivée, suivi des conversions, reporting. En parallèle : consultant SEO et GEO.',
+  },
+  {
+    // À CONFIRMER par Aurélien : libellé de la période (brief : freelance à temps plein au 1er janvier 2027).
+    periode: 'À partir de janvier 2027',
+    role: 'Consultant indépendant à temps plein',
+    texte: 'Référencement (SEO et GEO) et publicité Google Ads pour les PME de Rennes, de Laval et du Grand Ouest.',
   },
 ]
 
-const FORMATIONS = [
-  { titre: 'Master 2 Management des médias', ecole: 'IEP de Rennes et Université Rennes 1', annee: '2011-2012' },
-  { titre: 'Master 2 Droit du numérique', ecole: 'Université de Strasbourg', annee: '2014-2015' },
-  { titre: 'Chef de projet en transformation digitale', ecole: 'Formation continue', annee: '2019' },
-  { titre: 'Expert SEO et media buying (Google Ads, Meta Ads)', ecole: '301 Ades Bootcamp', annee: '2021-2022 et 2024' },
-  { titre: 'AI Search et GEO', ecole: 'FormaSEO', annee: '' },
+const FORMATIONS: { titre: string; detail: string }[] = [
+  { titre: 'Master 2 Management des médias', detail: 'IEP de Rennes et Université Rennes 1 (2011-2012)' },
+  { titre: 'Master 2 Droit du numérique', detail: 'Université de Strasbourg (2014-2015)' },
+  { titre: 'Chef de projet en transformation digitale', detail: 'formation continue (2019)' },
+  { titre: 'Formé au media buying', detail: '(Ades Bootcamp), avec attestation de réussite' },
+  { titre: 'AI Search et GEO', detail: 'FormaSEO' },
+]
+
+const NE_FAIS_PAS = [
+  'Je ne promets ni position sur Google, ni citation par une IA, ni nombre de contacts en publicité.',
+  'Je n’impose pas de contrat annuel : tous mes suivis se résilient avec un préavis d’un mois.',
+  'Je ne garde pas vos comptes : Google Ads, Google Analytics et vos tableaux de bord restent à votre nom.',
+  'Je ne travaille pas avec une équipe cachée : je fais le travail moi-même. Pour un très gros volume de contenus, je vous conseillerai plutôt une agence.',
 ]
 
 export default function AProposPage() {
@@ -73,27 +89,38 @@ export default function AProposPage() {
           </nav>
 
           <header className={styles.apEntete}>
-            <Image src="/aurelien-illustre.jpg" alt="Portrait dessiné d'Aurélien Page" width={96} height={96} className={styles.apPhoto} priority />
-            <div>
-              <h1 className={styles.apH1}>Aurélien Page, consultant SEO, GEO et SEA à Laval et Rennes</h1>
-              <p className={styles.apResume}>
-                J&apos;aide les entreprises à être trouvées sur Google et citées par les IA : ChatGPT, Perplexity,
-                Gemini, Claude et les AI Overviews. Je réalise des <strong>audits SEO et GEO</strong>, j&apos;accompagne
-                des sites au mois, je pilote des campagnes Google Ads et je forme des équipes. Basé à Laval, où est mon siège, et à Rennes, je
-                travaille à distance et en déplacement.
-              </p>
-              <p className={styles.apMaj}>
-                Mis à jour en <time dateTime={dates.modified}>{formatMonthYear(dates.modified)}</time>
-              </p>
+            <h1 className={styles.apH1}>Aurélien Page, consultant SEO et Google Ads entre Rennes et Laval</h1>
+            <p className={styles.apResume}>
+              Aurélien Page, consultant SEO et Google Ads basé entre Rennes et Laval (siège à Laval, Mayenne).
+              J&apos;aide les PME locales à être trouvées sur Google, citées par les IA comme ChatGPT ou Perplexity, et à
+              obtenir des demandes par Google Ads.
+            </p>
+            <div className={styles.apActions}>
+              <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="btn btn-primaire" data-cta-principal>
+                Réserver mon diagnostic offert
+                <span className={styles.srOnly}> (ouvre Calendly dans un nouvel onglet)</span>
+              </a>
             </div>
+            <p className={styles.apMaj}>
+              Mis à jour en <time dateTime={dates.modified}>{formatMonthYear(dates.modified)}</time>
+            </p>
           </header>
+
+          <div className={styles.apDessin}>
+            <Illustration
+              nom="a-propos"
+              alt="Dessin à l'encre et à l'aquarelle : Aurélien Page à son bureau, carnet et ordinateur ouverts, devant une carte où deux repères reliés par un pointillé marquent Rennes et Laval."
+              prioritaire
+              sizes="(min-width: 768px) 736px, 100vw"
+            />
+          </div>
 
           <section className={styles.apSection}>
             <h2 className={styles.apH2}>Quel est mon parcours ?</h2>
             <p className={styles.apPara}>
               Je suis venu au référencement par l&apos;écriture. Journaliste web puis rédacteur, j&apos;ai d&apos;abord
               cherché à comprendre pourquoi un article était trouvé et un autre non. C&apos;est resté ma façon de
-              travailler : partir du contenu et de la question du lecteur, puis régler la technique.
+              travailler : partir de la question du lecteur, puis régler la technique.
             </p>
             <ol className={styles.apFrise}>
               {PARCOURS.map((p) => (
@@ -107,15 +134,27 @@ export default function AProposPage() {
           </section>
 
           <section className={styles.apSection}>
-            <h2 className={styles.apH2}>Quelles sont mes formations ?</h2>
+            <h2 className={styles.apH2}>Quelles formations ai-je suivies ?</h2>
             <ul className={styles.apListe}>
               {FORMATIONS.map((f) => (
                 <li key={f.titre}>
-                  <strong>{f.titre}</strong>, {f.ecole}
-                  {f.annee && <> ({f.annee})</>}
+                  <strong>{f.titre}</strong>
+                  {f.detail.startsWith('(') ? ' ' : ', '}
+                  {f.detail}
                 </li>
               ))}
             </ul>
+          </section>
+
+          <section className={styles.apSection}>
+            <h2 className={styles.apH2}>Vous êtes une agence ?</h2>
+            <p className={styles.apPara}>
+              Je travaille aussi en renfort pour des agences, comme consultant SEO ou comme media buyer sur Google Ads,
+              sans toucher à votre relation client. Écrivez-moi en deux lignes.
+            </p>
+            <Link href="/contact?besoin=autre#formulaire" className="btn btn-secondaire">
+              Écrire en deux lignes
+            </Link>
           </section>
 
           <section className={styles.apSection}>
@@ -123,11 +162,10 @@ export default function AProposPage() {
             <p className={styles.apPara}>
               Chaque recommandation s&apos;appuie sur une source officielle (documentation de Google, de Bing,
               d&apos;OpenAI, d&apos;Anthropic, de Perplexity, textes de loi) ou sur une mesure faite sur votre site.
-              Je ne promets ni position ni nombre de citations. J&apos;explique chaque choix, pour que les équipes
-              comprennent ce qui est fait et montent en compétences.
+              J&apos;explique chaque choix, pour que votre équipe comprenne ce qui est fait.
             </p>
             <p className={styles.apPara}>
-              Mes réponses aux questions les plus fréquentes sont publiées, avec leurs sources, dans la rubrique{' '}
+              Mes réponses aux questions les plus fréquentes sont publiées avec leurs sources dans la rubrique{' '}
               <Link href="/reponses" className={styles.apLien}>Réponses SEO et GEO</Link>.
             </p>
           </section>
@@ -135,32 +173,40 @@ export default function AProposPage() {
           <section className={styles.apSection}>
             <h2 className={styles.apH2}>Qu&apos;est-ce que Balise ?</h2>
             <p className={styles.apPara}>
-              <strong>Balise</strong> est l&apos;outil de suivi SEO et GEO que j&apos;ai construit. Il pose une liste
-              de questions aux IA, enregistre leurs réponses et les sources citées, calcule la part de voix, et croise
-              ces relevés avec les données de la Search Console et de DataForSEO. Il me sert à répéter exactement la
-              même mesure d&apos;un mois sur l&apos;autre, lors des{' '}
-              <Link href="/prestations/audit-geo" className={styles.apLien}>audits GEO</Link>.
+              Balise est l&apos;outil de suivi SEO et GEO que j&apos;ai construit. Il pose une liste de questions aux
+              IA, enregistre leurs réponses et les sources citées, calcule la part de voix, et croise ces relevés avec
+              les données de la Search Console et de DataForSEO. Il me sert à répéter exactement la même mesure
+              d&apos;un mois sur l&apos;autre, pour le{' '}
+              <Link href="/prestations/consultant-seo-geo#releve" className={styles.apLien}>relevé de visibilité</Link>,
+              les audits et le suivi.
             </p>
           </section>
 
           <section className={styles.apSection}>
-            <h2 className={styles.apH2}>Quel lien avec Audiaa ?</h2>
-            <p className={styles.apPara}>
-              J&apos;ai fondé <a href="https://www.audiaa.fr" className={styles.apLien}>Audiaa</a>, une agence IA et
-              No Code à Rennes. Les rôles sont séparés : ce site porte le <strong>SEO, le GEO et le SEA</strong> ;
-              Audiaa porte l&apos;IA appliquée, le No Code et l&apos;automatisation (Make, n8n, agents IA, formations
-              No Code).
-            </p>
+            <h2 className={styles.apH2}>Ce que je ne fais pas</h2>
+            <ul className={styles.apListe}>
+              {NE_FAIS_PAS.map((t) => (
+                <li key={t}>{t}</li>
+              ))}
+            </ul>
           </section>
 
           <section className={styles.apSection}>
-            <h2 className={styles.apH2}>Comment me contacter ?</h2>
+            <h2 className={styles.apH2}>Où me trouver ?</h2>
             <p className={styles.apPara}>
-              Par le <Link href="/contact" className={styles.apLien}>formulaire de contact</Link>, sur{' '}
+              Basé entre Rennes et Laval, avec mon siège à Laval (Mayenne). Rendez-vous sans frais de déplacement en
+              Ille-et-Vilaine et en Mayenne, à distance ailleurs. Pages :{' '}
+              <Link href="/consultant-seo-rennes" className={styles.apLien}>Rennes</Link> ·{' '}
+              <Link href="/consultant-seo-laval" className={styles.apLien}>Laval</Link>.
+            </p>
+            <p className={styles.apPara}>
+              Par téléphone au <a href={CONTACT.telHref} className={styles.apLien}>{CONTACT.telAffiche}</a>, par
+              e-mail à <a href={`mailto:${CONTACT.email}`} className={styles.apLien}>{CONTACT.email}</a>, par le{' '}
+              <Link href="/contact" className={styles.apLien}>formulaire de contact</Link>, ou sur{' '}
               <a href="https://www.linkedin.com/in/aurelienpage" className={styles.apLien} target="_blank" rel="noopener noreferrer">
                 LinkedIn
               </a>
-              , ou en réservant directement un diagnostic offert de 30 minutes.
+              .
             </p>
             <p className={styles.apPara}>
               Je suis aussi référencé dans l&apos;annuaire des experts du digital{' '}
@@ -169,14 +215,17 @@ export default function AProposPage() {
               </a>
               , à la rubrique des consultants SEO de Rennes.
             </p>
+          </section>
+
+          <section className={styles.apSection}>
+            <h2 className={styles.apH2}>Quel lien avec Audiaa ?</h2>
             <p className={styles.apPara}>
-              <a href="/cv-aurelien-page.pdf.pdf" download className="btn btn-secondaire">
-                <Icon name="download" size={18} /> Télécharger mon CV (PDF)
-              </a>
+              Audiaa (<a href="https://www.audiaa.fr" className={styles.apLien}>audiaa.fr</a>) est mon autre activité,
+              consacrée au conseil et à la formation sur Claude. Ce site porte le référencement (SEO et GEO) et la
+              publicité Google Ads ; Audiaa porte l&apos;usage de l&apos;IA au travail.
             </p>
           </section>
         </div>
-
       </main>
       <DiagnosticCTA variant="section" />
       <Footer />

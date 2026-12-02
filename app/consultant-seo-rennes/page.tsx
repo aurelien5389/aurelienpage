@@ -1,17 +1,19 @@
 import type { Metadata } from 'next'
 import { seoTitle } from '@/lib/titles'
-import FicheLayout, { type FicheData } from '@/components/FicheLayout'
+import { OffreLayout, type OffreData } from '@/components/FicheLayout'
 import { getContentDates } from '@/lib/content-dates'
-import { getCityLinks } from '@/lib/internal-links'
-import { SRC, PARCOURS, BALISE, METHODE, DIAGNOSTIC, DEMARRAGE, FINANCEMENT_CONSEIL } from '@/lib/fiche-commun'
+import { SRC, offrePrix, offreMensuelle } from '@/lib/fiche-commun'
 import { S } from '@/lib/reponses/sources'
 import { rennesNode } from '@/lib/schema'
 
+// Page protégée (lien suivi de jesuisnumerique.fr) : même adresse, même sujet.
+// Textes : refonte/textes-lot-1.md, partie 2.
+
 const PATH = '/consultant-seo-rennes'
 const URL = `https://aurelienpage.fr${PATH}`
-const TITLE = 'Consultant SEO à Rennes · Aurélien Page, freelance SEO et GEO'
+const TITLE = 'Consultant SEO freelance à Rennes, audit à 1 500 €'
 const DESCRIPTION =
-  'Consultant SEO freelance à Rennes : audit SEO et GEO de 800 à 2 500 €, suivi mensuel dès 500 €, SEO local, formation. Sur place ou à distance. Diagnostic offert.'
+  'Consultant SEO à Rennes : audit SEO et GEO à 1 500 €, suivi dès 650 € par mois, rendez-vous sur place. Prix affichés, diagnostic offert de 30 minutes.'
 
 export const metadata: Metadata = {
   title: seoTitle(TITLE),
@@ -20,227 +22,222 @@ export const metadata: Metadata = {
   openGraph: { title: seoTitle(TITLE), description: DESCRIPTION, url: URL },
 }
 
-// Villes proches (maillage entre pages locales) + villes bretonnes et voisines
-const ZONES = [
-  ...getCityLinks('rennes').map((l) => ({ href: l.href, label: l.label.replace('Consultant SEO à ', '') })),
-  { href: '/consultant-seo-nantes', label: 'Nantes' },
-  { href: '/consultant-seo-laval', label: 'Laval' },
-  { href: '/consultant-seo-dinard', label: 'Dinard' },
-  { href: '/consultant-seo-bretagne', label: 'Toute la Bretagne' },
-  { href: '/consultant-seo-pays-de-la-loire', label: 'Pays de la Loire' },
-  { href: '/zones-intervention', label: "Toutes les zones d'intervention" },
-]
-
-const data: FicheData = {
+const data: OffreData = {
   path: PATH,
-  parent: { name: 'Consultant SEO & GEO', path: '/prestations/consultant-seo-geo' },
+  parent: { name: 'Consultant SEO', path: '/prestations/consultant-seo-geo' },
   nom: 'Rennes',
+  etiquette: 'Rennes · Ille-et-Vilaine · rendez-vous sans frais de déplacement',
   h1: 'Consultant SEO freelance à Rennes',
   resume:
-    "**Quel consultant SEO à Rennes ?** Je suis **consultant SEO et GEO freelance**, installé à Rennes, avec le siège de mon entreprise à Laval. Audit SEO et GEO de 800 à 2 500 € selon la taille du site, suivi mensuel de 500 à 2 000 €, formations dès 300 € les 2 h. Premier échange : un diagnostic offert de 30 minutes, en visioconférence ou autour d'un café à Rennes.",
-  identite: [
-    { label: 'Public', valeur: 'Entreprises rennaises et bretonnes : PME, e-commerce, organismes de formation, cabinets, médias, collectivités' },
-    { label: 'Prérequis', valeur: 'Un site en ligne' },
-    { label: 'Durée', valeur: 'Audit : délai précisé dans le devis selon la taille du site. Suivi : mensuel, sans contrat annuel imposé' },
-    { label: 'Format', valeur: 'Sur place à Rennes et dans un rayon d’une heure (Saint-Malo, Vitré, Fougères, Redon…), ou à distance' },
-    { label: 'Zone', valeur: 'Rennes, Rennes Métropole, Ille-et-Vilaine, Bretagne. Au-delà : à distance, ou en déplacement avec frais en supplément' },
-    { label: 'Adresse', valeur: 'Rennes (35000). Rendez-vous dans vos locaux, autour d’un café à Rennes ou en visioconférence. Siège de l’entreprise à Laval (Mayenne)' },
-    {
-      label: 'Tarif',
-      valeur:
-        '**Audit SEO et GEO : 800 à 2 500 €** selon la taille du site. **Suivi mensuel : 500 à 2 000 € par mois**, au-delà sur devis. Formations SEO et GEO : 300 € les 2 h, 900 € la journée. Devis détaillé avant toute intervention',
-    },
-    { label: 'Financement', valeur: FINANCEMENT_CONSEIL },
-    {
-      label: 'Livrables',
-      valeur:
-        "Rapport d'audit avec actions classées par priorité, relevé de visibilité dans les IA, plan d'action. En suivi : optimisations ou recommandations prêtes à appliquer, reporting mensuel",
-    },
-  ],
-  pourquoiTitre: 'Pourquoi un consultant SEO à Rennes ?',
-  pourquoi: [
-    "Pour se voir. Un audit se restitue mieux autour d'une table, avec votre équipe technique et vos rédacteurs, qu'en pièce jointe. Je me déplace dans vos locaux à Rennes et en Ille-et-Vilaine pour la restitution et les points importants, le reste se fait à distance.",
-    `Pour choisir en connaissance de cause. Google conseille de demander à un prestataire SEO des exemples de travaux, s'il respecte les Google Search Essentials et quels résultats il attend, dans quel délai ([Google Search Central](${SRC.googleSeo.href})). Le diagnostic offert sert à cela, et je ne promets ni position ni nombre de citations.`,
-    `Pour couvrir Google et les IA en même temps. Les entreprises rennaises que je rencontre sont souvent bien placées sur Google et absentes des réponses de ChatGPT ou de Perplexity. Google rappelle qu'aucune optimisation spéciale n'est nécessaire pour ses fonctionnalités IA : une page indexée et éligible à un extrait suffit ([Google Search Central](${SRC.googleIa.href})). Le reste se joue sur l'accès des robots des IA et le format des pages, ce que l'audit vérifie.`,
-  ],
-  sections: [
-    {
-      id: 'prestations',
-      titre: 'Quelles prestations SEO à Rennes, et à quel prix ?',
-      paragraphes: [
-        "Tout commence par un audit, parce qu'on ne règle pas un site sans l'avoir mesuré. Vous choisissez ensuite ce que vous appliquez seul et ce que vous me confiez.",
-      ],
-      tableau: {
-        colonnes: ['Prestation', 'Ce que vous obtenez', 'Tarif'],
+    "Consultant SEO à Rennes, je réalise l'audit SEO et GEO de votre site pour 1 500 €, puis un suivi à 650 € ou 1 200 € par mois si vous le souhaitez. Le but : sortir quand un client tape votre métier et « Rennes » sur Google, ou pose la question à une IA. Premier échange : un diagnostic offert de 30 minutes.",
+  presence:
+    'Basé entre Rennes et Laval (siège à Laval, Mayenne). Rendez-vous dans vos locaux à Rennes et en Ille-et-Vilaine, sans frais de déplacement.',
+  carte: {
+    titre: 'Mes prix à Rennes',
+    groupes: [
+      {
         lignes: [
+          { label: 'Diagnostic', prix: 'Offert', detail: '30 minutes' },
+          { label: 'Relevé de visibilité', prix: '390 €', detail: "déduit de l'audit commandé sous 30 jours" },
+          { label: 'Audit SEO et GEO', prix: '1 500 €' },
+          { label: 'Accompagnement SEO mensuel', prix: '650 € ou 1 200 €', detail: 'par mois' },
+        ],
+      },
+    ],
+  },
+  blocs: [
+    {
+      type: 'section',
+      id: 'prix',
+      titre: 'Combien coûte un consultant SEO à Rennes ?',
+      chapeau: 'Les mêmes prix pour tous, affichés avant le premier appel. Le rendez-vous à Rennes ne coûte rien de plus.',
+      tableau: {
+        colonnes: ['Offre', 'Ce que vous recevez', 'Délai', 'Prix'],
+        lignes: [
+          ['Diagnostic', '30 minutes en visio ou par téléphone, 2 ou 3 actions prioritaires', 'sous 48 h ouvrées après votre demande', 'Offert'],
+          [
+            '[Relevé de visibilité](/prestations/consultant-seo-geo#releve)',
+            'Positions sur 20 recherches locales, fiche Google, réponses de 3 IA sur 10 questions, comparaison avec 3 concurrents, 5 actions classées. PDF et appel de 30 minutes',
+            '5 jours ouvrés',
+            "390 €, déduit de l'audit commandé sous 30 jours",
+          ],
+          // À confirmer : délai de livraison de l'audit (« annoncé au diagnostic » en attendant)
           [
             '[Audit SEO et GEO](/prestations/consultant-seo-geo)',
-            "Blocages techniques, mots-clés, contenus, liens, visibilité dans les IA, puis un plan d'action classé par priorité",
-            '800 à 2 500 € selon la taille du site',
+            "Technique, contenus, mots-clés, présence locale, citations dans les IA, plan d'action classé. Restitution dans vos locaux ou en visio",
+            'annoncé au diagnostic',
+            '1 500 €',
           ],
           [
             '[Accompagnement SEO mensuel](/accompagnement-seo)',
-            'Mise en œuvre, suivi des positions et des citations dans les IA, reporting mensuel, sans contrat annuel imposé',
-            '500 à 2 000 € par mois',
-          ],
-          [
-            'Référencement local',
-            "Fiche Google Business Profile, cohérence des coordonnées sur les annuaires, pages locales, avis",
-            "Compris dans l'audit ou le suivi quand votre activité en dépend",
-          ],
-          [
-            '[Rédaction web SEO](/redaction-web)',
-            'Articles et pages de service écrits pour vos lecteurs, pour Google et pour les IA',
-            "150 à 350 € l'article",
-          ],
-          [
-            '[Formation SEO](/formation-seo)',
-            'Modules de 2 à 4 heures sur votre propre site, en individuel ou en équipe',
-            'Sur devis',
-          ],
-          [
-            '[Google Ads](/prestations/traffic-manager-sea)',
-            'Création, reprise et pilotage de campagnes, suivi des conversions',
-            'Sur devis',
+            'Mise en œuvre, contenus, fiche Google, relevé des IA, rapport et appel chaque mois',
+            "chaque mois, préavis d'un mois",
+            '650 € ou 1 200 € par mois',
           ],
         ],
       },
       suite: [
-        'Ce qui fait varier ces prix (taille du site, concurrence, part de mise en œuvre) est expliqué dans [combien coûte une prestation SEO](/cout-prestation-seo).',
+        "**Ce qui n'est pas compris** : la création ou la refonte de votre site, l'achat de liens, la publicité.",
+        'TVA non applicable, article 293 B du CGI.',
+        '[Ce qui fait varier le prix d\'une prestation SEO, et les repères du marché](/cout-prestation-seo)',
       ],
+      encart: {
+        titre: 'Pas prêt pour un audit ? Commencez par le relevé à 390 €.',
+        paragraphes: [
+          'En 5 jours ouvrés, vous savez où vous sortez sur 20 recherches de vos clients rennais, si votre fiche Google est complète, et ce que répondent 3 IA sur 10 questions. Vous recevez 5 actions classées par priorité. Si vous commandez l\'audit dans les 30 jours, les 390 € sont déduits.',
+        ],
+        lien: { href: '/contact?besoin=releve#formulaire', label: 'Commander le relevé à 390 €' },
+        illustration: {
+          nom: 'releve-visibilite',
+          alt: "Dessin : Aurélien Page surligne un rapport, entouré de feuilles imprimées : une carte de recherche locale, un classement et des réponses d'IA. Par la fenêtre, des maisons à colombages de Rennes.",
+        },
+      },
     },
     {
+      type: 'section',
       id: 'pour-qui',
       titre: "Pour quelles entreprises de Rennes et d'Ille-et-Vilaine ?",
+      chapeau: 'Pour celles qui ont déjà un site et veulent en tirer des demandes, pas seulement des visites.',
+      liste: [
+        '**PME et sociétés de services** de Rennes Métropole, qui veulent sortir quand un client cherche leur métier suivi de « Rennes ».',
+        "**Cabinets et professions libérales** (comptables, avocats, conseils), dont les clients comparent longtemps avant d'appeler.",
+        '**Artisans du bâtiment**, pour qui la fiche Google pèse autant que le site.',
+        '**Commerces et établissements qui reçoivent du public**, avec une zone de clientèle autour de Rennes.',
+      ],
+    },
+    {
+      type: 'section',
+      id: 'exemples',
+      titre: 'Quelles recherches de vos clients rennais ?',
       paragraphes: [
-        'Pour celles qui ont déjà un site et veulent en tirer des demandes, pas seulement des visites.',
+        'Vos clients ne tapent pas « référencement ». Ils tapent un besoin et une ville. Voici le type de recherches et de questions que je relève pour une entreprise rennaise :',
       ],
       liste: [
-        '**PME et sociétés de services** de Rennes Métropole, qui veulent apparaître quand un client cherche leur métier suivi de « Rennes ».',
-        '**Sites e-commerce**, où le travail porte sur les catégories, les fiches produits et les pages qui se concurrencent entre elles.',
-        '**Organismes de formation, cabinets et professions de conseil**, dont les clients comparent longtemps avant de décider.',
-        "**Médias et sites éditoriaux**, où j'ai passé plusieurs années : volume de pages, exploration par les robots, fraîcheur des contenus.",
-        '**Commerces, artisans et établissements recevant du public**, pour qui la fiche Google Business Profile compte autant que le site.',
+        '« plombier Rennes », « expert-comptable Cesson-Sévigné », « menuisier près de Saint-Grégoire » sur Google ;',
+        "« Quel cabinet d'avocats en droit du travail me conseilles-tu à Rennes ? » posée à ChatGPT ;",
+        '« Quelle entreprise de rénovation choisir à Bruz ? » posée à Perplexity ou dans les AI Overviews de Google.',
       ],
-      suite: [
-        "Que vous soyez à Rennes, Cesson-Sévigné, Saint-Grégoire, Bruz, Chantepie, Pacé ou Saint-Jacques-de-la-Lande, je me déplace sans frais. Même chose à [Saint-Malo](/consultant-seo-saint-malo), [Dinard](/consultant-seo-dinard), [Vitré](/consultant-seo-vitre) et [Fougères](/consultant-seo-fougeres).",
-      ],
+      suite: ['Ce sont des exemples de questions, pas des clients. Pour votre activité, je construis la liste avec vous pendant le diagnostic.'],
     },
     {
-      id: 'freelance-ou-agence',
-      titre: 'Consultant SEO freelance ou agence SEO à Rennes ?',
-      paragraphes: ["Rennes compte les deux, et le bon choix dépend de votre besoin, pas d'une règle."],
+      type: 'section',
+      id: 'consultant-ou-agence',
+      titre: 'Consultant ou agence à Rennes ?',
+      chapeau: "Rennes compte des consultants SEO et des agences SEO. Le bon choix dépend de votre besoin, pas d'une règle.",
       liste: [
-        "**Un consultant freelance** : vous parlez à la personne qui fait l'audit, écrit les recommandations et suit les résultats. C'est adapté quand vous avez une équipe ou un prestataire web capable d'appliquer, ou quand vous voulez monter en compétences.",
-        "**Une agence SEO** : plusieurs métiers réunis (développement, rédaction, graphisme) et une capacité de production plus grande. C'est adapté aux gros volumes de contenu, ou quand tout doit être réalisé par le même prestataire.",
+        "**Un consultant SEO** : vous parlez à la personne qui fait l'audit, écrit les recommandations et suit les résultats. C'est adapté quand vous avez une équipe ou un prestataire web pour appliquer, ou quand vous voulez comprendre ce qui est fait.",
+        "**Une agence SEO** : plusieurs métiers réunis (développement, rédaction, graphisme) et plus de capacité de production. C'est adapté aux gros volumes de contenus, ou quand tout doit passer par un seul prestataire.",
       ],
       suite: [
-        "Je travaille seul et je le dis : si votre projet demande dix rédacteurs ou une refonte complète, une agence répondra mieux. Pour comparer deux devis, la méthode est dans [comment choisir un consultant SEO ou GEO](/blog/choisir-consultant-seo-geo).",
+        'Je travaille seul, et je le dis. Si votre projet demande dix rédacteurs ou une refonte complète, une agence répondra mieux. Pour comparer deux propositions, demandez ce qui est fait chaque mois, par qui, et ce que vous recevez. La méthode complète : [Consultant SEO ou agence : comment choisir ?](/pourquoi-consultant-seo)',
       ],
     },
+    { type: 'bandeau', texte: 'Vous voulez savoir où vous en êtes à Rennes ? 30 minutes suffisent pour le voir.' },
     {
+      type: 'section',
       id: 'resultats',
       titre: 'Quels résultats attendre, et dans quel délai ?',
       paragraphes: [
         `Je ne promets ni position ni délai. Google indique que certaines modifications agissent en quelques heures et d'autres en plusieurs mois, et conseille d'attendre quelques semaines avant de juger un changement ([Google Search Central](${S.googleStarter.href})).`,
         `Sur une recherche locale, par exemple un métier suivi de « Rennes », Google classe les établissements selon trois critères : la pertinence, la distance et la notoriété ([aide Google Business Profile](${SRC.gbpLocal.href})). Le référencement naturel à Rennes se travaille donc sur deux fronts : le site, et la présence locale de l'entreprise.`,
-        'Pendant la mission, je mesure quatre choses : les impressions et les clics par page dans la Search Console, les positions sur vos requêtes, les demandes reçues, et les citations de votre site dans les réponses des IA. Le détail des délais est dans [combien de temps pour voir les résultats du SEO](/reponses/combien-de-temps-resultats-seo).',
+        'Pendant la mission, je mesure quatre choses : les impressions et les clics par page dans la Search Console, les positions sur vos recherches, les demandes reçues, et les citations de votre site dans les réponses des IA. Le détail : [Combien de temps pour voir les résultats du SEO ?](/reponses/combien-de-temps-resultats-seo)',
+      ],
+    },
+    {
+      type: 'deroule',
+      id: 'deroule',
+      titre: 'Déroulé de la mission à Rennes',
+      etapes: [
+        {
+          titre: 'Diagnostic offert',
+          duree: '30 minutes',
+          livrable: '2 ou 3 actions prioritaires',
+          texte: 'En visio ou par téléphone. Votre site, vos concurrents rennais, ce que vous visez. Je vous dis si un relevé ou un audit vous serait utile.',
+        },
+        {
+          titre: 'Audit SEO et GEO',
+          // À confirmer : délai de l'audit (« délai annoncé pendant le diagnostic » en attendant)
+          duree: 'délai annoncé pendant le diagnostic',
+          livrable: 'rapport, carte des recherches, relevé des IA',
+          texte:
+            'Exploration du site, indexation, vitesse, accès des robots de Google, de Bing et des IA ; recherches locales (« à Rennes », « en Ille-et-Vilaine ») ; fiche Google ; qui est cité par ChatGPT, Perplexity, Gemini et Google sur les questions de vos clients.',
+        },
+        {
+          titre: 'Restitution',
+          duree: 'une réunion, dans vos locaux à Rennes ou en visio',
+          livrable: "plan d'action classé par effet et par effort",
+          texte: 'Je présente les résultats et les actions. Vous les appliquez seul, avec votre équipe ou avec moi.',
+        },
+        {
+          titre: 'Suivi mensuel (si vous le souhaitez)',
+          duree: "chaque mois, préavis d'un mois",
+          livrable: 'rapport mensuel et appel',
+          texte: 'Mise en œuvre, suivi des positions et des citations dans les IA. Détail : [accompagnement SEO mensuel](/accompagnement-seo).',
+        },
+      ],
+    },
+    {
+      type: 'qui-repond',
+      texte:
+        "Aurélien Page, consultant SEO depuis 2020, ancien journaliste web. J'ai fait mes études à Rennes (IEP de Rennes et Université Rennes 1) et j'y travaille aujourd'hui, avec mon siège à Laval (Mayenne). Chaque recommandation s'appuie sur une source officielle ou sur une mesure faite sur votre site. Pour mesurer les citations dans les IA, j'utilise Balise, un outil que j'ai construit.",
+    },
+    // Bloc « Ce que d'autres en disent » masqué tant qu'aucune preuve n'existe.
+    // À fournir : avis Google de la fiche Google Business Profile, deux ou trois avis nommés.
+    // À fournir : cas mesuré sur un site d'Aurélien, captures Search Console datées avant et après.
+    {
+      type: 'section',
+      id: 'villes',
+      titre: "Où j'interviens autour de Rennes ?",
+      chapeau:
+        "Sans frais de déplacement dans toute l'Ille-et-Vilaine. Plus loin, à distance ou sur place avec frais de déplacement au réel, annoncés avant le rendez-vous.",
+      liste: [
+        '**Rennes Métropole** : Cesson-Sévigné, Saint-Grégoire, Bruz, Chantepie, Pacé, Saint-Jacques-de-la-Lande. Rendez-vous dans vos locaux, sans frais.',
+        '**Vitré** : sur la route entre Rennes et Laval, sans frais. Les entreprises vitréennes ont la même question que les rennaises : sortir sur « métier + Vitré » et dans les réponses des IA.',
+        "**Fougères** : dans le nord de l'Ille-et-Vilaine, sans frais. Audit et restitution sur place, suivi à distance.",
+        '**Nantes** : à distance, ou sur place avec frais de déplacement. Même offre, mêmes prix.',
+        '**Saint-Nazaire et La Baule** : à distance, avec un rendez-vous sur place quand il est utile, frais de déplacement en plus.',
+      ],
+      suite: [
+        '[Consultant SEO et GEO à Laval (Mayenne)](/consultant-seo-laval) · [Consultant GEO à Rennes](/consultant-geo-rennes) · [Saint-Malo et Dinard](/consultant-seo-saint-malo) · [Toute la Bretagne](/consultant-seo-bretagne) · [À distance, partout en France](/consultant-seo-a-distance)',
       ],
     },
   ],
-  derouleTitre: 'Déroulé de la mission',
-  deroule: [
-    {
-      titre: 'Diagnostic offert',
-      duree: '30 minutes',
-      livrable: "premières pistes et périmètre de l'audit",
-      texte: "En visioconférence ou à Rennes. Nous regardons votre site, vos objectifs et vos concurrents locaux et nationaux. Je vous dis si un audit est utile et ce qu'il couvrira.",
-    },
-    {
-      titre: 'Audit SEO et GEO',
-      duree: 'selon la taille du site, précisée dans le devis',
-      livrable: 'liste des blocages classés par priorité, carte des mots-clés, relevé de visibilité dans les IA',
-      texte:
-        "Exploration du site, indexation, Core Web Vitals, accès des robots de Google, de Bing et des IA ; requêtes qui comptent pour votre activité, y compris les requêtes locales (« à Rennes », « en Bretagne ») ; relevé de qui est cité par ChatGPT, Perplexity, Gemini et Google sur les questions de vos clients.",
-    },
-    {
-      titre: "Restitution et plan d'action",
-      duree: 'une réunion, dans vos locaux à Rennes ou à distance',
-      livrable: "plan d'action classé par impact et par effort",
-      texte: 'Je vous présente les résultats et les actions à mener. Vous pouvez les appliquer seul, avec votre équipe ou avec moi.',
-    },
-    {
-      titre: 'Suivi mensuel (optionnel)',
-      duree: 'mensuelle, sans contrat annuel imposé',
-      livrable: 'reporting mensuel',
-      texte:
-        "Mise en œuvre, suivi des positions et des citations dans les IA, ajustements. Détails sur la page [accompagnement SEO mensuel](/accompagnement-seo).",
-    },
-  ],
-  pourquoiMoi: [
-    PARCOURS,
-    "Je vis et je travaille à Rennes. Mes formations en marketing et en SEO ont été suivies ici (IEP de Rennes, Université Rennes 1), et c'est ici que j'ai fondé Audiaa, l'agence IA et No Code qui porte mes activités hors SEO.",
-    METHODE,
-    BALISE,
-  ],
-  outils: ['Google Search Console', 'Google Analytics 4', 'Google Business Profile', 'Screaming Frog', 'Semrush', 'Ahrefs', 'Looker Studio', 'Balise'],
-  exemplesMissions:
-    "SEO de sites média à fort trafic pour un groupe de presse professionnelle. Audits SEO complets (technique, contenu, popularité) et déploiement de la stratégie. Stratégie SEO, cocons sémantiques et campagnes Google Ads pour un organisme de formation.",
-  modalites: [
-    DIAGNOSTIC,
-    'Devis détaillé envoyé après le diagnostic, avant toute intervention.',
-    DEMARRAGE,
-    'Rendez-vous dans vos locaux à Rennes et en Ille-et-Vilaine sans frais de déplacement ; au-delà, frais en supplément ou visioconférence.',
-  ],
-  zones: { titre: "J'interviens aussi à", liens: ZONES },
   faq: [
     {
-      q: 'Quel consultant SEO choisir à Rennes ?',
-      a: `Un consultant que vous pouvez interroger. Google conseille de demander des exemples de travaux, le respect des Google Search Essentials et les résultats attendus avec leur délai ([Google Search Central](${SRC.googleSeo.href})). Je réponds à ces questions lors du diagnostic offert, et je ne garantis ni position ni citation.`,
+      q: 'Combien coûte un consultant SEO à Rennes ?',
+      a: "Chez moi, l'audit SEO et GEO coûte 1 500 € et le suivi mensuel 650 € ou 1 200 € par mois, sans engagement annuel. Le relevé de visibilité, à 390 €, permet de commencer plus petit. Les rendez-vous à Rennes et en Ille-et-Vilaine sont sans frais de déplacement. TVA non applicable, article 293 B du CGI. Ces prix sont les mêmes partout.",
     },
     {
-      q: 'Combien coûte un consultant SEO à Rennes ?',
-      a: "Chez moi, un audit SEO et GEO coûte de 800 à 2 500 € selon la taille du site, et un suivi mensuel de 500 à 2 000 € par mois selon le périmètre. Les rendez-vous à Rennes et en Ille-et-Vilaine sont sans frais de déplacement. Le détail est dans [combien coûte un audit SEO](/reponses/combien-coute-un-audit-seo).",
+      q: 'Quelle différence entre un consultant SEO et une agence SEO à Rennes ?',
+      a: "Avec un consultant SEO, vous parlez à la personne qui audite, recommande et mesure. Une agence SEO réunit plusieurs métiers, comme le développement, la rédaction et le graphisme, et produit davantage. Un consultant convient quand vous avez de quoi appliquer les recommandations. Une agence convient aux gros volumes de contenus ou quand tout doit passer par un seul prestataire.",
     },
     {
       q: 'Proposez-vous un audit SEO gratuit à Rennes ?',
-      a: "Le premier échange est gratuit : un diagnostic de 30 minutes où nous regardons votre site ensemble et où je vous donne mes premières pistes. Ce n'est pas un audit complet. L'audit SEO et GEO, avec son rapport et son plan d'action, coûte de 800 à 2 500 € selon la taille du site.",
+      a: "Le premier échange est gratuit : un diagnostic de 30 minutes, en visio ou par téléphone, où je vous donne 2 ou 3 actions prioritaires. Ce n'est pas un audit. Le relevé de visibilité coûte 390 €. L'audit SEO et GEO complet, avec rapport, plan d'action et restitution dans vos locaux à Rennes, coûte 1 500 €.",
     },
     {
-      q: 'Vous déplacez-vous dans nos locaux ?',
-      a: "Oui, à Rennes et dans un rayon d'une heure environ, pour le diagnostic, la restitution de l'audit et les réunions importantes. Le travail courant se fait à distance, avec un accès à vos outils et une réunion mensuelle en visioconférence si vous le préférez.",
+      q: 'Vous déplacez-vous dans nos locaux à Rennes ?',
+      a: "Oui, sans frais de déplacement à Rennes et dans toute l'Ille-et-Vilaine, de Vitré à Fougères. Je viens pour la restitution de l'audit et les réunions importantes. Le travail courant se fait à distance, avec un accès à vos outils et un appel mensuel. Pour Nantes, Saint-Nazaire ou La Baule, je travaille à distance ou viens avec des frais au réel.",
     },
     {
-      q: 'Travaillez-vous le SEO local (fiche Google Business Profile) ?',
-      a: "Oui, quand votre activité dépend de requêtes locales : fiche d'établissement, cohérence des coordonnées sur les annuaires, pages locales, avis. L'audit le couvre si c'est pertinent pour vous. Les principes sont dans [SEO local et Google My Business](/blog/seo-local-google-my-business).",
+      q: 'Travaillez-vous le SEO local et la fiche Google ?',
+      a: "Oui. Sur une recherche comme « métier + Rennes », Google classe les établissements selon la pertinence, la distance et la notoriété. Je vérifie donc votre fiche Google Business Profile, la cohérence de vos coordonnées sur les annuaires, vos pages locales et vos avis. Le relevé à 390 € et l'audit à 1 500 € couvrent ce volet quand votre activité en dépend.",
+    },
+    {
+      q: 'Faites-vous aussi le GEO à Rennes ?',
+      a: "Oui. Le GEO consiste à être cité dans les réponses de ChatGPT, Perplexity, Gemini ou des AI Overviews de Google. Je pose aux IA les questions de vos clients rennais et je relève qui est cité, à quelle fréquence, et pourquoi. Ce relevé fait partie de l'audit SEO et GEO à 1 500 € et du relevé de visibilité à 390 €.",
     },
     {
       q: 'Combien de temps avant de voir des résultats ?',
-      a: `Cela dépend de l'action. Une correction technique peut produire un effet dès le passage du robot, une page réécrite se juge après quelques semaines, et la notoriété se construit sur des mois. Google donne lui-même cette fourchette ([Google Search Central](${S.googleStarter.href})). Voir [combien de temps pour voir les résultats du SEO](/reponses/combien-de-temps-resultats-seo).`,
-    },
-    {
-      q: 'Faites-vous aussi du GEO à Rennes ?',
-      a: "Oui. L'audit SEO et GEO relève si ChatGPT, Perplexity, Gemini et Google citent votre site sur les questions de vos clients, et qui ils citent à votre place. La page [consultant GEO à Rennes](/consultant-geo-rennes) décrit ce volet, et la méthode est dans [comment être cité par ChatGPT et Perplexity](/reponses/comment-etre-cite-par-chatgpt-et-perplexity).",
-    },
-    {
-      q: 'Proposez-vous une formation SEO à Rennes ?',
-      a: "Oui, dans vos locaux ou à distance, en individuel ou en équipe de 2 à 8 personnes, sur votre propre site. 300 € la session de 2 heures, 500 € la demi-journée, 900 € la journée, non finançable par le CPF ni par un OPCO. Détails sur la fiche [formation SEO](/formation-seo).",
-    },
-    {
-      q: 'Intervenez-vous en dehors de Rennes ?',
-      a: "Oui. Sans frais de déplacement autour de Rennes (Saint-Malo, Dinard, Vitré, Fougères) et autour de Laval, où se trouve mon siège. Ailleurs en Bretagne et en Pays de la Loire, avec des frais de déplacement. Partout en France, à distance. La carte complète est sur la page [zones d'intervention](/zones-intervention).",
+      a: "Cela dépend de l'action. Google indique qu'une modification peut agir en quelques heures ou en plusieurs mois, et conseille d'attendre quelques semaines avant de juger. Une correction technique se voit vite ; une page réécrite se juge après quelques semaines ; la notoriété locale se construit sur des mois. Je conseille six mois de suivi avant de conclure.",
     },
   ],
   liens: [
-    { href: '/consultant-geo-rennes', label: 'Consultant GEO à Rennes : être cité par ChatGPT et les IA' },
-    { href: '/accompagnement-seo', label: 'Accompagnement SEO mensuel : contenu, tarifs, reporting' },
+    { href: '/accompagnement-seo', label: 'Accompagnement SEO mensuel : 650 € ou 1 200 € par mois' },
     { href: '/reponses/combien-coute-un-audit-seo', label: 'Combien coûte un audit SEO ?' },
-    { href: '/formation-seo', label: 'Formation SEO à Rennes ou à distance' },
-    { href: '/blog/seo-local-google-my-business', label: 'SEO local et Google My Business' },
-    { href: '/blog/choisir-consultant-seo-geo', label: 'Comment choisir un consultant SEO ou GEO ?' },
-    { href: '/consultant-seo-freelance', label: 'Consultant SEO freelance : tarifs et déroulé' },
+    { href: '/consultant-geo-rennes', label: 'Consultant GEO à Rennes : être cité par ChatGPT et les IA' },
   ],
-  sources: [SRC.googleSeo, SRC.googleIa, S.googleStarter, SRC.gbpLocal],
+  renvoi: 'Besoin de demandes plus vite ? La publicité Google Ads a sa page : [consultant Google Ads](/consultant-google-ads).',
   schema: {
     '@type': 'Service',
     name: 'Consultant SEO à Rennes',
@@ -248,21 +245,12 @@ const data: FicheData = {
     areaServed: [
       { '@type': 'City', name: 'Rennes' },
       { '@type': 'AdministrativeArea', name: 'Ille-et-Vilaine' },
-      { '@type': 'AdministrativeArea', name: 'Bretagne' },
     ],
     offers: [
-      {
-        '@type': 'Offer',
-        name: 'Audit SEO et GEO',
-        priceCurrency: 'EUR',
-        priceSpecification: { '@type': 'PriceSpecification', minPrice: 800, maxPrice: 2500, priceCurrency: 'EUR' },
-      },
-      {
-        '@type': 'Offer',
-        name: 'Suivi SEO mensuel',
-        priceCurrency: 'EUR',
-        priceSpecification: { '@type': 'UnitPriceSpecification', minPrice: 500, maxPrice: 2000, priceCurrency: 'EUR', unitText: 'mois' },
-      },
+      offrePrix('Relevé de visibilité', 390),
+      offrePrix('Audit SEO et GEO', 1500),
+      offreMensuelle('Accompagnement SEO mensuel, suivi local', 650),
+      offreMensuelle('Accompagnement SEO mensuel, suivi complet', 1200),
     ],
   },
   noeuds: [rennesNode],
@@ -270,5 +258,5 @@ const data: FicheData = {
 }
 
 export default function Page() {
-  return <FicheLayout data={data} />
+  return <OffreLayout data={data} />
 }

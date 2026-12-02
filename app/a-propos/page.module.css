@@ -1,7 +1,7 @@
-/* Page À propos. Unités rem. */
+/* Page À propos, refonte 2027. Unités rem. Le dessin `a-propos` remplace la photo. */
 
 .apMain {
-  padding: 2rem 0 2rem;
+  padding: 2rem 0 3rem;
 }
 
 .apInner {
@@ -30,13 +30,6 @@
 .apEntete {
   display: flex;
   flex-direction: column;
-  gap: 1.25rem;
-  padding-bottom: 2rem;
-  border-bottom: 1px solid color-mix(in srgb, var(--color-steel) 40%, transparent);
-}
-
-.apPhoto {
-  border-radius: 9999px;
 }
 
 .apH1 {
@@ -49,16 +42,26 @@
 }
 
 .apResume {
-  margin: 0 0 0.75rem;
+  margin: 0 0 1.25rem;
   font-size: 1.125rem;
   line-height: 1.65;
   color: var(--color-off-white);
+}
+
+.apActions {
+  margin: 0 0 1rem;
 }
 
 .apMaj {
   margin: 0;
   font-size: 0.8125rem;
   color: var(--color-gray-secondary);
+}
+
+.apDessin {
+  margin-top: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid color-mix(in srgb, var(--color-steel) 40%, transparent);
 }
 
 .apSection {
@@ -122,13 +125,16 @@
   text-underline-offset: 3px;
 }
 
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
 
 @media (min-width: 768px) {
-  .apEntete {
-    flex-direction: row;
-    align-items: flex-start;
-  }
-
   .apH1 {
     font-size: 2.5rem;
   }

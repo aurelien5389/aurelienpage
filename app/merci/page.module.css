@@ -1,0 +1,78 @@
+/* Page /merci : confirmation d'envoi du formulaire. Unités px. */
+
+.main {
+  padding-top: 0;
+}
+
+.inner {
+  max-width: 760px;
+  margin-inline: auto;
+  padding: 48px 16px 72px;
+  display: grid;
+  gap: 24px;
+}
+
+.h1 {
+  margin: 0;
+  font-size: 32px;
+  line-height: 1.2;
+  color: var(--color-encre);
+}
+
+.h1:focus {
+  outline: none;
+}
+
+.h1:focus-visible {
+  outline: 3px solid var(--color-filet);
+  outline-offset: 4px;
+}
+
+.texte {
+  margin: 0;
+  font-size: 18px;
+  color: var(--color-encre-2);
+}
+
+.bloc {
+  display: grid;
+  gap: 16px;
+  justify-items: start;
+  padding: 24px 20px;
+  border-radius: var(--rayon);
+  background: var(--color-pale);
+}
+
+.blocTexte {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-encre);
+}
+
+.liens {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+@media (min-width: 640px) {
+  .inner {
+    padding-inline: 24px;
+  }
+  .bloc {
+    padding: 28px;
+  }
+}
+
+@media (min-width: 900px) {
+  .inner {
+    padding-top: 72px;
+    padding-bottom: 96px;
+  }
+  .h1 {
+    font-size: 40px;
+  }
+}

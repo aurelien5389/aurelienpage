@@ -98,9 +98,10 @@ export default function MentionsLegales() {
                 </h2>
                 <div className={styles.mlListeLarge}>
                   <p>
-                    Les données collectées via le formulaire de contact (nom, email, message) sont utilisées
-                    uniquement pour répondre aux demandes des utilisateurs. Elles ne sont pas transmises à
-                    des tiers et ne font l&apos;objet d&apos;aucun traitement commercial.
+                    Les données collectées via le formulaire de contact (besoin, nom, e-mail et, si vous les
+                    donnez, site, téléphone et message) servent uniquement à vous répondre et à suivre notre
+                    échange. Elles sont conservées au plus 3 ans après notre dernier contact, puis supprimées.
+                    Elles ne sont pas transmises à des tiers et ne font l&apos;objet d&apos;aucun traitement commercial.
                   </p>
                   <p>
                     Le formulaire « Recevoir les ressources GEO par e-mail » collecte votre adresse e-mail pour

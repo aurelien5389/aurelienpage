@@ -101,7 +101,7 @@ export default function TestGeo({ villeParDefaut = 'Laval' }: { villeParDefaut?:
               <span className="surligne">c&apos;est exactement ce que l&apos;on regarde ensemble pendant le diagnostic.</span>
             </p>
             <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="btn btn-primaire">
-              En parler 30 min avec moi
+              Réserver mon diagnostic offert
               <span className={styles.srOnly}> (ouvre Calendly dans un nouvel onglet)</span>
             </a>
           </div>

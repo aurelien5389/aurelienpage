@@ -1,22 +1,26 @@
-// Questions fréquentes affichées sur l'accueil. Textes repris tels quels des fiches
-// (consultant-seo-geo, accompagnement-seo, formation-seo). Les modifier là-bas en premier.
+// Questions fréquentes affichées sur l'accueil et déclarées en FAQPage (app/page.tsx).
+// Textes : refonte 2027, lot 1 (accueil, bloc 7). Prix du brief du 02/12/2026.
 import { SRC } from '@/lib/fiche-commun'
 
 export const FAQ_ACCUEIL = [
   {
-    q: 'Quel consultant SEO choisir à Rennes ?',
-    a: `Je suis consultant SEO et GEO basé à Laval et à Rennes : je me déplace et je travaille aussi à distance. Avant de choisir, Google conseille de demander au consultant des exemples de travaux, s'il respecte les Google Search Essentials et quels résultats il attend, dans quel délai ([Google Search Central](${SRC.googleSeo.href})). Voir aussi les pages [consultant SEO à Laval](/consultant-seo-laval) et [consultant SEO à Rennes](/consultant-seo-rennes).`,
-  },
-  {
     q: 'Combien coûte un audit SEO ?',
-    a: "Mon audit SEO et GEO coûte entre 800 et 2 500 € selon la taille du site et la profondeur d'analyse. Le prix est fixé dans un devis après le diagnostic offert. Le détail de ce qui fait varier le prix est dans [combien coûte un audit SEO](/reponses/combien-coute-un-audit-seo).",
+    a: "Mon audit SEO et GEO coûte 1 500 €, prix ferme, TVA non applicable (article 293 B du CGI). Il couvre la technique, les contenus, les mots-clés, la présence locale et ce que les IA disent de votre entreprise, avec un plan d'action classé par priorité. Pour commencer plus petit, le relevé de visibilité coûte 390 €, déduit de l'audit commandé dans les 30 jours.",
   },
   {
-    q: "Y a-t-il un engagement de durée ?",
-    a: "Non. Pas de contrat annuel imposé : l'accompagnement est résiliable avec un préavis d'un mois. Je recommande 6 mois au minimum pour juger des résultats.",
+    q: "Quelle différence entre le diagnostic offert, le relevé et l'audit ?",
+    a: "Le diagnostic offert est un échange de 30 minutes, en visio ou par téléphone, qui donne 2 ou 3 actions prioritaires. Le relevé de visibilité, à 390 €, mesure votre présence sur 20 recherches locales et dans 3 IA, avec 5 actions classées. L'audit SEO et GEO, à 1 500 €, examine tout le site et livre un plan d'action complet.",
   },
   {
-    q: "Une formation SEO est-elle finançable par le CPF ou l'OPCO ?",
-    a: `Pas les miennes. L'article L6316-1 du Code du travail réserve les financements des OPCO, du CPF, de France Travail, de l'État et des régions aux organismes certifiés sur des critères qualité (certification Qualiopi). Je ne suis pas certifié à ce jour : la formation se finance sur le budget propre de l'entreprise ([Légifrance](${SRC.l6316.href})).`,
+    q: "Qu'est-ce que le GEO ?",
+    a: "Le GEO (Generative Engine Optimization) consiste à faire citer votre entreprise dans les réponses des IA comme ChatGPT, Perplexity, Gemini ou les AI Overviews de Google. Il repose sur les bases du SEO : un site indexé, des pages claires, des sources fiables. Il ajoute l'accès des robots des IA à votre site et la mesure de vos citations, question par question.",
+  },
+  {
+    q: 'Y a-t-il un engagement de durée ?',
+    a: "Non. L'accompagnement SEO mensuel et le suivi Google Ads se résilient avec un préavis d'un mois, sans pénalité. Le relevé et l'audit sont des prestations ponctuelles, payées une fois. Pour le référencement, je conseille tout de même six mois de suivi avant de juger les résultats, parce que Google met du temps à prendre en compte les changements.",
+  },
+  {
+    q: 'Quel consultant SEO choisir à Rennes ou à Laval ?',
+    a: `Choisissez un consultant que vous pouvez interroger. Google conseille de lui demander des exemples de travaux, s'il respecte les Google Search Essentials et quels résultats il attend, dans quel délai ([Google Search Central](${SRC.googleSeo.href})). Je suis basé entre Rennes et Laval (Mayenne), et je réponds à ces questions pendant le diagnostic offert.`,
   },
 ]

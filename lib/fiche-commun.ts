@@ -32,7 +32,7 @@ export const DEROULE_ZONE = [
   },
   {
     titre: 'Audit SEO et GEO',
-    duree: 'selon la taille du site, précisée dans le devis',
+    duree: 'délai annoncé pendant le diagnostic',
     livrable: 'rapport d’audit et relevé de visibilité dans les IA',
     texte: 'Exploration, indexation, accès des robots de Google, de Bing et des IA, mots-clés, contenus, relevé de qui est cité par les IA sur les questions de vos clients.',
   },
@@ -44,14 +44,17 @@ export const DEROULE_ZONE = [
   },
 ]
 
+// Prix du brief du 02/12/2026 (refonte/_contexte.md, partie 2) : prix fermes, sans fourchette
+export const TVA = 'TVA non applicable, article 293 B du CGI.'
+
 export const TARIF_ZONE =
-  '**Audit SEO et GEO : 800 à 2 500 €** selon la taille du site. **Suivi mensuel : 500 à 2 000 € par mois**, au-delà sur devis. Formations : 300 € les 2 h, 900 € la journée. Google Ads : sur devis. Le lieu ne change pas le prix ; seuls les éventuels frais de déplacement s’ajoutent'
+  "**Relevé de visibilité : 390 €. Audit SEO et GEO : 1 500 €. Suivi mensuel : 650 € ou 1 200 € par mois.** Formation SEO et GEO : 1 200 € la journée. Google Ads : 600 € de mise en place, puis 350 € par mois. Le lieu ne change pas le prix ; seuls les éventuels frais de déplacement s'ajoutent. TVA non applicable, article 293 B du CGI"
 
 export const OUTILS_ZONE = ['Google Search Console', 'Google Analytics 4', 'Screaming Frog', 'Semrush', 'Ahrefs', 'Looker Studio', 'Balise']
 
 // Parcours vérifiable (section Expériences de l'accueil), sans nom d'employeur ni de client
 export const PARCOURS =
-  "Je fais du **SEO et du SEA depuis 2020**, en agence, pour un groupe de presse professionnelle et en freelance. Avant cela, j'ai été journaliste web et rédacteur de 2012 à 2019 : écrire des contenus que l'on lit et que l'on reprend, c'est mon premier métier."
+  "Je travaille le **SEO depuis 2020**. Avant cela, j'ai été journaliste web et rédacteur de 2012 à 2019 : écrire des contenus que l'on lit et que l'on reprend, c'est mon premier métier."
 
 export const BALISE =
   "Pour mesurer la visibilité dans les IA, j'utilise **Balise**, un outil que j'ai construit. Il relève les réponses des IA sur une liste de questions, les croise avec les données de la Search Console et de DataForSEO, et suit leur évolution dans le temps."
@@ -69,3 +72,18 @@ export const FINANCEMENT_FORMATION =
   "Non finançable par le CPF, un OPCO, France Travail, l'État ou la région : ces financements exigent une certification qualité (Qualiopi) que je n'ai pas à ce jour ([article L6316-1 du Code du travail](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048600506)). L'entreprise peut financer la formation sur son propre budget"
 
 export const PROVIDER_AREA = { '@type': 'Country', name: 'France' }
+
+// Offres schema.org à prix fermes (données structurées des pages d'offre)
+export function offrePrix(name: string, price: number) {
+  return { '@type': 'Offer', name, price, priceCurrency: 'EUR' }
+}
+
+export function offreMensuelle(name: string, price: number) {
+  return {
+    '@type': 'Offer',
+    name,
+    price,
+    priceCurrency: 'EUR',
+    priceSpecification: { '@type': 'UnitPriceSpecification', price, priceCurrency: 'EUR', unitCode: 'MON', unitText: 'mois' },
+  }
+}

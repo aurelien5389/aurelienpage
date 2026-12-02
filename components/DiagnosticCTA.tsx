@@ -1,13 +1,17 @@
+import Link from 'next/link'
 import Icon from '@/components/Icon'
 import styles from './DiagnosticCTA.module.css'
 
 export const CALENDLY_URL = 'https://calendly.com/aurelienpage89/diagnostic-offert-30-min'
 
 const BULLETS = [
-  'Votre situation actuelle et vos objectifs',
-  'Les leviers prioritaires à activer (SEO, SEA, IA, no-code)',
-  'Une première orientation concrète, immédiatement actionnable',
+  'Où vous en êtes sur Google et dans les IA',
+  "Les deux ou trois actions qui comptent d'abord",
+  'Si un audit ou la publicité vous serait utile, et à quel prix',
 ]
+
+// Ligne de réassurance, identique partout sur le site
+export const REASSURANCE = '30 min · visio ou téléphone · offert · réponse sous 48 h ouvrées'
 
 interface Props {
   /** section : bandeau sombre complet (bas de page)
@@ -22,7 +26,7 @@ export default function DiagnosticCTA({ variant = 'section' }: Props) {
       <p className={styles.diagCompact}>
         Pas encore sûr par où commencer ?{' '}
         <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="lien-fleche">
-          Diagnostic offert 30 min <Icon name="arrow" size={18} />
+          Réserver mon diagnostic offert <Icon name="arrow" size={18} />
         </a>
       </p>
     )
@@ -33,11 +37,14 @@ export default function DiagnosticCTA({ variant = 'section' }: Props) {
       <div className={styles.diagBandeau}>
         <div>
           <p className={styles.diagBandeauTitre}>Pas encore sûr par où commencer ?</p>
-          <p className={styles.diagBandeauSous}>Échangeons 30 minutes sur votre projet. Gratuit, sans engagement.</p>
+          <p className={styles.diagBandeauSous}>30 minutes suffisent pour y voir clair.</p>
         </div>
-        <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="btn btn-primaire">
-          Réserver mon diagnostic offert
-        </a>
+        <div className={styles.diagBandeauActions}>
+          <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="btn btn-primaire">
+            Réserver mon diagnostic offert
+          </a>
+          <span className={styles.diagBandeauMention}>{REASSURANCE}</span>
+        </div>
       </div>
     )
   }
@@ -46,8 +53,10 @@ export default function DiagnosticCTA({ variant = 'section' }: Props) {
     <section className={styles.diagSection} aria-labelledby="diag-titre">
       <div className={styles.diagSectionInner}>
         <div>
-          <h2 id="diag-titre" className={styles.diagSectionTitre}>Pas encore sûr par où commencer ?</h2>
-          <p className={styles.diagSectionSous}>Échangeons 30 minutes sur votre projet. Gratuit, sans engagement.</p>
+          <h2 id="diag-titre" className={styles.diagSectionTitre}>On en parle 30 minutes ?</h2>
+          <p className={styles.diagSectionSous}>
+            Un échange offert, en visio ou par téléphone, pour savoir par quoi commencer.
+          </p>
           <ul className={styles.diagListe}>
             {BULLETS.map((b) => (
               <li key={b} className={styles.diagPoint}>
@@ -61,7 +70,10 @@ export default function DiagnosticCTA({ variant = 'section' }: Props) {
           <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="btn btn-sombre">
             Réserver mon diagnostic offert
           </a>
-          <span className={styles.diagMention}>30 min · Visio ou téléphone · Gratuit</span>
+          <span className={styles.diagMention}>{REASSURANCE}</span>
+          <Link href="/contact#ecrire" className={styles.diagEcrire}>
+            Écrire en deux lignes
+          </Link>
         </div>
       </div>
     </section>

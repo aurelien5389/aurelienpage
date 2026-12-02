@@ -8,7 +8,7 @@ import { REPONSES, reponseDates } from '@/lib/reponses'
 import { isNoindex } from '@/lib/indexation'
 
 // Pages exclues du sitemap (noindex ou techniques)
-const EXCLUDED = new Set(['/mentions-legales'])
+const EXCLUDED = new Set(['/mentions-legales', '/merci'])
 
 // Composants de mise en page partagés : leur modification ne change pas le contenu d'une page
 const SHARED_COMPONENTS = new Set([

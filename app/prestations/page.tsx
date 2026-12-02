@@ -31,8 +31,8 @@ const PRESTATIONS: { icone: IconName; title: string; pitch: string; href: string
   {
     icone: 'megaphone',
     title: 'Traffic Manager (SEA)',
-    pitch: "Campagnes Google Ads & Meta Ads créées, pilotées et optimisées. Chaque euro investi est tracé.",
-    href: '/prestations/traffic-manager-sea',
+    pitch: "Campagnes Google Ads mises en place et suivies pour les PME locales : 600 €, puis 350 € par mois. Budget publicitaire payé directement à Google.",
+    href: '/consultant-google-ads',
   },
   {
     icone: 'sparkles',

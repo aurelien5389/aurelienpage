@@ -1,19 +1,24 @@
 'use client'
 
-import { CONTACT } from '@/config/contact'
-import { useEffect, useState, type FormEvent } from 'react'
+import { useEffect, useRef, useState, type FormEvent, type MouseEvent } from 'react'
+import Link from 'next/link'
+import { useRouter } from 'next/navigation'
 import { useAntiRobot } from './useAntiRobot'
-import Icon, { type IconName } from '@/components/Icon'
-import { CALENDLY_URL } from '@/components/DiagnosticCTA'
+import { CONTACT } from '@/config/contact'
 import { lireSource, suivre } from '@/components/SourceTracker'
 import styles from './Contact.module.css'
 
-// Validation côté client sans bibliothèque (le serveur revalide dans app/api/contact).
-// Règles : nom 2-100, email valide, sujet ≤ 200, message 20-5000, source obligatoire.
-type Champ = 'name' | 'email' | 'subject' | 'message' | 'source'
-type Valeurs = Record<Champ, string>
-type Erreurs = Partial<Record<Champ, string>>
-type FormStatus = 'idle' | 'loading' | 'success' | 'error'
+// Formulaire court de /contact (refonte 2027, 04-ux partie 6.1).
+// Validation côté client sans bibliothèque ; le serveur revalide (app/api/contact/route.ts, mêmes règles).
+// Obligatoires : besoin, nom, e-mail. Facultatifs : site, téléphone, message, « comment m'avez-vous connu ? ».
+
+export const BESOINS = [
+  { value: 'seo-geo', label: 'Être mieux trouvé sur Google et les IA' },
+  { value: 'google-ads', label: 'Des demandes vite avec Google Ads' },
+  { value: 'releve', label: 'Le relevé de visibilité à 390 €' },
+  { value: 'formation', label: 'Former mon équipe' },
+  { value: 'autre', label: 'Autre chose' },
+] as const
 
 // « Comment m'avez-vous connu ? » : sert à compter les demandes venues des IA
 export const SOURCES = [
@@ -24,40 +29,81 @@ export const SOURCES = [
   { value: 'autre', label: 'Autre' },
 ] as const
 
-const VIDE: Valeurs = { name: '', email: '', subject: '', message: '', source: '' }
+// Alias acceptés dans ?besoin= (liens écrits avant le choix des valeurs techniques)
+const ALIAS_BESOIN: Record<string, string> = { seo: 'seo-geo', geo: 'seo-geo', ads: 'google-ads' }
+
+type Champ = 'besoin' | 'name' | 'email' | 'site' | 'telephone' | 'message' | 'source'
+type Valeurs = Record<Champ, string>
+type Erreurs = Partial<Record<Champ, string>>
+type Etat = 'idle' | 'loading' | 'erreur-envoi' | 'erreur-robot'
+
+const VIDE: Valeurs = { besoin: '', name: '', email: '', site: '', telephone: '', message: '', source: '' }
+const ORDRE: Champ[] = ['besoin', 'name', 'email', 'site', 'telephone', 'message', 'source']
+const LIBELLES: Record<Champ, string> = {
+  besoin: 'Votre besoin',
+  name: 'Prénom et nom',
+  email: 'E-mail professionnel',
+  site: 'Adresse de votre site',
+  telephone: 'Téléphone',
+  message: 'Votre message',
+  source: "Comment m'avez-vous connu ?",
+}
+// Cible du focus pour chaque champ (le besoin est un groupe de boutons radio)
+const cible = (c: Champ) => (c === 'besoin' ? `besoin-${BESOINS[0].value}` : c)
+
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+const SITE = /^(https?:\/\/)?[^\s/.]+(\.[^\s/.]+)+(\/\S*)?$/i
+const TEL_CARACTERES = /^[0-9+().\s-]+$/
 
 function valider(v: Valeurs): Erreurs {
   const e: Erreurs = {}
-  if (v.name.trim().length < 2) e.name = 'Le nom doit contenir au moins 2 caractères'
-  else if (v.name.length > 100) e.name = 'Nom trop long'
-  if (!EMAIL.test(v.email.trim())) e.email = 'Adresse email invalide'
-  if (v.subject.length > 200) e.subject = 'Sujet trop long'
-  if (v.message.trim().length < 20) e.message = 'Le message doit contenir au moins 20 caractères'
-  else if (v.message.length > 5000) e.message = 'Message trop long (max 5 000 caractères)'
-  if (!SOURCES.some((s) => s.value === v.source)) e.source = 'Indiquez comment vous avez connu ce site'
+  if (!BESOINS.some((b) => b.value === v.besoin)) e.besoin = 'Choisissez votre besoin, même approximatif.'
+  const nom = v.name.trim()
+  if (nom.length < 2) e.name = 'Indiquez votre prénom et votre nom.'
+  else if (nom.length > 100) e.name = 'Ce nom dépasse 100 caractères.'
+  const mail = v.email.trim()
+  if (!mail) e.email = 'Indiquez votre adresse e-mail.'
+  else if (!EMAIL.test(mail) || mail.length > 200)
+    e.email = 'Cette adresse e-mail semble incomplète. Exemple : camille@votre-entreprise.fr'
+  const site = v.site.trim()
+  if (site && (!SITE.test(site) || site.length > 200))
+    e.site = 'Cette adresse de site semble incomplète. Exemple : votre-site.fr'
+  const tel = v.telephone.trim()
+  if (tel) {
+    const chiffres = tel.replace(/\D/g, '').length
+    if (!TEL_CARACTERES.test(tel) || chiffres < 9 || chiffres > 15)
+      e.telephone = 'Ce numéro semble incomplet. Exemple : 06 12 34 56 78'
+  }
+  if (v.message.length > 5000)
+    e.message = 'Votre message dépasse 5 000 caractères. Raccourcissez-le, ou réservez plutôt un appel.'
   return e
 }
 
-interface Props {
-  /** H1 sur la page Contact, H2 ailleurs */
-  niveauTitre?: 1 | 2
-}
-
-export default function Contact({ niveauTitre = 2 }: Props) {
-  const Titre = niveauTitre === 1 ? 'h1' : 'h2'
-  const [status, setStatus] = useState<FormStatus>('idle')
+export default function Contact() {
+  const router = useRouter()
+  const [etat, setEtat] = useState<Etat>('idle')
   const [valeurs, setValeurs] = useState<Valeurs>(VIDE)
   const [erreurs, setErreurs] = useState<Erreurs>({})
-  // Source technique mémorisée au premier chargement (SourceTracker) : référent et utm_source
-  const [technique, setTechnique] = useState({ referrer: '', utmSource: '', landing: '' })
+  // Erreurs affichées dans le résumé (mises à jour à chaque tentative d'envoi)
+  const [resume, setResume] = useState<Champ[]>([])
+  const resumeRef = useRef<HTMLDivElement>(null)
+  // Source technique (référent, utm_source, page d'entrée, gclid) relevée par SourceTracker
+  const [technique, setTechnique] = useState({ referrer: '', utmSource: '', landing: '', gclid: '' })
   // Anti-robots : champ piège invisible, durée de remplissage, Turnstile
   const [piege, setPiege] = useState('')
   const antiRobot = useAntiRobot()
 
   useEffect(() => {
     setTechnique(lireSource())
+    // Besoin pré-rempli depuis la page d'origine : /contact?besoin=google-ads
+    const brut = new URLSearchParams(window.location.search).get('besoin')?.toLowerCase() || ''
+    const besoin = ALIAS_BESOIN[brut] || brut
+    if (BESOINS.some((b) => b.value === besoin)) setValeurs((v) => ({ ...v, besoin }))
   }, [])
+
+  useEffect(() => {
+    if (resume.length > 0 || etat === 'erreur-envoi' || etat === 'erreur-robot') resumeRef.current?.focus()
+  }, [resume, etat])
 
   const changer = (champ: Champ) => (ev: { target: { value: string } }) => {
     const v = { ...valeurs, [champ]: ev.target.value }
@@ -66,259 +112,296 @@ export default function Contact({ niveauTitre = 2 }: Props) {
     if (erreurs[champ]) setErreurs(valider(v))
   }
 
+  const allerAuChamp = (champ: Champ) => (ev: MouseEvent<HTMLAnchorElement>) => {
+    ev.preventDefault()
+    document.getElementById(cible(champ))?.focus()
+  }
+
   const onSubmit = async (ev: FormEvent<HTMLFormElement>) => {
     ev.preventDefault()
+    if (etat === 'loading') return
     const e = valider(valeurs)
     setErreurs(e)
-    if (Object.keys(e).length > 0) {
-      const premier = Object.keys(e)[0]
-      document.getElementById(premier)?.focus()
+    const enErreur = ORDRE.filter((c) => e[c])
+    setResume(enErreur)
+    if (enErreur.length > 0) {
+      setEtat('idle')
       return
     }
-    setStatus('loading')
+    setEtat('loading')
+    const facultatif = (s: string) => s.trim() || undefined
     try {
       const res = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          ...valeurs,
-          subject: valeurs.subject || undefined,
+          besoin: valeurs.besoin,
+          name: valeurs.name.trim(),
+          email: valeurs.email.trim(),
+          site: facultatif(valeurs.site),
+          telephone: facultatif(valeurs.telephone),
+          message: facultatif(valeurs.message),
+          source: valeurs.source || undefined,
           referrer: technique.referrer || undefined,
           utmSource: technique.utmSource || undefined,
           landing: technique.landing || undefined,
+          gclid: technique.gclid || undefined,
           website: piege,
           ...(await antiRobot.donnees()),
         }),
       })
       if (res.ok) {
-        setStatus('success')
-        setValeurs(VIDE)
-        // Événement clé déjà déclaré dans GA4 sous ce nom
+        suivre('generate_lead', { methode: 'formulaire', besoin: valeurs.besoin })
+        // Ancien événement clé GA4, gardé en parallèle pour ne pas casser l'historique
         suivre('formulaire_contact')
-      } else {
-        setStatus('error')
+        const prenom = valeurs.name.trim().split(/\s+/)[0] || ''
+        router.push(prenom ? `/merci?prenom=${encodeURIComponent(prenom)}` : '/merci')
+        return
       }
+      let robot = false
+      if (res.status === 403) {
+        try {
+          const data = (await res.json()) as { error?: string }
+          robot = /anti-robot/i.test(data.error || '')
+        } catch {
+          // réponse illisible : message d'échec général
+        }
+      }
+      setEtat(robot ? 'erreur-robot' : 'erreur-envoi')
     } catch {
-      setStatus('error')
+      setEtat('erreur-envoi')
     }
   }
 
-  const champClass = (hasError: boolean) =>
-    `${styles.champ}${hasError ? ` ${styles.champErreur}` : ''}`
+  const champClass = (champ: Champ, extra = '') =>
+    `${styles.champ}${erreurs[champ] ? ` ${styles.champErreur}` : ''}${extra ? ` ${extra}` : ''}`
+
+  // aria-describedby : aide éventuelle, puis message d'erreur du champ
+  const decrit = (champ: Champ, aide = false) =>
+    [aide ? `${champ}-aide` : '', erreurs[champ] ? `${champ}-erreur` : ''].filter(Boolean).join(' ') || undefined
+
+  const erreurChamp = (champ: Champ) =>
+    erreurs[champ] ? (
+      <p id={`${champ}-erreur`} className={styles.erreurMsg}>
+        {erreurs[champ]}
+      </p>
+    ) : null
+
+  const afficherResume = resume.length > 0 || etat === 'erreur-envoi' || etat === 'erreur-robot'
 
   return (
-    <section id="contact" className={styles.contactSection} aria-labelledby="contact-titre">
-      <div className={styles.contactInner}>
-        <div className={styles.contactIntro}>
-          <Titre id="contact-titre" className={styles.contactTitre}>Contact</Titre>
-          <p className={styles.contactAccroche}>Un projet, une mission, une question ? Parlons-en.</p>
-        </div>
+    // Deux ancres pour le même bloc : #formulaire (liens des pages) et #ecrire (barre mobile)
+    <div id="formulaire" className={styles.ancre}>
+    <section id="ecrire" className={styles.ancre} aria-labelledby="ecrire-titre">
+      <h2 id="ecrire-titre" className={styles.titre}>Vous préférez écrire ?</h2>
+      <p className={styles.chapeau}>Trois champs suffisent. Le reste est facultatif.</p>
 
-        {/* Bloc Calendly */}
-        <div className={styles.calendly}>
-          <div>
-            <p className={styles.calendlyTitre}>Vous préférez en parler directement ?</p>
-            <p className={styles.calendlySous}>Réservez un créneau de 30 minutes : gratuit et sans engagement.</p>
-          </div>
-          <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="btn btn-primaire">
-            Choisir un créneau <Icon name="arrow" size={18} />
-          </a>
-        </div>
-
-        <div className={styles.separateur} aria-hidden="true">
-          <span className={styles.separateurLigne} />
-          <span className={styles.separateurOu}>ou</span>
-          <span className={styles.separateurLigne} />
-        </div>
-
-        <div className={styles.contactGrille}>
-          <form
-            onSubmit={onSubmit}
-            onFocus={antiRobot.demarrer}
-            onPointerDown={antiRobot.demarrer}
-            noValidate
-            className={styles.formulaire}
-          >
-            <div>
-              <label htmlFor="name" className={styles.champLabel}>
-                Prénom / Nom <span className={styles.champRequis} aria-hidden="true">*</span>
-              </label>
-              <input
-                id="name"
-                name="name"
-                type="text"
-                autoComplete="name"
-                placeholder="Jean Dupont"
-                aria-required="true"
-                aria-invalid={erreurs.name ? true : undefined}
-                aria-describedby={erreurs.name ? 'name-error' : undefined}
-                value={valeurs.name}
-                onChange={changer('name')}
-                className={champClass(!!erreurs.name)}
-              />
-              {erreurs.name && (
-                <p id="name-error" role="alert" className={styles.erreurMsg}>{erreurs.name}</p>
-              )}
-            </div>
-
-            <div>
-              <label htmlFor="email" className={styles.champLabel}>
-                Email <span className={styles.champRequis} aria-hidden="true">*</span>
-              </label>
-              <input
-                id="email"
-                name="email"
-                type="email"
-                autoComplete="email"
-                placeholder="jean.dupont@example.com"
-                aria-required="true"
-                aria-invalid={erreurs.email ? true : undefined}
-                aria-describedby={erreurs.email ? 'email-error' : undefined}
-                value={valeurs.email}
-                onChange={changer('email')}
-                className={champClass(!!erreurs.email)}
-              />
-              {erreurs.email && (
-                <p id="email-error" role="alert" className={styles.erreurMsg}>{erreurs.email}</p>
-              )}
-            </div>
-
-            <div>
-              <label htmlFor="subject" className={styles.champLabel}>
-                Sujet <span className={styles.champOptionnel}>(optionnel)</span>
-              </label>
-              <input
-                id="subject"
-                name="subject"
-                type="text"
-                placeholder="Audit SEO, mission freelance..."
-                aria-invalid={erreurs.subject ? true : undefined}
-                aria-describedby={erreurs.subject ? 'subject-error' : undefined}
-                value={valeurs.subject}
-                onChange={changer('subject')}
-                className={champClass(!!erreurs.subject)}
-              />
-              {erreurs.subject && (
-                <p id="subject-error" role="alert" className={styles.erreurMsg}>{erreurs.subject}</p>
-              )}
-            </div>
-
-            <div>
-              <label htmlFor="source" className={styles.champLabel}>
-                Comment m&apos;avez-vous connu ? <span className={styles.champRequis} aria-hidden="true">*</span>
-              </label>
-              <select
-                id="source"
-                name="source"
-                aria-required="true"
-                aria-invalid={erreurs.source ? true : undefined}
-                aria-describedby={erreurs.source ? 'source-error' : undefined}
-                value={valeurs.source}
-                onChange={changer('source')}
-                className={champClass(!!erreurs.source)}
-              >
-                <option value="">Choisissez une réponse</option>
-                {SOURCES.map((s) => (
-                  <option key={s.value} value={s.value}>{s.label}</option>
+      <form
+        onSubmit={onSubmit}
+        onFocus={antiRobot.demarrer}
+        onPointerDown={antiRobot.demarrer}
+        noValidate
+        className={styles.formulaire}
+      >
+        {/* Résumé unique des erreurs : seule zone annoncée (role="alert") */}
+        <div role="alert" ref={resumeRef} tabIndex={-1} className={afficherResume ? styles.resume : undefined}>
+          {resume.length > 0 && (
+            <>
+              <p className={styles.resumeTitre}>
+                {resume.length === 1
+                  ? 'Il manque une information pour envoyer votre demande :'
+                  : `Il manque ${resume.length} informations pour envoyer votre demande :`}
+              </p>
+              <ul className={styles.resumeListe}>
+                {resume.map((c) => (
+                  <li key={c}>
+                    <a href={`#${cible(c)}`} onClick={allerAuChamp(c)}>
+                      {LIBELLES[c]}
+                    </a>
+                  </li>
                 ))}
-              </select>
-              {erreurs.source && (
-                <p id="source-error" role="alert" className={styles.erreurMsg}>{erreurs.source}</p>
-              )}
-            </div>
-
-            <div>
-              <label htmlFor="message" className={styles.champLabel}>
-                Message <span className={styles.champRequis} aria-hidden="true">*</span>
-              </label>
-              <textarea
-                id="message"
-                name="message"
-                rows={5}
-                placeholder="Décrivez votre projet ou votre question..."
-                aria-required="true"
-                aria-invalid={erreurs.message ? true : undefined}
-                aria-describedby={erreurs.message ? 'message-error' : undefined}
-                value={valeurs.message}
-                onChange={changer('message')}
-                className={`${champClass(!!erreurs.message)} ${styles.champZone}`}
-              />
-              {erreurs.message && (
-                <p id="message-error" role="alert" className={styles.erreurMsg}>{erreurs.message}</p>
-              )}
-            </div>
-
-            {/* Source technique (référent, utm_source, page d'entrée) : champs cachés, transmis avec le message */}
-            <input type="hidden" name="referrer" value={technique.referrer} readOnly />
-            <input type="hidden" name="utm_source" value={technique.utmSource} readOnly />
-            <input type="hidden" name="landing" value={technique.landing} readOnly />
-
-            {/* Champ piège : invisible pour un humain, rempli par les robots */}
-            <input
-              type="text"
-              name="website"
-              tabIndex={-1}
-              autoComplete="off"
-              aria-hidden="true"
-              value={piege}
-              onChange={(e) => setPiege(e.target.value)}
-              style={{ position: 'absolute', left: '-9999px', width: 1, height: 1, opacity: 0 }}
-            />
-            <div ref={antiRobot.zone} />
-
-            <button
-              type="submit"
-              disabled={status === 'loading' || status === 'success'}
-              className="btn btn-primaire"
-            >
-              {status === 'loading' ? 'Envoi en cours...' : 'Envoyer le message'}
-            </button>
-
-            {status === 'success' && (
-              <p role="status" className={styles.feedbackOk}>
-                <Icon name="check" size={20} /> Message envoyé. Je vous réponds sous 48 h.
-              </p>
-            )}
-            {status === 'error' && (
-              <p role="alert" className={styles.feedbackErreur}>
-                <Icon name="alert" size={20} /> Une erreur est survenue. Réessayez ou contactez-moi directement.
-              </p>
-            )}
-          </form>
-
-          <div className={styles.coordsBox}>
-            <ContactItem icon="mail" label="Email" value={CONTACT.email} href={`mailto:${CONTACT.email}`} />
-            <ContactItem icon="phone" label="Téléphone" value="07 81 98 11 14" href="tel:+33781981114" />
-            <ContactItem icon="linkedin" label="LinkedIn" value="linkedin.com/in/aurelienpage" href="https://linkedin.com/in/aurelienpage" external />
-            <div className={styles.coordItem}>
-              <Icon name="pin" />
-              <div>
-                <p className={styles.coordLabel}>Localisation</p>
-                <p className={styles.coordLocTexte}>Rennes · Télétravail &amp; déplacements</p>
-              </div>
-            </div>
-          </div>
+              </ul>
+            </>
+          )}
+          {resume.length === 0 && etat === 'erreur-envoi' && (
+            <p className={styles.resumeTitre}>
+              Votre demande n&apos;est pas partie. Réessayez dans un instant, ou écrivez directement à{' '}
+              <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>.
+            </p>
+          )}
+          {resume.length === 0 && etat === 'erreur-robot' && (
+            <p className={styles.resumeTitre}>
+              La vérification anti-robot n&apos;a pas abouti. Rechargez la page, puis réessayez.
+            </p>
+          )}
         </div>
-      </div>
-    </section>
-  )
-}
 
-function ContactItem({ icon, label, value, href, external }: { icon: IconName; label: string; value: string; href: string; external?: boolean }) {
-  return (
-    <div className={styles.coordItem}>
-      <Icon name={icon} />
-      <div>
-        <p className={styles.coordLabel}>{label}</p>
-        <a
-          href={href}
-          target={external ? '_blank' : undefined}
-          rel={external ? 'noopener noreferrer' : undefined}
-          className={styles.coordLien}
+        <fieldset
+          className={styles.besoin}
+          aria-required="true"
+          aria-invalid={erreurs.besoin ? true : undefined}
+          aria-describedby={decrit('besoin')}
         >
-          {value}
-        </a>
-      </div>
+          <legend className={styles.champLabel}>Votre besoin</legend>
+          <div className={styles.pastilles}>
+            {BESOINS.map((b) => (
+              <label key={b.value} className={styles.pastille}>
+                <input
+                  id={`besoin-${b.value}`}
+                  type="radio"
+                  name="besoin"
+                  value={b.value}
+                  checked={valeurs.besoin === b.value}
+                  onChange={changer('besoin')}
+                  className={styles.pastilleInput}
+                />
+                <span className={styles.pastilleTexte}>{b.label}</span>
+              </label>
+            ))}
+          </div>
+          {erreurChamp('besoin')}
+        </fieldset>
+
+        <div>
+          <label htmlFor="name" className={styles.champLabel}>Prénom et nom</label>
+          <input
+            id="name"
+            name="name"
+            type="text"
+            autoComplete="name"
+            placeholder="Camille Martin"
+            aria-required="true"
+            aria-invalid={erreurs.name ? true : undefined}
+            aria-describedby={decrit('name')}
+            value={valeurs.name}
+            onChange={changer('name')}
+            className={champClass('name')}
+          />
+          {erreurChamp('name')}
+        </div>
+
+        <div>
+          <label htmlFor="email" className={styles.champLabel}>E-mail professionnel</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            autoComplete="email"
+            placeholder="camille@votre-entreprise.fr"
+            aria-required="true"
+            aria-invalid={erreurs.email ? true : undefined}
+            aria-describedby={decrit('email')}
+            value={valeurs.email}
+            onChange={changer('email')}
+            className={champClass('email')}
+          />
+          {erreurChamp('email')}
+        </div>
+
+        <div>
+          <label htmlFor="site" className={styles.champLabel}>
+            Adresse de votre site <span className={styles.champOptionnel}>(facultatif)</span>
+          </label>
+          <p id="site-aide" className={styles.aide}>Je le regarde avant de vous répondre.</p>
+          <input
+            id="site"
+            name="site"
+            type="url"
+            inputMode="url"
+            autoComplete="url"
+            placeholder="votre-site.fr"
+            aria-invalid={erreurs.site ? true : undefined}
+            aria-describedby={decrit('site', true)}
+            value={valeurs.site}
+            onChange={changer('site')}
+            className={champClass('site')}
+          />
+          {erreurChamp('site')}
+        </div>
+
+        <div>
+          <label htmlFor="telephone" className={styles.champLabel}>
+            Téléphone <span className={styles.champOptionnel}>(facultatif)</span>
+          </label>
+          <p id="telephone-aide" className={styles.aide}>Si vous préférez que je vous rappelle.</p>
+          <input
+            id="telephone"
+            name="telephone"
+            type="tel"
+            autoComplete="tel"
+            aria-invalid={erreurs.telephone ? true : undefined}
+            aria-describedby={decrit('telephone', true)}
+            value={valeurs.telephone}
+            onChange={changer('telephone')}
+            className={champClass('telephone')}
+          />
+          {erreurChamp('telephone')}
+        </div>
+
+        <div>
+          <label htmlFor="message" className={styles.champLabel}>
+            Votre message <span className={styles.champOptionnel}>(facultatif)</span>
+          </label>
+          <textarea
+            id="message"
+            name="message"
+            rows={3}
+            placeholder="Deux lignes suffisent : votre activité, votre ville, ce que vous voulez obtenir."
+            aria-invalid={erreurs.message ? true : undefined}
+            aria-describedby={decrit('message')}
+            value={valeurs.message}
+            onChange={changer('message')}
+            className={champClass('message', styles.champZone)}
+          />
+          {erreurChamp('message')}
+        </div>
+
+        <div>
+          <label htmlFor="source" className={styles.champLabel}>
+            Comment m&apos;avez-vous connu ? <span className={styles.champOptionnel}>(facultatif)</span>
+          </label>
+          <select
+            id="source"
+            name="source"
+            value={valeurs.source}
+            onChange={changer('source')}
+            className={champClass('source')}
+          >
+            <option value="">Choisissez une réponse</option>
+            {SOURCES.map((s) => (
+              <option key={s.value} value={s.value}>{s.label}</option>
+            ))}
+          </select>
+        </div>
+
+        {/* Champ piège : invisible pour un humain, rempli par les robots */}
+        <input
+          type="text"
+          name="website"
+          tabIndex={-1}
+          autoComplete="off"
+          aria-hidden="true"
+          value={piege}
+          onChange={(e) => setPiege(e.target.value)}
+          style={{ position: 'absolute', left: '-9999px', width: 1, height: 1, opacity: 0 }}
+        />
+        <div ref={antiRobot.zone} />
+
+        <div className={styles.envoi}>
+          <button type="submit" disabled={etat === 'loading'} className="btn btn-primaire">
+            {etat === 'loading' ? 'Envoi en cours…' : 'Envoyer ma demande'}
+          </button>
+          <p className={styles.sousBouton}>
+            Réponse sous 48 h ouvrées, depuis {CONTACT.email}. Vos données servent seulement à vous répondre.
+          </p>
+          <p className={styles.donnees}>
+            Je conserve votre message le temps de vous répondre et de suivre notre échange, au plus 3 ans après
+            notre dernier contact, puis je le supprime. Détails dans les{' '}
+            <Link href="/mentions-legales">mentions légales</Link>.
+          </p>
+        </div>
+      </form>
+    </section>
     </div>
   )
 }

@@ -1,15 +1,17 @@
 import type { Metadata } from 'next'
 import { seoTitle } from '@/lib/titles'
-import { isNoindex } from '@/lib/indexation'
-import FicheLayout, { type FicheData } from '@/components/FicheLayout'
+import { OffreLayout, type OffreData } from '@/components/FicheLayout'
 import { getContentDates } from '@/lib/content-dates'
-import { availability } from '@/config/availability'
+import { SRC, PROVIDER_AREA, offrePrix, offreMensuelle } from '@/lib/fiche-commun'
+
+// Page protégée : même adresse, même sujet. Porte la section #releve (relevé de visibilité à 390 €).
+// Textes : refonte/textes-lot-1.md, partie 4.
 
 const PATH = '/prestations/consultant-seo-geo'
 const URL = `https://aurelienpage.fr${PATH}`
-const TITLE = 'Consultant SEO et GEO freelance : audit, suivi, tarifs'
+const TITLE = 'Consultant SEO et GEO : audit 1 500 €, suivi dès 650 €'
 const DESCRIPTION =
-  "Audit SEO et GEO de 800 à 2 500 € et suivi dès 500 €/mois. Être trouvé sur Google et cité par ChatGPT, Perplexity, Gemini. Rennes ou à distance."
+  'Audit SEO et GEO à 1 500 €, suivi mensuel à 650 € ou 1 200 €. Être trouvé sur Google et cité par ChatGPT, à Laval, Rennes ou à distance.'
 
 export const metadata: Metadata = {
   title: seoTitle(TITLE),
@@ -18,175 +20,206 @@ export const metadata: Metadata = {
   openGraph: { title: seoTitle(TITLE), description: DESCRIPTION, url: URL },
 }
 
-const LOCAL_PAGES = [
-  ['rennes', 'Rennes'], ['nantes', 'Nantes'], ['bordeaux', 'Bordeaux'],
-  ['brest', 'Brest'], ['caen', 'Caen'], ['vannes', 'Vannes'], ['lorient', 'Lorient'], ['quimper', 'Quimper'],
-  ['saint-malo', 'Saint-Malo'], ['dinard', 'Dinard'], ['saint-nazaire', 'Saint-Nazaire'],
-  ['laval', 'Laval'], ['le-mans', 'Le Mans'], ['angers', 'Angers'],
-]
-  .map(([slug, label]) => ({ href: `/consultant-seo-${slug}`, label }))
-  .filter((l) => !isNoindex(l.href))
-
-const SRC_GOOGLE_IA = 'https://developers.google.com/search/docs/appearance/ai-features'
-const SRC_OPENAI = 'https://developers.openai.com/api/docs/bots'
-const SRC_GOOGLE_SEO = 'https://developers.google.com/search/docs/fundamentals/do-i-need-seo'
-
-const data: FicheData = {
+const data: OffreData = {
   path: PATH,
-  parent: { name: 'Prestations', path: '/prestations' },
+  parent: { name: 'Offres', path: '/prestations' },
   nom: 'Consultant SEO et GEO',
   h1: 'Consultant SEO et GEO',
   resume:
-    "**Consultant SEO et GEO** basé à Laval et à Rennes, j'interviens sur place ou à distance pour que votre site soit trouvé sur Google et **cité par ChatGPT, Perplexity, Gemini, Claude et les AI Overviews**. Un consultant GEO travaille l'accès des robots des IA, le format des pages et la mesure des citations. **Audit SEO et GEO de 800 à 2 500 €** selon la taille du site, délai fixé dans le devis, suivi dès 500 € par mois.",
-  identite: [
-    { label: 'Public', valeur: 'Entreprises B2B, PME, organismes de formation, médias, sites e-commerce' },
-    { label: 'Prérequis', valeur: 'Un site en ligne' },
-    { label: 'Durée', valeur: 'Audit : selon la taille du site, précisée dans le devis. Suivi : mensuel, sans contrat annuel imposé' },
-    { label: 'Format', valeur: 'Sur place à Rennes et en déplacement, ou à distance' },
+    'Mon audit SEO et GEO coûte 1 500 €. Je cherche ce qui empêche Google de trouver votre site, et ce qui empêche ChatGPT, Perplexity, Gemini ou les AI Overviews de vous citer (on parle de GEO). Vous recevez un plan d\'action classé par priorité. Basé entre Rennes et Laval, je travaille sur place ou à distance.',
+  carte: {
+    titre: 'Consultant SEO et GEO',
+    groupes: [
+      {
+        lignes: [
+          { label: 'Audit SEO et GEO', prix: '1 500 €', detail: 'prix ferme' },
+          { label: 'Relevé de visibilité', prix: '390 €', detail: "déduit de l'audit commandé dans les 30 jours" },
+          { label: 'Suivi mensuel', prix: '650 € ou 1 200 €', detail: 'par mois' },
+        ],
+      },
+    ],
+  },
+  blocs: [
+    // À confirmer : périmètre (site jusqu'à 200 pages environ) et délai de livraison après réception des accès.
+    // En attendant, ces deux lignes du tableau renvoient au diagnostic.
     {
-      label: 'Tarif',
-      valeur:
-        '**Audit SEO et GEO : 800 à 2 500 €** selon la taille du site. **Suivi : 500 à 2 000 € par mois**, au-delà sur devis. Devis détaillé avant toute intervention',
+      type: 'section',
+      id: 'audit',
+      titre: "L'audit SEO et GEO : 1 500 €, ce qu'il contient",
+      tableau: {
+        lignes: [
+          ['Prix', '1 500 €, prix ferme'],
+          [
+            'Ce qui est compris',
+            "Exploration et indexation du site ; vitesse et version mobile ; accès des robots de Google, de Bing et des IA ; recherches qui comptent pour votre activité et pages qui y répondent ; contenus manquants et maillage interne ; fiche Google et présence locale ; relevé des réponses de ChatGPT, Perplexity, Gemini et Google sur les questions de vos clients ; comparaison avec vos concurrents",
+          ],
+          [
+            "Ce qui n'est pas compris",
+            "Les corrections elles-mêmes (vous les faites, votre prestataire, ou moi en suivi mensuel) ; la rédaction de nouvelles pages ; l'achat de liens",
+          ],
+          ['Périmètre et délai', 'Précisés pendant le diagnostic offert'],
+          [
+            'Livrable',
+            "Rapport écrit, plan d'action classé par effet et par effort, relevé de visibilité dans les IA (questions posées, sites cités), restitution en réunion dans vos locaux ou en visio",
+          ],
+          ['Ensuite', 'Suivi mensuel si vous le souhaitez : 650 € ou 1 200 € par mois, sans engagement annuel ([accompagnement SEO mensuel](/accompagnement-seo))'],
+        ],
+      },
+      tva: true,
     },
-    { label: 'Financement', valeur: "Prestation de conseil, pas une formation : non éligible au CPF" },
     {
-      label: 'Livrables',
-      valeur:
-        "Rapport d'audit avec actions classées par priorité, relevé de visibilité dans les IA (questions testées, part de voix, sites cités), plan d'action. En suivi : reporting mensuel",
+      type: 'section',
+      id: 'releve',
+      titre: 'Le relevé de visibilité à 390 €',
+      illustration: {
+        nom: 'releve-visibilite',
+        alt: "Dessin : Aurélien Page surligne un rapport, entouré de feuilles imprimées : une carte de recherche locale, un classement et des réponses d'IA. Par la fenêtre, des maisons à colombages.",
+      },
+      chapeau:
+        'Le relevé de visibilité coûte 390 €. Je vérifie vos positions sur 20 recherches locales, votre fiche Google, et ce que 3 IA répondent sur 10 questions de vos clients. Je vous compare à 3 concurrents. Vous recevez un PDF, 5 actions classées par priorité et un appel de 30 minutes, sous 5 jours ouvrés.',
+      // À confirmer : contenu exact du relevé, délai de 5 jours ouvrés, paiement à la commande.
+      groupes: [
+        {
+          titre: 'Ce que vous recevez',
+          liste: [
+            'vos positions sur 20 recherches locales, choisies avec vous (par exemple « votre métier + Rennes ») ;',
+            "l'état de votre fiche Google Business Profile ;",
+            'les réponses de 3 IA à 10 questions de vos clients, avec les sites qu\'elles citent ;',
+            'la comparaison avec 3 concurrents ;',
+            '5 actions classées par priorité ;',
+            'un PDF et un appel de 30 minutes pour le commenter.',
+          ],
+        },
+      ],
+      suite: [
+        '**Délai** : 5 jours ouvrés après le paiement et la liste des recherches validée.',
+        "**Déduction** : si vous commandez l'audit SEO et GEO dans les 30 jours, les 390 € sont déduits. L'audit vous coûte alors 1 110 € de plus.",
+        '**Pour qui** : une entreprise qui veut une mesure avant de s\'engager sur un audit.',
+        '**Différence avec le diagnostic** : le diagnostic offert est un échange de 30 minutes ; le relevé est une mesure écrite.',
+      ],
+      lien: { href: '/contact?besoin=releve#formulaire', label: 'Commander le relevé à 390 €' },
+      tva: true,
     },
+    { type: 'bandeau', texte: 'Audit ou relevé ? On le décide ensemble en 30 minutes.' },
+    {
+      type: 'section',
+      id: 'pourquoi',
+      titre: 'Pourquoi un audit SEO et GEO ?',
+      paragraphes: [
+        'Je vois souvent des sites bien placés sur Google et absents des réponses de ChatGPT ou de Perplexity. Le client pose sa question à une IA, lit une réponse qui cite trois concurrents, et ne visite jamais votre site.',
+        `Le point de départ reste le SEO. Google l'écrit : pour apparaître dans ses fonctionnalités d'IA (AI Overviews, AI Mode), une page doit être indexée et éligible à un extrait dans la recherche, sans exigence technique supplémentaire ([Google Search Central](${SRC.googleIa.href})). Côté ChatGPT, OpenAI précise que les sites qui bloquent son robot OAI-SearchBot n'apparaissent pas dans les réponses de recherche ([documentation OpenAI](${SRC.openai.href})).`,
+        "L'audit croise donc les deux : ce qui empêche Google d'explorer et de comprendre vos pages, et ce qui empêche les IA de vous citer.",
+      ],
+    },
+    {
+      type: 'section',
+      id: 'pour-qui',
+      titre: 'Pour quelles entreprises ?',
+      liste: [
+        'Les PME et sociétés de services de Rennes, de Laval et du Grand Ouest qui ont un site mais peu de demandes.',
+        'Les cabinets, artisans et commerces qui veulent sortir sur « métier + ville » et dans les réponses des IA.',
+        "Les entreprises qui sortent d'une refonte et veulent vérifier que rien ne s'est perdu.",
+      ],
+      suite: [
+        "**Pas pour** : un site qui n'est pas encore en ligne, ou un besoin de résultat garanti. Personne ne peut garantir une position ni une citation.",
+      ],
+    },
+    {
+      type: 'deroule',
+      id: 'deroule',
+      titre: 'Déroulé de la mission',
+      etapes: [
+        {
+          titre: 'Diagnostic offert',
+          duree: '30 minutes',
+          livrable: "2 ou 3 actions prioritaires, périmètre de l'audit",
+          texte: "Nous regardons votre site, vos objectifs et vos concurrents. Je vous dis si l'audit est utile, ou si le relevé suffit.",
+        },
+        {
+          titre: 'Audit technique',
+          duree: "compris dans le délai de l'audit",
+          livrable: 'blocages classés par priorité',
+          texte: 'Exploration, indexation, vitesse, adresses, données structurées, accès des robots de Google, de Bing et des IA.',
+        },
+        {
+          titre: 'Contenus et recherches',
+          duree: "compris dans le délai de l'audit",
+          livrable: 'carte des recherches et des pages à créer ou reprendre',
+          texte: 'Recherches qui comptent pour votre activité, pages qui y répondent, contenus manquants, maillage interne.',
+        },
+        {
+          titre: 'Relevé dans les IA',
+          duree: "compris dans le délai de l'audit",
+          livrable: 'questions posées, sites cités',
+          texte: "Je pose à ChatGPT, Perplexity, Gemini et Google les questions de vos clients. Je relève qui est cité et j'analyse les pages qui gagnent.",
+        },
+        {
+          titre: 'Restitution',
+          duree: 'une réunion',
+          livrable: "plan d'action classé par effet et par effort",
+          texte: 'Dans vos locaux ou en visio. Vous appliquez seul, avec votre équipe ou avec moi.',
+        },
+        {
+          titre: 'Suivi mensuel (si vous le souhaitez)',
+          duree: "chaque mois, préavis d'un mois",
+          livrable: 'rapport mensuel',
+          texte: 'Détail : [accompagnement SEO mensuel](/accompagnement-seo).',
+        },
+      ],
+    },
+    {
+      type: 'qui-repond',
+      texte:
+        "Aurélien Page, consultant SEO depuis 2020. Avant cela, journaliste web et rédacteur de 2012 à 2019 : écrire des pages que l'on lit et que l'on reprend, c'est mon premier métier. Pour mesurer la visibilité dans les IA, j'utilise Balise, un outil que j'ai construit : il relève les réponses des IA sur une liste de questions, les croise avec la Search Console et suit leur évolution d'un mois sur l'autre.",
+    },
+    // Bloc de preuves masqué tant que rien n'est fourni.
+    // À fournir : extrait anonymisé d'un rapport d'audit, ou audit d'un site d'Aurélien, avec dates.
+    // À fournir : avis Google.
   ],
-  pourquoiTitre: 'Pourquoi un audit SEO et GEO ?',
-  pourquoi: [
-    "Je vois souvent des sites bien placés sur Google et absents des réponses de ChatGPT ou de Perplexity. Le prospect pose sa question à une IA, lit une réponse qui cite trois concurrents, et ne visite jamais votre site.",
-    `Le point de départ reste le SEO. Google l'écrit : pour apparaître dans ses fonctionnalités IA (AI Overviews, AI Mode), une page doit être **indexée et éligible à un extrait** dans la recherche, sans exigence technique supplémentaire ([Google Search Central](${SRC_GOOGLE_IA})). Côté ChatGPT, OpenAI précise que les sites qui bloquent son robot **OAI-SearchBot** n'apparaissent pas dans les réponses de recherche ([documentation OpenAI](${SRC_OPENAI})).`,
-    "L'audit croise donc les deux : ce qui empêche Google d'explorer et de comprendre vos pages, et ce qui empêche les IA de vous citer.",
-  ],
-  derouleTitre: 'Déroulé de la mission',
-  deroule: [
-    {
-      titre: 'Diagnostic offert',
-      duree: '30 minutes',
-      livrable: "premières pistes et périmètre de l'audit",
-      texte:
-        "Nous regardons ensemble votre site, vos objectifs et vos concurrents. Je vous dis si un audit est utile et ce qu'il couvrira.",
-    },
-    {
-      titre: 'Audit technique',
-      duree: 'selon la taille du site',
-      livrable: 'liste des blocages techniques classés par priorité',
-      texte:
-        "Exploration du site, indexation, Core Web Vitals, structure des URL, données structurées, accès des robots de Google, de Bing et des IA.",
-    },
-    {
-      titre: 'Audit des contenus et des mots-clés',
-      duree: 'selon la taille du site',
-      livrable: 'carte des mots-clés et des pages à créer ou à reprendre',
-      texte:
-        'Requêtes qui comptent pour votre activité, pages qui y répondent, contenus manquants, maillage interne.',
-    },
-    {
-      titre: 'Audit GEO',
-      duree: 'selon la taille du site',
-      livrable: 'relevé de visibilité dans les IA : part de voix et sites cités',
-      texte:
-        "Je pose à ChatGPT, Perplexity, Gemini et Google une liste de questions que se posent vos clients. Je relève qui est cité, à quelle fréquence, et j'analyse les pages qui gagnent.",
-    },
-    {
-      titre: "Restitution et plan d'action",
-      duree: 'selon la taille du site',
-      livrable: "plan d'action classé par impact et par effort",
-      texte:
-        'Je vous présente les résultats et les actions à mener. Vous pouvez les appliquer seul, avec votre équipe ou avec moi.',
-    },
-    {
-      titre: 'Suivi mensuel (optionnel)',
-      duree: 'mensuelle, sans contrat annuel imposé',
-      livrable: 'reporting mensuel',
-      texte:
-        "Mise en œuvre, suivi des positions et des citations dans les IA, ajustements. Détails sur la page [accompagnement SEO mensuel](/accompagnement-seo).",
-    },
-  ],
-  pourquoiMoi: [
-    "Je fais du **SEO et du SEA depuis 2020**, en agence, pour un groupe de presse professionnelle et en freelance. Avant cela, j'ai été journaliste web et rédacteur de 2012 à 2019 : écrire des contenus que l'on lit et que l'on reprend, c'est mon premier métier.",
-    "Chaque recommandation s'appuie sur la documentation officielle de Google, Bing, OpenAI, Anthropic ou Perplexity, ou sur une mesure faite sur votre site. Je ne promets ni position ni nombre de citations.",
-    "Pour mesurer la visibilité dans les IA, j'utilise **Balise**, un outil que j'ai construit. Il relève les réponses des IA sur vos questions, les croise avec les données de la Search Console et de DataForSEO, et suit leur évolution dans le temps.",
-  ],
-  outils: ['Google Search Console', 'Screaming Frog', 'Semrush', 'Ahrefs', 'Looker Studio', 'Balise'],
-  exemplesMissions:
-    "SEO de sites média à fort trafic pour un groupe de presse professionnelle. Audits SEO complets (technique, contenu, popularité) et déploiement de la stratégie. Stratégie SEO, cocons sémantiques et campagnes Google Ads pour un organisme de formation.",
-  modalites: [
-    'Premier contact : un **diagnostic offert de 30 minutes**, à réserver en ligne.',
-    'Devis détaillé envoyé après le diagnostic, avant toute intervention.',
-    `Démarrage : ${availability.detail.charAt(0).toLowerCase()}${availability.detail.slice(1)}.`,
-    'Sur place à Rennes et en déplacement, ou à distance.',
-  ],
-  zones: { titre: "J'interviens aussi à", liens: LOCAL_PAGES },
   faq: [
     {
-      q: 'Quel consultant SEO choisir à Rennes ?',
-      a: `Je suis consultant SEO et GEO basé à Laval et à Rennes : je me déplace et je travaille aussi à distance. Avant de choisir, Google conseille de demander au consultant des exemples de travaux, s'il respecte les Google Search Essentials et quels résultats il attend, dans quel délai ([Google Search Central](${SRC_GOOGLE_SEO})). Voir aussi les pages [consultant SEO à Laval](/consultant-seo-laval) et [consultant SEO à Rennes](/consultant-seo-rennes).`,
+      q: 'Combien coûte un audit SEO et GEO ?',
+      a: 'Mon audit SEO et GEO coûte 1 500 €, prix ferme, TVA non applicable (article 293 B du CGI). Il comprend la technique, les contenus, les recherches, la présence locale, un relevé des réponses des IA et une restitution en réunion. Pour commencer plus petit, le relevé de visibilité coûte 390 €, déduit de l\'audit commandé dans les 30 jours.',
     },
     {
-      q: 'Quel consultant GEO pour être cité par ChatGPT et les IA ?',
-      a: "Un consultant GEO travaille sur deux plans : l'accès des robots des IA à votre site, et des contenus que les IA peuvent reprendre (réponses directes, sources, auteur identifié). Je fais les deux depuis Laval et Rennes et je mesure le résultat question par question avec Balise. Personne ne peut garantir une citation : les IA choisissent leurs sources elles-mêmes. La méthode est détaillée dans [comment être cité par ChatGPT et Perplexity](/reponses/comment-etre-cite-par-chatgpt-et-perplexity).",
-    },
-    {
-      q: 'Combien coûte un audit SEO ?',
-      a: "Mon audit SEO et GEO coûte entre 800 et 2 500 € selon la taille du site et la profondeur d'analyse. Le prix est fixé dans un devis après le diagnostic offert. Le détail est dans [combien coûte un audit SEO](/reponses/combien-coute-un-audit-seo).",
+      q: "Qu'est-ce qu'un relevé de visibilité ?",
+      a: 'Le relevé de visibilité est une mesure écrite, vendue 390 €. Je vérifie vos positions sur 20 recherches locales, votre fiche Google et les réponses de 3 IA à 10 questions de vos clients, puis je vous compare à 3 concurrents. Vous recevez un PDF, 5 actions classées et un appel de 30 minutes, sous 5 jours ouvrés.',
     },
     {
       q: 'Quelle différence entre un audit SEO et un audit GEO ?',
-      a: "L'audit SEO regarde comment Google explore, comprend et classe vos pages. L'audit GEO regarde si les IA vous citent quand on leur pose les questions de vos clients, et quels sites elles citent à votre place. Chez moi, l'audit GEO fait partie de l'audit SEO et GEO : il n'est pas vendu seul.",
+      a: "L'audit SEO regarde comment Google explore, comprend et classe vos pages. L'audit GEO regarde si les IA, comme ChatGPT ou Perplexity, vous citent quand on leur pose les questions de vos clients, et qui elles citent à votre place. Dans mon offre, les deux sont réunis dans un seul audit SEO et GEO, à 1 500 €.",
+    },
+    {
+      q: 'Pouvez-vous garantir que ChatGPT citera mon entreprise ?',
+      a: 'Non, et personne ne le peut : les IA choisissent leurs sources elles-mêmes. Je peux vérifier que leurs robots accèdent à votre site, que vos pages répondent clairement aux questions de vos clients et que vos informations sont cohérentes ailleurs sur le web. Ensuite, je mesure vos citations question par question, d\'un mois sur l\'autre, pour voir ce qui change.',
     },
     {
       q: 'Qui peut réaliser un audit GEO de mon site ?',
-      a: "Un consultant qui maîtrise le SEO technique et qui sait mesurer les réponses des IA. Je réalise l'audit GEO dans le cadre de l'audit SEO et GEO : relevé des réponses sur une liste de questions, part de voix, sites cités, analyse des pages qui gagnent, plan d'action.",
+      a: "Un consultant qui maîtrise le SEO technique et qui sait mesurer les réponses des IA. Le GEO repose sur les bases du SEO : une page doit d'abord être indexée par Google ou Bing pour être reprise. Je réalise l'audit GEO dans l'audit SEO et GEO : questions posées, sites cités, analyse des pages qui gagnent, plan d'action.",
     },
   ],
   liens: [
-    { href: '/zones-intervention', label: "Zones d'intervention : Rennes, Bretagne, Pays de la Loire, à distance" },
-    { href: '/blog/choisir-consultant-seo-geo', label: 'Comment choisir un consultant SEO ou GEO ?' },
-    { href: '/reponses/comment-etre-cite-par-chatgpt-et-perplexity', label: 'Comment être cité par ChatGPT et Perplexity ?' },
     { href: '/reponses/combien-coute-un-audit-seo', label: 'Combien coûte un audit SEO ?' },
-    { href: '/consultant-geo-rennes', label: 'Consultant GEO à Rennes : la page locale' },
-    { href: '/reponses/qu-est-ce-que-le-geo', label: "Qu'est-ce que le GEO (Generative Engine Optimization) ?" },
-    { href: '/reponses/difference-seo-geo', label: 'Quelle différence entre SEO et GEO ?' },
     { href: '/reponses/difference-audit-seo-audit-geo', label: 'Quelle différence entre un audit SEO et un audit GEO ?' },
+    { href: '/reponses/comment-etre-cite-par-chatgpt-et-perplexity', label: 'Comment être cité par ChatGPT, Perplexity et Claude ?' },
   ],
-  sources: [
-    { href: SRC_GOOGLE_IA, label: 'Google Search Central : fonctionnalités IA et votre site' },
-    { href: SRC_OPENAI, label: 'OpenAI : robots et user-agents' },
-    { href: SRC_GOOGLE_SEO, label: "Google Search Central : faire appel à un expert SEO" },
-  ],
+  renvoi:
+    '**Pages de lieu** : [Rennes](/consultant-seo-rennes) · [Laval (Mayenne)](/consultant-seo-laval) · [Consultant GEO à Rennes](/consultant-geo-rennes). La publicité Google Ads a sa page : [consultant Google Ads](/consultant-google-ads).',
   schema: {
     '@type': 'Service',
     name: 'Consultant SEO et GEO',
     serviceType: 'Audit et accompagnement SEO et GEO',
-    areaServed: { '@type': 'Country', name: 'France' },
+    areaServed: PROVIDER_AREA,
     offers: [
-      {
-        '@type': 'Offer',
-        name: 'Audit SEO et GEO',
-        priceCurrency: 'EUR',
-        priceSpecification: { '@type': 'PriceSpecification', minPrice: 800, maxPrice: 2500, priceCurrency: 'EUR' },
-      },
-      {
-        '@type': 'Offer',
-        name: 'Accompagnement SEO mensuel',
-        priceCurrency: 'EUR',
-        priceSpecification: {
-          '@type': 'UnitPriceSpecification',
-          minPrice: 500,
-          maxPrice: 2000,
-          priceCurrency: 'EUR',
-          unitText: 'mois',
-        },
-      },
+      offrePrix('Relevé de visibilité', 390),
+      offrePrix('Audit SEO et GEO', 1500),
+      offreMensuelle('Accompagnement SEO mensuel, suivi local', 650),
+      offreMensuelle('Accompagnement SEO mensuel, suivi complet', 1200),
     ],
   },
   dates: getContentDates([`app${PATH}/page.tsx`]),
 }
 
 export default function Page() {
-  return <FicheLayout data={data} />
+  return <OffreLayout data={data} />
 }

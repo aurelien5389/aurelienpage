@@ -58,6 +58,21 @@
   color: var(--color-sombre-texte);
 }
 
+.diagEcrire {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 700;
+  font-size: 17px;
+  color: var(--color-sombre-lien);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.diagEcrire:hover {
+  color: #ffffff;
+}
+
 .diagBandeau {
   display: flex;
   flex-wrap: wrap;
@@ -80,6 +95,17 @@
 .diagBandeauSous {
   margin: 0;
   font-size: 16px;
+  color: var(--color-encre-2);
+}
+
+.diagBandeauActions {
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+}
+
+.diagBandeauMention {
+  font-size: 14px;
   color: var(--color-encre-2);
 }
 
