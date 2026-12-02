@@ -24,7 +24,8 @@ export const metadata: Metadata = {
   openGraph: { title: TITLE, description: DESCRIPTION, url: `${SITE_URL}${PATH}`, type: 'profile' },
 }
 
-// Le nom et le secteur de l'employeur ne figurent nulle part.
+// Le nom de l'employeur ne figure nulle part. Le secteur (organisme de formation) est cité depuis la décision
+// d'Aurélien du 02/12/2026 au soir (refonte/_contexte.md, partie 5), sans autre détail identifiant.
 const PARCOURS = [
   {
     periode: '2012 à 2019',
@@ -38,14 +39,14 @@ const PARCOURS = [
   },
   {
     periode: 'Depuis 2024',
-    role: 'Chargé de web marketing salarié',
-    texte: 'Google Ads géré avec un vrai budget, pages d’arrivée, suivi des conversions, reporting. En parallèle : consultant SEO et GEO.',
+    role: 'Chargé de web marketing salarié, en organisme de formation',
+    texte: 'Plus de 5 ans en organisme de formation au total. Google Ads géré avec un vrai budget, pages d’arrivée, suivi des conversions, reporting. En parallèle : consultant SEO et GEO.',
   },
   {
     // À CONFIRMER par Aurélien : libellé de la période (brief : freelance à temps plein au 1er janvier 2027).
     periode: 'À partir de janvier 2027',
     role: 'Consultant indépendant à temps plein',
-    texte: 'Référencement (SEO et GEO) et publicité Google Ads pour les PME de Rennes, de Laval et du Grand Ouest.',
+    texte: 'Référencement (SEO et GEO) et publicité Google Ads pour les PME de Rennes, de Laval et du Grand Ouest, et pour les organismes de formation de toute la France.',
   },
 ]
 

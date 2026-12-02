@@ -234,6 +234,8 @@ const data: OffreData = {
     { href: '/accompagnement-seo', label: 'Accompagnement SEO mensuel : dès 390 € par mois' },
     { href: '/consultant-seo-rennes', label: 'Consultant SEO à Rennes' },
   ],
+  renvoi:
+    'Vous dirigez un organisme de formation ? Les mêmes prix, appliqués à vos formations et à vos règles de communication : [Google Ads et référencement pour les organismes de formation](/organismes-de-formation).',
   listeFinale: [
     'Où en est votre compte, ou ce qu\'il faudrait pour le créer',
     'Le budget que je vous conseille, et si Google Ads vous convient',

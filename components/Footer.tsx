@@ -15,6 +15,7 @@ const FOOTER_LINKS = {
     { href: '/netlinking-relations-presse', label: 'Netlinking : liens et citations IA' },
     { href: '/consultant-google-ads', label: 'Consultant Google Ads' },
     { href: '/formation-seo', label: 'Formation SEO et GEO' },
+    { href: '/organismes-de-formation', label: 'Organismes de formation' },
     { href: '/prestations', label: 'Toutes les offres' },
     { href: '/cout-prestation-seo', label: 'Tarifs' },
   ],

@@ -281,6 +281,27 @@
   color: var(--color-encre);
 }
 
+/* Encart organismes de formation, sous les offres PME : texte et lien, sans bouton */
+.organismes {
+  max-width: 64ch;
+  margin: 28px 0 0;
+  padding: 14px 16px;
+  border-left: 3px solid var(--color-accent);
+  background: var(--color-fond);
+}
+
+.organismesTitre {
+  margin: 0;
+  font-weight: 700;
+  color: var(--color-encre);
+}
+
+.organismesTexte {
+  margin: 4px 0 0;
+  font-size: 16px;
+  color: var(--color-encre-2);
+}
+
 .mentionTva {
   margin: 8px 0 0;
   font-size: 14px;

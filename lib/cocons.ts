@@ -10,7 +10,7 @@
 // - libellés = ancres : descriptifs, une seule majuscule initiale, toute question finit par « ? ».
 import type { InternalLink } from '@/lib/internal-links'
 
-export type Famille = 'Local' | 'GEO' | 'SEO' | 'Publicité'
+export type Famille = 'Local' | 'GEO' | 'SEO' | 'Publicité' | 'Organismes'
 
 export interface Cocon {
   id: string
@@ -35,6 +35,7 @@ export const FAMILLES: { id: Famille; titre: string }[] = [
   { id: 'SEO', titre: 'Dossiers SEO' },
   { id: 'Local', titre: 'Dossier référencement local' },
   { id: 'Publicité', titre: 'Dossier publicité' },
+  { id: 'Organismes', titre: 'Dossier organismes de formation' },
 ]
 
 const RENNES: InternalLink = { href: '/consultant-seo-rennes', label: 'Consultant SEO à Rennes' }
@@ -173,6 +174,19 @@ export const COCONS: Cocon[] = [
     fiche: { href: '/consultant-google-ads', label: 'Consultant Google Ads pour les PME de Rennes et de Laval' },
     local: [],
     voisins: ['seo-tarifs', 'seo-local'],
+  },
+  {
+    // Dossier 8 (décision du 02/12/2026 au soir). Les pages proches (formation, Google Ads, audit GEO) sont déjà
+    // mères d'un autre dossier : une page n'appartient qu'à un dossier, donc la mère est seule pour l'instant et se
+    // relie à ces dossiers de mère à mère. Les 5 articles prévus (refonte/cocons-2027.md, partie 6) seront ses filles.
+    id: 'organismes-formation',
+    famille: 'Organismes',
+    titre: 'Référencement et Google Ads des organismes de formation',
+    mere: { href: '/organismes-de-formation', label: 'SEO, GEO et Google Ads pour les organismes de formation' },
+    pages: [],
+    fiche: { href: '/organismes-de-formation', label: 'SEO, GEO et Google Ads pour les organismes de formation' },
+    local: [],
+    voisins: ['geo-comprendre', 'publicite-google', 'geo-cite'],
   },
 ]
 

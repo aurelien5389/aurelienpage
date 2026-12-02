@@ -233,6 +233,8 @@ const data: OffreData = {
     { href: '/accompagnement-seo', label: 'Accompagnement SEO mensuel' },
     { href: '/ressources/checklist-geo', label: 'Checklist GEO : 25 points pour être cité par les IA' },
   ],
+  renvoi:
+    'Vous êtes un organisme de formation et vous voulez être trouvé sur vos propres formations ? [SEO, GEO et Google Ads pour les organismes de formation](/organismes-de-formation).',
   schema: {
     '@type': 'Course',
     name: 'Formation SEO et GEO',

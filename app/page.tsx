@@ -240,6 +240,17 @@ export default function HomePage() {
               ))}
             </ul>
 
+            {/* Organismes de formation : une phrase et un lien, pas de deuxième bouton jaune */}
+            <aside className={styles.organismes} aria-labelledby="organismes-titre">
+              <p id="organismes-titre" className={styles.organismesTitre}>Vous êtes un organisme de formation ?</p>
+              <p className={styles.organismesTexte}>
+                Mêmes offres, mêmes prix, appliqués à vos formations et à vos sessions à remplir.{' '}
+                <Link href="/organismes-de-formation" className={styles.lienTexte}>
+                  SEO, GEO et Google Ads pour les organismes de formation
+                </Link>
+              </p>
+            </aside>
+
             <Link href="/prestations" className={`lien-fleche ${styles.lienFin}`}>
               Toutes les offres <Icon name="arrow" size={18} />
             </Link>

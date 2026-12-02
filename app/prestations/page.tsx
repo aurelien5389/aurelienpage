@@ -100,6 +100,10 @@ const PAR_OU: [string, string][] = [
   ],
   ['« Je veux que mon équipe sache le faire. »', 'La formation à 890 € la journée'],
   [
+    '« Je dirige un organisme de formation. »',
+    'Les mêmes offres et les mêmes prix, appliqués à vos formations : [SEO, GEO et Google Ads pour les organismes de formation](/organismes-de-formation)',
+  ],
+  [
     '« Il me faut des liens et des citations dans les IA. »',
     'Le [plan liens et citations](/netlinking-relations-presse) à 390 €, puis la campagne à 390 € par mois, prix des articles en plus',
   ],
@@ -140,6 +144,7 @@ const OFFRES_LISTE = [
   { name: 'Netlinking : achat de liens et de citations pour les IA', path: '/netlinking-relations-presse' },
   { name: 'Publicité Google Ads', path: '/consultant-google-ads' },
   { name: 'Formation SEO et GEO', path: '/formation-seo' },
+  { name: 'SEO, GEO et Google Ads pour les organismes de formation', path: '/organismes-de-formation' },
 ]
 
 function BoutonDiagnostic({ variante }: { variante: 'primaire' | 'secondaire' }) {
