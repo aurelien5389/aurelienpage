@@ -1,14 +1,14 @@
 ---
 slug: "/consultant-seo-laval"
 title: "Consultant SEO à Laval (Mayenne) : référencement et GEO"
-meta-description: "Consultant SEO et GEO à Laval, où est mon siège : être trouvé sur Google et cité par ChatGPT. Audit de 800 à 2 500 €, suivi dès 500 €/mois, rencontres sans frais en Mayenne."
+meta-description: "Consultant SEO à Laval, où est mon siège : être trouvé sur Google et cité par les IA en Mayenne. Audit 1 500 €, suivi dès 650 €, rendez-vous sans frais."
 ---
 
 # Consultant SEO et GEO à Laval (Mayenne)
 
 Mon siège est à Laval. Quand une entreprise lavalloise me demande pourquoi un concurrent apparaît sur Google ou dans ChatGPT et pas elle, je peux venir dans ses locaux, sans frais de déplacement, pour regarder le problème avec elle. Cette page s'adresse aux entreprises de Laval et de son agglomération : Changé, Saint-Berthevin, Bonchamp-lès-Laval et les communes voisines.
 
-**En bref :** je suis **consultant SEO et GEO**. J'aide les entreprises de Laval et des environs à être trouvées sur Google, sur Google Maps et dans les réponses de ChatGPT, Perplexity, Gemini et des AI Overviews. **Audit SEO et GEO de 800 à 2 500 €** selon la taille du site, suivi mensuel de 500 à 2 000 €. Mon siège est à Laval : **aucun frais de déplacement** dans l'agglomération et en Mayenne.
+**En bref :** je suis **consultant SEO et GEO**. J'aide les entreprises de Laval et des environs à être trouvées sur Google, sur Google Maps et dans les réponses de ChatGPT, Perplexity, Gemini et des AI Overviews. **Relevé de visibilité à 390 €, audit SEO et GEO à 1 500 €**, suivi mensuel à 650 € ou 1 200 € par mois. TVA non applicable, article 293 B du CGI. Mon siège est à Laval : **aucun frais de déplacement** dans l'agglomération et en Mayenne.
 
 ## Que vendent les entreprises lavalloises, et à qui ?
 
@@ -34,9 +34,9 @@ Le travail change selon ce que vous vendez et à qui.
 
 - **Vous vendez en Mayenne** (commerce, artisan, cabinet) : la priorité est le référencement local. Fiche Google Business Profile complète, avis, coordonnées identiques partout, une page par service. Google classe les établissements selon la pertinence, la distance et la notoriété ([Aide Google Business Profile](https://support.google.com/business/answer/7091?hl=fr)).
 - **Vous vendez loin de Laval** (industrie, sous-traitance, numérique, agroalimentaire) : la priorité est le site. Une page par procédé, par produit ou par marché, avec les informations qu'un acheteur vérifie avant d'appeler : capacités, normes, délais, zones livrées.
-- **Dans les deux cas**, je commence par un **[audit SEO et GEO](/prestations/audit-geo)** : accès des robots de Google et des IA, indexation, pages clés, relevé des réponses des IA sur vos questions, sites cités à votre place. Il se termine par un plan d'action classé par impact.
+- **Dans les deux cas**, je commence par un **[audit SEO et GEO](/prestations/consultant-seo-geo)** : accès des robots de Google et des IA, indexation, pages clés, relevé des réponses des IA sur vos questions, sites cités à votre place. Il se termine par un plan d'action classé par impact.
 
-Ensuite, vous choisissez : appliquer seul, me confier la mise en œuvre en **[accompagnement mensuel](/accompagnement-seo)**, faire écrire vos pages en **[rédaction web](/redaction-web)**, ou former votre équipe avec une **[formation SEO](/formation-seo)** ou une **[formation GEO](/formation-geo)**.
+Ensuite, vous choisissez : appliquer seul, me confier la mise en œuvre en **[accompagnement mensuel](/accompagnement-seo)**, ou former votre équipe avec une **[formation SEO et GEO](/formation-seo)**.
 
 ## Consultant SEO, agence SEO ou agence web à Laval : qui fait quoi ?
 
@@ -53,20 +53,21 @@ Si vous avez déjà une agence web à Laval, je travaille avec elle : je lui rem
 ## Comment se passe une mission à Laval ?
 
 1. **Diagnostic offert de 30 minutes**, dans vos locaux à Laval ou en visio.
-2. **Devis** avec le périmètre et le prix, avant toute intervention.
+2. **Proposition écrite** avec le périmètre et le prix ferme, avant toute intervention.
 3. **Audit**, puis **restitution** sur place, avec les personnes qui appliqueront les actions.
 4. **Suivi** mensuel si vous le souhaitez, avec un point en face à face quand c'est utile.
 
 ## Combien ça coûte ?
 
-| Prestation | Tarif |
+| Prestation | Prix |
 |---|---|
-| Audit SEO et GEO | 800 à 2 500 € selon la taille du site |
-| Accompagnement mensuel | 500 à 2 000 € par mois |
-| Rédaction d'un article | 150 à 350 € |
-| Formation | 300 € les 2 h, 500 € la demi-journée, 900 € la journée |
+| Relevé de visibilité | 390 € |
+| Audit SEO et GEO | 1 500 € |
+| Suivi mensuel | 650 € ou 1 200 € par mois |
+| Google Ads | 600 € de mise en place, puis dès 350 € par mois, budget publicitaire en plus, payé directement à Google |
+| Formation SEO et GEO | 1 200 € la journée, groupe jusqu'à 6 personnes, dans vos locaux |
 
-Pas de frais de déplacement à Laval. Le détail des écarts de prix est dans [combien coûte un audit SEO](/reponses/combien-coute-un-audit-seo).
+TVA non applicable, article 293 B du CGI. Pas de frais de déplacement à Laval. Les prix du marché sont comparés dans [combien coûte un audit SEO](/reponses/combien-coute-un-audit-seo).
 
 ## Questions fréquentes
 
