@@ -3,6 +3,7 @@ import localFont from 'next/font/local'
 import Script from 'next/script'
 import MobileCta from '@/components/MobileCta'
 import SourceTracker from '@/components/SourceTracker'
+import Consentement from '@/components/Consentement'
 import './globals.css'
 
 // Polices auto-hébergées (licence SIL Open Font, fichiers dans app/fonts)
@@ -88,27 +89,15 @@ export default function RootLayout({
   return (
     <html lang="fr" className={`${titre.variable} ${corps.variable}`}>
       <head>
-        <link rel="preconnect" href="https://www.googletagmanager.com" />
         <meta name="linkavista" content="827c28e9c1345e8c219346980b36d6ff361aa478" />
         <meta name="verify" content="8hWJhvVS3AmROevU4ByjnfuHGkh0v5nF" />
       </head>
       <body>
-        {/* Google Analytics */}
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-ZVYC2J060V"
-          strategy="lazyOnload"
-        />
-        <Script id="google-analytics" strategy="lazyOnload">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-ZVYC2J060V');
-          `}
-        </Script>
+        {/* Google Analytics : chargé seulement après consentement (components/Consentement.tsx) */}
         {/* Données structurées : un seul graphe JSON-LD par page, rendu par chaque page (lib/schema.ts, pageGraph) */}
         {children}
         <SourceTracker />
+        <Consentement />
         <MobileCta />
         <Script src="/chatbot.js" strategy="lazyOnload" />
       </body>

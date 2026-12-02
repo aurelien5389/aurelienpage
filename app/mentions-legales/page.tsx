@@ -120,22 +120,41 @@ export default function MentionsLegales() {
                     </a>
                   </p>
                   <p>
-                    Ce site utilise Google Analytics (GA4) pour mesurer l&apos;audience de manière anonymisée.
-                    Vous pouvez vous y opposer en installant l&apos;extension de désactivation de Google Analytics.
+                    Mesure d&apos;audience : avec votre accord seulement, ce site utilise Google Analytics (GA4,
+                    Google Ireland Limited) pour compter les visites et les demandes de contact. Détail dans la
+                    rubrique Cookies ci-dessous.
                   </p>
                 </div>
               </div>
 
               {/* Cookies */}
-              <div>
+              <div id="cookies">
                 <h2 className={styles.mlBlocTitre}>
                   Cookies
                 </h2>
-                <p className={styles.mlPetit}>
-                  Ce site utilise des cookies de mesure d&apos;audience (Google Analytics). En naviguant sur
-                  ce site, vous acceptez leur utilisation. Vous pouvez à tout moment désactiver les cookies
-                  depuis les paramètres de votre navigateur.
-                </p>
+                <div className={styles.mlListeLarge}>
+                  <p>
+                    Google Analytics n&apos;est chargé que si vous cliquez sur « Accepter » dans le bandeau.
+                    Sans choix de votre part, ou si vous refusez, aucun script Google n&apos;est chargé et aucun
+                    cookie de mesure n&apos;est déposé.
+                  </p>
+                  <p>
+                    Si vous acceptez, Google Analytics dépose les cookies _ga et _ga_* (durée maximale de
+                    13 mois). Ils servent à compter les visites, les pages vues et les demandes de contact
+                    (formulaire, clic sur le téléphone, l&apos;e-mail ou la prise de rendez-vous). Les données
+                    sont traitées par Google Ireland Limited et peuvent être transférées aux États-Unis.
+                  </p>
+                  <p>
+                    Votre choix est enregistré dans votre navigateur pendant 6 mois, puis redemandé. Vous
+                    pouvez le modifier à tout moment avec le lien « Gérer les cookies » en bas de chaque page.
+                  </p>
+                  <p>
+                    Le site garde aussi, le temps de votre visite seulement, la page d&apos;entrée de votre
+                    visite (stockage de session du navigateur) et l&apos;historique de l&apos;assistant de
+                    discussion. Ces informations restent dans votre navigateur ; la page d&apos;entrée n&apos;est
+                    transmise que si vous envoyez le formulaire de contact.
+                  </p>
+                </div>
               </div>
 
               {/* Liens */}
@@ -150,7 +169,7 @@ export default function MentionsLegales() {
               </div>
 
               <p className={styles.mlMaj}>
-                Dernière mise à jour : avril 2026
+                Dernière mise à jour : décembre 2026
               </p>
             </div>
           </div>
