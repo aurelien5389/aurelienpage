@@ -3,7 +3,7 @@ import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import DiagnosticCTA, { CALENDLY_URL } from '@/components/DiagnosticCTA'
 import JsonLd from '@/components/JsonLd'
-import MarkdownRenderer, { renderInline } from '@/components/MarkdownRenderer'
+import MarkdownRenderer, { renderInline, typoFr } from '@/components/MarkdownRenderer'
 import AuthorBio from '@/components/AuthorBio'
 import CoconNav from '@/components/CoconNav'
 import RessourcesEmail from '@/components/RessourcesEmail'
@@ -24,8 +24,8 @@ interface Props {
   dates: ContentDates
   /** Chemin de la page. Par défaut /blog/[slug] */
   path?: string
-  /** Rubrique parente du fil d'Ariane. Par défaut le blog */
-  parent?: Crumb | null
+  /** Rubrique(s) parente(s) du fil d'Ariane. Par défaut Ressources › Blog */
+  parent?: Crumb | Crumb[] | null
   /** Page d'offre : appel à l'action, téléphone et réassurance sous le titre */
   offre?: boolean
   /** Nœuds de données structurées ajoutés au graphe de la page (ex. présence locale) */
@@ -54,7 +54,11 @@ function extraireEnBref(body: string): { enBref: string | null; reste: string } 
   return { enBref, reste: body.slice(m[0].length) }
 }
 
-const BLOG_PARENT: Crumb = { name: 'Blog SEO', path: '/blog' }
+// Même chemin que l'index du blog (Accueil › Ressources › Blog) : fil cohérent d'une page à l'autre
+const BLOG_PARENT: Crumb[] = [
+  { name: 'Ressources', path: '/ressources' },
+  { name: 'Blog', path: '/blog' },
+]
 
 export default function BlogPostLayout({
   h1,
@@ -92,7 +96,16 @@ export default function BlogPostLayout({
     inLanguage: 'fr-FR',
     ...(about?.length ? { about: about.map((name) => ({ '@type': 'Thing', name })) } : {}),
   }
-  const crumbs = breadcrumbSchema([...(parent ? [parent] : []), { name: fil ?? h1, path: pagePath }])
+  const parents = parent ? (Array.isArray(parent) ? parent : [parent]) : []
+  const crumbs = breadcrumbSchema([...parents, { name: fil ?? h1, path: pagePath }])
+  // Sur une page d'offre, l'encadré « En bref » passe sous les boutons : l'appel à l'action reste au premier écran à 375 px
+  const blocEnBref = enBref && (
+    <aside aria-label="En bref" className={styles.blogEnBref}>
+      <p className={styles.blogEnBrefTexte}>
+        <strong>En bref :</strong> {renderInline(typoFr(enBref), 'en-bref')}
+      </p>
+    </aside>
+  )
   // FAQPage uniquement pour les questions réellement affichées dans l'article
   const faq = faqNode(extractFaq(body))
 
@@ -107,12 +120,12 @@ export default function BlogPostLayout({
             <nav aria-label="Fil d'Ariane" className={styles.blogFilNav}>
               <Link href="/" className={styles.blogFilLien}>Accueil</Link>
               <span aria-hidden="true">›</span>
-              {parent && (
-                <>
-                  <Link href={parent.path} className={styles.blogFilLien}>{parent.name}</Link>
+              {parents.map((p) => (
+                <span key={p.path} className={styles.blogFilEtape}>
+                  <Link href={p.path} className={styles.blogFilLien}>{p.name}</Link>
                   <span aria-hidden="true">›</span>
-                </>
-              )}
+                </span>
+              ))}
               <span className={styles.blogFilActuel}>{fil ?? h1}</span>
             </nav>
           </div>
@@ -122,12 +135,12 @@ export default function BlogPostLayout({
         <article className={styles.blogArticle}>
           <div className={styles.blogInner}>
             <header className={styles.blogEntete}>
-              <h1 className={styles.blogH1}>{h1}</h1>
+              <h1 className={styles.blogH1}>{typoFr(h1)}</h1>
               <div className={styles.blogMeta}>
                 <span className={styles.blogAuteur}>
                   <Icon name="user" size={18} />
                   <Link href="/a-propos" className={styles.blogAuteurLien}>
-                    Aurélien PAGE
+                    Aurélien Page
                   </Link>
                 </span>
                 <span aria-hidden="true">·</span>
@@ -135,13 +148,7 @@ export default function BlogPostLayout({
                 <span aria-hidden="true">·</span>
                 <time dateTime={dates.modified}>Mis à jour en {formatMonthYear(dates.modified)}</time>
               </div>
-              {enBref && (
-                <aside aria-label="En bref" className={styles.blogEnBref}>
-                  <p className={styles.blogEnBrefTexte}>
-                    <strong>En bref :</strong> {renderInline(enBref, 'en-bref')}
-                  </p>
-                </aside>
-              )}
+              {!offre && blocEnBref}
               {offre && (
                 <>
                   <div className={styles.blogActions} data-cta-principal>
@@ -162,6 +169,7 @@ export default function BlogPostLayout({
                   <p className={styles.blogReassurance}>
                     30 min · visio ou téléphone · offert · réponse sous 48 h ouvrées
                   </p>
+                  {blocEnBref}
                 </>
               )}
             </header>

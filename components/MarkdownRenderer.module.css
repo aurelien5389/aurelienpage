@@ -113,15 +113,40 @@
   color: var(--color-encre);
 }
 
+/* Tableau large : il défile dans son conteneur, jamais la page (375 px). Le conteneur prend le focus clavier
+   (tabindex="0", role="region") ; les ombres sur les bords signalent qu'il reste des colonnes à voir. */
 .mdTableWrap {
+  max-width: 100%;
   margin: 0 0 20px;
   overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  background:
+    linear-gradient(to right, var(--color-fond) 30%, transparent) left / 24px 100% no-repeat local,
+    linear-gradient(to left, var(--color-fond) 30%, transparent) right / 24px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgba(20, 38, 58, 0.18), transparent) left / 10px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgba(20, 38, 58, 0.18), transparent) right / 10px 100% no-repeat scroll;
+}
+
+.mdTableWrap:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
 }
 
 .mdTable {
   width: 100%;
   border-collapse: collapse;
   font-size: 16px;
+}
+
+@media (max-width: 639px) {
+  .mdTable {
+    font-size: 15px;
+  }
+  .mdTable th,
+  .mdTable td {
+    min-width: 7.5rem;
+    padding: 8px 10px;
+  }
 }
 
 .mdTable th,

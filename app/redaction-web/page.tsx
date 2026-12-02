@@ -2,10 +2,11 @@ import type { Metadata } from 'next'
 import { seoTitle } from '@/lib/titles'
 import { OffreLayout, type OffreData } from '@/components/FicheLayout'
 import { getContentDates } from '@/lib/content-dates'
-import { PROVIDER_AREA } from '@/lib/fiche-commun'
+import { LANCEMENT, PROVIDER_AREA } from '@/lib/fiche-commun'
 import { SITE_URL } from '@/lib/schema'
 
-// Page d'offre sans grille de prix : la rédaction est comprise dans le suivi mensuel.
+// Page d'offre sans grille de prix propre : la rédaction est comprise dans le suivi mensuel,
+// dont les deux prix sont rappelés dans la section « prix » (revue UX du lot 2, constat 3).
 // Textes : refonte/textes-lot-2a.md, partie 5. Reçoit au lot 3 /blog/strategie-contenu-seo
 // et /reponses/combien-de-mots-article-seo (sections « longueur » et « sujets »).
 
@@ -31,7 +32,7 @@ const data: OffreData = {
   etiquette: 'Référencement · Google et IA',
   h1: 'Rédaction web SEO, à Rennes, à Laval ou à distance',
   resume:
-    "J'écris des pages de service et des articles pour vos clients, pensés pour être trouvés sur Google et repris par les IA. Ancien journaliste web, je pars de ce que vous savez et de vos sources, jamais d'un texte générique. La rédaction se fait dans le suivi SEO mensuel : une page par mois en suivi local, cinq contenus par mois en suivi complet.",
+    "J'écris des pages de service et des articles pour vos clients, pensés pour être trouvés sur Google et repris par les IA. Ancien journaliste web, je pars de ce que vous savez et de vos sources, jamais d'un texte générique. La rédaction se fait dans le suivi SEO mensuel : une page par mois en suivi local ; en suivi complet, cette page plus 2 contenus nouveaux et 2 pages améliorées par mois.",
   secondaire: { href: '/contact?besoin=seo-geo#ecrire', label: 'Écrire en deux lignes' },
   blocs: [
     {
@@ -51,8 +52,11 @@ const data: OffreData = {
       id: 'prix',
       titre: 'Combien coûte la rédaction ?',
       paragraphes: [
-        "Je ne vends pas d'article à l'unité. La rédaction est comprise dans l'[accompagnement SEO mensuel](/accompagnement-seo) : une page de service ou de ville créée ou réécrite chaque mois dans le suivi local ; dans le suivi complet, cette page plus deux contenus nouveaux et deux pages existantes améliorées. Les prix du suivi sont sur sa page.",
+        "Je ne vends pas d'article à l'unité. La rédaction est comprise dans l'[accompagnement SEO mensuel](/accompagnement-seo) : une page de service ou de ville créée ou réécrite chaque mois dans le suivi local ; dans le suivi complet, cette page plus 2 contenus nouveaux et 2 pages améliorées par mois.",
+        "**Suivi local : 390 € par mois. Suivi complet : 790 € par mois.** Sans engagement, préavis d'un mois.",
+        LANCEMENT,
       ],
+      tva: true,
       // À confirmer (Aurélien) : une demande de rédaction seule, sans suivi, reste sans réponse chiffrée.
     },
     {
@@ -93,7 +97,7 @@ const data: OffreData = {
         "Écrire juste demande de connaître votre métier. Je pars de vos documents, de vos réponses aux clients et d'un entretien avec la personne qui sait.",
       ],
     },
-    { type: 'bandeau', texte: "Quelles pages écrire d'abord ? On le voit ensemble en 30 minutes." },
+    { type: 'bandeau', texte: "Quelles pages écrire d'abord ? Nous le voyons ensemble en 30 minutes." },
     {
       type: 'deroule',
       id: 'deroule',
@@ -131,7 +135,7 @@ const data: OffreData = {
   faq: [
     {
       q: 'Quel est votre tarif pour un article de blog ?',
-      a: "Je ne vends pas d'article à l'unité. La rédaction est comprise dans l'accompagnement SEO mensuel : une page par mois dans le suivi local, à 390 € par mois, et cinq contenus par mois dans le suivi complet, à 790 € par mois. Sans engagement, préavis d'un mois. TVA non applicable, article 293 B du CGI.",
+      a: "Je ne vends pas d'article à l'unité. La rédaction est comprise dans l'accompagnement SEO mensuel : une page par mois dans le suivi local, à 390 € par mois ; dans le suivi complet, à 790 € par mois, cette page plus 2 contenus nouveaux et 2 pages améliorées par mois. Sans engagement, préavis d'un mois. TVA non applicable, article 293 B du CGI.",
     },
     {
       q: 'Combien de mots doit faire un article SEO ?',

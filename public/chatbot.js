@@ -20,11 +20,15 @@
   // Bulle réduite (48 px) près du bord. Sous 1 024 px, elle remonte au-dessus de la barre d'action mobile
   // quand celle-ci est visible (<html data-barre-mobile="visible">, posé par components/MobileCta.tsx).
   // Partout, elle s'efface tant qu'un lien, un bouton ou un champ se trouve dessous (voir eviterBoutons).
+  // Sous 480 px, elle reste masquée tant que le premier écran est à l'écran (même déclencheur que la barre mobile :
+  // bouton [data-cta-principal] pas encore dépassé, ou 400 px de défilement sans lui) : elle ne cache jamais
+  // la ligne de réassurance ni les boutons du héros. Elle y est aussi un peu plus petite (44 px).
   var css = ''
     + '.ap-chat-bulle{position:fixed;bottom:16px;right:16px;width:48px;height:48px;border-radius:50%;background:#14263A;border:2px solid #FFCF3F;cursor:pointer;box-shadow:0 6px 18px rgba(20,38,58,.3);display:flex;align-items:center;justify-content:center;z-index:9998;transition:transform .15s ease,bottom .3s cubic-bezier(.22,1,.36,1),opacity .2s ease,visibility .2s}'
     + '.ap-chat-bulle:hover{transform:translateY(-2px)}'
     + '.ap-chat-bulle svg{width:24px;height:24px;fill:#FFCF3F}'
     + '.ap-chat-bulle.ap-chat-efface{opacity:0;visibility:hidden;pointer-events:none}'
+    + '@media(max-width:479px){.ap-chat-bulle{width:44px;height:44px;right:12px;bottom:12px}.ap-chat-bulle svg{width:22px;height:22px}}'
     + '@media(max-width:1023px){html[data-barre-mobile="visible"] .ap-chat-bulle{bottom:calc(84px + env(safe-area-inset-bottom))}html[data-barre-mobile="visible"] .ap-chat-panneau{bottom:calc(144px + env(safe-area-inset-bottom))}}'
     + '.ap-chat-panneau{position:fixed;bottom:76px;right:16px;width:360px;max-width:calc(100vw - 32px);height:520px;max-height:calc(100vh - 170px);background:#fff;border-radius:16px;box-shadow:0 20px 50px rgba(15,27,45,.3);display:none;flex-direction:column;overflow:hidden;z-index:9999;font-family:Inter,system-ui,sans-serif}'
     + '.ap-chat-panneau.est-ouvert{display:flex}'
@@ -113,10 +117,21 @@
   // (défilement, redimensionnement, barre mobile), elle s'efface jusqu'à ce que la place soit libre.
   var INTERACTIFS = 'a[href],button,input,select,textarea,label,summary,[role="button"],[tabindex]:not([tabindex="-1"])';
   var verifPrevue = false;
+  // Premier écran encore visible sur petit écran (moins de 480 px de large)
+  function herosVisible() {
+    if (window.innerWidth >= 480) return false;
+    var principal = document.querySelector('[data-cta-principal]');
+    if (principal) return principal.getBoundingClientRect().bottom >= 0;
+    return window.scrollY <= 400;
+  }
   function eviterBoutons() {
     verifPrevue = false;
     if (panneau.classList.contains('est-ouvert') || document.activeElement === bulle) {
       bulle.classList.remove('ap-chat-efface');
+      return;
+    }
+    if (herosVisible()) {
+      bulle.classList.add('ap-chat-efface');
       return;
     }
     var r = bulle.getBoundingClientRect();
@@ -148,6 +163,11 @@
   if ('MutationObserver' in window) {
     new MutationObserver(function () { setTimeout(prevoirVerif, 350); })
       .observe(document.documentElement, { attributes: true, attributeFilter: ['data-barre-mobile'] });
+  }
+  // Navigation côté client (Next.js) : le titre de la page change, on revérifie une fois la nouvelle page affichée
+  if ('MutationObserver' in window) {
+    new MutationObserver(function () { setTimeout(prevoirVerif, 350); })
+      .observe(document.head, { childList: true, subtree: true, characterData: true });
   }
   bulle.addEventListener('blur', prevoirVerif);
   bulle.addEventListener('click', prevoirVerif);

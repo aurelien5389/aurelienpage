@@ -19,7 +19,8 @@ import styles from './page.module.css'
 
 // Page protégée (liens achetés) : même adresse, même sujet (coût d'une prestation SEO).
 // Textes : refonte/textes-lot-2a.md, partie 1. Contenu dans _drafts/cout-prestation-seo.md ;
-// les lignes « <!-- bandeau --> », « <!-- qui-repond --> » et « <!-- liens --> » du brouillon placent les blocs rendus ici.
+// les lignes « <!-- echelle --> », « <!-- bandeau --> », « <!-- qui-repond --> » et « <!-- liens --> » du brouillon placent les blocs rendus ici.
+// Revue du lot 2 : aucun tableau Markdown (débordement à 375 px), prix en cartes, page raccourcie.
 // Concurrents relevés non nommés (décision d'Aurélien du 02/12) : adresses dans refonte/benchmark-suivi-mensuel.md.
 // Source retirée tant qu'elle manque : lien Légifrance de l'article 278 du CGI (taux normal de TVA).
 
@@ -28,11 +29,12 @@ const URL = `https://aurelienpage.fr${PATH}`
 const SLUG = 'cout-prestation-seo'
 const draft = parseDraft(`${SLUG}.md`)
 const TITLE = "Tarif d'un consultant SEO : mes prix et ceux du marché"
+// Title et meta sans prix : les tarifs de lancement expirent le 31/03/2027 (règle de lib/lieu-commun.ts).
 const DESCRIPTION =
-  'Combien coûte un consultant SEO ? Mes prix fermes (relevé 190 €, audit 790 €, suivi dès 390 € par mois) et les repères du marché, freelance ou agence.'
+  "Combien coûte un consultant SEO ? Mes prix fermes, ce que contient chaque offre, et les repères du marché, freelance ou agence, sourcés et datés."
 const NOM_PAGE = 'Combien coûte une prestation SEO ?'
 const RESUME =
-  'Chez moi, une prestation SEO coûte 190 € pour un relevé de visibilité, 790 € pour un audit SEO et GEO, puis 390 € ou 790 € par mois pour un suivi sans engagement. Ce sont des prix fermes, sans TVA à ajouter. Sur le marché, un audit SEO va de 350 € à 6 000 € hors taxes selon le prestataire.'
+  'Chez moi, une prestation SEO coûte 190 € pour un relevé de visibilité, 790 € pour un audit SEO et GEO, puis 390 € ou 790 € par mois pour un suivi sans engagement. Ce sont des prix fermes, sans TVA à ajouter. Sur le marché, un audit SEO va de 350 € à 6 000 € hors taxes.'
 
 export const metadata: Metadata = {
   title: seoTitle(TITLE),
@@ -41,12 +43,13 @@ export const metadata: Metadata = {
   openGraph: { title: seoTitle(TITLE), description: DESCRIPTION, url: URL },
 }
 
-// Offres balisées = prix d'Aurélien visibles sur la page (aucun prix du marché balisé)
+// Offres balisées = prix d'Aurélien visibles sur la page (aucun prix du marché balisé).
+// Page protégée sur le coût du SEO : les offres Google Ads sont balisées sur /consultant-google-ads, pas ici.
 const schemaService = {
   '@type': 'Service',
   '@id': `${URL}#offre`,
-  name: 'Prestations SEO, GEO et Google Ads · Aurélien Page',
-  serviceType: 'Référencement naturel (SEO), GEO et Google Ads',
+  name: 'Prestations SEO et GEO · Aurélien Page',
+  serviceType: 'Référencement naturel (SEO) et GEO',
   provider: personRef,
   areaServed: PROVIDER_AREA,
   offers: [
@@ -55,10 +58,78 @@ const schemaService = {
     offreMensuelle('Suivi SEO local, site vitrine local', 390, SUIVI_LOCAL_DESCRIPTION),
     offreMensuelle('Suivi SEO complet, site plus grand ou marché plus disputé', 790, SUIVI_COMPLET_DESCRIPTION),
     offrePrix("Formation SEO et GEO, la journée, groupe jusqu'à 6 personnes", 890),
-    offrePrix('Google Ads : mise en place sans 3 mois de suivi (offerte avec au moins 3 mois de suivi)', 290),
-    offreMensuelle("Google Ads : suivi, budget jusqu'à 1 500 € par mois", 290),
-    offreMensuelle('Google Ads : suivi, budget de 1 500 à 4 000 € par mois', 450),
   ],
+}
+
+// Échelle des offres sous le héros (03-design.md, recommandation 1) : quatre cartes reliées par un filet numéroté.
+// Composant local : MarkdownRenderer (partagé) n'est pas modifié.
+interface Marche {
+  nom: string
+  prix: string
+  /** Complément sous le montant (par mois, deuxième prix) */
+  unite?: string
+  recevez: string
+  delai: string
+  lien?: { href: string; label: string }
+}
+
+const ECHELLE: Marche[] = [
+  {
+    nom: 'Diagnostic',
+    prix: 'Offert',
+    recevez: '30 minutes en visio ou par téléphone, 2 ou 3 actions prioritaires',
+    delai: 'sous 48 h ouvrées après votre demande',
+  },
+  {
+    nom: 'Relevé de visibilité',
+    prix: '190 €',
+    recevez: '20 recherches locales, fiche Google, 10 questions posées à 3 IA, 3 concurrents, 5 actions classées. PDF et appel de 30 minutes',
+    delai: '5 jours ouvrés',
+    lien: { href: '/prestations/consultant-seo-geo#releve', label: 'Le relevé' },
+  },
+  {
+    nom: 'Audit SEO et GEO',
+    prix: '790 €',
+    recevez: "Technique, contenus, recherches, fiche Google, citations dans les IA, plan d'action classé, restitution en réunion",
+    delai: 'annoncé pendant le diagnostic',
+    lien: { href: '/prestations/consultant-seo-geo', label: "L'audit" },
+  },
+  {
+    nom: 'Suivi mensuel',
+    prix: '390 €',
+    unite: 'par mois (site vitrine local), ou 790 € par mois (site plus grand, marché plus disputé)',
+    recevez:
+      'Fiche Google, une page créée ou réécrite par mois, contrôle technique, compte rendu et appel. Suivi complet : en plus, 2 contenus nouveaux et 2 pages améliorées par mois',
+    delai: "sans engagement, préavis d'un mois",
+    lien: { href: '/accompagnement-seo', label: 'Le suivi' },
+  },
+]
+const DEDUCTION = "190 € déduits de l'audit commandé sous 30 jours"
+
+function Echelle() {
+  return (
+    <ol className={styles.echelle} aria-label="Mes offres, de la première mesure au suivi">
+      {ECHELLE.map((m, i) => (
+        <li key={m.nom} className={styles.echelleMarche}>
+          <span className={styles.echelleNum} aria-hidden="true">{i + 1}</span>
+          <div className={styles.echelleCarte}>
+            <h3 className={styles.echelleNom}>{m.nom}</h3>
+            <p className={styles.echellePrix}>{insecables(m.prix)}</p>
+            {m.unite && <p className={styles.echelleUnite}>{insecables(m.unite)}</p>}
+            <p className={styles.echelleTexte}>{insecables(m.recevez)}</p>
+            <p className={styles.echelleDelai}>{insecables(m.delai)}</p>
+            {m.lien && (
+              <Link href={m.lien.href} className="lien-fleche">
+                {m.lien.label} <Icon name="arrow" size={18} />
+              </Link>
+            )}
+          </div>
+          {/* Mention posée sur le filet, entre le relevé (2) et l'audit (3) */}
+          {i === 1 && <p className={styles.echelleFilet}>{insecables(DEDUCTION)}</p>}
+        </li>
+      ))}
+    </ol>
+  )
 }
 
 const LIENS = [
@@ -74,10 +145,11 @@ const morceaux = draft.body.split(new RegExp(MARQUEUR, 'gm'))
 const faq = extractFaq(draft.body.replace(new RegExp(MARQUEUR, 'gm'), ''))
 
 function Bloc({ nom }: { nom: string }) {
+  if (nom === 'echelle') return <Echelle />
   if (nom === 'bandeau')
     return (
       <div className={styles.artBandeau}>
-        <p className={styles.artBandeauTexte}>{insecables('Quel budget pour votre site ? On le chiffre ensemble en 30 minutes.')}</p>
+        <p className={styles.artBandeauTexte}>{insecables('Quel budget pour votre site ? Je le chiffre avec vous en 30 minutes.')}</p>
         <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="btn btn-primaire">
           Réserver mon diagnostic offert
           <span className={styles.srOnly}> (ouvre le calendrier de réservation)</span>
@@ -141,10 +213,16 @@ export default function Page() {
                 Réserver mon diagnostic offert
                 <span className={styles.srOnly}> (ouvre le calendrier de réservation)</span>
               </a>
-              <a href={CONTACT.telHref} className="btn btn-secondaire">
+            </div>
+            {/* Comme les autres pages d'offre : « Écrire en deux lignes » en lien, puis le téléphone en lien simple */}
+            <p className={styles.artSecondaire}>
+              <Link href="/contact?besoin=seo-geo#ecrire" className="lien-fleche">
+                Écrire en deux lignes <Icon name="arrow" size={18} />
+              </Link>
+              <a href={CONTACT.telHref} className={styles.artTel}>
                 <Icon name="phone" size={18} /> {CONTACT.telAffiche}
               </a>
-            </div>
+            </p>
             <p className={styles.artReassurance}>{REASSURANCE}</p>
           </div>
         </section>
@@ -153,7 +231,8 @@ export default function Page() {
           <div className={styles.artInner}>
             {morceaux.map((m, i) =>
               i % 2 === 0 ? (
-                m.trim() ? <MarkdownRenderer key={i} content={m} /> : null
+                // Montants insécables (« 6 000 € » ne se coupe pas en fin de ligne)
+                m.trim() ? <MarkdownRenderer key={i} content={insecables(m)} /> : null
               ) : (
                 <Fragment key={i}>
                   <Bloc nom={m} />

@@ -31,9 +31,12 @@ const data: OffreData = {
   blocs: [
     sectionPrix({
       titre: 'Combien coûte un consultant SEO pour une entreprise bordelaise ?',
-      chapeau: "Les mêmes prix qu'à Rennes. À distance, il n'y a aucun frais de déplacement à ajouter.",
-      restitution: 'en visio',
-      encart: encartReleve('bordelaises'),
+      chapeau:
+        "Pour une entreprise de Bordeaux Métropole, l'audit coûte 790 € et le suivi 390 € ou 790 € par mois, comme pour un client rennais. Tout se fait en visio : aucun frais de déplacement à ajouter.",
+      encart: encartReleve(
+        'Bordeaux est un marché disputé : mesurez avant de dépenser.',
+        "Le relevé à 190 € suit 20 recherches bordelaises, de Mérignac à Pessac, votre fiche Google et les réponses de 3 IA à 10 questions, face à 3 concurrents de la métropole. Vous recevez 5 actions classées dans un PDF sous 5 jours ouvrés, puis un appel de 30 minutes en visio. Déduit de l'audit commandé dans les 30 jours.",
+      ),
     }),
     {
       type: 'section',
@@ -65,7 +68,7 @@ const data: OffreData = {
         '« Quel cabinet de recrutement à Bordeaux pour une PME ? » posée à ChatGPT ;',
         '« Quel traiteur pour un séminaire à Bordeaux ? » posée à Perplexity ou dans les AI Overviews de Google.',
       ],
-      suite: ['Ce sont des exemples de questions, pas des clients. Pour votre activité, je construis la liste avec vous pendant le diagnostic.'],
+      suite: ['Exemples choisis pour la méthode, sans lien avec des clients. Votre liste, commune par commune dans la métropole, se construit pendant le diagnostic.'],
     },
     {
       type: 'section',
@@ -84,8 +87,36 @@ const data: OffreData = {
     sectionResultats(
       `Sur une recherche locale, par exemple un métier suivi de « Bordeaux », ${GBP_CRITERES}. Sur les recherches où beaucoup d'entreprises bordelaises se disputent les premières places, la notoriété se construit sur des mois.`,
     ),
-    derouleDistance('Déroulé de la mission, à distance', 'vos concurrents bordelais', 'recherches bordelaises'),
-    quiRepond('Je suis basé entre Rennes et Laval, et je travaille à distance avec les entreprises plus éloignées.'),
+    derouleDistance('Déroulé de la mission, à distance', {
+      diagnostic: {
+        texte: 'Écran partagé : votre site, vos concurrents bordelais, ce que vous visez dans la métropole.',
+        duree: '30 minutes',
+        livrable: '2 ou 3 actions prioritaires',
+      },
+      acces: {
+        texte: "Search Console, outil d'audience, gestion du site si j'interviens directement. Je vous envoie la marche à suivre, accès par accès.",
+        duree: 'au démarrage',
+        livrable: 'liste des accès nécessaires',
+      },
+      audit: {
+        texte: 'Exploration et indexation, robots de Google, de Bing et des IA, positions sur les recherches bordelaises commune par commune, fiche Google, sources que citent les IA.',
+        duree: 'délai annoncé pendant le diagnostic',
+        livrable: 'rapport, carte des recherches, relevé des IA',
+      },
+      restitution: {
+        texte: 'En visio, avec les personnes qui appliqueront les actions, votre prestataire web compris. Vous repartez avec un plan écrit.',
+        duree: 'une réunion',
+        livrable: "plan d'action classé par effet et par effort",
+      },
+      suivi: {
+        texte: 'Fiche Google, pages locales de la métropole, positions et citations dans les IA, revues chaque mois. Les deux niveaux : [accompagnement SEO mensuel](/accompagnement-seo).',
+        duree: "chaque mois, préavis d'un mois",
+        livrable: 'compte rendu écrit et appel en visio',
+      },
+    }),
+    quiRepond(
+      "Aurélien Page, consultant SEO depuis 2020, basé entre Rennes et Laval. Je ne suis pas installé à Bordeaux et je ne le cache pas : je travaille à distance, avec des mesures plutôt qu'une connaissance du terrain.",
+    ),
     // Bloc « Preuves » masqué tant qu'aucune preuve n'existe (avis Google, cas mesuré : à fournir).
     {
       type: 'section',
@@ -99,7 +130,7 @@ const data: OffreData = {
   faq: [
     {
       q: 'Combien coûte un consultant SEO à Bordeaux ?',
-      a: "Chez moi, l'audit SEO et GEO coûte 790 € et le suivi mensuel 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé. Le relevé de visibilité coûte 190 €. Tout se fait à distance : aucun frais de déplacement à ajouter. TVA non applicable, article 293 B du CGI.",
+      a: "Chez moi, l'audit SEO et GEO coûte 790 € et le relevé de visibilité 190 €. Sur un marché aussi disputé que Bordeaux, le suivi complet, à 790 € par mois, conviendra sans doute mieux que le suivi local à 390 € par mois. Tout se fait à distance : aucun frais de déplacement à ajouter. TVA non applicable, article 293 B du CGI. Ce sont des tarifs de lancement, valables pour mes 10 premiers clients ou jusqu'au 31 mars 2027.",
     },
     {
       q: "Pourquoi choisir un consultant SEO qui n'est pas à Bordeaux ?",
@@ -115,7 +146,7 @@ const data: OffreData = {
     },
     {
       q: 'Combien de temps avant de voir des résultats ?',
-      a: "Cela dépend de l'action et de votre point de départ. Google indique qu'une modification peut agir en quelques heures ou en plusieurs mois. Une correction technique se voit vite. Une page réécrite se juge après quelques semaines. Sur une recherche très disputée, la notoriété se construit sur des mois. Je ne promets ni position ni délai.",
+      a: "Cela dépend de l'action et de votre point de départ. Google indique qu'une modification peut agir en quelques heures ou en plusieurs mois, et conseille d'attendre quelques semaines avant de juger une page réécrite. Sur une recherche très disputée, la notoriété se construit sur des mois. Je ne promets ni position ni délai.",
     },
   ],
   liens: [

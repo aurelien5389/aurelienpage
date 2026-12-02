@@ -75,7 +75,7 @@ TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : c
 Parce que deux villes portent ce nom. Pour Google comme pour les IA, une entreprise de Laval en Mayenne a intérêt à écrire « Laval (Mayenne) » ou « Laval, 53 » dans ses pages clés, sa fiche Google et ses mentions légales. Je le vérifie systématiquement lors de l'audit.
 
 **Avez-vous une page dédiée au GEO à Laval ?**
-Oui : la page [consultant GEO à Laval](/consultant-geo-laval) détaille le volet IA, avec les livrables et la comparaison entre consultant et agence.
+Oui : le volet IA est détaillé sur la page [consultant SEO et GEO à Laval](/consultant-seo-laval), avec les livrables et la comparaison entre consultant et agence.
 
 **Y a-t-il beaucoup de concurrence sur Google à Laval ?**
 Cela se vérifie recherche par recherche, pas à l'échelle de la ville. Pendant le diagnostic, je regarde qui apparaît sur vos recherches locales, sur la carte Google et dans les réponses des IA, et avec quelles pages. Sur les marchés nationaux, la concurrence ne dépend pas de Laval : elle se mesure requête par requête.

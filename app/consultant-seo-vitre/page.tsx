@@ -32,9 +32,12 @@ const data: OffreData = {
   blocs: [
     sectionPrix({
       titre: 'Combien coûte un consultant SEO à Vitré ?',
-      chapeau: "Pour une PME industrielle, l'audit complet est en général le bon départ : il traite les pages métiers et les pages recrutement dans le même plan.",
-      restitution: 'dans vos locaux à Vitré ou en visio',
-      encart: encartReleve('autour de Vitré'),
+      chapeau:
+        "Pour une PME industrielle de Vitré, l'audit complet à 790 € est en général le bon départ : il traite les pages métiers et les pages recrutement dans le même plan. Un commerce de la ville peut commencer par le relevé à 190 €.",
+      encart: encartReleve(
+        'Un commerce ou un artisan à Vitré ? Le relevé suffit pour commencer.',
+        "Vous voyez en 5 jours ouvrés où vous sortez sur 20 recherches autour de Vitré, l'état de votre fiche Google, ce que 3 IA répondent à 10 questions de vos clients et où en sont 3 concurrents. Vous recevez un PDF, un appel de 30 minutes et 5 actions classées, pour 190 €, déduits de l'audit commandé sous 30 jours.",
+      ),
     }),
     {
       type: 'section',
@@ -62,7 +65,7 @@ const data: OffreData = {
           ['Commerce, artisan', '« Quel couvreur de confiance à Vitré ? »'],
         ],
       },
-      suite: ["Ce sont des exemples de questions, pas des clients. Posez-les à ChatGPT et à Google : si vous n'apparaissez pas, l'audit dira pourquoi."],
+      suite: ["Ces questions sont des exemples, ni des clients ni des candidats réels. Posez celle de votre secteur à ChatGPT et à Google : si une autre entreprise sort à votre place, l'audit dira pourquoi."],
     },
     {
       type: 'section',
@@ -78,20 +81,38 @@ const data: OffreData = {
       id: 'consultant-ou-agence',
       titre: 'Consultant SEO ou agence pour une PME de Vitré ?',
       paragraphes: [
-        'Une agence de communication ou une agence web peut refaire votre site et vos supports. Un consultant SEO vérifie ce que ce site donne sur Google et dans les IA, et dit quelles pages manquent. Je travaille seul, avec votre direction, votre service commercial ou RH et la personne qui tient le site. Si une agence gère déjà votre site, je lui remets des recommandations prêtes à appliquer. Pour comparer : [Consultant SEO ou agence : comment choisir ?](/pourquoi-consultant-seo)',
+        'Une agence de communication ou une agence web peut refaire votre site et vos supports. Un consultant SEO vérifie ce que ce site donne sur Google et dans les IA, et dit quelles pages manquent. Je travaille seul, avec votre direction, votre service commercial ou RH et la personne qui tient le site. Si une agence gère déjà votre site, je lui remets des recommandations prêtes à appliquer. Pour aller plus loin : [Consultant SEO ou agence : comment choisir ?](/pourquoi-consultant-seo)',
       ],
     },
     { type: 'bandeau', texte: 'Que répond une IA quand on lui demande une entreprise de votre secteur près de Vitré ? 30 minutes pour le vérifier.' },
     sectionResultats(
-      'Les pages recrutement se voient souvent plus vite, parce que la concurrence locale y est faible. Les pages métiers visent des acheteurs qui cherchent dans toute la France : comptez plusieurs mois.',
+      "Vos deux publics ne se jugent pas sur la même durée. Une page carrières vise des candidats du bassin de Vitré : la concurrence se joue entre les employeurs de la zone. Les pages métiers visent des acheteurs qui cherchent dans toute la France : comptez plusieurs mois.",
     ),
-    derouleLieu({
-      titre: 'Déroulé de la mission à Vitré',
-      etape1: 'Dans vos locaux à Vitré, en visio ou par téléphone. Vos marchés, vos recrutements en cours, ce que Google et les IA disent de vous.',
-      restitution: 'une réunion, dans vos locaux à Vitré, avec la direction et la personne qui tient le site, ou en visio',
-      suiviAjout: 'Le suivi peut se caler sur vos temps forts : salons, campagnes de recrutement, lancements.',
+    derouleLieu('Déroulé de la mission à Vitré', {
+      diagnostic: {
+        texte: 'Dans vos locaux à Vitré, en visio ou par téléphone. Vos marchés, vos recrutements en cours, ce que Google et les IA disent de vous.',
+        duree: '30 minutes',
+        livrable: '2 ou 3 priorités, acheteurs ou candidats',
+      },
+      audit: {
+        texte: "Pages métiers et page carrières passées au crible d'un acheteur et d'un candidat ; accès des robots de Google, de Bing et des IA, souvent bloqués sur les sites industriels anciens ; réponses des IA sur votre secteur.",
+        duree: 'délai donné au diagnostic',
+        livrable: 'rapport, carte des recherches, relevé des IA',
+      },
+      restitution: {
+        texte: 'Dans vos locaux à Vitré, avec la direction et la personne qui tient le site, ou en visio. Les actions pour les acheteurs et pour les candidats sont classées dans le même plan.',
+        duree: 'une réunion',
+        livrable: "plan d'action classé par effet et par effort",
+      },
+      suivi: {
+        texte: 'Le suivi peut se caler sur vos temps forts : salons, campagnes de recrutement, lancements. Une page par mois, positions, citations dans les IA. Les deux niveaux : [accompagnement SEO mensuel](/accompagnement-seo).',
+        duree: "chaque mois, préavis d'un mois",
+        livrable: 'compte rendu écrit et point avec vous',
+      },
     }),
-    quiRepond('Vitré est entre Laval, où est mon siège, et Rennes, où je travaille aussi.'),
+    quiRepond(
+      "Aurélien Page, consultant SEO depuis 2020. Vitré est entre Laval, où est mon siège, et Rennes, où je travaille aussi : je viens chez vous sans frais. Ancien journaliste web, je sais qu'une page métier ou une page carrières est d'abord un texte clair.",
+    ),
     // Bloc « Preuves » masqué tant qu'aucune preuve n'existe (avis Google, cas mesuré : à fournir).
     {
       type: 'section',
@@ -109,7 +130,7 @@ const data: OffreData = {
   faq: [
     {
       q: 'Combien coûte un consultant SEO à Vitré ?',
-      a: "Chez moi, l'audit SEO et GEO coûte 790 € et le suivi mensuel 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé. Le relevé de visibilité coûte 190 €. Vitré est entre mes deux bases : aucun frais de déplacement. TVA non applicable, article 293 B du CGI.",
+      a: "Chez moi, l'audit SEO et GEO coûte 790 €, pages métiers et page carrières comprises. Le suivi mensuel coûte 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé, et le relevé de visibilité 190 €. Vitré est entre mes deux bases : aucun frais de déplacement. TVA non applicable, article 293 B du CGI. Ce sont des tarifs de lancement, valables pour mes 10 premiers clients ou jusqu'au 31 mars 2027.",
     },
     {
       q: 'Une PME industrielle a-t-elle besoin du GEO ?',
@@ -125,7 +146,7 @@ const data: OffreData = {
     },
     {
       q: 'Intervenez-vous à Châteaubourg et à La Guerche-de-Bretagne ?',
-      a: "Oui, sans frais de déplacement, comme à Vitré et dans toute la zone entre Rennes et Laval. Je viens pour le diagnostic si vous le souhaitez, pour la restitution de l'audit et pour les réunions importantes. Le travail courant se fait à distance, avec un accès à vos outils et un appel chaque mois.",
+      a: "Oui, sans frais de déplacement, comme à Vitré et partout entre Rennes et Laval. Une visite de l'usine ou de l'atelier aide à écrire les pages métiers : je la propose au moment de l'audit. Le reste se fait en visio et dans vos outils, avec les accès que vous me donnez.",
     },
   ],
   liens: [

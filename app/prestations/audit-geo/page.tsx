@@ -9,9 +9,10 @@ import { SRC, LANCEMENT, PROVIDER_AREA, offrePrix } from '@/lib/fiche-commun'
 
 const PATH = '/prestations/audit-geo'
 const URL = `https://aurelienpage.fr${PATH}`
-const TITLE = 'Audit GEO et relevé de visibilité dans les IA, 190 €'
+// Title et meta sans prix : les tarifs de lancement expirent le 31/03/2027 (règle de lib/lieu-commun.ts).
+const TITLE = 'Audit GEO : votre entreprise est-elle citée par les IA ?'
 const DESCRIPTION =
-  'ChatGPT, Perplexity et Gemini citent-ils votre entreprise ? Relevé à 190 € : 20 recherches locales, 10 questions aux IA, 3 concurrents, 5 actions.'
+  'ChatGPT, Perplexity et Gemini citent-ils votre entreprise ? Relevé de visibilité ou audit complet : 10 questions aux IA, recherches locales, concurrents, actions classées.'
 
 export const metadata: Metadata = {
   title: seoTitle(TITLE),
@@ -28,7 +29,8 @@ const data: OffreData = {
   h1: 'Audit GEO : votre entreprise est-elle citée par les IA ?',
   resume:
     "Le relevé de visibilité coûte 190 €. Je pose 10 questions de vos clients à 3 IA, je vérifie vos positions sur 20 recherches locales et votre fiche Google, puis je vous compare à 3 concurrents. Vous recevez un PDF, 5 actions classées et un appel de 30 minutes. L'audit GEO complet est compris dans l'audit SEO et GEO à 790 €.",
-  secondaire: { href: '/contact?besoin=releve#ecrire', label: 'Écrire en deux lignes' },
+  // La page vend l'audit : le formulaire s'ouvre sur « seo-geo » (le relevé garde son propre lien plus bas)
+  secondaire: { href: '/contact?besoin=seo-geo#ecrire', label: 'Écrire en deux lignes' },
   carte: {
     titre: 'Audit GEO',
     groupes: [
@@ -125,7 +127,7 @@ const data: OffreData = {
         "**Pas pour** : un site qui n'est pas encore en ligne, ou un besoin de citation garantie. Personne ne peut garantir qu'une IA citera votre entreprise.",
       ],
     },
-    { type: 'bandeau', texte: 'Relevé ou audit complet ? On le décide ensemble en 30 minutes.' },
+    { type: 'bandeau', texte: 'Relevé ou audit complet ? Nous le décidons ensemble en 30 minutes.' },
     {
       type: 'deroule',
       id: 'methode',
@@ -197,7 +199,7 @@ const data: OffreData = {
     },
     {
       q: "Qu'est-ce que la part de voix dans les IA ?",
-      a: "C'est la proportion de réponses, sur une liste fixe de questions, où votre entreprise ou votre site est cité. On la mesure IA par IA et on la compare à celle de vos concurrents. Mesurée chaque mois sur les mêmes questions, elle dit si vos actions ont un effet, ce qu'une position Google ne dit pas.",
+      a: "C'est la proportion de réponses, sur une liste fixe de questions, où votre entreprise ou votre site est cité. Elle se mesure IA par IA et se compare à celle de vos concurrents. Mesurée chaque mois sur les mêmes questions, elle dit si vos actions ont un effet, ce qu'une position Google ne dit pas.",
     },
     {
       q: "L'audit GEO garantit-il d'être cité ?",

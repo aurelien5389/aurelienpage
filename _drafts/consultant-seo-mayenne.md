@@ -18,7 +18,7 @@ Pour ces entreprises, la question n'est pas d'être visible partout en France, m
 
 ## Mayenne, la ville, ou la Mayenne, le département ?
 
-Cette page parle de la **ville de Mayenne**, sous-préfecture au nord du département, et de son bassin : Mayenne Communauté, Ernée, Ambrières-les-Vallées, Lassay-les-Châteaux, Villaines-la-Juhel. Si vous cherchez un consultant SEO **dans le département de la Mayenne**, les conditions sont les mêmes partout : mon siège est à [Laval](/consultant-seo-laval), et je me déplace sans frais à [Château-Gontier](/consultant-seo-chateau-gontier) comme dans le nord. Le GEO pour les entreprises lavalloises a sa page : [consultant GEO à Laval](/consultant-geo-laval).
+Cette page parle de la **ville de Mayenne**, sous-préfecture au nord du département, et de son bassin : Mayenne Communauté, Ernée, Ambrières-les-Vallées, Lassay-les-Châteaux, Villaines-la-Juhel. Si vous cherchez un consultant SEO **dans le département de la Mayenne**, les conditions sont les mêmes partout : mon siège est à [Laval](/consultant-seo-laval), et je me déplace sans frais à [Château-Gontier](/consultant-seo-chateau-gontier) comme dans le nord. Le GEO pour les entreprises lavalloises a sa page : [consultant SEO et GEO à Laval](/consultant-seo-laval).
 
 ## Quelles questions vos clients posent-ils aux IA ?
 | Votre activité | Question que pose votre client |

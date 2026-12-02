@@ -25,7 +25,7 @@ export default function AuthorBio() {
 
         <div className={styles.bioCorps}>
           <div className={styles.bioNomRangee}>
-            <span className={styles.bioNom}>Aurélien PAGE</span>
+            <span className={styles.bioNom}>Aurélien Page</span>
             <span className={styles.bioBadgeAuteur}>Auteur</span>
           </div>
 

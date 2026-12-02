@@ -11,7 +11,8 @@ import { rennesNode } from '@/lib/schema'
 
 const PATH = '/consultant-seo-rennes'
 const URL = `https://aurelienpage.fr${PATH}`
-const TITLE = 'Consultant SEO freelance à Rennes, audit à 790 €'
+// Title sans prix : les tarifs de lancement expirent le 31/03/2027 (revue SEO du lot 2).
+const TITLE = 'Consultant SEO freelance à Rennes, prix affichés'
 const DESCRIPTION =
   'Consultant SEO à Rennes : audit SEO et GEO à 790 €, suivi dès 390 € par mois, rendez-vous sur place. Prix affichés, diagnostic offert de 30 minutes.'
 
@@ -38,9 +39,8 @@ const data: OffreData = {
     groupes: [
       {
         lignes: [
-          { label: 'Diagnostic', prix: 'Offert', detail: '30 minutes' },
           { label: 'Relevé de visibilité', prix: '190 €', detail: "déduit de l'audit commandé sous 30 jours" },
-          { label: 'Audit SEO et GEO', prix: '790 €' },
+          { label: 'Audit SEO et GEO', prix: '790 €', vedette: true },
           { label: 'Suivi local, site vitrine local', prix: '390 €', detail: 'par mois' },
           { label: 'Suivi complet, site plus grand ou marché plus disputé', prix: '790 €', detail: 'par mois' },
         ],
@@ -228,7 +228,7 @@ const data: OffreData = {
     },
     {
       q: 'Combien de temps avant de voir des résultats ?',
-      a: "Cela dépend de l'action. Google indique qu'une modification peut agir en quelques heures ou en plusieurs mois, et conseille d'attendre quelques semaines avant de juger. Une correction technique se voit vite ; une page réécrite se juge après quelques semaines ; la notoriété locale se construit sur des mois. Je vous conseille 3 mois de suivi pour juger des premiers effets, sans vous y obliger.",
+      a: "Cela dépend de l'action. Google indique qu'une modification peut agir en quelques heures ou en plusieurs mois, et conseille d'attendre quelques semaines avant de juger. Une correction technique peut agir rapidement ; une page réécrite se juge après quelques semaines ; la notoriété locale se construit sur des mois. Je vous conseille 3 mois de suivi pour juger des premiers effets, sans vous y obliger.",
     },
   ],
   liens: [

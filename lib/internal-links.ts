@@ -356,7 +356,7 @@ const BLOG_RELATED: Record<string, InternalLink[]> = {
     { href: '/reponses/comment-etre-cite-par-chatgpt-et-perplexity', label: 'Comment être cité par ChatGPT et Perplexity ?' },
     { href: '/reponses/qu-est-ce-que-le-geo', label: "Qu'est-ce que le GEO (Generative Engine Optimization) ?" },
     { href: '/consultant-seo-rennes', label: 'Consultant SEO à Rennes' },
-    { href: '/consultant-geo-laval', label: 'Consultant GEO à Laval' },
+    { href: '/consultant-seo-laval', label: 'Consultant SEO et GEO à Laval' },
   ],
   'consultant-geo-laval': [
     { href: '/consultant-seo-laval', label: 'Consultant SEO à Laval' },
@@ -369,7 +369,7 @@ const BLOG_RELATED: Record<string, InternalLink[]> = {
     { href: '/consultant-seo-nantes', label: 'Consultant SEO à Nantes' },
     { href: '/prestations/audit-geo', label: 'Audit GEO : relevé des réponses des IA et part de voix' },
     { href: '/consultant-seo-saint-nazaire', label: 'Consultant SEO à Saint-Nazaire' },
-    { href: '/consultant-geo-laval', label: 'Consultant GEO à Laval' },
+    { href: '/consultant-seo-laval', label: 'Consultant SEO et GEO à Laval' },
     { href: '/consultant-geo-rennes', label: 'Consultant GEO à Rennes' },
   ],
   'pourquoi-consultant-seo': [

@@ -29,9 +29,12 @@ const data: OffreData = {
   blocs: [
     sectionPrix({
       titre: 'Combien coûte un consultant SEO à Dinard ?',
-      chapeau: "Les mêmes prix qu'à Rennes. Le suivi mensuel s'arrête avec un préavis d'un mois : vous pouvez le limiter à la préparation de la saison.",
-      restitution: 'dans votre établissement, hors des heures de service, ou en visio',
-      encart: encartReleve('sur Dinard et la côte'),
+      chapeau:
+        "Audit à 790 €, suivi à 390 € ou 790 € par mois. Le suivi s'arrête avec un préavis d'un mois : un hôtel ou un restaurant de Dinard peut le limiter aux mois qui précèdent la saison.",
+      encart: encartReleve(
+        'Avant la saison, un relevé à 190 €.',
+        "Ce qu'un visiteur voit quand il prépare son séjour : 20 recherches sur Dinard et la côte, votre fiche Google, les réponses de 3 IA à 10 questions, et 3 établissements comparables. 5 actions classées, un PDF sous 5 jours ouvrés et un appel de 30 minutes. Déduit de l'audit commandé dans les 30 jours.",
+      ),
     }),
     {
       type: 'section',
@@ -63,7 +66,7 @@ const data: OffreData = {
           ['Artisan, services', '« Quel paysagiste pour une villa à Saint-Briac-sur-Mer ? »'],
         ],
       },
-      suite: ["Ce sont des exemples de questions, pas des clients. Posez-les à ChatGPT et à Google : si vous n'apparaissez pas, le relevé dira pourquoi."],
+      suite: ["Ces questions sont des exemples, pas des réservations réelles. Posez la vôtre à ChatGPT comme le ferait un visiteur parisien ou anglais : si votre établissement n'est pas cité, le relevé dira pourquoi."],
     },
     {
       type: 'section',
@@ -88,13 +91,31 @@ const data: OffreData = {
     sectionResultats(
       "Sur la côte, le calendrier compte autant que le délai. Une page réécrite se juge après quelques semaines : mieux vaut corriger le site et la fiche Google à l'automne et en hiver, pour être prêt quand les recherches reprennent.",
     ),
-    derouleLieu({
-      titre: 'Déroulé de la mission à Dinard',
-      etape1: 'Dans votre établissement, en visio ou par téléphone. Votre site, votre fiche Google, vos concurrents à Dinard.',
-      restitution: 'une réunion dans votre établissement, hors des heures de service, ou en visio',
-      suiviAjout: 'Un point avant chaque saison, si vous le souhaitez.',
+    derouleLieu('Déroulé de la mission à Dinard', {
+      diagnostic: {
+        texte: 'Dans votre établissement, en visio ou par téléphone. Votre site, votre fiche Google, vos concurrents à Dinard.',
+        duree: '30 minutes',
+        livrable: 'ce qui compte avant la saison',
+      },
+      audit: {
+        texte: "Ce que trouve un client qui prépare son séjour de loin : votre fiche Google, vos pages de tarifs, d'accès et de services, les plateformes qui sortent à votre place, les sources que citent les IA.",
+        duree: "fixée avant l'accord",
+        livrable: 'rapport et relevé des réponses des IA',
+      },
+      restitution: {
+        texte: "Dans votre établissement, hors des heures de service, ou en visio. Le plan suit votre calendrier : ce qui doit être prêt avant l'ouverture de la saison passe en tête.",
+        duree: 'une réunion, hors saison de préférence',
+        livrable: 'plan daté, avant la saison',
+      },
+      suivi: {
+        texte: 'Un point avant chaque saison si vous le souhaitez, et un suivi qui peut se limiter aux mois de préparation. Les deux niveaux : [accompagnement SEO mensuel](/accompagnement-seo).',
+        duree: "au mois, préavis d'un mois",
+        livrable: 'compte rendu et appel en visio',
+      },
     }),
-    quiRepond('Je travaille depuis Rennes et Laval, et je viens à Dinard sans frais de déplacement.'),
+    quiRepond(
+      "Aurélien Page, consultant SEO depuis 2020. Je travaille depuis Rennes et Laval, et je viens à Dinard, Saint-Lunaire et Saint-Briac sans frais de déplacement. Ancien journaliste web, je relis vos pages comme un visiteur qui ne connaît pas la côte.",
+    ),
     // Bloc « Preuves » masqué tant qu'aucune preuve n'existe (avis Google, cas mesuré : à fournir).
     {
       type: 'section',
@@ -112,7 +133,7 @@ const data: OffreData = {
   faq: [
     {
       q: 'Combien coûte un consultant SEO à Dinard ?',
-      a: "Chez moi, l'audit SEO et GEO coûte 790 € et le suivi mensuel 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé. Le relevé de visibilité coûte 190 €. Pas de frais de déplacement à Dinard, Saint-Lunaire et Saint-Briac-sur-Mer. TVA non applicable, article 293 B du CGI.",
+      a: "Chez moi, le relevé de visibilité coûte 190 € et l'audit SEO et GEO 790 €. Le suivi coûte 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé, et peut se limiter aux mois qui précèdent la saison. Pas de frais de déplacement à Dinard, Saint-Lunaire et Saint-Briac-sur-Mer. TVA non applicable, article 293 B du CGI. Ce sont des tarifs de lancement, valables pour mes 10 premiers clients ou jusqu'au 31 mars 2027.",
     },
     {
       q: 'Une clientèle internationale change-t-elle quelque chose ?',
@@ -128,7 +149,7 @@ const data: OffreData = {
     },
     {
       q: 'Intervenez-vous à Saint-Lunaire et à Saint-Briac-sur-Mer ?',
-      a: "Oui, sans frais de déplacement, comme à Dinard et à Saint-Malo. Je viens pour la restitution de l'audit et les réunions importantes, en dehors des heures de service si vous recevez du public. Le travail courant se fait à distance, avec un accès à vos outils et un appel chaque mois si vous prenez le suivi.",
+      a: "Oui, sans frais de déplacement, comme à Dinard et à Saint-Malo. Je préfère venir hors saison, quand vous avez le temps de regarder le plan d'action. Pendant la saison, le suivi se fait à distance et ne vous prend qu'un appel par mois.",
     },
   ],
   liens: [

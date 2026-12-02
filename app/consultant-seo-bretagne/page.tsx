@@ -11,7 +11,7 @@ const PATH = '/consultant-seo-bretagne'
 
 export const metadata = lieuMetadata(
   PATH,
-  'Consultant SEO en Bretagne : Rennes, Brest, Vannes',
+  'Consultant SEO en Bretagne : Brest, Vannes, Saint-Brieuc',
   'Consultant SEO et GEO présent à Rennes, en déplacement dans toute la Bretagne. Mêmes prix partout, affichés. Diagnostic offert de 30 minutes en visio.',
 )
 
@@ -32,12 +32,12 @@ const data: OffreData = {
   blocs: [
     sectionPrix({
       titre: 'Combien coûte un consultant SEO en Bretagne ?',
-      chapeau: "Le même prix à Brest qu'à Rennes. Seuls les frais de déplacement changent, et seulement si vous voulez me voir sur place.",
-      restitution: 'en visio, ou dans vos locaux (frais de déplacement au réel hors de la zone sans frais)',
+      chapeau:
+        "L'audit coûte 790 € à Brest comme à Saint-Brieuc, et le suivi 390 € ou 790 € par mois. Seuls les frais de déplacement changent, et seulement si vous voulez me voir sur place hors de la zone sans frais.",
       scene: {
         illustration: {
-          nom: 'diagnostic-offert',
-          alt: 'Dessin : Aurélien Page en appel visio avec une commerçante, un carnet ouvert devant lui.',
+          nom: 'a-propos',
+          alt: 'Dessin : Aurélien Page à son bureau, devant une carte où deux repères sont reliés.',
         },
         titre: 'Brest, Quimper ou Vannes ? On commence en visio.',
         texte:
@@ -68,7 +68,7 @@ const data: OffreData = {
         '« Quel architecte à Lorient pour une extension de maison ? » posée à ChatGPT ;',
         '« Quel paysagiste près de Quimper ? » posée à Perplexity ou dans les AI Overviews de Google.',
       ],
-      suite: ['Ce sont des exemples de questions, pas des clients. Je construis votre liste avec vous pendant le diagnostic.'],
+      suite: ['Ce sont des recherches types, pas celles de clients. Les vôtres dépendent de votre ville et de votre métier : on les écrit ensemble pendant le diagnostic, ville par ville.'],
     },
     {
       type: 'section',
@@ -89,19 +89,38 @@ const data: OffreData = {
         '**Une agence SEO** : plusieurs métiers et plus de capacité de production. Adaptée aux gros volumes de contenus ou aux refontes complètes.',
       ],
       suite: [
-        "Une agence installée à Brest peut aussi venir dans vos locaux plus souvent que moi. Si vous avez besoin d'une présence chaque semaine dans le Finistère, choisissez un prestataire sur place. Si vous voulez un audit et un suivi à prix fixe, avec une restitution en visio, comparez. La méthode : [Consultant SEO ou agence : comment choisir ?](/pourquoi-consultant-seo)",
+        "Une agence installée à Brest peut aussi venir dans vos locaux plus souvent que moi. Si vous avez besoin d'une présence chaque semaine dans le Finistère, choisissez un prestataire sur place. Si vous voulez un audit et un suivi à prix fixe, avec une restitution en visio, comparez. Les critères : [Consultant SEO ou agence : comment choisir ?](/pourquoi-consultant-seo)",
       ],
     },
     { type: 'bandeau', texte: 'Vous êtes à Brest, à Vannes ou à Saint-Brieuc ? Le diagnostic se fait en visio, en 30 minutes.' },
     sectionResultats(
       'Le délai ne dépend pas de la distance : un audit restitué en visio produit les mêmes corrections qu\'un audit restitué sur place. Il dépend de votre point de départ et de la concurrence sur vos recherches, ville par ville.',
     ),
-    derouleLieu({
-      titre: 'Déroulé de la mission en Bretagne',
-      etape1: 'En visio ou par téléphone, où que vous soyez en Bretagne. Votre site, vos concurrents, ce que vous visez.',
-      restitution: 'une réunion, en visio ou dans vos locaux (frais de déplacement au réel hors de la zone sans frais)',
+    derouleLieu('Déroulé de la mission en Bretagne', {
+      diagnostic: {
+        texte: 'En visio ou par téléphone, où que vous soyez en Bretagne. Votre site, vos concurrents, ce que vous visez.',
+        duree: '30 minutes',
+        livrable: '2 ou 3 actions prioritaires',
+      },
+      audit: {
+        texte: "Les recherches de vos clients dans votre ville, pas à Rennes : positions, carte de Google, annuaires et médias locaux, réponses des IA. La méthode est la même à Brest qu'en Ille-et-Vilaine.",
+        duree: 'délai annoncé pendant le diagnostic',
+        livrable: 'rapport, recherches de votre ville, relevé des IA',
+      },
+      restitution: {
+        texte: 'En visio, ou dans vos locaux avec des frais de déplacement au réel hors de la zone sans frais. Vous choisissez avant de commencer.',
+        duree: 'une réunion',
+        livrable: "plan d'action classé par effet et par effort",
+      },
+      suivi: {
+        texte: 'À distance, partout en Bretagne : fiche Google, pages, positions et citations dans les IA, avec un appel chaque mois. Les deux niveaux : [accompagnement SEO mensuel](/accompagnement-seo).',
+        duree: "chaque mois, préavis d'un mois",
+        livrable: 'compte rendu écrit et appel en visio',
+      },
     }),
-    quiRepond("J'ai fait mes études à Rennes et j'y travaille aujourd'hui, avec mon siège à Laval."),
+    quiRepond(
+      "Aurélien Page, consultant SEO depuis 2020, ancien journaliste web. J'ai fait mes études à Rennes et j'y travaille aujourd'hui, avec mon siège à Laval. Pour le reste de la Bretagne, je travaille en visio et je me déplace quand la rencontre change quelque chose.",
+    ),
     // Bloc « Preuves » masqué tant qu'aucune preuve n'existe (avis Google, cas mesuré : à fournir).
     {
       type: 'section',
@@ -121,7 +140,7 @@ const data: OffreData = {
   faq: [
     {
       q: 'Combien coûte un consultant SEO en Bretagne ?',
-      a: 'Chez moi, le prix est le même partout en Bretagne : audit SEO et GEO à 790 €, suivi mensuel à 390 € ou 790 € par mois, relevé de visibilité à 190 €. TVA non applicable, article 293 B du CGI. Seuls les frais de déplacement s\'ajoutent, au réel, si vous voulez me voir sur place à Brest, Quimper, Lorient, Vannes, Saint-Brieuc ou Lannion.',
+      a: "Chez moi, le prix est le même partout en Bretagne : audit SEO et GEO à 790 €, suivi mensuel à 390 € ou 790 € par mois, relevé de visibilité à 190 €. TVA non applicable, article 293 B du CGI. Ce sont des tarifs de lancement, valables pour mes 10 premiers clients ou jusqu'au 31 mars 2027. Seuls les frais de déplacement s'ajoutent, au réel, si vous voulez me voir sur place à Brest, Quimper, Lorient, Vannes, Saint-Brieuc ou Lannion.",
     },
     {
       q: 'Vous déplacez-vous à Brest ou à Quimper ?',

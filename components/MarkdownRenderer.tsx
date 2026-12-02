@@ -7,8 +7,25 @@ import { CALENDLY_URL } from '@/components/DiagnosticCTA'
 // Lien partenaire ouvert dans le même onglet (échange de liens Digital 64)
 const SAME_TAB_LINK_PREFIX = 'https://www.digital64.fr/'
 
+/**
+ * Typographie française : espace insécable avant « : ; ? ! », entre les milliers (« 6 000 ») et avant « € » et « % ».
+ * Évite un signe ou un montant rejeté en début de ligne (titres, cellules de tableau).
+ */
+export const typoFr = (s: string) =>
+  s
+    .replace(/ (?=[:;?!](\s|$|[*)\u00BB]))/g, '\u00A0')
+    .replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00A0')
+    .replace(/(\d) (?=[€%])/g, '$1\u00A0')
+
+/** Texte brut d'une cellule (étiquette accessible d'un tableau) */
+const texteBrut = (s: string) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/[*`]/g, '').trim()
+
 // Converts inline markdown to JSX: **bold**, *italic*, `code`, [link](url)
 export function renderInline(text: string, key: string | number): React.ReactNode {
+  return renderInlineBrut(text, key)
+}
+
+function renderInlineBrut(text: string, key: string | number): React.ReactNode {
   const parts: React.ReactNode[] = []
   let remaining = text
   let i = 0
@@ -49,13 +66,13 @@ export function renderInline(text: string, key: string | number): React.ReactNod
       // Le contenu du gras peut porter un lien ou du code : **[Audit SEO](/prestations/audit-geo)**
       parts.push(
         <strong key={`${key}-b-${i}`} className={styles.mdGras}>
-          {renderInline(earliest[2], `${key}-b-${i}`)}
+          {renderInlineBrut(earliest[2], `${key}-b-${i}`)}
         </strong>
       )
     } else if (matchType === 1) {
       parts.push(
         <em key={`${key}-i-${i}`} className={styles.mdItalique}>
-          {renderInline(earliest[2], `${key}-i-${i}`)}
+          {renderInlineBrut(earliest[2], `${key}-i-${i}`)}
         </em>
       )
     } else if (matchType === 2) {
@@ -68,17 +85,18 @@ export function renderInline(text: string, key: string | number): React.ReactNod
       // Un lien vers une page fusionnée pointe directement vers sa destination (pas de redirection)
       const href = lienFinal(earliest[3])
       const isExternal = href.startsWith('http')
+      const nouvelOnglet = isExternal && !href.startsWith(SAME_TAB_LINK_PREFIX)
       parts.push(
         isExternal ? (
           <a
             key={`${key}-l-${i}`}
             href={href}
-            {...(href.startsWith(SAME_TAB_LINK_PREFIX)
-              ? {}
-              : { target: '_blank', rel: 'noopener noreferrer' })}
+            {...(nouvelOnglet ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
             className={styles.mdLien}
           >
             {earliest[2]}
+            {/* Le calendrier s'ouvre dans un nouvel onglet : dit aux lecteurs d'écran, comme sur tous les boutons */}
+            {href.startsWith(CALENDLY_URL) && <span className={styles.srOnly}> (ouvre le calendrier de réservation dans un nouvel onglet)</span>}
           </a>
         ) : (
           <Link
@@ -182,8 +200,10 @@ export default function MarkdownRenderer({ content }: Props) {
       while (i < lines.length && /^\s*\|/.test(lines[i])) body.push(cells(lines[i++]))
       i--
       const t = idx++
+      // Tableau large : conteneur défilant atteignable au clavier, nommé par ses en-têtes (pas de débordement de page à 375 px)
+      const nom = `Tableau : ${head.map(texteBrut).filter(Boolean).join(', ')}`
       elements.push(
-        <div key={`tw-${t}`} className={styles.mdTableWrap}>
+        <div key={`tw-${t}`} className={styles.mdTableWrap} tabIndex={0} role="region" aria-label={nom}>
           <table className={styles.mdTable}>
             <thead>
               <tr>{head.map((c, j) => <th key={j} scope="col">{renderInline(c, `th-${t}-${j}`)}</th>)}</tr>

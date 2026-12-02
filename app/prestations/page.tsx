@@ -23,7 +23,7 @@ const URL = `${SITE_URL}${PATH}`
 const TITLE = 'Offres : SEO, GEO et Google Ads'
 const H1 = 'Mes offres : SEO, GEO, Google Ads et formation'
 const DESCRIPTION =
-  'Relevé de visibilité 190 €, audit SEO et GEO 790 €, suivi dès 390 € par mois, Google Ads, formation. Ce que contient chaque offre, et par où commencer.'
+  'Relevé de visibilité, audit SEO et GEO, suivi mensuel, publicité Google Ads et formation : ce que contient chaque offre, son prix ferme, et par où commencer.'
 
 export const metadata: Metadata = {
   title: seoTitle(TITLE),
@@ -78,16 +78,13 @@ const MARCHES: Marche[] = [
     prix: '390 € par mois (site vitrine local) ou 790 € par mois (site plus grand ou marché plus disputé)',
     lien: { href: '/accompagnement-seo', label: "Voir l'accompagnement" },
   },
-  {
-    nom: 'Publicité Google Ads',
-    pourQui: 'Vous avez besoin de demandes dans les prochaines semaines',
-    recevez: 'Mise en place du compte et document remis, puis optimisations chaque semaine, rapport mensuel et appel de 30 minutes',
-    delai: "chaque mois, préavis d'un mois",
-    prix:
-      'Mise en place offerte avec au moins 3 mois de suivi (sinon 290 €), puis 290 € par mois jusqu\'à 1 500 € de budget, 450 € de 1 500 à 4 000 €. Budget publicitaire en plus, payé directement à Google',
-    lien: { href: '/consultant-google-ads', label: "Voir l'offre Google Ads" },
-  },
 ]
+
+// Google Ads : l'autre porte d'entrée, à côté de l'échelle (pas une marche après le suivi SEO)
+const REGLE_3_MOIS =
+  'La mise en place est offerte si vous gardez le suivi au moins 3 mois. Si vous arrêtez avant 3 mois, la mise en place vous est facturée 290 €, une fois.'
+const GOOGLE_ADS_PRIX =
+  "Suivi : 290 € par mois jusqu'à 1 500 € de budget publicitaire par mois, 450 € par mois de 1 500 à 4 000 €. Le budget publicitaire est en plus, payé directement à Google."
 
 const PAR_OU: [string, string][] = [
   ['« Je ne sais pas si mon site a un problème. »', 'Le diagnostic offert, puis le relevé à 190 € si une mesure écrite vous rassure'],
@@ -95,7 +92,7 @@ const PAR_OU: [string, string][] = [
   ['« J\'ai un audit, je veux quelqu\'un pour l\'appliquer. »', 'Le suivi à 390 € ou 790 € par mois'],
   [
     '« Il me faut des demandes le mois prochain. »',
-    'Google Ads, mise en place offerte avec au moins 3 mois de suivi, puis 290 € par mois, budget publicitaire en plus',
+    "Google Ads : mise en place offerte avec au moins 3 mois de suivi, puis 290 € par mois jusqu'à 1 500 € de budget publicitaire par mois, budget en plus",
   ],
   ['« Je veux que mon équipe sache le faire. »', 'La formation à 890 € la journée'],
 ]
@@ -103,7 +100,7 @@ const PAR_OU: [string, string][] = [
 const NE_FAIS_PAS = [
   'La création ou la refonte de sites. Je travaille sur votre site existant, avec votre prestataire web.',
   "La publicité sur d'autres plateformes que Google Ads.",
-  "Les contrats annuels : tous mes suivis se résilient avec un préavis d'un mois.",
+  "Les contrats annuels : mes suivis se résilient avec un préavis d'un mois.",
   'Les promesses de position, de citation ou de nombre de contacts.',
 ]
 
@@ -122,7 +119,7 @@ const FAQ = [
   },
   {
     q: 'Peut-on arrêter un suivi à tout moment ?',
-    a: "Oui. Le suivi SEO mensuel et le suivi Google Ads se résilient avec un préavis d'un mois, sans pénalité ni durée minimale. Je conseille 3 mois avant de juger un suivi SEO, parce que Google et les IA mettent du temps à prendre en compte les changements, mais vous restez libre d'arrêter avant.",
+    a: "Oui. Le suivi SEO mensuel et le suivi Google Ads se résilient avec un préavis d'un mois. Le suivi SEO n'a pas de durée minimale. Pour Google Ads, la mise en place est offerte si vous gardez le suivi au moins 3 mois : si vous arrêtez avant, elle vous est facturée 290 €, une fois. Je conseille 3 mois avant de juger un suivi SEO, parce que Google et les IA mettent du temps à prendre en compte les changements, mais vous restez libre d'arrêter avant.",
   },
 ]
 
@@ -204,7 +201,7 @@ export default function PrestationsPage() {
         {/* L'échelle des offres */}
         <section className={styles.hubSection} aria-labelledby="echelle">
           <div className={styles.hubInner}>
-            <h2 id="echelle" className={styles.hubH2}>Cinq marches, de la première mesure au suivi</h2>
+            <h2 id="echelle" className={styles.hubH2}>Quatre marches pour le référencement</h2>
             <p className={styles.hubTexte}>Vous montez seulement si la marche d&apos;avant l&apos;a justifié.</p>
             <ol className={styles.hubMarches}>
               {MARCHES.map((m, i) => (
@@ -244,6 +241,29 @@ export default function PrestationsPage() {
           </div>
         </section>
 
+        {/* Google Ads : l'autre porte, à côté de l'échelle (pas une marche après le suivi SEO) */}
+        <section className={styles.hubSection} aria-labelledby="google-ads">
+          <div className={styles.hubInner}>
+            <div className={styles.hubPorte}>
+              <h2 id="google-ads" className={styles.hubH2}>L&apos;autre porte : la publicité Google Ads</h2>
+              <p className={styles.hubTexte}>
+                {insecables(
+                  "Il vous faut des demandes dans les prochaines semaines ? La publicité ne passe pas par les marches du référencement. Je mets en place votre compte (structure, mots-clés, annonces, suivi des conversions vérifié, document remis), puis je l'optimise chaque semaine, avec un rapport mensuel et un appel de 30 minutes.",
+                )}
+              </p>
+              <p className={styles.hubPortePrix}>{insecables(REGLE_3_MOIS)}</p>
+              <p className={styles.hubPortePrix}>{insecables(GOOGLE_ADS_PRIX)}</p>
+              <p className={styles.hubMention}>{TVA}</p>
+              <p className={styles.hubMention}>{LANCEMENT}</p>
+              <p className={styles.hubPorteLien}>
+                <Link href="/consultant-google-ads" className="lien-fleche">
+                  Voir l&apos;offre Google Ads <Icon name="arrow" size={18} />
+                </Link>
+              </p>
+            </div>
+          </div>
+        </section>
+
         {/* Formation : carte à part */}
         <section className={styles.hubSection} aria-labelledby="formation">
           <div className={styles.hubInner}>
@@ -263,6 +283,7 @@ export default function PrestationsPage() {
                   )}
                 </p>
                 <p className={styles.hubMention}>{TVA}</p>
+                <p className={styles.hubMention}>{LANCEMENT}</p>
                 <Link href="/formation-seo" className="lien-fleche">
                   Voir la formation SEO et GEO <Icon name="arrow" size={18} />
                 </Link>
@@ -302,10 +323,11 @@ export default function PrestationsPage() {
             <h2 id="combinees" className={styles.hubH2}>Référencement et publicité ensemble ?</h2>
             <p className={styles.hubTexte}>
               {insecables(
-                'Les deux suivis s\'additionnent au prix affiché, sans remise : 390 € et 290 €, soit 680 € par mois, ou 790 € et 290 €, soit 1 080 € par mois, budget publicitaire en plus. Ce que vous y gagnez, c\'est le travail commun : je ne vous fais pas payer des clics sur des recherches où vous sortez déjà en naturel, et vous avez un seul compte rendu.',
+                'Les deux suivis s\'additionnent au prix affiché, sans remise : 390 € et 290 €, soit 680 € par mois, ou 790 € et 290 €, soit 1 080 € par mois, pour un budget publicitaire jusqu\'à 1 500 € par mois, payé en plus à Google. Ce que vous y gagnez, c\'est le travail commun : je ne vous fais pas payer des clics sur des recherches où vous sortez déjà en naturel, et vous avez un seul compte rendu.',
               )}
             </p>
             <p className={styles.hubMention}>{TVA}</p>
+            <p className={styles.hubMention}>{LANCEMENT}</p>
           </div>
         </section>
 

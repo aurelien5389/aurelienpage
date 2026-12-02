@@ -40,14 +40,14 @@ Je travaille seul, et je le dis. Si votre projet entre dans ces cas, je vous ori
 
 ## Quelles questions poser avant de choisir ?
 
-Celles que Google recommande dans sa documentation ([Google Search Central](https://developers.google.com/search/docs/fundamentals/do-i-need-seo)), avec ce qu'une bonne réponse doit contenir.
+Elles reprennent celles que Google recommande dans sa documentation ([Google Search Central](https://developers.google.com/search/docs/fundamentals/do-i-need-seo)), avec ce qu'une bonne réponse doit contenir.
 
 | Question à poser | Une bonne réponse |
 |---|---|
-| Pouvez-vous me montrer des exemples de travaux ? | Des livrables réels (rapport d'audit, plan d'action), même anonymisés |
+| Que contiennent vos livrables ? | Une description écrite : ce qui est vérifié, ce que vous recevez, sous quelle forme |
 | Respectez-vous les règles de Google ? | Un oui argumenté, sans technique cachée |
 | Quels résultats attendez-vous, dans quel délai, et comment les mesurez-vous ? | Des indicateurs précis et un délai réaliste, pas une position garantie |
-| Quelle est votre expérience dans mon secteur, dans ma ville ? | Des exemples comparables, ou une méthode pour combler l'écart |
+| Comment allez-vous comprendre mon secteur et ma ville ? | Une méthode : vos clients, vos concurrents, les recherches de votre zone |
 | Comment allons-nous communiquer ? | Un rythme fixe et un interlocuteur nommé |
 | Me montrerez-vous toutes les modifications faites sur mon site ? | Oui, par écrit |
 
@@ -68,17 +68,17 @@ Celles que Google recommande dans sa documentation ([Google Search Central](http
 2. **Mesurer votre présence dans les réponses**, sur une liste fixe de questions, IA par IA. C'est la [part de voix](/reponses/part-de-voix-dans-les-ia).
 3. **Écrire ou reprendre des pages que les IA citent** : réponse directe, sources, auteur identifié.
 
-Demandez à voir un relevé type. S'il n'en a pas, il fait du SEO, ce qui est déjà utile, mais pas du GEO.
+Demandez la liste des questions suivies et la méthode de relevé. S'il ne peut pas les décrire, il fait du SEO, ce qui est déjà utile, mais pas du GEO.
 
 ## Faut-il un consultant près de chez vous ?
 
 Pas forcément. Un audit se fait sur vos données, pas dans vos locaux. La proximité compte pour la relation : un diagnostic en face à face, une restitution devant votre équipe, une formation. Si ces moments comptent pour vous, choisissez quelqu'un qui peut venir.
 
-Je suis basé entre Rennes et Laval (siège à Laval, Mayenne). Je viens sans frais en Ille-et-Vilaine et en Mayenne, et je travaille à distance ailleurs. Pages : [Rennes](/consultant-seo-rennes) · [Laval (Mayenne)](/consultant-seo-laval) · [Saint-Malo et Dinard](/consultant-seo-saint-malo) · [Bretagne](/consultant-seo-bretagne) · [À distance](/consultant-seo-a-distance)
+Je suis basé entre Rennes et Laval (siège à Laval, Mayenne). Je viens sans frais en Ille-et-Vilaine et en Mayenne, et je travaille à distance ailleurs. Pages : [Rennes](/consultant-seo-rennes) · [Laval (Mayenne)](/consultant-seo-laval) · [Saint-Malo](/consultant-seo-saint-malo) · [Dinard](/consultant-seo-dinard) · [Bretagne](/consultant-seo-bretagne) · [À distance](/consultant-seo-a-distance)
 
 ## Combien coûte un consultant SEO, et une agence ?
 
-Les agences qui publient le prix de leurs audits annoncent de 600 € à 6 000 € hors taxes ([SeoMix](https://www.seomix.fr/combien-coute-un-audit-seo/), [SEO Monkey](https://www.seo-monkey.fr/tarif-audit-seo/), relevés le 6 novembre 2026). Les consultants freelances de Rennes affichent de 350 € à 2 500 € (relevé du 6 novembre 2026). Chez moi : audit SEO et GEO à 790 €, suivi à 390 € ou 790 € par mois, sans engagement. TVA non applicable, article 293 B du CGI.
+Les agences qui publient le prix de leurs audits annoncent de 600 € à 6 000 € hors taxes ([SeoMix](https://www.seomix.fr/combien-coute-un-audit-seo/), [SEO Monkey](https://www.seo-monkey.fr/tarif-audit-seo/), relevés le 6 novembre 2026). Les consultants freelances de Rennes affichent de 350 € à 2 500 € (relevé du 6 novembre 2026). Chez moi : audit SEO et GEO à 790 €, suivi à 390 € ou 790 € par mois, sans engagement. TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027.
 
 Comparez des propositions qui décrivent les mêmes livrables. Un audit qui se limite à un export d'outil et un audit avec un plan d'action classé ne vendent pas la même chose.
 
@@ -87,7 +87,7 @@ Tous mes prix et les repères du marché : [combien coûte une prestation SEO ?]
 ## Que faut-il obtenir avant de signer ?
 
 - Le périmètre écrit : pages, recherches, questions suivies dans les IA.
-- Les livrables, avec un exemple.
+- Les livrables, décrits par écrit.
 - Le délai, et le prix total, sans « à préciser ».
 - Le nom de la personne qui fait le travail.
 - La propriété des comptes et des contenus : à votre nom.
@@ -107,10 +107,10 @@ Souvent, oui, parce qu'il facture son temps sans commercial, chef de projet ni l
 Pour savoir ce qui bloque votre site, dans quel ordre le corriger, et mesurer l'effet. Google conseille de faire appel à un expert le plus tôt possible, avant une refonte ou un lancement. Un consultant est utile aussi après une baisse de trafic, ou pour que votre entreprise soit citée par les IA comme ChatGPT ou Perplexity.
 
 **Comment vérifier le sérieux d'un consultant SEO ?**
-Posez-lui les questions que Google recommande : des exemples de travaux, le respect des règles de Google, les résultats attendus et leur délai, la façon de communiquer. Méfiez-vous d'une garantie de position, d'une promesse de citation dans ChatGPT, d'une méthode secrète, ou de comptes ouverts à son nom plutôt qu'au vôtre.
+Posez-lui les questions que Google recommande : le contenu des livrables, le respect des règles de Google, les résultats attendus et leur délai, la façon de communiquer. Méfiez-vous d'une garantie de position, d'une promesse de citation dans ChatGPT, d'une méthode secrète, ou de comptes ouverts à son nom plutôt qu'au vôtre.
 
 **Un consultant SEO peut-il garantir la première position ?**
 Non. Google l'écrit dans sa documentation : personne ne peut garantir la première place dans ses résultats. Un consultant sérieux promet une méthode, des livrables et une mesure, pas une position. Il en va de même pour les IA : aucun prestataire ne peut garantir que ChatGPT ou Perplexity citeront votre entreprise.
 
 **Comment tester un consultant avant de s'engager ?**
-Avec un premier échange sur votre propre site. Je propose un diagnostic offert de 30 minutes, en visio ou par téléphone : vous voyez comment je travaille, et vous repartez avec 2 ou 3 actions prioritaires. Si vous voulez une mesure écrite avant un audit, le relevé de visibilité coûte 190 €, déduit de l'audit commandé sous 30 jours.
+Avec un premier échange sur votre propre site. Je propose un diagnostic offert de 30 minutes, en visio ou par téléphone : vous voyez comment je travaille, et vous repartez avec 2 ou 3 actions prioritaires. Si vous voulez une mesure écrite avant un audit, le relevé de visibilité coûte 190 €, déduit de l'audit commandé sous 30 jours. TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027.

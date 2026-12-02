@@ -1,4 +1,4 @@
-/* Page article SEO (tarifs / pourquoi) — breadcrumb, hero, contenu MD, liens connexes, CTA. Unités px. */
+/* Page article SEO (tarifs) : fil d'Ariane, hero, contenu MD, liens connexes, CTA. Unités px. */
 
 .artMain {
   padding-top: 0;
@@ -18,11 +18,16 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 12px;
+  font-size: 0.875rem;
   color: var(--color-gray-secondary);
 }
 
+/* Cible d'au moins 24 px (WCAG 2.5.8) */
 .artFilLien {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  padding-block: 2px;
   color: inherit;
   text-decoration: none;
   transition: color 0.2s ease;
@@ -47,12 +52,13 @@
   padding-inline: 16px;
 }
 
+/* Même échelle que le H1 des fiches (2 rem, puis 2,5 rem) */
 .artH1 {
   margin: 0 0 20px;
   font-family: var(--font-space-grotesk), sans-serif;
   font-weight: 700;
-  font-size: 24px;
-  line-height: 1.25;
+  font-size: 2rem;
+  line-height: 1.2;
   color: var(--color-off-white);
 }
 
@@ -178,7 +184,7 @@
     padding-block: 64px;
   }
   .artH1 {
-    font-size: 36px;
+    font-size: 2.5rem;
   }
   .artArticle {
     padding-block: 64px;
@@ -337,6 +343,181 @@
   padding: 20px;
   border-radius: var(--rayon-s);
   background: var(--color-pale);
+}
+
+/* Sous le bouton : « Écrire en deux lignes » et le téléphone, en liens (comme OffreLayout) */
+.artSecondaire {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 1.5rem;
+  margin: 0.5rem 0 0;
+}
+
+.artTel {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 4px;
+  font-weight: 700;
+  color: var(--color-encre);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Échelle des offres : cartes reliées par un filet numéroté.
+   Pile verticale (filet à gauche) jusqu'à 1 099 px ; quatre colonnes au-delà (filet horizontal),
+   l'échelle sortant alors de la colonne de texte de 48 rem. */
+.echelle {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
+  margin: 1.5rem 0 2rem;
+  padding: 0;
+  list-style: none;
+}
+
+.echelle::before {
+  content: '';
+  position: absolute;
+  top: 1rem;
+  bottom: 1rem;
+  left: 1rem;
+  width: 2px;
+  background: var(--color-filet);
+}
+
+.echelleMarche {
+  position: relative;
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  column-gap: 0.75rem;
+  align-items: start;
+}
+
+.echelleNum {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  font-family: var(--font-titre), sans-serif;
+  font-weight: 700;
+  color: var(--color-encre);
+  background: var(--color-signal);
+}
+
+.echelleCarte {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 1rem 1rem 1.25rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-bord);
+  border-radius: var(--rayon);
+  box-shadow: var(--ombre-carte);
+}
+
+.echelleNom {
+  margin: 0;
+  font-family: var(--font-titre), sans-serif;
+  font-weight: 700;
+  font-size: 1.0625rem;
+  line-height: 1.35;
+  color: var(--color-encre);
+}
+
+.echellePrix {
+  margin: 0.25rem 0 0;
+  font-family: var(--font-titre), sans-serif;
+  font-weight: 700;
+  font-size: 2.5rem;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-encre);
+}
+
+.echelleUnite {
+  margin: 0.25rem 0 0;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--color-encre);
+}
+
+.echelleTexte {
+  margin: 0.75rem 0 0;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--color-encre);
+}
+
+.echelleDelai {
+  margin: 0.5rem 0 0.75rem;
+  font-size: 0.875rem;
+  color: var(--color-encre-2);
+}
+
+.echelleCarte :global(.lien-fleche) {
+  margin-top: auto;
+}
+
+/* Mention posée sur le filet, entre la marche 2 et la marche 3 */
+.echelleFilet {
+  grid-column: 1 / -1;
+  justify-self: start;
+  position: relative;
+  z-index: 1;
+  margin: 1.25rem 0 0;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--color-encre);
+  background: var(--color-signal-pale);
+  border: 1px solid var(--color-signal-fonce);
+  border-radius: 999px;
+}
+
+@media (min-width: 1100px) {
+  .echelle {
+    width: min(68rem, calc(100vw - 4rem));
+    left: 50%;
+    transform: translateX(-50%);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    padding-top: 2.75rem;
+  }
+  .echelle::before {
+    top: calc(2.75rem + 1rem - 1px);
+    bottom: auto;
+    left: 1rem;
+    right: 1rem;
+    width: auto;
+    height: 2px;
+  }
+  .echelleMarche {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0.75rem;
+    align-content: start;
+  }
+  .echelleCarte {
+    height: 100%;
+  }
+  /* Au-dessus du filet, à cheval entre la carte 2 et la carte 3 */
+  .echelleFilet {
+    position: absolute;
+    top: -2.75rem;
+    left: 100%;
+    transform: translateX(-50%);
+    margin: 0;
+    white-space: nowrap;
+  }
 }
 
 .artBandeauTexte {

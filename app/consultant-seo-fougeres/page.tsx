@@ -31,9 +31,12 @@ const data: OffreData = {
   blocs: [
     sectionPrix({
       titre: 'Combien coûte un consultant SEO à Fougères ?',
-      chapeau: "Pour une entreprise à fort savoir-faire, l'écriture des pages métiers pèse souvent plus que la technique. L'audit dit lesquelles écrire d'abord.",
-      restitution: 'dans vos locaux à Fougères ou en visio',
-      encart: encartReleve('du pays de Fougères'),
+      chapeau:
+        "Pour une entreprise à fort savoir-faire, l'écriture des pages métiers pèse souvent plus que la technique. L'audit à 790 € dit lesquelles écrire d'abord ; le suivi complet à 790 € par mois comprend leur rédaction.",
+      encart: encartReleve(
+        'Vous voulez d\'abord savoir si votre spécialité est visible ?',
+        "Le relevé à 190 € pose 10 questions d'acheteurs à 3 IA et suit 20 recherches autour du pays de Fougères. Il compare votre fiche Google et vos pages à celles de 3 concurrents, puis classe 5 actions. PDF sous 5 jours ouvrés, appel de 30 minutes, et 190 € déduits de l'audit commandé dans les 30 jours.",
+      ),
     }),
     {
       type: 'section',
@@ -61,7 +64,7 @@ const data: OffreData = {
           ['Commerce, artisan', '« Quel menuisier de confiance à Fougères ? »'],
         ],
       },
-      suite: ['Ce sont des exemples de questions, pas des clients. Je construis votre liste avec vous pendant le diagnostic.'],
+      suite: ['Des exemples pour montrer la forme des questions, pas des clients. La liste de votre spécialité part de vos procédés : on la dresse ensemble pendant le diagnostic.'],
     },
     {
       type: 'section',
@@ -77,19 +80,38 @@ const data: OffreData = {
       id: 'consultant-ou-agence',
       titre: 'Consultant SEO ou agence à Fougères ?',
       paragraphes: [
-        "Une agence web refait un site ; une agence SEO produit des contenus en volume. Un consultant SEO part de ce que vous savez faire, vérifie ce que Google et les IA en montrent, et dit quelles pages écrire. Je travaille seul, et je viens à l'atelier : c'est là que se trouve la matière des pages. Pour comparer : [Consultant SEO ou agence : comment choisir ?](/pourquoi-consultant-seo)",
+        "Une agence web refait un site ; une agence SEO produit des contenus en volume. Un consultant SEO part de ce que vous savez faire, vérifie ce que Google et les IA en montrent, et dit quelles pages écrire. Je travaille seul, et je viens à l'atelier : c'est là que se trouve la matière des pages. Si vous hésitez : [Consultant SEO ou agence : comment choisir ?](/pourquoi-consultant-seo)",
       ],
     },
     { type: 'bandeau', texte: 'Un acheteur qui cherche votre procédé vous trouve-t-il ? On le vérifie en 30 minutes.' },
     sectionResultats(
-      'Une page métier bien écrite vise des acheteurs qui cherchent dans toute la France : elle se juge sur plusieurs mois. Une fiche Google corrigée, pour un commerce du centre, se voit plus vite.',
+      "Une page métier bien écrite vise des acheteurs qui cherchent dans toute la France : elle se juge sur plusieurs mois. Pour un commerce du centre historique, la fiche Google joue un rôle plus direct, mais aucun délai n'est garanti.",
     ),
-    derouleLieu({
-      titre: 'Déroulé de la mission à Fougères',
-      etape1: 'Dans vos locaux à Fougères, en visio ou par téléphone. Vos marchés, vos pages actuelles, ce que les IA répondent sur votre spécialité.',
-      restitution: "une réunion dans vos locaux, de préférence avec une visite de l'atelier, ou en visio",
+    derouleLieu('Déroulé de la mission à Fougères', {
+      diagnostic: {
+        texte: 'Dans vos locaux à Fougères, en visio ou par téléphone. Vos marchés, vos pages actuelles, ce que les IA répondent sur votre spécialité.',
+        duree: '30 minutes',
+        livrable: 'les pages qui manquent le plus',
+      },
+      audit: {
+        texte: "Ce que Google et les IA montrent de votre spécialité, procédé par procédé ; ce que vos pages disent, et ce qu'elles taisent ; l'accès des robots au site.",
+        duree: "délai précisé avant l'accord",
+        livrable: 'rapport et liste des pages métiers à écrire',
+      },
+      restitution: {
+        texte: "Dans vos locaux, de préférence avec une visite de l'atelier, ou en visio. Pour chaque page à écrire : la question de l'acheteur à laquelle elle répond.",
+        duree: 'une réunion',
+        livrable: 'plan de pages classé par priorité',
+      },
+      suivi: {
+        texte: "Dans le suivi complet, j'écris les pages métiers à partir d'entretiens avec vos équipes, et je mesure ce que Google et les IA en reprennent. Les deux niveaux : [accompagnement SEO mensuel](/accompagnement-seo).",
+        duree: "mensuel, préavis d'un mois",
+        livrable: 'pages rédigées, compte rendu, appel',
+      },
     }),
-    quiRepond("Ancien journaliste, j'écris à partir d'entretiens : c'est utile pour mettre un savoir-faire en mots."),
+    quiRepond(
+      "Aurélien Page, consultant SEO depuis 2020. Ancien journaliste, j'écris à partir d'entretiens : c'est utile pour mettre un savoir-faire en mots. Je viens à Fougères sans frais depuis Rennes ou Laval.",
+    ),
     // Bloc « Preuves » masqué tant qu'aucune preuve n'existe (avis Google, cas mesuré : à fournir).
     {
       type: 'section',
@@ -108,7 +130,7 @@ const data: OffreData = {
   faq: [
     {
       q: 'Combien coûte un consultant SEO à Fougères ?',
-      a: "Chez moi, l'audit SEO et GEO coûte 790 € et le suivi mensuel 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé. Le relevé de visibilité coûte 190 €. Aucun frais de déplacement à Fougères ni dans Fougères Agglomération. TVA non applicable, article 293 B du CGI.",
+      a: "Chez moi, l'audit SEO et GEO coûte 790 €. Pour écrire et suivre vos pages métiers chaque mois, le suivi complet coûte 790 € par mois ; pour un site vitrine local, le suivi coûte 390 € par mois. Le relevé de visibilité, à 190 €, permet de commencer plus petit. Aucun frais de déplacement à Fougères. TVA non applicable, article 293 B du CGI. Ce sont des tarifs de lancement, valables pour mes 10 premiers clients ou jusqu'au 31 mars 2027.",
     },
     {
       q: "Comment présenter un savoir-faire technique pour qu'une IA le cite ?",
@@ -124,7 +146,7 @@ const data: OffreData = {
     },
     {
       q: 'Intervenez-vous à Saint-Aubin-du-Cormier et à Louvigné-du-Désert ?',
-      a: "Oui, sans frais de déplacement, comme à Fougères et dans le reste du nord de l'Ille-et-Vilaine. Je viens pour le diagnostic si vous le souhaitez, pour la restitution de l'audit et pour les réunions importantes. Le travail courant se fait à distance, avec un accès à vos outils et un appel chaque mois.",
+      a: "Oui, sans frais de déplacement, comme à Fougères et dans le reste du nord de l'Ille-et-Vilaine. Pour écrire une page métier, rien ne remplace une heure dans l'atelier avec la personne qui connaît le procédé. Les relevés et le suivi, eux, se font à distance.",
     },
   ],
   liens: [

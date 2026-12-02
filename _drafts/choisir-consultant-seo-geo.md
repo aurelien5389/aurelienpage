@@ -16,7 +16,7 @@ Celles que Google recommande dans sa propre documentation ([Google Search Centra
 
 | Question à poser | Ce qu'une bonne réponse contient |
 |---|---|
-| Pouvez-vous me montrer des exemples de travaux ? | Des livrables réels (rapport d'audit, plan d'action), même anonymisés |
+| Que contient exactement le livrable ? | Une description écrite et précise : questions suivies, IA testées, format du rapport |
 | Respectez-vous les consignes de Google ? | Un oui argumenté, sans technique cachée |
 | Quels résultats attendez-vous, dans quel délai, et comment les mesurez-vous ? | Des indicateurs précis et un délai réaliste, pas une position garantie |
 | Quelle est votre expérience dans mon secteur, dans ma ville ? | Des exemples comparables, ou une méthode pour combler l'écart |
@@ -45,7 +45,7 @@ Trois choses qu'un audit SEO classique ne couvre pas :
 2. **Mesurer votre présence dans les réponses**, sur une liste fixe de questions clients, IA par IA. C'est la [part de voix](/reponses/part-de-voix-dans-les-ia), et c'est ce qui permet de juger le travail dans le temps.
 3. **Écrire ou reprendre des pages que les IA citent** : réponse directe, sources, auteur identifié. Voir [comment rédiger un contenu que les IA reprennent](/blog/structurer-contenu-geo).
 
-Demandez à voir un relevé type. S'il n'en a pas, il fait du SEO, ce qui est déjà bien, mais pas du GEO.
+Demandez-lui quelles questions il suivra et dans quelles IA. S'il ne sait pas répondre, il fait du SEO, ce qui est déjà bien, mais pas du GEO.
 
 ## Faut-il un consultant près de chez vous ?
 

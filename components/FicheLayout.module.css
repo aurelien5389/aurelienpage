@@ -379,13 +379,14 @@
     align-self: stretch;
     margin: 0;
   }
-  /* En-tête collant de 72 px + 16 px d'air : la carte tient dans la fenêtre, sinon elle défile seule */
+}
+
+/* Carte collante seulement si elle tient dans la fenêtre (520 px au plus, sous l'en-tête de 72 px + 16 px d'air).
+   Pas de hauteur maximale ni de défilement interne : la carte ne coupe jamais son bouton. */
+@media (min-width: 1100px) and (min-height: 760px) {
   .offreAsideInner {
     position: sticky;
     top: 88px;
-    max-height: calc(100vh - 72px - 2rem);
-    overflow-y: auto;
-    overscroll-behavior: contain;
   }
 }
 
@@ -450,16 +451,17 @@
   margin-top: 1rem;
 }
 
-/* Colonne collante : la carte de prix seule */
+/* Colonne collante : la carte de prix seule. 520 px de haut au plus à 1 280 px :
+   un seul prix en grand, les autres en lignes compactes « libellé à gauche, montant à droite ». */
 .carte {
-  padding: 20px;
+  padding: 18px 20px;
   border: 1px solid var(--color-bord);
   border-radius: var(--rayon-s);
   background: var(--color-surface);
 }
 
 .carteTitre {
-  margin: 0 0 0.75rem;
+  margin: 0 0 0.5rem;
   font-size: 0.875rem;
   font-weight: 700;
   color: var(--color-encre-2);
@@ -467,8 +469,8 @@
 
 /* Deux blocs (page publicité : honoraires, budget Google) séparés d'un filet encre */
 .carteGroupe + .carteGroupe {
-  margin-top: 1.25rem;
-  padding-top: 1.25rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
   border-top: 1px solid var(--color-encre);
 }
 
@@ -482,54 +484,98 @@
   margin: 0;
 }
 
-.carteLigne + .carteLigne {
-  margin-top: 0.75rem;
+.carteLignes dd {
+  margin: 0;
 }
 
-.carteLigne dt {
+/* Le prix de la page, en grand */
+.carteVedette {
+  padding-bottom: 0.75rem;
+  margin-bottom: 0.25rem;
+  border-bottom: 1px solid var(--color-bord);
+}
+
+.carteLigne + .carteVedette {
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--color-bord);
+}
+
+.carteVedette:last-child {
+  padding-bottom: 0;
+  margin-bottom: 0;
+  border-bottom: 0;
+}
+
+.carteVedette dt {
   font-size: 0.9375rem;
   color: var(--color-encre-2);
 }
 
-.carteLigne dd {
-  margin: 0;
-}
-
 .cartePrix {
-  display: block;
   font-family: var(--font-titre), sans-serif;
   font-weight: 700;
-  font-size: 1.75rem;
-  line-height: 1.2;
+  font-size: 2rem;
+  line-height: 1.15;
   font-variant-numeric: tabular-nums;
   color: var(--color-encre);
 }
 
+/* Les autres prix : une ligne compacte, montant aligné à droite */
+.carteLigne {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 0.75rem;
+  align-items: baseline;
+  padding-top: 0.5rem;
+}
+
+.carteLigne dt {
+  font-size: 0.9375rem;
+  line-height: 1.35;
+  color: var(--color-encre);
+}
+
+.carteMontant {
+  font-family: var(--font-titre), sans-serif;
+  font-weight: 700;
+  font-size: 1.25rem;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  text-align: right;
+  color: var(--color-encre);
+}
+
 .carteDetail {
-  display: block;
-  font-size: 0.875rem;
-  line-height: 1.4;
+  grid-column: 1 / -1;
+  font-size: 0.8125rem;
+  line-height: 1.35;
   color: var(--color-encre-2);
 }
 
 .carteTva {
-  margin: 1rem 0 0;
-  font-size: 0.875rem;
+  margin: 0.75rem 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.4;
   color: var(--color-encre-2);
 }
 
 /* Pied de carte : bouton bordé (le jaune reste au bouton du premier écran), lien vers le relevé */
 .cartePied {
   display: grid;
-  gap: 0.5rem;
-  margin-top: 1.25rem;
-  padding-top: 1.25rem;
+  gap: 0.25rem;
+  margin-top: 0.875rem;
+  padding-top: 0.875rem;
   border-top: 1px solid var(--color-bord);
 }
 
+/* Libellé court sur une ligne, de 320 à 1 280 px */
 .carteBouton {
   width: 100%;
   justify-content: center;
+  padding-inline: 16px;
+  white-space: nowrap;
   text-align: center;
 }
 
@@ -537,7 +583,7 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 44px;
+  min-height: 40px;
   font-weight: 700;
   color: var(--color-accent);
   text-decoration: underline;
@@ -824,6 +870,10 @@
   .finalInner {
     grid-template-columns: 16rem minmax(0, 1fr) auto;
     column-gap: 3rem;
+  }
+  /* Sans dessin (la page montre déjà la scène du diagnostic) : deux colonnes */
+  .finalInner.finalSansDessin {
+    grid-template-columns: minmax(0, 1fr) auto;
   }
   .finalDessin {
     display: block;

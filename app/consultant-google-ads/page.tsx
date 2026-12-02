@@ -218,7 +218,7 @@ const data: OffreData = {
     },
     {
       q: "Que se passe-t-il si j'arrête ?",
-      a: "Vous arrêtez le suivi avec un préavis d'un mois, sans durée minimale ni pénalité. Le compte Google Ads, le compte Google Analytics et le tableau de bord Looker Studio sont à votre nom : ils restent à vous, avec tout leur historique. Je retire mon accès de gestionnaire, et vous gardez le document de mise en place.",
+      a: "Vous arrêtez le suivi avec un préavis d'un mois. La mise en place est offerte si vous gardez le suivi au moins 3 mois : si vous arrêtez avant 3 mois, elle vous est facturée 290 €, une fois. Le compte Google Ads, le compte Google Analytics et le tableau de bord Looker Studio sont à votre nom : ils restent à vous, avec tout leur historique. Je retire mon accès de gestionnaire, et vous gardez le document de mise en place.",
     },
     {
       q: 'Quelle expérience avez-vous de Google Ads ?',

@@ -12,13 +12,13 @@ import { getBlogDrafts } from '@/lib/draft-parser'
 import { getReponse } from '@/lib/reponses'
 import { isNoindex } from '@/lib/indexation'
 import { estRedirige } from '@/lib/redirections'
-import { TVA } from '@/lib/fiche-commun'
+import { TVA, LANCEMENT } from '@/lib/fiche-commun'
 import styles from './page.module.css'
 
 // Page protégée (lien acheté) : même adresse, sujet « blog SEO ».
-// Textes : refonte/textes-lot-2a.md, partie 7. Liste réduite aux articles gardés, en quatre dossiers,
-// un encart contextuel par dossier. Les articles non listés restent en ligne à leur adresse
-// jusqu'à leur fusion (lot 3) : aucun n'est supprimé ici.
+// Textes : refonte/textes-lot-2a.md, partie 7. Trois dossiers SEO et GEO, un encart contextuel par dossier,
+// une seule ligne de renvoi vers la publicité (sujet de la page : le SEO). Sous les dossiers, « Tous les articles »
+// lie chaque article encore indexable : aucun ne perd son lien depuis le blog avant sa fusion (lot 3).
 
 const TITLE = 'Blog SEO et GEO : guides et méthodes'
 const DESCRIPTION =
@@ -36,7 +36,8 @@ interface Dossier {
   titre: string
   /** Intitulés : H1 prévus après les réécritures du lot 3 */
   articles: { href: string; label: string }[]
-  encart: { texte: string; lien: { href: string; label: string }; tva?: boolean }
+  /** Encart contextuel ; un encart qui cite un prix porte la mention TVA et la phrase de lancement */
+  encart: { texte: string; lien: { href: string; label: string }; prix?: boolean }
 }
 
 const DOSSIERS: Dossier[] = [
@@ -52,6 +53,7 @@ const DOSSIERS: Dossier[] = [
     encart: {
       texte: 'Vous voulez savoir où vous sortez dans votre ville, sur Google et dans les IA ? Le relevé de visibilité coûte 190 €, livré sous 5 jours ouvrés.',
       lien: { href: '/prestations/consultant-seo-geo#releve', label: 'Voir le relevé à 190 €' },
+      prix: true,
     },
   },
   {
@@ -67,6 +69,7 @@ const DOSSIERS: Dossier[] = [
     encart: {
       texte: "Les IA citent vos concurrents plutôt que vous ? L'audit SEO et GEO, à 790 €, dit pourquoi et quoi faire d'abord.",
       lien: { href: '/prestations/consultant-seo-geo', label: "Voir l'audit SEO et GEO" },
+      prix: true,
     },
   },
   {
@@ -79,26 +82,16 @@ const DOSSIERS: Dossier[] = [
       { href: '/reponses/difference-audit-seo-audit-geo', label: 'Quelle différence entre un audit SEO et un audit GEO ?' },
     ],
     encart: {
-      texte: "Vous préférez qu'on fasse l'audit pour vous ? Audit SEO et GEO, 790 €, prix ferme.",
+      texte: 'Vous préférez que je fasse l’audit pour vous ? Audit SEO et GEO, 790 €, prix ferme.',
       lien: { href: '/prestations/audit-geo', label: "Voir l'audit GEO" },
-    },
-  },
-  {
-    id: 'publicite',
-    titre: 'Publicité Google',
-    articles: [
-      { href: '/reponses/budget-minimum-google-ads', label: 'Quel budget Google Ads par mois pour une PME ?' },
-      { href: '/blog/google-ads-ou-seo', label: 'Google Ads ou SEO : par quoi commencer ?' },
-      { href: '/blog/suivi-conversions-google-ads', label: 'Comment vérifier le suivi des conversions Google Ads ?' },
-      { href: '/blog/google-ads-artisans', label: 'Google Ads pour artisans : budget et premiers pas' },
-    ],
-    encart: {
-      texte: 'Besoin de demandes dès le mois prochain ? Mise en place Google Ads offerte avec au moins 3 mois de suivi, puis 290 € par mois, budget publicitaire en plus, payé à Google.',
-      lien: { href: '/consultant-google-ads', label: "Voir l'offre Google Ads" },
-      tva: true,
+      prix: true,
     },
   },
 ]
+
+// Publicité : une ligne de renvoi sous les dossiers, pas un dossier (01-positionnement.md, partie 7)
+const PUBLICITE =
+  'Besoin de demandes dès le mois prochain ? La publicité Google Ads est l’autre porte : mise en place offerte avec au moins 3 mois de suivi (sinon 290 €), puis 290 € par mois jusqu’à 1 500 € de budget publicitaire par mois. Le budget publicitaire est en plus, payé directement à Google.'
 
 // Un lien n'est affiché que si sa page existe, est indexable et n'est pas redirigée
 // (les articles prévus au lot 3 apparaissent d'eux-mêmes une fois publiés).
@@ -113,9 +106,18 @@ function dossiersPublies() {
   return DOSSIERS.map((d) => ({ ...d, articles: d.articles.filter((a) => existe(a.href)) })).filter((d) => d.articles.length > 0)
 }
 
+// Tous les articles du blog encore indexables (ceux du sitemap, hors pages redirigées), par ordre alphabétique
+function tousLesArticles() {
+  return getBlogDrafts()
+    .filter((d) => !isNoindex(d.slug) && !estRedirige(d.slug))
+    .map((d) => ({ href: d.slug, label: d.h1 }))
+    .sort((a, b) => a.label.localeCompare(b.label, 'fr'))
+}
+
 export default function BlogPage() {
   const dossiers = dossiersPublies()
-  const articlesBlog = dossiers.flatMap((d) => d.articles).filter((a) => a.href.startsWith('/blog/'))
+  const tous = tousLesArticles()
+  const articlesBlog = tous
   const schema = {
     '@type': 'Blog',
     '@id': `${SITE_URL}/blog#blog`,
@@ -132,6 +134,7 @@ export default function BlogPage() {
       <main className={styles.blogIdxMain}>
         <div className={styles.blogIdxFil}>
           <div className={styles.blogIdxFilInner}>
+            {/* Même chemin que les articles : Accueil › Ressources › Blog › article */}
             <nav aria-label="Fil d'Ariane" className={styles.blogIdxFilNav}>
               <Link href="/" className={styles.blogIdxFilLien}>Accueil</Link>
               <span aria-hidden="true">›</span>
@@ -177,10 +180,29 @@ export default function BlogPage() {
                   <Link href={d.encart.lien.href} className="lien-fleche">
                     {insecables(d.encart.lien.label)} <Icon name="arrow" size={18} />
                   </Link>
-                  {d.encart.tva && <p className={styles.blogIdxEncartTva}>{TVA}</p>}
+                  {d.encart.prix && <p className={styles.blogIdxEncartTva}>{TVA} {LANCEMENT}</p>}
                 </div>
               </section>
             ))}
+
+            <div className={styles.blogIdxPub}>
+              <p className={styles.blogIdxPubTexte}>
+                {insecables(PUBLICITE)}{' '}
+                <Link href="/consultant-google-ads" className={styles.blogIdxChapoLien}>Voir l’offre de consultant Google Ads</Link>
+              </p>
+              <p className={styles.blogIdxEncartTva}>{TVA} {LANCEMENT}</p>
+            </div>
+
+            <section aria-labelledby="tous-les-articles">
+              <h2 id="tous-les-articles" className={styles.blogIdxClusterTitre}>Tous les articles</h2>
+              <ul className={styles.blogIdxTous}>
+                {tous.map((a) => (
+                  <li key={a.href}>
+                    <Link href={a.href} className={styles.blogIdxTousLien}>{a.label}</Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
           </div>
         </section>
 

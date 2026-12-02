@@ -29,8 +29,8 @@ const data: OffreData = {
   blocs: [
     sectionPrix({
       titre: 'Combien coûte un consultant SEO à Saint-Malo ?',
-      chapeau: "Les mêmes prix qu'à Rennes. Le rendez-vous dans vos locaux à Saint-Malo ne coûte rien de plus.",
-      restitution: 'dans vos locaux ou en visio',
+      chapeau:
+        "Un hôtel de l'intra-muros et un chantier naval du port paient le même prix : 790 € pour l'audit, 390 € ou 790 € par mois pour le suivi. Venir vous voir à Saint-Malo, à Cancale ou à Dinan ne coûte rien de plus.",
       scene: {
         illustration: {
           nom: 'suivi-mensuel',
@@ -66,7 +66,7 @@ const data: OffreData = {
           ['Services aux entreprises', '« Quel cabinet comptable à Saint-Malo pour une SARL ? »'],
         ],
       },
-      suite: ["Ce sont des exemples de questions, pas des clients. Posez-les à ChatGPT et à Google : si vous n'apparaissez pas, le relevé ou l'audit dira pourquoi."],
+      suite: ["Questions inventées pour l'exemple, pas des demandes de clients. Faites l'essai avec la vôtre, en plein mois d'août comme en novembre : si un concurrent sort à votre place, le relevé ou l'audit dira pourquoi."],
     },
     {
       type: 'section',
@@ -87,19 +87,38 @@ const data: OffreData = {
         '**Un consultant SEO** : sur quelles recherches votre site sort, ce que montre la carte de Google, ce que répondent les IA, et quoi changer.',
       ],
       suite: [
-        'Je travaille seul. Si une agence a fait votre site, je travaille avec elle et je lui remets des recommandations prêtes à appliquer. Pour comparer : [Consultant SEO ou agence : comment choisir ?](/pourquoi-consultant-seo)',
+        'Je travaille seul. Si une agence a fait votre site, je travaille avec elle et je lui remets des recommandations prêtes à appliquer. Les critères de choix : [Consultant SEO ou agence : comment choisir ?](/pourquoi-consultant-seo)',
       ],
     },
     { type: 'bandeau', texte: 'Votre entreprise sort-elle quand on cherche votre métier à Saint-Malo ? 30 minutes pour le voir.' },
     sectionResultats(
-      'Sur une recherche locale comme un métier suivi de « Saint-Malo », la fiche Google et les avis comptent autant que le site. Une fiche corrigée se voit souvent en quelques semaines ; la notoriété se construit sur des mois.',
+      "Sur une recherche locale comme un métier suivi de « Saint-Malo », la fiche Google et les avis comptent autant que le site. À Saint-Malo, les recherches touristiques varient fortement avec la saison : je compare donc chaque mois au même mois de l'année précédente, quand la Search Console le permet. La notoriété se construit sur des mois.",
     ),
-    derouleLieu({
-      titre: 'Déroulé de la mission à Saint-Malo',
-      etape1: 'Dans vos locaux, en visio ou par téléphone. Votre site, votre fiche Google, vos concurrents malouins. Je vous dis si un relevé ou un audit vous serait utile.',
-      restitution: 'une réunion, dans vos locaux, hors des heures de service si vous recevez du public, ou en visio',
+    derouleLieu('Déroulé de la mission à Saint-Malo', {
+      diagnostic: {
+        texte: 'Dans vos locaux, en visio ou par téléphone. Votre site, votre fiche Google, vos concurrents malouins. Je vous dis si un relevé ou un audit vous serait utile.',
+        duree: '30 minutes',
+        livrable: 'vos 2 ou 3 priorités',
+      },
+      audit: {
+        texte: "Votre fiche Google et vos avis, vos pages, et ce que disent de vous les guides, les sites d'avis et les IA quand un visiteur prépare son séjour. Pour une entreprise qui ne vit pas du tourisme : vos pages de produits et de services.",
+        duree: 'délai annoncé pendant le diagnostic',
+        livrable: 'rapport, relevé des IA et des sources qui vous citent',
+      },
+      restitution: {
+        texte: 'Dans vos locaux, hors des heures de service si vous recevez du public, ou en visio. Les actions sont classées pour être faites avant la saison.',
+        duree: 'une réunion',
+        livrable: "plan d'action classé par effet et par effort",
+      },
+      suivi: {
+        texte: 'Le suivi local tient votre fiche Google à jour, écrit ou réécrit une page par mois et suit vos recherches et vos citations dans les IA. Les deux niveaux : [accompagnement SEO mensuel](/accompagnement-seo).',
+        duree: "chaque mois, préavis d'un mois",
+        livrable: 'compte rendu écrit et appel de 30 minutes',
+      },
     }),
-    quiRepond('Je travaille depuis Rennes et Laval, et je viens à Saint-Malo sans frais de déplacement.'),
+    quiRepond(
+      "Aurélien Page, consultant SEO depuis 2020, ancien journaliste web. Je travaille depuis Rennes et Laval, et je viens à Saint-Malo sans frais de déplacement, de l'intra-muros à Cancale.",
+    ),
     // Bloc « Preuves » masqué tant qu'aucune preuve n'existe (avis Google, cas mesuré : à fournir).
     {
       type: 'section',
@@ -118,11 +137,11 @@ const data: OffreData = {
   faq: [
     {
       q: 'Combien coûte un consultant SEO à Saint-Malo ?',
-      a: "Chez moi, l'audit SEO et GEO coûte 790 € et le suivi mensuel 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé. Le relevé de visibilité, à 190 €, permet de commencer plus petit. Pas de frais de déplacement à Saint-Malo, Cancale et Dinan. TVA non applicable, article 293 B du CGI.",
+      a: "Chez moi, un restaurant ou une chambre d'hôtes peut commencer par le relevé de visibilité à 190 €. L'audit SEO et GEO coûte 790 €, le suivi mensuel 390 € par mois pour un site vitrine local et 790 € par mois pour un site plus grand ou un marché plus disputé. Pas de frais de déplacement à Saint-Malo, Cancale et Dinan. TVA non applicable, article 293 B du CGI. Ce sont des tarifs de lancement, valables pour mes 10 premiers clients ou jusqu'au 31 mars 2027.",
     },
     {
       q: 'Vous déplacez-vous à Saint-Malo ?',
-      a: "Oui, sans frais de déplacement à Saint-Malo, Cancale, Dinan et Dinard. Je viens pour la restitution de l'audit et les réunions importantes, en dehors des heures de service si vous recevez du public. Le travail courant se fait à distance, avec un accès à vos outils et un appel chaque mois si vous prenez le suivi.",
+      a: "Oui, sans frais de déplacement à Saint-Malo, Cancale, Dinan et Dinard. Pour un hôtel ou un restaurant, je cale le rendez-vous en dehors du service, et de préférence hors saison. Entre deux rendez-vous, on échange par e-mail et en visio.",
     },
     {
       q: 'Ma fiche Google suffit-elle, sans site web ?',

@@ -68,7 +68,6 @@ const data: FicheData = {
   ],
   liens: [
     { href: '/consultant-seo-laval', label: 'Consultant SEO à Laval' },
-    { href: '/consultant-geo-laval', label: 'Consultant GEO à Laval' },
     { href: '/consultant-seo-nantes', label: 'Consultant SEO à Nantes' },
     { href: '/consultant-geo-nantes', label: 'Consultant GEO à Nantes' },
     { href: '/consultant-seo-bretagne', label: 'Consultant SEO en Bretagne' },

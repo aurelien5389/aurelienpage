@@ -120,8 +120,10 @@ export const COCONS: Cocon[] = [
     id: 'seo-contenu',
     famille: 'SEO',
     titre: 'Contenu et maillage',
-    mere: { href: '/blog/strategie-contenu-seo', label: 'Stratégie de contenu SEO' },
+    // Mère : /redaction-web, page gardée (l'article de stratégie est redirigé vers elle au lot 3 et reste dans le dossier d'ici là)
+    mere: { href: '/redaction-web', label: 'Rédaction web SEO' },
     pages: [
+      { href: '/blog/strategie-contenu-seo', label: 'Stratégie de contenu SEO' },
       { href: '/blog/choisir-mots-cles-seo', label: 'Choisir les bons mots-clés' },
       { href: '/blog/seo-on-page-optimisation', label: 'SEO on-page : les éléments à optimiser' },
       { href: '/blog/cocon-semantique-maillage-interne', label: 'Cocon sémantique et maillage interne : méthode et audit' },
@@ -154,6 +156,9 @@ export const COCONS: Cocon[] = [
     pages: [
       { href: '/reponses/combien-coute-un-audit-seo', label: 'Combien coûte un audit SEO ?' },
       { href: '/reponses/combien-de-temps-resultats-seo', label: 'Combien de temps pour voir les résultats du SEO ?' },
+      { href: '/blog/mesurer-visibilite-geo', label: 'Comment savoir si ChatGPT cite votre entreprise ?' },
+      { href: '/reponses/difference-audit-seo-audit-geo', label: 'Quelle différence entre un audit SEO et un audit GEO ?' },
+      // Redirigés au lot 3 (A_REDIRIGER_LOT_3) : gardés dans le dossier pour leur propre maillage, jamais affichés
       { href: '/blog/reporting-seo-kpis', label: 'Reporting SEO mensuel : les KPIs qui comptent' },
       { href: '/blog/netlinking-backlinks-pagerank', label: 'Netlinking et backlinks : construire son autorité' },
       { href: '/blog/tendances-seo-2026', label: 'Tendances SEO : ce qui compte vraiment' },
@@ -168,14 +173,14 @@ export const COCONS: Cocon[] = [
     id: 'seo-local',
     famille: 'SEO',
     titre: 'SEO et GEO local',
-    mere: { href: '/blog/seo-local-google-my-business', label: 'SEO local et Google Business Profile' },
+    // Mère : l'article gardé qui absorbera /blog/seo-local-google-my-business au lot 3 (celui-ci reste dans le dossier d'ici là)
+    mere: { href: '/blog/entreprise-locale-recommandee-par-ia', label: 'Comment être trouvé sur Google Maps et cité par les IA ?' },
     pages: [
-      { href: '/blog/entreprise-locale-recommandee-par-ia', label: 'Comment une entreprise locale peut-elle être recommandée par les IA ?' },
+      { href: '/blog/seo-local-google-my-business', label: 'SEO local et Google Business Profile' },
       { href: '/blog/choisir-consultant-seo-geo', label: 'Comment choisir un consultant SEO ou GEO ?' },
       { href: '/consultant-seo-rennes', label: 'Consultant SEO à Rennes' },
       { href: '/consultant-geo-rennes', label: 'Consultant GEO à Rennes' },
       { href: '/consultant-seo-laval', label: 'Consultant SEO à Laval' },
-      { href: '/consultant-geo-laval', label: 'Consultant GEO à Laval' },
       { href: '/consultant-seo-saint-malo', label: 'Consultant SEO à Saint-Malo' },
       { href: '/consultant-seo-dinard', label: 'Consultant SEO à Dinard' },
       { href: '/consultant-geo-nantes', label: 'Consultant GEO à Nantes' },
@@ -199,6 +204,18 @@ export const COCONS: Cocon[] = [
     local: { href: '/consultant-seo-rennes', label: 'Consultant SEO à Rennes' },
   },
 ]
+
+// Pages redirigées au lot 3 (05-seo-geo.md, partie 9) que le maillage de /blog/audit-seo (page protégée) liait :
+// elles gardent leur dossier, donc leur propre maillage, mais CoconNav ne les affiche plus.
+// Leur équivalent gardé est déjà lié (/accompagnement-seo, /blog/audit-seo, /blog/ia-search-moteurs-reponses,
+// /consultant-seo-a-distance) et /blog les liste dans « Tous les articles » jusqu'à leur redirection.
+// À vider une fois les 301 en ligne (lib/redirections.ts prend alors le relais).
+export const A_REDIRIGER_LOT_3 = new Set<string>([
+  '/blog/reporting-seo-kpis',
+  '/blog/netlinking-backlinks-pagerank',
+  '/blog/tendances-seo-2026',
+  '/zones-intervention',
+])
 
 export function getCocon(path: string): Cocon | undefined {
   return COCONS.find((c) => c.mere.href === path || c.pages.some((p) => p.href === path))

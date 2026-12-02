@@ -43,7 +43,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       },
     }
   } catch {
-    return { title: 'Blog SEO · Aurélien PAGE' }
+    return { title: 'Blog SEO · Aurélien Page' }
   }
 }
 

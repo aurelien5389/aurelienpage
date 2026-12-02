@@ -13,7 +13,7 @@ import { SITE_URL, personRef, breadcrumbSchema, pageGraph, faqNode, webPageNode,
 import { formatMonthYear, type ContentDates } from '@/lib/content-dates'
 import { getCoconsDeFiche } from '@/lib/cocons'
 import Illustration, { type NomIllustration } from '@/components/Illustration'
-import { LANCEMENT, TVA } from '@/lib/fiche-commun'
+import { TVA } from '@/lib/fiche-commun'
 import styles from './FicheLayout.module.css'
 
 // Gabarit « fiche prestation ou formation » (10 blocs, voir GEO-REGLES.md).
@@ -436,8 +436,12 @@ export type OffreBloc = OffreSection | OffreDeroule | OffreBandeau | OffreQuiRep
 
 export interface OffreCarte {
   titre: string
-  /** Un groupe par bloc, séparés d'un filet. `tva` : mention TVA sous ce groupe (sinon en fin de carte). */
-  groupes: { titre?: string; tva?: boolean; lignes: { label: string; prix: string; detail?: string }[] }[]
+  /**
+   * Un groupe par bloc, séparés d'un filet. `tva` : mention TVA sous ce groupe (sinon en fin de carte).
+   * Un seul prix en grand : la ligne `vedette`, sinon la première ligne dont le prix est chiffré.
+   * Les autres lignes passent en liste compacte (libellé à gauche, montant à droite).
+   */
+  groupes: { titre?: string; tva?: boolean; lignes: { label: string; prix: string; detail?: string; vedette?: boolean }[] }[]
   /** Lien secondaire vers le relevé à 190 € en pied de carte (offres SEO). Par défaut : oui. */
   releve?: boolean
 }
@@ -474,11 +478,20 @@ export interface OffreData {
   dates: ContentDates
 }
 
-function BoutonDiagnostic({ variante = 'primaire', className = '' }: { variante?: 'primaire' | 'sombre' | 'secondaire'; className?: string }) {
+function BoutonDiagnostic({
+  variante = 'primaire',
+  className = '',
+  court = false,
+}: {
+  variante?: 'primaire' | 'sombre' | 'secondaire'
+  className?: string
+  /** Libellé court, sur une ligne (carte de prix) ; « offert » reste dans le nom accessible */
+  court?: boolean
+}) {
   return (
     <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className={`btn btn-${variante} ${className}`}>
-      Réserver mon diagnostic offert
-      <span className={styles.srOnly}> (ouvre le calendrier de réservation)</span>
+      {court ? 'Réserver le diagnostic' : 'Réserver mon diagnostic offert'}
+      <span className={styles.srOnly}>{court ? ' offert' : ''} (ouvre le calendrier de réservation)</span>
     </a>
   )
 }
@@ -608,8 +621,13 @@ function OffreSectionBloc({ sec }: { sec: OffreSection }) {
   )
 }
 
+// Mentions de la carte, en une ligne courte (la phrase LANCEMENT complète figure dans la section prix)
+const LANCEMENT_CARTE = "Tarifs de lancement : mes 10 premiers clients ou jusqu'au 31 mars 2027."
+
 function CartePrix({ carte }: { carte: OffreCarte }) {
   const tvaParGroupe = carte.groupes.some((g) => g.tva)
+  const toutes = carte.groupes.flatMap((g) => g.lignes)
+  const vedette = toutes.find((l) => l.vedette) ?? toutes.find((l) => /\d/.test(l.prix)) ?? toutes[0]
   return (
     <div className={styles.carte}>
       <p className={styles.carteTitre}>{carte.titre}</p>
@@ -617,23 +635,31 @@ function CartePrix({ carte }: { carte: OffreCarte }) {
         <div key={gi} className={styles.carteGroupe}>
           {g.titre && <p className={styles.carteGroupeTitre}>{g.titre}</p>}
           <dl className={styles.carteLignes}>
-            {g.lignes.map((l) => (
-              <div key={l.label} className={styles.carteLigne}>
-                <dt>{l.label}</dt>
-                <dd>
-                  <span className={styles.cartePrix}>{insecables(l.prix)}</span>
-                  {l.detail && <span className={styles.carteDetail}>{insecables(l.detail)}</span>}
-                </dd>
-              </div>
-            ))}
+            {g.lignes.map((l) =>
+              l === vedette ? (
+                <div key={l.label} className={styles.carteVedette}>
+                  <dt>{l.label}</dt>
+                  <dd className={styles.cartePrix}>{insecables(l.prix)}</dd>
+                  {l.detail && <dd className={styles.carteDetail}>{insecables(l.detail)}</dd>}
+                </div>
+              ) : (
+                <div key={l.label} className={styles.carteLigne}>
+                  <dt>{l.label}</dt>
+                  <dd className={styles.carteMontant}>{insecables(l.prix)}</dd>
+                  {l.detail && <dd className={styles.carteDetail}>{insecables(l.detail)}</dd>}
+                </div>
+              ),
+            )}
           </dl>
           {g.tva && <p className={styles.carteTva}>{TVA}</p>}
         </div>
       ))}
-      {!tvaParGroupe && <p className={styles.carteTva}>{TVA}</p>}
-      <p className={styles.carteTva}>{LANCEMENT}</p>
+      <p className={styles.carteTva}>
+        {!tvaParGroupe && `${TVA} `}
+        {LANCEMENT_CARTE}
+      </p>
       <div className={styles.cartePied}>
-        <BoutonDiagnostic variante="secondaire" className={styles.carteBouton} />
+        <BoutonDiagnostic variante="secondaire" court className={styles.carteBouton} />
         {carte.releve !== false && (
           <Link href={RELEVE_HREF} className={styles.carteLien}>
             {insecables('Commencer par le relevé à 190 €')}
@@ -656,6 +682,8 @@ export function OffreLayout({ data }: { data: OffreData }) {
   const page = webPageNode(data.path, data.h1, data.dates, { mainEntity: { '@id': `${url}#offre` } })
   const crumbs = breadcrumbSchema([data.parent, { name: data.nom, path: data.path }])
   const ecrire = data.secondaire ?? ECRIRE_DEFAUT
+  // Pas deux fois le même dessin sur une page : le bandeau final perd le sien si une scène l'utilise déjà
+  const dessinFinal = !data.blocs.some((b) => b.type === 'section' && b.scene?.illustration.nom === 'diagnostic-offert')
   const sommaire = [
     ...data.blocs.flatMap((b) => (b.type === 'section' || b.type === 'deroule' ? [{ id: b.id, titre: b.titre }] : [])),
     { id: 'faq', titre: 'Questions fréquentes' },
@@ -797,14 +825,16 @@ export function OffreLayout({ data }: { data: OffreData }) {
 
         {/* Bandeau final commun (refonte/textes-lot-1.md, partie 8.4). Dessin à partir de 1 100 px seulement. */}
         <section className={styles.final} aria-labelledby="final-titre">
-          <div className={styles.finalInner}>
-            <div className={styles.finalDessin}>
-              <Illustration
-                nom="diagnostic-offert"
-                alt="Dessin : Aurélien Page échange en visio avec une commerçante pendant un diagnostic de 30 minutes."
-                sizes="16rem"
-              />
-            </div>
+          <div className={`${styles.finalInner} ${dessinFinal ? '' : styles.finalSansDessin}`}>
+            {dessinFinal && (
+              <div className={styles.finalDessin}>
+                <Illustration
+                  nom="diagnostic-offert"
+                  alt="Dessin : Aurélien Page échange en visio avec une commerçante pendant un diagnostic de 30 minutes."
+                  sizes="16rem"
+                />
+              </div>
+            )}
             <div>
               <h2 id="final-titre" className={styles.finalTitre}>On en parle 30 minutes ?</h2>
               <p className={styles.finalSous}>Un échange offert, en visio ou par téléphone, pour savoir par quoi commencer.</p>

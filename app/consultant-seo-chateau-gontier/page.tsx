@@ -31,9 +31,12 @@ const data: OffreData = {
   blocs: [
     sectionPrix({
       titre: 'Combien coûte un consultant SEO à Château-Gontier ?',
-      chapeau: "Pour un commerce, le relevé à 190 € est souvent le bon départ. Pour une PME industrielle, l'audit à 790 €. On le décide pendant le diagnostic.",
-      restitution: 'dans vos locaux à Château-Gontier ou en visio',
-      encart: encartReleve('du sud de la Mayenne'),
+      chapeau:
+        "Pour un commerce du centre, le relevé à 190 € est souvent un bon départ. Pour une PME des zones d'activités qui vend à des acheteurs éloignés, l'audit à 790 €, parce qu'il faut revoir les pages métiers. On le décide pendant le diagnostic.",
+      encart: encartReleve(
+        'Vous tenez un commerce du centre ? Commencez par le relevé.',
+        "Pour 190 €, sous 5 jours ouvrés : 20 recherches de vos clients du sud de la Mayenne, votre fiche Google, horaires de marché compris, les réponses de 3 IA à 10 questions, 3 concurrents et 5 actions classées. PDF et appel de 30 minutes. Montant déduit de l'audit commandé dans les 30 jours.",
+      ),
     }),
     {
       type: 'section',
@@ -61,7 +64,7 @@ const data: OffreData = {
           ['Commerce, artisan', '« Quel plombier à Château-Gontier-sur-Mayenne ? »'],
         ],
       },
-      suite: ['Ce sont des exemples de questions, pas des clients. Je construis votre liste avec vous pendant le diagnostic.'],
+      suite: ['Ces questions illustrent la méthode ; aucune ne vient d\'un client. Les vôtres, on les écrit ensemble pendant le diagnostic, côté acheteurs comme côté clients du centre.'],
     },
     {
       type: 'section',
@@ -77,19 +80,38 @@ const data: OffreData = {
       id: 'consultant-ou-agence',
       titre: 'Consultant SEO ou agence à Château-Gontier ?',
       paragraphes: [
-        "Une agence web conçoit votre site ; c'est elle qu'il vous faut s'il est à refaire. Une agence SEO produit des contenus en volume. Un consultant audite, recommande et suit les résultats, et travaille avec votre prestataire web. Je travaille seul : vous parlez à la personne qui fait le travail. Pour comparer : [Consultant SEO ou agence : comment choisir ?](/pourquoi-consultant-seo)",
+        "Une agence web conçoit votre site ; c'est elle qu'il vous faut s'il est à refaire. Une agence SEO produit des contenus en volume. Un consultant audite, recommande et suit les résultats, et travaille avec votre prestataire web. Je travaille seul : vous parlez à la personne qui fait le travail. Avant de choisir, lisez [Consultant SEO ou agence : comment choisir ?](/pourquoi-consultant-seo)",
       ],
     },
     { type: 'bandeau', texte: 'Un acheteur vous trouve-t-il quand il cherche votre procédé ? 30 minutes pour le voir.' },
     sectionResultats(
-      'Pour un commerce, une fiche Google corrigée se voit souvent en quelques semaines. Pour une PME qui vise des acheteurs dans toute la France, les pages métiers se jugent sur plusieurs mois, parce que la concurrence n\'est plus locale.',
+      "Les deux publics n'avancent pas au même rythme. Pour un commerce, la concurrence se joue à l'échelle du Pays de Château-Gontier, sur la carte de Google. Pour une PME qui vise des acheteurs dans toute la France, les pages métiers se jugent sur plusieurs mois, parce que la concurrence n'est plus locale.",
     ),
-    derouleLieu({
-      titre: 'Déroulé de la mission à Château-Gontier',
-      etape1: 'Dans vos locaux, en visio ou par téléphone. Vos clients, d\'où ils viennent, ce que Google Maps et les IA disent de vous.',
-      restitution: 'une réunion, dans vos locaux à Château-Gontier ou en visio',
+    derouleLieu('Déroulé de la mission à Château-Gontier', {
+      diagnostic: {
+        texte: "Dans vos locaux, en visio ou par téléphone. Vos clients, d'où ils viennent, ce que Google Maps et les IA disent de vous.",
+        duree: '30 minutes',
+        livrable: 'ce qui compte en premier, pour vos deux publics',
+      },
+      audit: {
+        texte: "Deux volets dans le même rapport : les pages métiers, vues par un acheteur éloigné et par les IA ; la fiche Google et les pages locales, vues par un client du sud de la Mayenne.",
+        duree: 'annoncé avant de commencer',
+        livrable: 'rapport en deux volets, relevé des IA',
+      },
+      restitution: {
+        texte: "Une réunion dans vos locaux à Château-Gontier ou en visio, avec la personne qui tient le site. Les actions sont rangées par public, puis par effet attendu.",
+        duree: 'une réunion',
+        livrable: "un plan d'action unique, par public",
+      },
+      suivi: {
+        texte: "Chaque mois, une page métier ou une page locale, la fiche Google tenue à jour, vos positions et vos citations dans les IA. Les deux niveaux : [accompagnement SEO mensuel](/accompagnement-seo).",
+        duree: "mensuel, préavis d'un mois",
+        livrable: 'compte rendu et appel ou rendez-vous',
+      },
     }),
-    quiRepond('Mon siège est à Laval : je viens dans le sud de la Mayenne sans frais de déplacement.'),
+    quiRepond(
+      "Aurélien Page, consultant SEO depuis 2020, siège à Laval. Je viens dans le sud de la Mayenne sans frais de déplacement. Je m'appuie sur des sources officielles et sur ce que je mesure sur votre site, pas sur des recettes.",
+    ),
     // Bloc « Preuves » masqué tant qu'aucune preuve n'existe (avis Google, cas mesuré : à fournir).
     {
       type: 'section',
@@ -107,7 +129,7 @@ const data: OffreData = {
   faq: [
     {
       q: 'Combien coûte un consultant SEO à Château-Gontier ?',
-      a: "Chez moi, le relevé de visibilité coûte 190 € et l'audit SEO et GEO 790 €. Le suivi mensuel coûte 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé. Aucun frais de déplacement à Château-Gontier-sur-Mayenne ni dans le sud du département. TVA non applicable, article 293 B du CGI.",
+      a: "Chez moi, un commerce peut commencer par le relevé de visibilité à 190 € ; une PME industrielle, par l'audit SEO et GEO à 790 €. Le suivi mensuel coûte ensuite 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé. Aucun frais de déplacement dans le sud du département. TVA non applicable, article 293 B du CGI. Ce sont des tarifs de lancement, valables pour mes 10 premiers clients ou jusqu'au 31 mars 2027.",
     },
     {
       q: 'Mon marché est national : une page locale sert-elle à quelque chose ?',
@@ -123,7 +145,7 @@ const data: OffreData = {
     },
     {
       q: 'Combien de temps avant de voir un effet ?',
-      a: 'Pour un commerce, les corrections de fiche Google se voient souvent en quelques semaines. Pour une PME qui vise des acheteurs dans toute la France, comptez plusieurs mois, car la concurrence n\'est plus locale. Je ne promets ni position ni délai. Je vous conseille 3 mois de suivi pour juger des premiers effets, sans vous y obliger.',
+      a: "Je ne promets ni position ni délai. Google indique qu'une modification peut agir en quelques heures comme en plusieurs mois. Pour une PME qui vise des acheteurs dans toute la France, comptez plusieurs mois, car la concurrence n'est plus locale. Je vous conseille 3 mois de suivi pour juger des premiers effets, sans vous y obliger.",
     },
   ],
   liens: [

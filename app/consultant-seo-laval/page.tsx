@@ -6,6 +6,7 @@ import {
 } from '@/lib/lieu-commun'
 
 // Page de lieu, ville-siège et GEO (refonte/textes-lot-2b.md, partie B.1). Gabarit : lib/lieu-commun.ts.
+// Reçoit la 301 de /consultant-geo-laval (config/redirections-seo.json, revue SEO du lot 2).
 
 const PATH = '/consultant-seo-laval'
 
@@ -26,13 +27,12 @@ const data: OffreData = {
   secondaire: LIEU_ECRIRE,
   presence:
     'Mon siège est à Laval, et je travaille aussi depuis Rennes. Rendez-vous dans vos locaux à Laval et dans toute la Mayenne, sans frais de déplacement.',
-  carte: carteLieu('Mes prix à Laval', true),
+  carte: carteLieu('Mes prix à Laval'),
   blocs: [
     sectionPrix({
       titre: 'Combien coûte un consultant SEO à Laval ?',
-      chapeau: "Les mêmes prix qu'à Rennes ou à distance. À Laval, le rendez-vous dans vos locaux ne coûte rien de plus.",
-      restitution: 'dans vos locaux à Laval ou en visio',
-      formation: true,
+      chapeau:
+        "À Laval, l'audit SEO et GEO coûte 790 € et le suivi 390 € ou 790 € par mois, comme à Rennes ou à distance. Mon siège est ici : venir dans vos locaux, à Changé ou à Saint-Berthevin, ne coûte rien de plus.",
       scene: {
         illustration: {
           nom: 'atelier-seo-geo',
@@ -69,7 +69,7 @@ const data: OffreData = {
         "« Quel sous-traitant en usinage dans l'Ouest de la France ? » posée à ChatGPT ;",
         '« Quel avocat à Laval pour un litige commercial ? » posée à Perplexity ou dans les AI Overviews de Google.',
       ],
-      suite: ['Ce sont des exemples de questions, pas des clients. Pour votre activité, je construis la liste avec vous pendant le diagnostic.'],
+      suite: ['Ces questions servent d\'illustration ; elles ne viennent pas de clients. La liste de votre activité se construit avec vous pendant le diagnostic.'],
     },
     {
       type: 'section',
@@ -108,12 +108,31 @@ const data: OffreData = {
     sectionResultats(
       `Sur une recherche locale, par exemple un métier suivi de « Laval », ${GBP_CRITERES}. Pour une entreprise qui vend en Mayenne, la fiche Google compte donc autant que le site. Pour une entreprise qui vend dans toute la France, c'est le site qui compte d'abord.`,
     ),
-    derouleLieu({
-      titre: 'Déroulé de la mission à Laval',
-      etape1: 'Dans vos locaux à Laval, en visio ou par téléphone. Votre site, vos concurrents, ce que vous visez. Je vous dis si un relevé ou un audit vous serait utile.',
-      restitution: 'une réunion, dans vos locaux à Laval ou en visio',
+    derouleLieu('Déroulé de la mission à Laval', {
+      diagnostic: {
+        texte: 'Dans vos locaux à Laval, en visio ou par téléphone. On ouvre votre site et la carte de Google sur vos recherches, puis je vous dis si un relevé ou un audit vous serait utile.',
+        duree: '30 minutes',
+        livrable: '2 ou 3 actions prioritaires',
+      },
+      audit: {
+        texte: 'Je vérifie que Google et les robots des IA lisent votre site, je relève vos positions sur les recherches lavalloises de vos clients et ce que ChatGPT, Perplexity et Gemini répondent sur votre métier.',
+        duree: 'délai annoncé au diagnostic, avant tout engagement',
+        livrable: 'rapport écrit et relevé des IA',
+      },
+      restitution: {
+        texte: "Une réunion dans vos locaux à Laval, ou en visio. Je présente les actions dans l'ordre où les faire ; vous les appliquez seul, avec votre prestataire web ou avec moi.",
+        duree: 'une réunion',
+        livrable: "plan d'action classé par effet et par effort",
+      },
+      suivi: {
+        texte: 'Fiche Google tenue à jour, une page de service par mois, contrôle technique, positions et citations dans les IA relevées chaque mois. Les deux niveaux : [accompagnement SEO mensuel](/accompagnement-seo).',
+        duree: "chaque mois, préavis d'un mois",
+        livrable: 'compte rendu écrit, rendez-vous à Laval ou appel',
+      },
     }),
-    quiRepond('Mon siège est à Laval, et je travaille aussi depuis Rennes.'),
+    quiRepond(
+      "Aurélien Page, consultant SEO depuis 2020, ancien journaliste web. Mon siège est à Laval, et je travaille aussi depuis Rennes. Pour mesurer les citations dans les IA, j'utilise Balise, un outil que j'ai construit.",
+    ),
     // Bloc « Preuves » masqué tant qu'aucune preuve n'existe.
     // À fournir : avis Google de la fiche Google Business Profile, deux ou trois avis nommés.
     // À fournir : cas mesuré sur un site d'Aurélien, captures Search Console datées avant et après.
@@ -139,11 +158,11 @@ const data: OffreData = {
   faq: [
     {
       q: 'Combien coûte un consultant SEO à Laval ?',
-      a: "Chez moi, l'audit SEO et GEO coûte 790 € et le suivi mensuel 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé. Le relevé de visibilité, à 190 €, permet de commencer plus petit. Mon siège est à Laval : aucun frais de déplacement en Mayenne. TVA non applicable, article 293 B du CGI.",
+      a: "Chez moi, l'audit SEO et GEO coûte 790 € et le suivi mensuel 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé. Le relevé de visibilité, à 190 €, permet de commencer plus petit. Mon siège est à Laval : aucun frais de déplacement en Mayenne. TVA non applicable, article 293 B du CGI. Ce sont des tarifs de lancement, valables pour mes 10 premiers clients ou jusqu'au 31 mars 2027.",
     },
     {
       q: 'Vous déplacez-vous dans nos locaux à Laval ?',
-      a: 'Oui, sans frais de déplacement à Laval, dans son agglomération et dans le reste de la Mayenne. Mon siège est à Laval. Je viens pour le diagnostic si vous le souhaitez, pour la restitution de l\'audit et pour les réunions importantes. Le travail courant se fait à distance, avec un accès à vos outils et un appel chaque mois.',
+      a: "Oui, sans frais, à Laval, dans son agglomération et dans le reste de la Mayenne. C'est ma ville : le diagnostic, la restitution de l'audit ou un point de suivi peuvent se tenir chez vous. Entre deux rendez-vous, je travaille dans vos outils, avec les accès que vous me donnez.",
     },
     {
       q: 'Pour une PME lavalloise qui vend dans toute la France, par quoi commencer ?',
@@ -159,7 +178,7 @@ const data: OffreData = {
     },
     {
       q: 'Combien de temps avant de voir des résultats ?',
-      a: "Cela dépend de l'action. Une fiche Google corrigée ou une page débloquée peut agir vite. Une page réécrite se juge après quelques semaines, et la notoriété locale se construit sur des mois. Google conseille d'attendre quelques semaines avant de juger un changement. Je vous conseille 3 mois de suivi pour juger des premiers effets, sans vous y obliger.",
+      a: "Cela dépend de l'action. Google indique qu'une modification peut agir en quelques heures ou en plusieurs mois, et conseille d'attendre quelques semaines avant de juger un changement. La notoriété locale, faite d'avis et de mentions, se construit sur des mois. Je vous conseille 3 mois de suivi pour juger des premiers effets, sans vous y obliger.",
     },
   ],
   liens: [

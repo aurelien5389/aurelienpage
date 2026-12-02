@@ -6,7 +6,7 @@ meta-description: "Consultant GEO freelance à Rennes, alternative à une agence
 
 # Consultant GEO à Rennes
 
-**Quel consultant GEO pour être cité par ChatGPT et les IA ?** Je suis Aurélien Page, consultant SEO et GEO freelance, installé à Rennes, avec le siège de mon entreprise à [Laval](/consultant-geo-laval). Le **GEO (Generative Engine Optimization)** consiste à faire citer votre site dans les réponses de ChatGPT, Perplexity, Gemini, Claude et des AI Overviews de Google. Je le travaille dans le cadre de l'[audit SEO et GEO](/prestations/consultant-seo-geo), à 790 € (TVA non applicable, article 293 B du CGI), puis en suivi mensuel. Rendez-vous à Rennes et en Ille-et-Vilaine sans frais de déplacement.
+**Quel consultant GEO pour être cité par ChatGPT et les IA ?** Je suis Aurélien Page, consultant SEO et GEO freelance, installé à Rennes, avec le siège de mon entreprise à [Laval](/consultant-seo-laval). Le **GEO (Generative Engine Optimization)** consiste à faire citer votre site dans les réponses de ChatGPT, Perplexity, Gemini, Claude et des AI Overviews de Google. Je le travaille dans le cadre de l'[audit SEO et GEO](/prestations/consultant-seo-geo), à 790 € (TVA non applicable, article 293 B du CGI), puis en suivi mensuel. Rendez-vous à Rennes et en Ille-et-Vilaine sans frais de déplacement.
 
 ## Que fait un consultant GEO ?
 

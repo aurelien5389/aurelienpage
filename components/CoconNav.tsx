@@ -1,7 +1,8 @@
 import Link from 'next/link'
 import Icon from '@/components/Icon'
-import { COCONS, getCocon } from '@/lib/cocons'
+import { A_REDIRIGER_LOT_3, COCONS, getCocon } from '@/lib/cocons'
 import { isNoindex } from '@/lib/indexation'
+import { estRedirige } from '@/lib/redirections'
 import styles from './CoconNav.module.css'
 
 interface Props {
@@ -17,7 +18,8 @@ export default function CoconNav({ path }: Props) {
   const estMere = cocon.mere.href === path
   // Une page indexée ne lie jamais une page hors index : le maillage reste entre pages que Google garde.
   const horsIndex = isNoindex(path)
-  const visible = (href: string) => horsIndex || !isNoindex(href)
+  // Jamais de lien vers une page redirigée (ou qui le sera au lot 3 et dont l'équivalent gardé est déjà lié)
+  const visible = (href: string) => (horsIndex || !isNoindex(href)) && !estRedirige(href) && !A_REDIRIGER_LOT_3.has(href)
   const pages = cocon.pages.filter((p) => p.href !== path && visible(p.href))
   const montrerMere = !estMere && visible(cocon.mere.href)
   const autresMeres = estMere
@@ -71,7 +73,7 @@ export default function CoconNav({ path }: Props) {
           {' · '}
           <Link href={cocon.local.href} className={styles.coconFicheLien}>{cocon.local.label}</Link>
           {' · '}
-          <Link href="/zones-intervention" className={styles.coconFicheLien}>Zones d&apos;intervention</Link>
+          <Link href="/consultant-seo-a-distance" className={styles.coconFicheLien}>Où je travaille</Link>
           {' · '}
           <Link href="/ressources" className={styles.coconFicheLien}>Toutes les ressources SEO et GEO</Link>
         </p>
