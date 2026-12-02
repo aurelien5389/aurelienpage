@@ -18,7 +18,7 @@ import styles from './page.module.css'
 // /prestations/consultant-seo-geo, /prestations/audit-geo et /consultant-seo-a-distance.
 
 const PATH = '/audit-geo-ia'
-const TITLE = 'Audit GEO : les IA citent-elles votre entreprise ?'
+const TITLE = 'Audit GEO : les IA citent-elles votre entreprise ?'
 const DESCRIPTION =
   'Je pose les questions de vos clients à ChatGPT, Perplexity et Gemini, je relève qui est cité à votre place et ce qu’il faut corriger. Relevé 190 €, audit 790 €.'
 
@@ -42,7 +42,7 @@ const SITUATIONS = [
   },
   {
     titre: 'Un doute après une refonte',
-    texte: 'Vous avez changé de site ou d’hébergeur. Les robots des IA ont-ils encore accès à vos pages ? Personne ne l’a vérifié.',
+    texte: 'Vous avez changé de site ou d’hébergeur. Les robots des IA ont-ils encore accès à vos pages ? Personne ne l’a vérifié.',
   },
 ]
 
@@ -84,23 +84,23 @@ const ETAPES = [
 
 const FAQ = [
   {
-    q: 'Combien coûte un audit GEO ?',
+    q: 'Combien coûte un audit GEO ?',
     a: 'Le relevé de visibilité coûte 190 €. L’audit SEO et GEO complet coûte 790 €, prix ferme. Si vous commandez l’audit dans les 30 jours après le relevé, les 190 € sont déduits. Le premier échange de 30 minutes est offert.',
   },
   {
-    q: 'Travaillez-vous à distance ?',
+    q: 'Travaillez-vous à distance ?',
     a: 'Oui, partout en France, au même prix. Le diagnostic se fait en visio ou par téléphone, la restitution en visio. Sur place sans frais autour de Rennes et de Laval ; ailleurs, un déplacement est possible, frais facturés au réel.',
   },
   {
-    q: 'Quelle différence entre le SEO et le GEO ?',
+    q: 'Quelle différence entre le SEO et le GEO ?',
     a: 'Le SEO regarde comment Google explore et classe vos pages. Le GEO regarde si les IA vous citent quand vos clients leur posent une question, et qui elles citent à votre place. Les deux se tiennent : une IA reprend surtout des pages que les moteurs ont déjà trouvées. C’est pourquoi je les réunis dans un seul audit.',
   },
   {
-    q: 'Pouvez-vous garantir que ChatGPT citera mon entreprise ?',
+    q: 'Pouvez-vous garantir que ChatGPT citera mon entreprise ?',
     a: 'Non. Les IA choisissent leurs sources elles-mêmes, et personne ne peut garantir une citation. Je vérifie ce qui vous en empêche, je vous dis quoi corriger d’abord, puis je mesure sur les mêmes questions si les actions ont porté. Méfiez-vous d’une offre qui promet une place dans les réponses.',
   },
   {
-    q: 'Comment mesurez-vous la visibilité dans les IA ?',
+    q: 'Comment mesurez-vous la visibilité dans les IA ?',
     a: 'Avec Balise, un outil que j’ai construit. Il pose la même liste de questions aux IA, enregistre les réponses et les sources citées, et suit leur évolution d’un mois sur l’autre. Je croise ces relevés avec les données de votre Search Console.',
   },
 ]
@@ -142,7 +142,7 @@ export default function Page() {
             <div className={styles.heroTexte}>
               <p className={styles.surtitre}>Audit GEO · à distance, partout en France</p>
               <h1 id="titre" className={styles.h1}>
-                Audit GEO : ChatGPT, Perplexity et Gemini citent-ils votre entreprise ?
+                Audit GEO : ChatGPT, Perplexity et Gemini citent-ils votre entreprise ?
               </h1>
               <p className={styles.resume}>
                 Je pose les questions de vos clients aux IA. Je relève qui elles citent à votre place. Puis je
@@ -176,7 +176,7 @@ export default function Page() {
         {/* 2. Pour qui */}
         <section className={styles.bloc} aria-labelledby="situations">
           <div className={styles.inner}>
-            <h2 id="situations" className={styles.h2}>Vous vous reconnaissez ?</h2>
+            <h2 id="situations" className={styles.h2}>Vous vous reconnaissez ?</h2>
             <ul className={styles.cartes}>
               {SITUATIONS.map((s) => (
                 <li key={s.titre} className={styles.carte}>
@@ -229,7 +229,7 @@ export default function Page() {
         {/* 4. Enjeu */}
         <section className={styles.bloc} aria-labelledby="enjeu">
           <div className={`${styles.inner} ${styles.etroit}`}>
-            <h2 id="enjeu" className={styles.h2}>Pourquoi une IA peut vous ignorer</h2>
+            <h2 id="enjeu" className={styles.h2}>Pourquoi une IA peut-elle vous ignorer ?</h2>
             <p className={styles.para}>
               Certaines causes sont techniques. OpenAI précise qu’un site qui bloque son robot OAI-SearchBot
               n’apparaît pas dans les réponses de recherche de ChatGPT (
@@ -248,7 +248,7 @@ export default function Page() {
         {/* 5. Déroulé */}
         <section className={`${styles.bloc} ${styles.blocPale}`} aria-labelledby="deroule">
           <div className={styles.inner}>
-            <h2 id="deroule" className={styles.h2}>Comment ça se passe</h2>
+            <h2 id="deroule" className={styles.h2}>Comment ça se passe ?</h2>
             <ol className={styles.etapes}>
               {ETAPES.map((e, i) => (
                 <li key={e.titre} className={styles.etape}>
@@ -265,7 +265,7 @@ export default function Page() {
         {/* 6. Qui répond */}
         <section className={styles.bloc} aria-labelledby="qui">
           <div className={`${styles.inner} ${styles.etroit}`}>
-            <h2 id="qui" className={styles.h2}>Qui fait l’audit</h2>
+            <h2 id="qui" className={styles.h2}>Qui fait l’audit ?</h2>
             <div className={styles.auteur}>
               <Image src="/aurelien-illustre.jpg" alt="Portrait dessiné d'Aurélien Page" width={72} height={72} className={styles.photo} />
               <div>
