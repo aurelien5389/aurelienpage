@@ -10,7 +10,7 @@ import { SRC, offrePrix, offreMensuelle } from '@/lib/fiche-commun'
 
 const PATH = '/consultant-google-ads'
 const URL = `https://aurelienpage.fr${PATH}`
-const TITLE = 'Consultant Google Ads à Rennes et Laval, prix affichés'
+const TITLE = 'Consultant Google Ads à Rennes et Laval (Mayenne)'
 const DESCRIPTION =
   'Mise en place Google Ads à 600 €, puis suivi dès 350 € par mois. Budget publicitaire payé directement à Google. Pour les PME de Rennes et de la Mayenne.'
 
@@ -171,7 +171,7 @@ const data: OffreData = {
       id: 'referencement',
       titre: 'Google Ads et référencement ensemble ?',
       paragraphes: [
-        'Les deux suivis s\'additionnent au prix affiché, sans remise : par exemple 650 € (suivi SEO local) et 350 € (Google Ads), soit 1 000 € par mois ; ou 1 200 € et 350 €, soit 1 550 € par mois.',
+        'Les deux suivis s\'additionnent au prix affiché, sans remise : par exemple 650 € (suivi SEO d\'un site vitrine local) et 350 € (Google Ads), soit 1 000 € par mois ; ou 1 200 € et 350 €, soit 1 550 € par mois.',
         `Ce que vous y gagnez, c'est le travail commun. Je compare chaque mois les recherches où vous sortez déjà en naturel et celles où vous payez des clics ; Google Ads le permet quand la Search Console est reliée au compte ([Aide Google Ads](${SRC_ADS_SEARCH_CONSOLE})). Une page de service reprise pour le référencement sert aussi de page d'arrivée à vos annonces. Et vous avez un seul rapport.`,
         "Voir l'[accompagnement SEO mensuel](/accompagnement-seo).",
       ],
@@ -231,7 +231,7 @@ const data: OffreData = {
   ],
   liens: [
     { href: '/reponses/budget-minimum-google-ads', label: 'Quel budget minimum pour une campagne Google Ads ?' },
-    { href: '/accompagnement-seo', label: 'Accompagnement SEO mensuel : 650 € ou 1 200 € par mois' },
+    { href: '/accompagnement-seo', label: 'Accompagnement SEO mensuel : dès 650 € par mois' },
     { href: '/consultant-seo-rennes', label: 'Consultant SEO à Rennes' },
   ],
   listeFinale: [

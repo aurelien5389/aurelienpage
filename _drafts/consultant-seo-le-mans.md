@@ -1,14 +1,14 @@
 ---
 slug: "/consultant-seo-le-mans"
 title: "Consultant SEO et GEO au Mans : automobile, assurance, services · Aurélien PAGE"
-meta-description: "Consultant SEO et GEO au Mans, à proximité de mon siège de Laval : être trouvé sur Google et cité par ChatGPT. Audit de 800 à 2 500 €, suivi dès 500 €/mois."
+meta-description: "Consultant SEO et GEO au Mans, à proximité de mon siège de Laval : être trouvé sur Google et cité par ChatGPT. Audit à 1 500 €, suivi dès 650 € par mois."
 ---
 
 # Consultant SEO et GEO au Mans
 
 Le Mans est connu dans le monde entier pour une course, mais son économie va bien au-delà : filière automobile, assurance, université, commerces et services d'une agglomération de vingt communes. Depuis mon siège de Laval, Le Mans est l'une des grandes villes les plus proches, et j'y viens pour les étapes qui comptent.
 
-**En bref :** je suis **consultant SEO et GEO**. J'aide les entreprises du Mans et des environs à être trouvées sur Google, sur Google Maps et dans les réponses de ChatGPT, Perplexity, Gemini et des AI Overviews. **Audit SEO et GEO de 800 à 2 500 €** selon la taille du site, suivi mensuel de 500 à 2 000 €. Je viens au Mans pour le diagnostic et la restitution, frais de déplacement ajoutés au devis ; le travail courant se fait à distance.
+**En bref :** je suis **consultant SEO et GEO**. J'aide les entreprises du Mans et des environs à être trouvées sur Google, sur Google Maps et dans les réponses de ChatGPT, Perplexity, Gemini et des AI Overviews. **Relevé de visibilité à 390 €, audit SEO et GEO à 1 500 €**, suivi mensuel à 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI. Je viens au Mans pour le diagnostic et la restitution, frais de déplacement en plus, au réel ; le travail courant se fait à distance.
 
 ## Quel est le tissu économique du Mans ?
 
@@ -39,20 +39,21 @@ Posez ces questions vous-même à ChatGPT et à Google : si vous n'apparaissez p
 ## Comment se passe une mission au Mans ?
 
 1. **Diagnostic offert de 30 minutes**, en visio ou sur place ou en visio.
-2. **Devis** avec le périmètre et le prix, avant toute intervention.
+2. **Proposition écrite** avec le périmètre et le prix ferme, avant toute intervention.
 3. **Audit**, puis **restitution** sur place ou en visio.
 4. **Suivi** mensuel si vous le souhaitez.
 
 ## Combien ça coûte ?
 
-| Prestation | Tarif |
+| Prestation | Prix |
 |---|---|
-| Audit SEO et GEO | 800 à 2 500 € selon la taille du site |
-| Accompagnement mensuel | 500 à 2 000 € par mois |
-| Rédaction d'un article | 150 à 350 € |
-| Formation | 300 € les 2 h, 500 € la demi-journée, 900 € la journée |
+| Relevé de visibilité | 390 € |
+| Audit SEO et GEO | 1 500 € |
+| Suivi SEO mensuel | 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé |
+| Google Ads | 600 € de mise en place, puis 350 € par mois jusqu'à 1 500 € de budget, 550 € par mois de 1 500 à 4 000 €, budget publicitaire en plus, payé directement à Google |
+| Formation SEO et GEO | 1 200 € la journée, groupe jusqu'à 6 personnes, dans vos locaux |
 
-Les frais de déplacement au Mans sont ajoutés au devis, au réel, seulement si une rencontre sur place est prévue. Le détail des écarts de prix est dans [combien coûte un audit SEO](/reponses/combien-coute-un-audit-seo).
+TVA non applicable, article 293 B du CGI. Les frais de déplacement au Mans sont facturés en plus, au réel, seulement si une rencontre sur place est prévue. Les prix du marché sont comparés dans [combien coûte un audit SEO](/reponses/combien-coute-un-audit-seo).
 
 ## Questions fréquentes
 

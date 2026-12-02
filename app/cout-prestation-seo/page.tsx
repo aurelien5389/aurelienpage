@@ -41,8 +41,8 @@ const schemaService = {
   offers: [
     offrePrix('Relevé de visibilité', 390),
     offrePrix('Audit SEO et GEO', 1500),
-    offreMensuelle('Suivi SEO mensuel, premier niveau', 650),
-    offreMensuelle('Suivi SEO mensuel, second niveau', 1200),
+    offreMensuelle('Suivi SEO mensuel, site vitrine local', 650),
+    offreMensuelle('Suivi SEO mensuel, site plus grand ou marché plus disputé', 1200),
     offrePrix('Google Ads : mise en place', 600),
     offreMensuelle('Google Ads : suivi, budget jusqu’à 1 500 € par mois', 350),
     offreMensuelle('Google Ads : suivi, budget de 1 500 à 4 000 € par mois', 550),

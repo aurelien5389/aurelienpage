@@ -1,14 +1,14 @@
 ---
 slug: "/consultant-seo-chateau-gontier"
 title: "Consultant SEO et GEO à Château-Gontier-sur-Mayenne : industrie, commerce, agriculture · Aurélien PAGE"
-meta-description: "Consultant SEO et GEO à Château-Gontier-sur-Mayenne : être trouvé par vos clients sur Google et dans ChatGPT. Audit de 800 à 2 500 €, rencontres sans frais, siège à Laval."
+meta-description: "Consultant SEO et GEO à Château-Gontier-sur-Mayenne : être trouvé par vos clients sur Google et dans ChatGPT. Audit à 1 500 €, rencontres sans frais, siège à Laval."
 ---
 
 # Consultant SEO et GEO à Château-Gontier-sur-Mayenne
 
 Château-Gontier-sur-Mayenne est une ville d'industrie et de marchés. Ses PME vendent souvent à d'autres entreprises, bien au-delà du sud de la Mayenne ; ses commerces vivent du grand marché du jeudi et des habitants du Pays de Château-Gontier. Deux publics, deux façons de chercher, et un point commun : de plus en plus de recherches passent par une IA.
 
-**En bref :** je suis **consultant SEO et GEO**. J'aide les entreprises de Château-Gontier et des environs à être trouvées sur Google, sur Google Maps et dans les réponses de ChatGPT, Perplexity, Gemini et des AI Overviews. **Audit SEO et GEO de 800 à 2 500 €** selon la taille du site, suivi mensuel de 500 à 2 000 €. Je me déplace **sans frais** à Château-Gontier : mon siège est à Laval et je travaille aussi depuis Rennes.
+**En bref :** je suis **consultant SEO et GEO**. J'aide les entreprises de Château-Gontier et des environs à être trouvées sur Google, sur Google Maps et dans les réponses de ChatGPT, Perplexity, Gemini et des AI Overviews. **Relevé de visibilité à 390 €, audit SEO et GEO à 1 500 €**, suivi mensuel à 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI. Je me déplace **sans frais** à Château-Gontier : mon siège est à Laval et je travaille aussi depuis Rennes.
 
 ## Quel est le tissu économique du Pays de Château-Gontier ?
 
@@ -41,20 +41,21 @@ Pour la suite, un [accompagnement mensuel](/accompagnement-seo) pour une PME qui
 ## Comment se passe une mission à Château-Gontier ?
 
 1. **Diagnostic offert de 30 minutes**, dans vos locaux ou en visioconférence : vos clients, d'où ils viennent, ce que Google Maps et les IA disent de vous.
-2. **Devis** écrit, avec le périmètre et le prix.
+2. **Proposition écrite** avec le périmètre et le prix ferme, avant toute intervention.
 3. **Audit, puis restitution sur place.** Château-Gontier est à une demi-heure de Laval : je viens sans frais, hors des heures d'ouverture si vous recevez du public.
 4. **Suivi** si vous le souhaitez : mensuel pour une PME industrielle, trimestriel pour un commerce.
 
 ## Combien ça coûte ?
 
-| Prestation | Tarif |
+| Prestation | Prix |
 |---|---|
-| Audit SEO et GEO | 800 à 2 500 € selon la taille du site |
-| Accompagnement mensuel | 500 à 2 000 € par mois |
-| Rédaction d'un article | 150 à 350 € |
-| Formation | 300 € les 2 h, 500 € la demi-journée, 900 € la journée |
+| Relevé de visibilité | 390 € |
+| Audit SEO et GEO | 1 500 € |
+| Suivi SEO mensuel | 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé |
+| Google Ads | 600 € de mise en place, puis 350 € par mois jusqu'à 1 500 € de budget, 550 € par mois de 1 500 à 4 000 €, budget publicitaire en plus, payé directement à Google |
+| Formation SEO et GEO | 1 200 € la journée, groupe jusqu'à 6 personnes, dans vos locaux |
 
-Pas de frais de déplacement à Château-Gontier ni dans le sud de la Mayenne. Pour un commerce, la formation de 2 heures est souvent le bon point de départ ; pour une PME industrielle, l'audit complet. On le décide pendant le diagnostic. Le détail des prix est sur la page [combien coûte une prestation SEO](/cout-prestation-seo).
+TVA non applicable, article 293 B du CGI. Pas de frais de déplacement à Château-Gontier ni dans le sud de la Mayenne. Pour un commerce, le relevé de visibilité à 390 € est souvent le bon point de départ ; pour une PME industrielle, l'audit complet. On le décide pendant le diagnostic. Le détail des prix est sur la page [combien coûte une prestation SEO](/cout-prestation-seo).
 
 ## Questions fréquentes
 

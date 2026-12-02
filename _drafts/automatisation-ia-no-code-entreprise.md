@@ -59,7 +59,7 @@ Make est plus accessible pour démarrer, avec une interface visuelle très lisib
 Non, mais elle change la nature du besoin. Les outils No-Code combinés à l'IA réduisent fortement le recours au développement sur mesure pour l'orchestration. Le développement reste pertinent pour des besoins spécifiques, des volumes élevés ou une intégration profonde dans un système existant.
 
 **Quel budget prévoir pour un premier projet d'automatisation ?**
-Un audit et un premier workflow pilote se situent généralement entre 500 et 1 500 euros selon la complexité. Les projets plus structurants (agents IA, intégration multi-outils) sont chiffrés sur devis, en fonction du périmètre.
+Un audit et un premier workflow pilote se situent généralement entre 500 et 1 500 euros selon la complexité. Les projets plus structurants (agents IA, intégration multi-outils) relèvent d'Audiaa (audiaa.fr), qui affiche ses prix.
 
 ---
 

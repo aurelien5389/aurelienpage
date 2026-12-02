@@ -113,7 +113,7 @@ Les deux. Un site avec du contenu excellent mais aucun backlink restera invisibl
 6-12 mois pour un positionnement stable sur les mots clés stratégiques. Les 2-3 premiers mois, vous verrez des gains techniques (vitesse, mobile). Puis le trafic monte progressivement. Le SEO n'est pas Google Ads, il faut du temps. Mais le ROI est 10x plus bon à long terme.
 
 **Q4. Quel est votre coût mensuel ?**
-Un accompagnement mensuel coûte de 500 à 2 000 € par mois selon le périmètre et la concurrence, au-delà sur devis. Un audit SEO et GEO initial coûte de 800 à 2 500 € selon la taille du site (payé une seule fois). Pas de contrat de 24 mois, on peut arrêter quand vous voulez. Transparence totale : vous voyez exactement où va chaque euro.
+Le suivi SEO mensuel coûte 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé. Un audit SEO et GEO initial coûte 1 500 €, payé une seule fois. TVA non applicable, article 293 B du CGI. Pas de contrat de 24 mois, on peut arrêter quand vous voulez. Transparence totale : vous voyez exactement où va chaque euro.
 
 **Q5. Quels résultats puis-je attendre ?**
 Cela dépend de votre baseline et de vos mots-clés. En moyenne : +150% de trafic organique dans les 12 mois, +200% de leads qualifiés, +3 positions en moyenne sur les mots-clés stratégiques. Mais on mesure les leads, pas juste les clics, c'est ça qui compte réellement.

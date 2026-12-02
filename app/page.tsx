@@ -50,8 +50,8 @@ const OFFRES: { demande: string; offre: string; prix: string; detail?: string; l
   {
     demande: 'Je veux quelqu’un qui suive mon site chaque mois.',
     offre: 'Accompagnement SEO mensuel, sans engagement annuel',
-    prix: '650 € ou 1 200 €',
-    detail: 'par mois',
+    prix: 'dès 650 €',
+    detail: 'par mois pour un site vitrine local, 1 200 € pour un site plus grand ou un marché plus disputé',
     lien: 'Voir l’accompagnement',
     href: '/accompagnement-seo',
     dessin: 'suivi-mensuel',
@@ -94,7 +94,7 @@ const ETAPES: { titre: string; duree?: string; livrable: string; texte: string }
   },
   {
     titre: 'Audit SEO et GEO',
-    // À CONFIRMER : délai de livraison de l'audit (absent du brief), à afficher en « Durée » une fois validé.
+    duree: 'délai annoncé pendant le diagnostic offert',
     livrable: 'rapport et plan d’action classé',
     texte: 'Technique, contenus, mots-clés, présence locale, citations dans les IA. Restitution en réunion. 1 500 €.',
   },
@@ -102,7 +102,7 @@ const ETAPES: { titre: string; duree?: string; livrable: string; texte: string }
     titre: 'Mise en œuvre ou suivi mensuel',
     duree: 'chaque mois, préavis d’un mois',
     livrable: 'rapport mensuel et appel',
-    texte: 'Vous appliquez seul, avec votre équipe, ou avec moi en suivi à 650 € ou 1 200 € par mois.',
+    texte: 'Vous appliquez seul, avec votre équipe, ou avec moi en suivi : 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé.',
   },
 ]
 

@@ -1,7 +1,7 @@
 ---
 slug: "/consultant-seo-caen"
 title: "Consultant SEO à Caen | Expert référencement naturel & GEO, Normandie"
-meta-description: "Consultant SEO freelance à Caen. Audit SEO, stratégie de contenu, optimisation GEO pour AI Overviews. PME normandes, tourisme, industrie. Devis gratuit."
+meta-description: "Consultant SEO freelance à Caen. Audit SEO, stratégie de contenu, optimisation GEO pour AI Overviews. PME normandes, tourisme, industrie. Diagnostic offert."
 ---
 
 # Consultant SEO à Caen | Expert référencement naturel & GEO, Normandie
@@ -63,7 +63,7 @@ Création et gestion de campagnes Search et Shopping. Le SEO et le SEA sont comp
 ## Questions fréquentes
 
 **Quel budget pour une stratégie SEO sérieuse à Caen ?**
-Un audit SEO complet est facturé entre 800 et 2 500 euros selon la taille et la complexité du site. Un accompagnement mensuel démarre à partir de 500 euros par mois. Je fournis un devis détaillé avant toute intervention. Pour des repères complets, l'article sur le [coût d'une prestation SEO](/cout-prestation-seo) vous donnera une grille de lecture utile.
+Un audit SEO et GEO coûte 1 500 €, prix ferme. Le suivi SEO mensuel coûte 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI. Je remets une proposition écrite avant toute intervention. Pour des repères complets, l'article sur le [coût d'une prestation SEO](/cout-prestation-seo) vous donnera une grille de lecture utile.
 
 **Combien de temps avant des résultats visibles à Caen ?**
 Entre 3 et 6 mois pour les premières progressions mesurables sur les positions et le trafic. Caen est moins compétitive que Paris ou Lyon sur la plupart des requêtes locales, ce qui peut accélérer les résultats. Je vous donne une visibilité mensuelle sur les progrès dès le début.

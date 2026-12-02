@@ -12,14 +12,14 @@ Cible : dirigeants et responsables marketing qui évaluent un budget SEO avant d
 
 # Combien coûte une prestation SEO ? Mes tarifs et les repères du marché
 
-Mes prix d'abord, les mêmes que sur chaque page d'offre : **relevé de visibilité à 390 €**, **audit SEO et GEO à 1 500 €**, **suivi mensuel à 650 € ou 1 200 € par mois**. **Google Ads : 600 € de mise en place, puis 350 € par mois** (550 € par mois pour un budget de 1 500 à 4 000 €), budget publicitaire en plus, payé directement à Google. **Formation SEO et GEO : 1 200 € la journée**, pour un groupe jusqu'à 6 personnes, dans vos locaux. Des prix fermes, connus d'avance. Chaque mission commence par un **diagnostic offert de 30 minutes**. Plus bas, les repères du marché, avec leurs sources : le tarif journalier moyen d'un consultant SEO, le prix d'un audit, l'écart entre freelance et agence.
+Mes prix d'abord, les mêmes que sur chaque page d'offre : **relevé de visibilité à 390 €**, **audit SEO et GEO à 1 500 €**, **suivi mensuel à 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé**. **Google Ads : 600 € de mise en place, puis 350 € par mois** (550 € par mois pour un budget de 1 500 à 4 000 €), budget publicitaire en plus, payé directement à Google. **Formation SEO et GEO : 1 200 € la journée**, pour un groupe jusqu'à 6 personnes, dans vos locaux. Des prix fermes, connus d'avance. Chaque mission commence par un **diagnostic offert de 30 minutes**. Plus bas, les repères du marché, avec leurs sources : le tarif journalier moyen d'un consultant SEO, le prix d'un audit, l'écart entre freelance et agence.
 
 | Prestation | Prix | Ce que vous obtenez |
 |---|---|---|
 | Diagnostic de 30 minutes | Offert | Un premier regard sur votre site et les pistes à creuser |
 | Relevé de visibilité | 390 € | 20 recherches locales, votre fiche Google, 10 questions posées à 3 IA, 3 concurrents, 5 actions. PDF et appel de 30 minutes. Déduit de l'audit commandé dans les 30 jours |
 | Audit SEO et GEO | 1 500 € | Ce qui bloque, et un plan d'action classé par priorité |
-| Suivi mensuel | 650 € ou 1 200 € par mois | Les actions menées et suivies chaque mois, sans contrat annuel |
+| Suivi mensuel | 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé | Les actions menées et suivies chaque mois, sans contrat annuel |
 | Google Ads | 600 €, puis 350 € par mois | Compte mis en place, puis suivi chaque semaine. 550 € par mois de 1 500 à 4 000 € de budget. Budget publicitaire en plus, payé directement à Google |
 | Formation SEO et GEO | 1 200 € la journée | Un groupe jusqu'à 6 personnes, formé dans vos locaux, sur votre propre site |
 
@@ -44,7 +44,7 @@ Deux sources, relevées le 6 novembre 2026.
 
 Par ville, Malt relève 528 € à Paris, 477 € à Lyon, 505 € à Marseille, 456 € à Bordeaux. Rennes n'y figure pas.
 
-**Mon relevé à Rennes.** J'ai lu les pages de huit consultants SEO freelances rennais qui publient leurs prix. Fourchettes constatées, telles qu'ils les affichent, hors taxes pour ceux qui facturent la TVA : journée de **400 à 650 €** ; audit de **350 à 2 500 €** ; suivi mensuel de **600 à 3 000 €** par mois, le haut de la fourchette incluant une refonte du site ; formation **900 € la journée**. Mon audit à 1 500 € et mon suivi à 650 € ou 1 200 € par mois sont dans ces fourchettes.
+**Mon relevé à Rennes.** J'ai lu les pages de huit consultants SEO freelances rennais qui publient leurs prix. Fourchettes constatées, telles qu'ils les affichent, hors taxes pour ceux qui facturent la TVA : journée de **400 à 650 €** ; audit de **350 à 2 500 €** ; suivi mensuel de **600 à 3 000 €** par mois, le haut de la fourchette incluant une refonte du site ; formation **900 € la journée**. Mon audit à 1 500 € et mon suivi à 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé sont dans ces fourchettes.
 
 Ces chiffres sont des moyennes et des bornes, pas un prix juste : un consultant à 300 € par jour qui met trois jours fait le même travail qu'un consultant à 600 € qui en met un et demi. La bonne comparaison est le travail réellement fourni, écrit noir sur blanc avant de commencer.
 
@@ -87,7 +87,7 @@ Ce qui fait varier le prix sur le marché est détaillé dans [combien coûte un
 
 ## Combien coûte un accompagnement SEO mensuel ?
 
-**650 € ou 1 200 € par mois**, selon le niveau choisi, sans contrat annuel imposé et résiliable avec un préavis d'un mois. Certains appellent cela un abonnement SEO ou un forfait SEO mensuel : le mot importe peu, le contenu du mois, oui. Chaque mois : optimisations, contenus ou briefs, suivi des positions et des citations dans les IA, reporting. Le suivi part d'un audit initial. Détails sur la page [accompagnement SEO mensuel](/accompagnement-seo).
+**650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé**, sans contrat annuel imposé et résiliable avec un préavis d'un mois. Certains appellent cela un abonnement SEO ou un forfait SEO mensuel : le mot importe peu, le contenu du mois, oui. Chaque mois : optimisations, contenus ou briefs, suivi des positions et des citations dans les IA, reporting. Le suivi part d'un audit initial. Détails sur la page [accompagnement SEO mensuel](/accompagnement-seo).
 
 ## Formation et Google Ads
 
@@ -101,7 +101,7 @@ TVA non applicable, article 293 B du CGI.
 | Critère | Ce qui compte | Effet chez moi |
 |---|---|---|
 | Taille du site | Nombre de pages à explorer, à analyser, à reprendre | Premier facteur de prix sur le marché ; mon audit reste à 1 500 € |
-| Périmètre du suivi | Pages à travailler, contenus à produire, concurrence sur vos requêtes | Fixe le niveau du suivi : 650 € ou 1 200 € par mois |
+| Périmètre du suivi | Pages à travailler, contenus à produire, concurrence sur vos requêtes | Fixe le niveau du suivi : 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé |
 | Volet GEO | Nombre de questions relevées dans les IA, analyse des sites cités à votre place | Inclus dans l'audit |
 | Lieu | Rennes, Laval et alentours sans frais ; plus loin, frais de déplacement au réel | Ne change pas le prix de la prestation |
 | Financement | Prestation de conseil, pas une formation | Non éligible au CPF ni aux OPCO |

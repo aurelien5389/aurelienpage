@@ -11,7 +11,7 @@ const PATH = '/prestations/consultant-seo-geo'
 const URL = `https://aurelienpage.fr${PATH}`
 const TITLE = 'Consultant SEO et GEO : audit 1 500 €, suivi dès 650 €'
 const DESCRIPTION =
-  'Audit SEO et GEO à 1 500 €, suivi mensuel à 650 € ou 1 200 €. Être trouvé sur Google et cité par ChatGPT, à Laval, Rennes ou à distance.'
+  'Audit SEO et GEO à 1 500 €, suivi mensuel dès 650 € par mois. Être trouvé sur Google et cité par ChatGPT, à Laval, Rennes ou à distance.'
 
 export const metadata: Metadata = {
   title: seoTitle(TITLE),
@@ -36,14 +36,14 @@ const data: OffreData = {
         lignes: [
           { label: 'Audit SEO et GEO', prix: '1 500 €', detail: 'prix ferme' },
           { label: 'Relevé de visibilité', prix: '390 €', detail: "déduit de l'audit commandé dans les 30 jours" },
-          { label: 'Suivi mensuel', prix: '650 € ou 1 200 €', detail: 'par mois' },
+          { label: 'Suivi mensuel, site vitrine local', prix: '650 €', detail: 'par mois' },
+          { label: 'Suivi mensuel, site plus grand ou marché plus disputé', prix: '1 200 €', detail: 'par mois' },
         ],
       },
     ],
   },
   blocs: [
-    // À confirmer : périmètre (site jusqu'à 200 pages environ) et délai de livraison après réception des accès.
-    // En attendant, ces deux lignes du tableau renvoient au diagnostic.
+    // Prix ferme sans plafond de pages (décision d'Aurélien du 02/12). À confirmer : délai de livraison de l'audit.
     {
       type: 'section',
       id: 'audit',
@@ -59,12 +59,12 @@ const data: OffreData = {
             "Ce qui n'est pas compris",
             "Les corrections elles-mêmes (vous les faites, votre prestataire, ou moi en suivi mensuel) ; la rédaction de nouvelles pages ; l'achat de liens",
           ],
-          ['Périmètre et délai', 'Précisés pendant le diagnostic offert'],
+          ['Délai', 'Annoncé pendant le diagnostic offert, avant tout engagement'],
           [
             'Livrable',
             "Rapport écrit, plan d'action classé par effet et par effort, relevé de visibilité dans les IA (questions posées, sites cités), restitution en réunion dans vos locaux ou en visio",
           ],
-          ['Ensuite', 'Suivi mensuel si vous le souhaitez : 650 € ou 1 200 € par mois, sans engagement annuel ([accompagnement SEO mensuel](/accompagnement-seo))'],
+          ['Ensuite', 'Suivi mensuel si vous le souhaitez : 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé, sans engagement annuel ([accompagnement SEO mensuel](/accompagnement-seo))'],
         ],
       },
       tva: true,
@@ -221,8 +221,8 @@ const data: OffreData = {
     offers: [
       offrePrix('Relevé de visibilité', 390),
       offrePrix('Audit SEO et GEO', 1500),
-      offreMensuelle('Accompagnement SEO mensuel, suivi local', 650),
-      offreMensuelle('Accompagnement SEO mensuel, suivi complet', 1200),
+      offreMensuelle('Suivi SEO mensuel, site vitrine local', 650),
+      offreMensuelle('Suivi SEO mensuel, site plus grand ou marché plus disputé', 1200),
     ],
   },
   dates: getContentDates([`app${PATH}/page.tsx`]),

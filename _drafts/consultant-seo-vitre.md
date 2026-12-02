@@ -1,14 +1,14 @@
 ---
 slug: "/consultant-seo-vitre"
 title: "Consultant SEO et GEO à Vitré : industrie, agroalimentaire, PME · Aurélien PAGE"
-meta-description: "Consultant SEO et GEO à Vitré, entre Rennes et Laval : être trouvé par vos clients B2B et vos futurs salariés sur Google et dans les IA. Audit de 800 à 2 500 €, sans frais de déplacement."
+meta-description: "Consultant SEO et GEO à Vitré, entre Rennes et Laval : être trouvé par vos clients B2B et vos futurs salariés sur Google et dans les IA. Audit à 1 500 €, sans frais de déplacement."
 ---
 
 # Consultant SEO et GEO à Vitré
 
 Vitré est entre Rennes et Laval, mes deux bases : je m'y déplace sans frais. C'est surtout un territoire industriel, où beaucoup d'entreprises vendent à d'autres entreprises et cherchent en permanence à recruter. Leur visibilité en ligne sert donc deux fois : trouver des clients et attirer des candidats.
 
-**En bref :** je suis **consultant SEO et GEO**. J'aide les entreprises de Vitré et des environs à être trouvées sur Google, sur Google Maps et dans les réponses de ChatGPT, Perplexity, Gemini et des AI Overviews. **Audit SEO et GEO de 800 à 2 500 €** selon la taille du site, suivi mensuel de 500 à 2 000 €. Je me déplace **sans frais** à Vitré : mon siège est à Laval et je travaille aussi depuis Rennes.
+**En bref :** je suis **consultant SEO et GEO**. J'aide les entreprises de Vitré et des environs à être trouvées sur Google, sur Google Maps et dans les réponses de ChatGPT, Perplexity, Gemini et des AI Overviews. **Relevé de visibilité à 390 €, audit SEO et GEO à 1 500 €**, suivi mensuel à 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI. Je me déplace **sans frais** à Vitré : mon siège est à Laval et je travaille aussi depuis Rennes.
 
 ## Pourquoi la visibilité compte pour une entreprise vitréenne ?
 
@@ -41,20 +41,21 @@ Pour la suite, un [accompagnement mensuel](/accompagnement-seo) si le site doit 
 ## Comment se passe une mission à Vitré ?
 
 1. **Diagnostic offert de 30 minutes**, dans vos locaux ou en visioconférence : vos marchés, vos recrutements en cours, ce que Google et les IA disent de vous aujourd'hui.
-2. **Devis** écrit, avec le périmètre et le prix.
+2. **Proposition écrite** avec le périmètre et le prix ferme, avant toute intervention.
 3. **Audit, puis restitution sur place.** Vitré est à mi-chemin de mes deux bases, Rennes et Laval : je viens sans frais, avec votre direction, votre responsable commercial ou RH, et la personne qui tient le site.
 4. **Suivi** si vous le souhaitez, calé sur vos temps forts : salons, campagnes de recrutement, lancements.
 
 ## Combien ça coûte ?
 
-| Prestation | Tarif |
+| Prestation | Prix |
 |---|---|
-| Audit SEO et GEO | 800 à 2 500 € selon la taille du site |
-| Accompagnement mensuel | 500 à 2 000 € par mois |
-| Rédaction d'un article | 150 à 350 € |
-| Formation | 300 € les 2 h, 500 € la demi-journée, 900 € la journée |
+| Relevé de visibilité | 390 € |
+| Audit SEO et GEO | 1 500 € |
+| Suivi SEO mensuel | 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé |
+| Google Ads | 600 € de mise en place, puis 350 € par mois jusqu'à 1 500 € de budget, 550 € par mois de 1 500 à 4 000 €, budget publicitaire en plus, payé directement à Google |
+| Formation SEO et GEO | 1 200 € la journée, groupe jusqu'à 6 personnes, dans vos locaux |
 
-Pas de frais de déplacement à Vitré ni dans Vitré Communauté. Pour une PME industrielle, l'audit complet est en général le bon point de départ : il traite les pages métiers et les pages recrutement dans le même plan d'action. Le détail des prix est sur la page [combien coûte une prestation SEO](/cout-prestation-seo).
+TVA non applicable, article 293 B du CGI. Pas de frais de déplacement à Vitré ni dans Vitré Communauté. Pour une PME industrielle, l'audit complet est en général le bon point de départ : il traite les pages métiers et les pages recrutement dans le même plan d'action. Le détail des prix est sur la page [combien coûte une prestation SEO](/cout-prestation-seo).
 
 ## Questions fréquentes
 

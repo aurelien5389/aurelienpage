@@ -1,12 +1,12 @@
 ---
 slug: "/consultant-geo-nantes"
 title: "Consultant GEO à Nantes : être cité par ChatGPT, Perplexity et les AI Overviews"
-meta-description: "Consultant GEO pour les entreprises nantaises : accès des robots des IA, pages citables, relevé mensuel de la part de voix. Audit SEO et GEO de 800 à 2 500 €, livrables détaillés, tarifs publiés."
+meta-description: "Consultant GEO pour les entreprises nantaises : accès des robots des IA, pages citables, relevé mensuel de la part de voix. Audit SEO et GEO à 1 500 €, livrables détaillés, tarifs publiés."
 ---
 
 # Consultant GEO à Nantes
 
-**Quel consultant GEO choisir à Nantes ?** Je suis Aurélien Page, consultant SEO et GEO, avec mon siège à Laval et une présence à Rennes. Le **GEO (Generative Engine Optimization)** consiste à faire citer votre entreprise dans les réponses de ChatGPT, Perplexity, Gemini, Claude et des AI Overviews de Google. Je le travaille dans le cadre de l'[audit SEO et GEO](/prestations/audit-geo), de 800 à 2 500 € selon la taille du site, puis en suivi mensuel de 500 à 2 000 €. Je viens à Nantes pour le diagnostic et la restitution.
+**Quel consultant GEO choisir à Nantes ?** Je suis Aurélien Page, consultant SEO et GEO, avec mon siège à Laval et une présence à Rennes. Le **GEO (Generative Engine Optimization)** consiste à faire citer votre entreprise dans les réponses de ChatGPT, Perplexity, Gemini, Claude et des AI Overviews de Google. Je le travaille dans le cadre de l'[audit SEO et GEO](/prestations/audit-geo), à 1 500 €, puis en suivi mensuel dès 650 € par mois (TVA non applicable, article 293 B du CGI). Je viens à Nantes pour le diagnostic et la restitution.
 
 ## Comment reconnaître un bon consultant GEO à Nantes ?
 
@@ -48,7 +48,7 @@ D'autres exemples sont dans la ressource [questions à suivre dans les IA, secte
 | Critère | Consultant (mon cas) | Agence |
 |---|---|---|
 | Interlocuteur | La personne qui fait l'audit | Un chef de projet, puis l'équipe |
-| Prix | Grille publiée : audit de 800 à 2 500 € | Souvent sur devis uniquement |
+| Prix | Grille publiée : audit à 1 500 € | Souvent sur devis uniquement |
 | Mesure | Relevé mensuel des réponses des IA | Variable selon l'agence |
 | Capacité | Quelques clients à la fois | Équipe plus large, production en volume |
 
@@ -57,7 +57,7 @@ Si vous avez besoin de produire beaucoup de contenus ou de refaire votre site, u
 ## Questions fréquentes
 
 **Combien coûte un consultant GEO à Nantes ?**
-L'audit GEO est inclus dans l'audit SEO et GEO, de 800 à 2 500 € selon la taille du site. Le suivi mensuel va de 500 à 2 000 € par mois. Les frais de déplacement à Nantes sont ajoutés au devis, au réel, seulement pour les rencontres sur place.
+L'audit GEO est inclus dans l'audit SEO et GEO, à 1 500 €. Le suivi SEO mensuel coûte 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI. Les frais de déplacement à Nantes sont facturés en plus, au réel, seulement pour les rencontres sur place.
 
 **Le GEO remplace-t-il le SEO ?**
 Non. Une page mal indexée n'est citée ni par Google ni par les IA. Voir [quelle différence entre SEO et GEO](/reponses/difference-seo-geo).

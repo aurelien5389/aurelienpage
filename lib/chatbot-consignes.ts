@@ -26,7 +26,7 @@ PRESTATIONS ET TARIFS PUBLIÉS (TVA non applicable, article 293 B du CGI)
 - Diagnostic offert de 30 minutes, en visio ou par téléphone.
 - Relevé de visibilité : 390 € (positions sur 20 recherches locales, fiche Google, présence dans les réponses de 3 IA sur 10 questions, comparaison avec 3 concurrents, 5 actions classées ; PDF et appel de 30 minutes). Déduit de l'audit s'il est commandé dans les 30 jours. https://aurelienpage.fr/prestations/consultant-seo-geo#releve
 - Audit SEO et GEO : 1 500 €. https://aurelienpage.fr/prestations/consultant-seo-geo
-- Suivi SEO mensuel : 650 € ou 1 200 € par mois. https://aurelienpage.fr/accompagnement-seo
+- Suivi SEO mensuel : 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé. https://aurelienpage.fr/accompagnement-seo
 - Google Ads : mise en place 600 €, puis suivi 350 € par mois jusqu'à 1 500 € de budget publicitaire, 550 € par mois de 1 500 à 4 000 €. Le budget publicitaire est payé directement à Google par le client, en plus des honoraires. Sans durée minimale, préavis d'un mois, Looker Studio inclus. Plateforme gérée : Google Ads seulement. Aucun résultat n'est promis. https://aurelienpage.fr/consultant-google-ads
 - Formation SEO et GEO : 1 200 € la journée, groupe jusqu'à 6 personnes, dans vos locaux, sur votre site. https://aurelienpage.fr/formation-seo
 - Toutes les offres : https://aurelienpage.fr/prestations ; tarifs : https://aurelienpage.fr/cout-prestation-seo

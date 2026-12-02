@@ -60,7 +60,7 @@ const data: FicheData = {
   faq: [
     {
       q: 'Intervenez-vous en dehors de la Bretagne et des Pays de la Loire ?',
-      a: "Oui, à distance. Paris, Lyon, Bordeaux, Lille, Toulouse ou toute autre ville : l'audit, le suivi mensuel et les formations se font en visioconférence, avec les mêmes livrables. Un déplacement ponctuel reste possible sur devis, frais compris. Le détail est sur la page [consultant SEO à distance](/consultant-seo-a-distance).",
+      a: "Oui, à distance. Paris, Lyon, Bordeaux, Lille, Toulouse ou toute autre ville : l'audit, le suivi mensuel et les formations se font en visioconférence, avec les mêmes livrables. Un déplacement ponctuel reste possible : les frais de déplacement sont facturés en plus, au réel, et annoncés avant. Le détail est sur la page [consultant SEO à distance](/consultant-seo-a-distance).",
     },
     {
       q: 'Le travail à distance change-t-il la qualité de la mission ?',

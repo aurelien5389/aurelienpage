@@ -25,7 +25,7 @@ const data: FicheData = {
   nom: 'À distance',
   h1: 'Consultant SEO à distance, partout en France',
   resume:
-    "**Un consultant SEO à distance, est-ce efficace ?** Oui : un audit SEO et GEO se fait sur vos données, pas dans vos locaux. Je suis **consultant SEO et GEO freelance basé à Laval et à Rennes** et j'accompagne à distance des entreprises de **Paris, Lyon, Bordeaux, Lille, Toulouse** et de toute la France. Relevé de visibilité 390 €, audit 1 500 €, suivi mensuel 650 € ou 1 200 € par mois, mêmes livrables que sur place. TVA non applicable, article 293 B du CGI.",
+    "**Un consultant SEO à distance, est-ce efficace ?** Oui : un audit SEO et GEO se fait sur vos données, pas dans vos locaux. Je suis **consultant SEO et GEO freelance basé à Laval et à Rennes** et j'accompagne à distance des entreprises de **Paris, Lyon, Bordeaux, Lille, Toulouse** et de toute la France. Relevé de visibilité 390 €, audit 1 500 €, suivi mensuel 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé, mêmes livrables que sur place. TVA non applicable, article 293 B du CGI.",
   identite: [
     { label: 'Public', valeur: 'PME, e-commerce, médias, sites de services, partout en France' },
     { label: 'Prérequis', valeur: 'Un site en ligne et un accès à la Google Search Console (je vous guide pour le donner)' },
@@ -56,7 +56,7 @@ const data: FicheData = {
     },
     {
       titre: 'Audit SEO et GEO',
-      duree: 'délai annoncé pendant le diagnostic',
+      duree: 'délai annoncé pendant le diagnostic offert',
       livrable: 'rapport d’audit et relevé de visibilité dans les IA',
       texte: 'Exploration, indexation, accès des robots de Google, de Bing et des IA, mots-clés, contenus, relevé de qui est cité par les IA sur les questions de vos clients.',
     },
@@ -112,8 +112,8 @@ const data: FicheData = {
     offers: [
       offrePrix('Relevé de visibilité', 390),
       offrePrix('Audit SEO et GEO', 1500),
-      offreMensuelle('Suivi SEO mensuel, premier niveau', 650),
-      offreMensuelle('Suivi SEO mensuel, second niveau', 1200),
+      offreMensuelle('Suivi SEO mensuel, site vitrine local', 650),
+      offreMensuelle('Suivi SEO mensuel, site plus grand ou marché plus disputé', 1200),
     ],
   },
   dates: getContentDates([`app${PATH}/page.tsx`]),

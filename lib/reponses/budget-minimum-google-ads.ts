@@ -53,7 +53,7 @@ Concentrez ensuite ce budget sur peu de campagnes et peu de mots-clés : mieux v
   sources: [S.googleAdsBudget],
   fiche: {
     href: '/consultant-google-ads',
-    label: 'Traffic Manager SEA',
+    label: 'Consultant Google Ads',
     texte:
       "Je calcule avec vous le budget utile, puis je crée et pilote vos campagnes **Google Ads** avec un suivi des conversions fiable.",
   },

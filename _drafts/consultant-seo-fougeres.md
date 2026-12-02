@@ -1,14 +1,14 @@
 ---
 slug: "/consultant-seo-fougeres"
 title: "Consultant SEO et GEO à Fougères : industrie, savoir-faire, commerces · Aurélien PAGE"
-meta-description: "Consultant SEO et GEO à Fougères : être trouvé sur Google et cité par ChatGPT et Perplexity. Audit de 800 à 2 500 €, suivi dès 500 €/mois, sans frais de déplacement."
+meta-description: "Consultant SEO et GEO à Fougères : être trouvé sur Google et cité par ChatGPT et Perplexity. Audit à 1 500 €, suivi dès 650 € par mois, sans frais de déplacement."
 ---
 
 # Consultant SEO et GEO à Fougères
 
 Fougères a une industrie plus variée qu'on ne l'imagine : électronique, verre, métallurgie, agroalimentaire, pharmacie, cosmétique. Beaucoup de ces savoir-faire sont peu connus hors du pays de Fougères. Sur Google et dans les réponses des IA, une entreprise mal décrite en ligne n'existe pas pour un acheteur qui ne la connaît pas.
 
-**En bref :** je suis **consultant SEO et GEO**. J'aide les entreprises de Fougères et des environs à être trouvées sur Google, sur Google Maps et dans les réponses de ChatGPT, Perplexity, Gemini et des AI Overviews. **Audit SEO et GEO de 800 à 2 500 €** selon la taille du site, suivi mensuel de 500 à 2 000 €. Je me déplace **sans frais** à Fougères : mon siège est à Laval et je travaille aussi depuis Rennes.
+**En bref :** je suis **consultant SEO et GEO**. J'aide les entreprises de Fougères et des environs à être trouvées sur Google, sur Google Maps et dans les réponses de ChatGPT, Perplexity, Gemini et des AI Overviews. **Relevé de visibilité à 390 €, audit SEO et GEO à 1 500 €**, suivi mensuel à 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI. Je me déplace **sans frais** à Fougères : mon siège est à Laval et je travaille aussi depuis Rennes.
 
 ## Quel est le tissu économique du pays de Fougères ?
 
@@ -41,20 +41,21 @@ Pour la suite, un [accompagnement mensuel](/accompagnement-seo), ou une [formati
 ## Comment se passe une mission à Fougères ?
 
 1. **Diagnostic offert de 30 minutes**, dans vos locaux ou en visioconférence : vos marchés, vos pages actuelles, ce que les IA répondent sur votre spécialité.
-2. **Devis** écrit, avec le périmètre et le prix.
+2. **Proposition écrite** avec le périmètre et le prix ferme, avant toute intervention.
 3. **Audit, puis restitution sur place.** Fougères est à moins d'une heure de Rennes comme de Laval : je viens sans frais, de préférence avec une visite de l'atelier, c'est là que se trouve la matière des pages.
 4. **Suivi** si vous le souhaitez, au rythme de vos sorties de produits et de vos salons.
 
 ## Combien ça coûte ?
 
-| Prestation | Tarif |
+| Prestation | Prix |
 |---|---|
-| Audit SEO et GEO | 800 à 2 500 € selon la taille du site |
-| Accompagnement mensuel | 500 à 2 000 € par mois |
-| Rédaction d'un article | 150 à 350 € |
-| Formation | 300 € les 2 h, 500 € la demi-journée, 900 € la journée |
+| Relevé de visibilité | 390 € |
+| Audit SEO et GEO | 1 500 € |
+| Suivi SEO mensuel | 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé |
+| Google Ads | 600 € de mise en place, puis 350 € par mois jusqu'à 1 500 € de budget, 550 € par mois de 1 500 à 4 000 €, budget publicitaire en plus, payé directement à Google |
+| Formation SEO et GEO | 1 200 € la journée, groupe jusqu'à 6 personnes, dans vos locaux |
 
-Pas de frais de déplacement à Fougères ni dans Fougères Agglomération. Pour une entreprise à fort savoir-faire, la rédaction des pages métiers est souvent le poste principal du devis, plus que la technique. Le détail des prix est sur la page [combien coûte une prestation SEO](/cout-prestation-seo).
+TVA non applicable, article 293 B du CGI. Pas de frais de déplacement à Fougères ni dans Fougères Agglomération. Pour une entreprise à fort savoir-faire, la rédaction des pages métiers est souvent le poste principal du travail, plus que la technique. Le détail des prix est sur la page [combien coûte une prestation SEO](/cout-prestation-seo).
 
 ## Questions fréquentes
 

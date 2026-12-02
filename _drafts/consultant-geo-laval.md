@@ -1,12 +1,12 @@
 ---
 slug: "/consultant-geo-laval"
 title: "Consultant GEO à Laval (Mayenne) : être cité par les IA"
-meta-description: "Consultant GEO à Laval (53), où est mon siège : accès des robots des IA, pages que ChatGPT et Perplexity citent, mesure de la part de voix. Inclus dans l'audit SEO et GEO, de 800 à 2 500 €."
+meta-description: "Consultant GEO à Laval (53), où est mon siège : accès des robots des IA, pages que ChatGPT et Perplexity citent, mesure de la part de voix. Inclus dans l'audit SEO et GEO à 1 500 €."
 ---
 
 # Consultant GEO à Laval (Mayenne)
 
-**Quel consultant GEO à Laval pour être cité par ChatGPT et les IA ?** Je suis Aurélien Page, consultant SEO et GEO, et mon siège est à Laval. Le **GEO (Generative Engine Optimization)** consiste à faire citer votre entreprise dans les réponses de ChatGPT, Perplexity, Gemini, Claude et des AI Overviews de Google. Je le travaille dans le cadre de l'[audit SEO et GEO](/prestations/audit-geo), de 800 à 2 500 € selon la taille du site, puis en suivi mensuel. Pour une entreprise lavalloise ou mayennaise, je me déplace sans frais.
+**Quel consultant GEO à Laval pour être cité par ChatGPT et les IA ?** Je suis Aurélien Page, consultant SEO et GEO, et mon siège est à Laval. Le **GEO (Generative Engine Optimization)** consiste à faire citer votre entreprise dans les réponses de ChatGPT, Perplexity, Gemini, Claude et des AI Overviews de Google. Je le travaille dans le cadre de l'[audit SEO et GEO](/prestations/audit-geo), à 1 500 € (TVA non applicable, article 293 B du CGI), puis en suivi mensuel. Pour une entreprise lavalloise ou mayennaise, je me déplace sans frais.
 
 ## Que fait un consultant GEO ?
 
@@ -52,7 +52,7 @@ Le relevé se refait chaque mois avec les mêmes questions : c'est ce qui permet
 |---|---|---|
 | Interlocuteur | La personne qui fait l'audit | Un chef de projet, puis l'équipe |
 | Proximité à Laval | Siège à Laval, rencontres sans frais | Souvent à Nantes, Rennes ou Paris |
-| Prix | Grille publiée : audit de 800 à 2 500 € | Souvent sur devis uniquement |
+| Prix | Grille publiée : audit à 1 500 € | Souvent sur devis uniquement |
 | Capacité | Limitée à quelques clients à la fois | Équipe plus large, production en volume |
 
 Si vous avez besoin de produire beaucoup de contenus ou de développer un site, une agence peut être mieux placée. Les critères pour trancher sont dans [comment choisir un consultant SEO ou GEO](/blog/choisir-consultant-seo-geo).
@@ -62,14 +62,14 @@ Si vous avez besoin de produire beaucoup de contenus ou de développer un site, 
 1. **Diagnostic offert de 30 minutes**, en visio ou dans vos locaux à Laval.
 2. **Audit SEO et GEO** : accès des robots, indexation, pages clés, relevé des réponses des IA sur vos questions, sites cités à votre place, plan d'action classé par impact. Détails sur la page [audit GEO](/prestations/audit-geo).
 3. **Restitution sur place**, sans frais de déplacement à Laval et en Mayenne.
-4. **Suivi mensuel** si vous le souhaitez, de 500 à 2 000 € par mois ([accompagnement SEO](/accompagnement-seo)), avec un relevé de votre visibilité dans les IA.
+4. **Suivi mensuel** si vous le souhaitez, à 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé ([accompagnement SEO](/accompagnement-seo)), avec un relevé de votre visibilité dans les IA.
 
 Pour une équipe qui veut faire elle-même, la [formation GEO](/formation-geo) se fait dans vos locaux.
 
 ## Questions fréquentes
 
 **Combien coûte un consultant GEO à Laval ?**
-L'audit GEO est inclus dans l'audit SEO et GEO, de 800 à 2 500 € selon la taille du site. Le suivi mensuel va de 500 à 2 000 € par mois. Pas de frais de déplacement à Laval.
+L'audit GEO est inclus dans l'audit SEO et GEO, à 1 500 €. Le suivi SEO mensuel coûte 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI. Pas de frais de déplacement à Laval.
 
 **Le GEO remplace-t-il le SEO ?**
 Non. Une page mal indexée n'est citée ni par Google ni par les IA. Le GEO s'ajoute au SEO : voir [quelle différence entre SEO et GEO](/reponses/difference-seo-geo).

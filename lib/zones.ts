@@ -1,7 +1,7 @@
 // Zones d'intervention : page mère /zones-intervention, une page par région, les pages villes dessous.
 // Modalités validées par Aurélien : siège à Laval, présent à Rennes. Sans frais à Laval, Rennes et
 // dans leurs environs, avec frais de déplacement ailleurs dans le Grand Ouest, à distance ailleurs
-// (déplacement ponctuel sur devis).
+// (déplacement ponctuel possible, frais facturés en plus, au réel).
 import type { InternalLink } from '@/lib/internal-links'
 import { isNoindex } from '@/lib/indexation'
 import { estRedirige } from '@/lib/redirections'
@@ -127,7 +127,7 @@ export function modaliteTexte(ville: Ville): string {
     case 'deplacement':
       return `${majuscule(aLaVille(ville.nom))}, je viens sur place pour les moments qui comptent (diagnostic, restitution, atelier), avec des frais de déplacement ajoutés au devis, au réel. Le travail courant se fait à distance.`
     case 'distance':
-      return `${majuscule(aLaVille(ville.nom))}, je travaille à distance : visioconférence, documents partagés, accès à vos outils. Les livrables sont les mêmes que sur place. Un déplacement ponctuel reste possible, sur devis, frais compris.`
+      return `${majuscule(aLaVille(ville.nom))}, je travaille à distance : visioconférence, documents partagés, accès à vos outils. Les livrables sont les mêmes que sur place. Un déplacement ponctuel reste possible : les frais de déplacement sont facturés en plus, au réel, et annoncés avant.`
   }
 }
 

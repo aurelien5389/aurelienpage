@@ -32,7 +32,7 @@ export const DEROULE_ZONE = [
   },
   {
     titre: 'Audit SEO et GEO',
-    duree: 'délai annoncé pendant le diagnostic',
+    duree: 'délai annoncé pendant le diagnostic offert',
     livrable: 'rapport d’audit et relevé de visibilité dans les IA',
     texte: 'Exploration, indexation, accès des robots de Google, de Bing et des IA, mots-clés, contenus, relevé de qui est cité par les IA sur les questions de vos clients.',
   },
@@ -48,7 +48,7 @@ export const DEROULE_ZONE = [
 export const TVA = 'TVA non applicable, article 293 B du CGI.'
 
 export const TARIF_ZONE =
-  "**Relevé de visibilité : 390 €. Audit SEO et GEO : 1 500 €. Suivi mensuel : 650 € ou 1 200 € par mois.** Formation SEO et GEO : 1 200 € la journée. Google Ads : 600 € de mise en place, puis dès 350 € par mois, budget publicitaire en plus, payé directement à Google. Le lieu ne change pas le prix ; seuls les éventuels frais de déplacement s'ajoutent. TVA non applicable, article 293 B du CGI"
+  "**Relevé de visibilité : 390 €. Audit SEO et GEO : 1 500 €. Suivi mensuel : 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé.** Formation SEO et GEO : 1 200 € la journée. Google Ads : 600 € de mise en place, puis dès 350 € par mois, budget publicitaire en plus, payé directement à Google. Le lieu ne change pas le prix ; seuls les éventuels frais de déplacement s'ajoutent. TVA non applicable, article 293 B du CGI"
 
 export const OUTILS_ZONE = ['Google Search Console', 'Google Analytics 4', 'Screaming Frog', 'Semrush', 'Ahrefs', 'Looker Studio', 'Balise']
 

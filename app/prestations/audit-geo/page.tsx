@@ -27,7 +27,7 @@ const data: FicheData = {
   identite: [
     { label: 'Public', valeur: 'Entreprises B2B, PME, sites de services ou e-commerce qui veulent être recommandés par les IA' },
     { label: 'Prérequis', valeur: 'Un site en ligne et une liste de vos offres principales. Les questions de vos clients sont construites ensemble' },
-    { label: 'Durée', valeur: "Relevé : 5 jours ouvrés. Audit : délai annoncé pendant le diagnostic" },
+    { label: 'Durée', valeur: "Relevé : 5 jours ouvrés. Audit : délai annoncé pendant le diagnostic offert, avant tout engagement" },
     { label: 'Format', valeur: 'À distance, restitution en visioconférence ou sur place à Rennes' },
     {
       label: 'Prix',

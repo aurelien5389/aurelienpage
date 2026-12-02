@@ -9,7 +9,7 @@ const PATH = '/consultant-seo-bretagne'
 const URL = `https://aurelienpage.fr${PATH}`
 const TITLE = 'Consultant SEO et GEO en Bretagne : Rennes, Saint-Malo, Vitré, Brest · Aurélien PAGE'
 const DESCRIPTION =
-  "Consultant SEO et GEO présent à Rennes (siège à Laval), en déplacement dans toute la Bretagne. Audit SEO et GEO 1 500 €, suivi mensuel dès 650 €. Diagnostic offert de 30 minutes."
+  "Consultant SEO et GEO présent à Rennes (siège à Laval), en déplacement dans toute la Bretagne. Audit SEO et GEO 1 500 €, suivi mensuel dès 650 € par mois. Diagnostic offert de 30 minutes."
 const REGION = REGIONS.find((r) => r.id === 'bretagne')!
 
 export const metadata: Metadata = {
@@ -25,7 +25,7 @@ const data: FicheData = {
   nom: 'Bretagne',
   h1: 'Consultant SEO en Bretagne',
   resume:
-    "**Quel consultant SEO en Bretagne ?** Je suis **consultant SEO et GEO**, présent à Rennes, avec mon siège à Laval. Je me déplace **sans frais à Rennes, Vitré, Fougères, Saint-Malo, Dinard, Cancale et Dinan**, et **avec frais à Saint-Brieuc, Lannion, Vannes, Lorient, Quimper et Brest**. Relevé de visibilité 390 €, audit SEO et GEO 1 500 €, suivi mensuel 650 € ou 1 200 € par mois. TVA non applicable, article 293 B du CGI. Premier échange : un diagnostic offert de 30 minutes.",
+    "**Quel consultant SEO en Bretagne ?** Je suis **consultant SEO et GEO**, présent à Rennes, avec mon siège à Laval. Je me déplace **sans frais à Rennes, Vitré, Fougères, Saint-Malo, Dinard, Cancale et Dinan**, et **avec frais à Saint-Brieuc, Lannion, Vannes, Lorient, Quimper et Brest**. Relevé de visibilité 390 €, audit SEO et GEO 1 500 €, suivi mensuel 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI. Premier échange : un diagnostic offert de 30 minutes.",
   identite: [
     { label: 'Public', valeur: 'Entreprises bretonnes : PME, commerces et e-commerce, cabinets, tourisme, collectivités' },
     { label: 'Prérequis', valeur: 'Un site en ligne' },
@@ -62,7 +62,7 @@ const data: FicheData = {
     },
     {
       q: 'Quel budget prévoir pour le SEO d’une entreprise bretonne ?',
-      a: "Le relevé de visibilité coûte 390 €, l'audit SEO et GEO 1 500 €, le suivi mensuel 650 € ou 1 200 € par mois. TVA non applicable, article 293 B du CGI. Les prix du marché sont comparés dans [combien coûte un audit SEO](/reponses/combien-coute-un-audit-seo).",
+      a: "Le relevé de visibilité coûte 390 €, l'audit SEO et GEO 1 500 €, le suivi mensuel 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI. Les prix du marché sont comparés dans [combien coûte un audit SEO](/reponses/combien-coute-un-audit-seo).",
     },
   ],
   liens: [
@@ -82,8 +82,8 @@ const data: FicheData = {
     offers: [
       offrePrix('Relevé de visibilité', 390),
       offrePrix('Audit SEO et GEO', 1500),
-      offreMensuelle('Suivi SEO mensuel, premier niveau', 650),
-      offreMensuelle('Suivi SEO mensuel, second niveau', 1200),
+      offreMensuelle('Suivi SEO mensuel, site vitrine local', 650),
+      offreMensuelle('Suivi SEO mensuel, site plus grand ou marché plus disputé', 1200),
     ],
   },
   dates: getContentDates([`app${PATH}/page.tsx`]),

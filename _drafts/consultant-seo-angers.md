@@ -1,14 +1,14 @@
 ---
 slug: "/consultant-seo-angers"
 title: "Consultant SEO et GEO à Angers : audit, e-commerce, visibilité dans les IA · Aurélien PAGE"
-meta-description: "Consultant SEO et GEO à Angers : être trouvé sur Google et cité par ChatGPT, Perplexity et Gemini. Audit de 800 à 2 500 €, suivi mensuel, e-commerce et services. Sur place pour les étapes clés."
+meta-description: "Consultant SEO et GEO à Angers : être trouvé sur Google et cité par ChatGPT, Perplexity et Gemini. Audit à 1 500 €, suivi mensuel, e-commerce et services. Sur place pour les étapes clés."
 ---
 
 # Consultant SEO et GEO à Angers
 
 Angers compte de nombreuses entreprises qui vendent au-delà de l'Anjou : producteurs et entreprises du végétal, e-commerçants, organismes de formation, sociétés de services. Pour elles, la concurrence ne se joue pas dans la rue d'à côté mais sur une page de résultats nationale, et maintenant dans les réponses des IA. Quand un client demande « où acheter [produit] de qualité en France ? », l'IA ne cite que quelques marchands.
 
-**En bref :** je suis **consultant SEO et GEO**, basé à Rennes. J'accompagne les entreprises d'Angers et du Maine-et-Loire pour être trouvées sur Google et citées par ChatGPT, Perplexity, Gemini et les AI Overviews. **Audit SEO et GEO de 800 à 2 500 €** selon la taille du site, puis suivi mensuel si besoin. Je viens à Angers pour le diagnostic et la restitution.
+**En bref :** je suis **consultant SEO et GEO**, basé à Rennes. J'accompagne les entreprises d'Angers et du Maine-et-Loire pour être trouvées sur Google et citées par ChatGPT, Perplexity, Gemini et les AI Overviews. **Relevé de visibilité à 390 €, audit SEO et GEO à 1 500 €**, puis suivi mensuel dès 650 € par mois si besoin. TVA non applicable, article 293 B du CGI. Je viens à Angers pour le diagnostic et la restitution.
 
 ## Qu'est-ce qui change pour un site e-commerce ou de services ?
 
@@ -39,20 +39,21 @@ Vous trouverez d'autres exemples dans la ressource [questions à suivre dans les
 ## Comment se passe une mission à Angers ?
 
 1. **Diagnostic offert de 30 minutes**, en visioconférence.
-2. **Devis** avant toute intervention.
+2. **Proposition écrite** avec le périmètre et le prix ferme, avant toute intervention.
 3. **Audit** à distance, **restitution** à Angers ou en visio.
 4. **Suivi** mensuel à distance si vous le souhaitez.
 
 ## Combien ça coûte ?
 
-| Prestation | Tarif |
+| Prestation | Prix |
 |---|---|
-| Audit SEO et GEO | 800 à 2 500 € selon la taille du site |
-| Accompagnement mensuel | 500 à 2 000 € par mois |
-| Rédaction d'un article ou guide d'achat | 150 à 350 € |
-| Formation | 300 € les 2 h, 500 € la demi-journée, 900 € la journée |
+| Relevé de visibilité | 390 € |
+| Audit SEO et GEO | 1 500 € |
+| Suivi SEO mensuel | 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé |
+| Google Ads | 600 € de mise en place, puis 350 € par mois jusqu'à 1 500 € de budget, 550 € par mois de 1 500 à 4 000 €, budget publicitaire en plus, payé directement à Google |
+| Formation SEO et GEO | 1 200 € la journée, groupe jusqu'à 6 personnes, dans vos locaux |
 
-Les frais de déplacement à Angers sont ajoutés au devis, au réel. Le prix d'un audit varie surtout avec la taille du site : voir [combien coûte un audit SEO](/reponses/combien-coute-un-audit-seo).
+TVA non applicable, article 293 B du CGI. Les frais de déplacement à Angers sont facturés en plus, au réel. Les prix du marché sont comparés dans [combien coûte un audit SEO](/reponses/combien-coute-un-audit-seo).
 
 ## Questions fréquentes
 

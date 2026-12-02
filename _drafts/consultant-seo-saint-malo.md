@@ -1,14 +1,14 @@
 ---
 slug: "/consultant-seo-saint-malo"
 title: "Consultant SEO à Saint-Malo : tourisme, commerces, PME"
-meta-description: "Consultant SEO et GEO à Saint-Malo : être trouvé sur Google Maps et recommandé par ChatGPT ou Perplexity. Audit de 800 à 2 500 €, déplacement sans frais depuis Rennes."
+meta-description: "Consultant SEO et GEO à Saint-Malo : être trouvé sur Google Maps et recommandé par ChatGPT ou Perplexity. Audit à 1 500 €, déplacement sans frais depuis Rennes."
 ---
 
 # Consultant SEO et GEO à Saint-Malo
 
 À Saint-Malo, une partie de vos clients ne connaît pas la ville. Ils préparent un séjour, cherchent un restaurant pour le soir ou un artisan pour une maison secondaire. Ils tapent leur question dans Google, regardent la carte, ou la posent directement à ChatGPT. Les établissements qui apparaissent dans ces réponses récupèrent la réservation ; les autres ne sont même pas comparés.
 
-**En bref :** je suis **consultant SEO et GEO**. Mon siège est à Laval, je travaille aussi depuis Rennes, et je me déplace **sans frais** à Saint-Malo et sur la Côte d'Émeraude. J'aide hôtels, gîtes, restaurants, commerces, artisans et entreprises de services à être trouvés sur Google, sur Google Maps et dans les réponses des IA. **Audit SEO et GEO de 800 à 2 500 €** selon la taille du site.
+**En bref :** je suis **consultant SEO et GEO**. Mon siège est à Laval, je travaille aussi depuis Rennes, et je me déplace **sans frais** à Saint-Malo et sur la Côte d'Émeraude. J'aide hôtels, gîtes, restaurants, commerces, artisans et entreprises de services à être trouvés sur Google, sur Google Maps et dans les réponses des IA. **Relevé de visibilité à 390 €, audit SEO et GEO à 1 500 €**. TVA non applicable, article 293 B du CGI.
 
 ## Qu'est-ce qui fait qu'un établissement malouin est recommandé ?
 
@@ -44,20 +44,21 @@ Les entreprises qui ne vivent pas du tourisme sont aussi concernées : négoce, 
 ## Comment se passe une mission à Saint-Malo ?
 
 1. **Diagnostic offert de 30 minutes**, en visio ou dans votre établissement.
-2. **Devis** clair avant toute intervention.
+2. **Proposition écrite** avec le périmètre et le prix ferme, avant toute intervention.
 3. **Audit**, puis **restitution sur place** : Saint-Malo est dans ma zone de déplacement sans frais.
 4. **Suivi** si vous le souhaitez, avec un point avant chaque saison.
 
 ## Combien ça coûte ?
 
-| Prestation | Tarif |
+| Prestation | Prix |
 |---|---|
-| Audit SEO et GEO | 800 à 2 500 € selon la taille du site |
-| Accompagnement mensuel | 500 à 2 000 € par mois |
-| Rédaction d'un article ou d'une page | 150 à 350 € |
-| Formation (pour vous ou votre équipe) | 300 € les 2 h, 500 € la demi-journée, 900 € la journée |
+| Relevé de visibilité | 390 € |
+| Audit SEO et GEO | 1 500 € |
+| Suivi SEO mensuel | 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé |
+| Google Ads | 600 € de mise en place, puis 350 € par mois jusqu'à 1 500 € de budget, 550 € par mois de 1 500 à 4 000 €, budget publicitaire en plus, payé directement à Google |
+| Formation SEO et GEO | 1 200 € la journée, groupe jusqu'à 6 personnes, dans vos locaux |
 
-Pas de frais de déplacement à Saint-Malo, Dinard et sur la Côte d'Émeraude.
+TVA non applicable, article 293 B du CGI. Pas de frais de déplacement à Saint-Malo, Dinard et sur la Côte d'Émeraude.
 
 ## Questions fréquentes
 

@@ -25,7 +25,7 @@ const data: FicheData = {
   nom: 'Pays de la Loire',
   h1: 'Consultant SEO en Pays de la Loire',
   resume:
-    "**Quel consultant SEO en Pays de la Loire ?** Je suis **consultant SEO et GEO, avec mon siège à Laval** et une présence à Rennes. J'interviens **sans frais à Laval, Mayenne et Château-Gontier**, et je me déplace à **Nantes, Saint-Nazaire, La Baule, Angers, Cholet, Saumur et Le Mans** pour les moments clés d'une mission, frais de déplacement en supplément. Relevé de visibilité 390 €, audit SEO et GEO 1 500 €, suivi mensuel 650 € ou 1 200 € par mois. TVA non applicable, article 293 B du CGI. Premier échange : un diagnostic offert de 30 minutes.",
+    "**Quel consultant SEO en Pays de la Loire ?** Je suis **consultant SEO et GEO, avec mon siège à Laval** et une présence à Rennes. J'interviens **sans frais à Laval, Mayenne et Château-Gontier**, et je me déplace à **Nantes, Saint-Nazaire, La Baule, Angers, Cholet, Saumur et Le Mans** pour les moments clés d'une mission, frais de déplacement en supplément. Relevé de visibilité 390 €, audit SEO et GEO 1 500 €, suivi mensuel 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI. Premier échange : un diagnostic offert de 30 minutes.",
   identite: [
     { label: 'Public', valeur: 'Entreprises ligériennes : PME industrielles et de services, e-commerce, cabinets' },
     { label: 'Prérequis', valeur: 'Un site en ligne' },
@@ -86,8 +86,8 @@ const data: FicheData = {
     offers: [
       offrePrix('Relevé de visibilité', 390),
       offrePrix('Audit SEO et GEO', 1500),
-      offreMensuelle('Suivi SEO mensuel, premier niveau', 650),
-      offreMensuelle('Suivi SEO mensuel, second niveau', 1200),
+      offreMensuelle('Suivi SEO mensuel, site vitrine local', 650),
+      offreMensuelle('Suivi SEO mensuel, site plus grand ou marché plus disputé', 1200),
     ],
   },
   dates: getContentDates([`app${PATH}/page.tsx`]),

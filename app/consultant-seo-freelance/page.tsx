@@ -8,7 +8,7 @@ const PATH = '/consultant-seo-freelance'
 const URL = `https://aurelienpage.fr${PATH}`
 const TITLE = 'Consultant SEO freelance : prix, déroulé, à distance'
 const DESCRIPTION =
-  "Consultant SEO freelance : audit à 1 500 €, suivi à 650 € ou 1 200 € par mois, sans engagement annuel. Un seul interlocuteur, sur place ou à distance."
+  "Consultant SEO freelance : audit à 1 500 €, suivi à 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé, sans engagement annuel. Un seul interlocuteur, sur place ou à distance."
 
 export const metadata: Metadata = {
   title: seoTitle(TITLE),
@@ -23,16 +23,16 @@ const data: FicheData = {
   nom: 'Consultant SEO freelance',
   h1: 'Consultant SEO freelance',
   resume:
-    "**Combien coûte un consultant SEO freelance ?** Chez moi : un **audit SEO et GEO à 1 500 €**, puis un **suivi mensuel à 650 € ou 1 200 € par mois**, sans contrat annuel imposé. Pour commencer plus petit : le relevé de visibilité à 390 €. Des prix fermes, connus d'avance. TVA non applicable, article 293 B du CGI. Basé entre Rennes et Laval, j'interviens sur place et à distance.",
+    "**Combien coûte un consultant SEO freelance ?** Chez moi : un **audit SEO et GEO à 1 500 €**, puis un **suivi mensuel à 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé**, sans contrat annuel imposé. Pour commencer plus petit : le relevé de visibilité à 390 €. Des prix fermes, connus d'avance. TVA non applicable, article 293 B du CGI. Basé entre Rennes et Laval, j'interviens sur place et à distance.",
   identite: [
     { label: 'Public', valeur: 'PME et ETI, e-commerce, médias, indépendants, agences qui ont besoin d’un renfort SEO' },
     { label: 'Prérequis', valeur: 'Un site en ligne. Pour le suivi mensuel : un audit SEO et GEO initial' },
-    { label: 'Durée', valeur: 'Audit : délai annoncé pendant le diagnostic. Suivi : mensuel, résiliable avec un préavis d’un mois' },
+    { label: 'Durée', valeur: 'Audit : délai annoncé pendant le diagnostic offert, avant tout engagement. Suivi : mensuel, résiliable avec un préavis d’un mois' },
     { label: 'Format', valeur: 'À distance (visioconférence, accès à vos outils), ou sur place à Rennes et à Laval sans frais ; plus loin, frais de déplacement en plus' },
     {
       label: 'Prix',
       valeur:
-        `**Relevé de visibilité : 390 €. Audit SEO et GEO : 1 500 €. Suivi mensuel : 650 € ou 1 200 € par mois.** Formation SEO et GEO : 1 200 € la journée. Google Ads : 600 € de mise en place, puis dès 350 € par mois, budget publicitaire en plus. ${TVA}`,
+        `**Relevé de visibilité : 390 €. Audit SEO et GEO : 1 500 €. Suivi mensuel : 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé.** Formation SEO et GEO : 1 200 € la journée. Google Ads : 600 € de mise en place, puis dès 350 € par mois, budget publicitaire en plus. ${TVA}`,
     },
     { label: 'Financement', valeur: FINANCEMENT_CONSEIL },
     {
@@ -57,7 +57,7 @@ const data: FicheData = {
     },
     {
       titre: 'Audit SEO et GEO',
-      duree: 'délai annoncé pendant le diagnostic',
+      duree: 'délai annoncé pendant le diagnostic offert',
       livrable: 'liste des blocages classés par priorité, carte des mots-clés, relevé de visibilité dans les IA',
       texte:
         "Exploration du site, indexation, Core Web Vitals, accès des robots de Google, de Bing et des IA ; requêtes qui comptent pour votre activité ; relevé de qui est cité par ChatGPT, Perplexity, Gemini et Google sur les questions de vos clients.",
@@ -90,7 +90,7 @@ const data: FicheData = {
   faq: [
     {
       q: 'Combien coûte un consultant SEO freelance ?',
-      a: "Chez moi, un audit SEO et GEO coûte 1 500 €, et un suivi mensuel 650 € ou 1 200 € par mois selon le niveau choisi. Le relevé de visibilité coûte 390 €. TVA non applicable, article 293 B du CGI. Ce sont mes prix, pas une moyenne du marché. Les repères plus larges sont dans [combien coûte une prestation SEO](/cout-prestation-seo).",
+      a: "Chez moi, un audit SEO et GEO coûte 1 500 €, et un suivi mensuel 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé. Le relevé de visibilité coûte 390 €. TVA non applicable, article 293 B du CGI. Ce sont mes prix, pas une moyenne du marché. Les repères plus larges sont dans [combien coûte une prestation SEO](/cout-prestation-seo).",
     },
     {
       q: 'Facturez-vous à la journée ou au projet ?',
@@ -131,8 +131,8 @@ const data: FicheData = {
     offers: [
       offrePrix('Relevé de visibilité', 390),
       offrePrix('Audit SEO et GEO', 1500),
-      offreMensuelle('Suivi SEO mensuel, premier niveau', 650),
-      offreMensuelle('Suivi SEO mensuel, second niveau', 1200),
+      offreMensuelle('Suivi SEO mensuel, site vitrine local', 650),
+      offreMensuelle('Suivi SEO mensuel, site plus grand ou marché plus disputé', 1200),
     ],
   },
   dates: getContentDates([`app${PATH}/page.tsx`]),

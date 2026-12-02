@@ -29,7 +29,7 @@ const data: OffreData = {
   etiquette: 'Référencement · Google et IA',
   h1: 'Consultant SEO freelance à Rennes',
   resume:
-    "Consultant SEO à Rennes, je réalise l'audit SEO et GEO de votre site pour 1 500 €, puis un suivi à 650 € ou 1 200 € par mois si vous le souhaitez. Le but : sortir quand un client tape votre métier et « Rennes » sur Google, ou pose la question à une IA. Premier échange : un diagnostic offert de 30 minutes.",
+    "Consultant SEO à Rennes, je réalise l'audit SEO et GEO de votre site pour 1 500 €, puis un suivi à 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé si vous le souhaitez. Le but : sortir quand un client tape votre métier et « Rennes » sur Google, ou pose la question à une IA. Premier échange : un diagnostic offert de 30 minutes.",
   secondaire: { href: '/contact?besoin=seo-geo#ecrire', label: 'Écrire en deux lignes' },
   presence:
     'Basé entre Rennes et Laval (siège à Laval, Mayenne). Rendez-vous dans vos locaux à Rennes et en Ille-et-Vilaine, sans frais de déplacement.',
@@ -41,7 +41,8 @@ const data: OffreData = {
           { label: 'Diagnostic', prix: 'Offert', detail: '30 minutes' },
           { label: 'Relevé de visibilité', prix: '390 €', detail: "déduit de l'audit commandé sous 30 jours" },
           { label: 'Audit SEO et GEO', prix: '1 500 €' },
-          { label: 'Accompagnement SEO mensuel', prix: '650 € ou 1 200 €', detail: 'par mois' },
+          { label: 'Suivi mensuel, site vitrine local', prix: '650 €', detail: 'par mois' },
+          { label: 'Suivi mensuel, site plus grand ou marché plus disputé', prix: '1 200 €', detail: 'par mois' },
         ],
       },
     ],
@@ -62,18 +63,17 @@ const data: OffreData = {
             '5 jours ouvrés',
             '390 €',
           ],
-          // À confirmer : délai de livraison de l'audit (« annoncé au diagnostic » en attendant)
           [
             '[Audit SEO et GEO](/prestations/consultant-seo-geo)',
             "Technique, contenus, mots-clés, présence locale, citations dans les IA, plan d'action classé. Restitution dans vos locaux ou en visio",
-            'annoncé au diagnostic',
+            'annoncé pendant le diagnostic offert, avant tout engagement',
             '1 500 €',
           ],
           [
             '[Accompagnement SEO mensuel](/accompagnement-seo)',
             'Mise en œuvre, contenus, fiche Google, relevé des IA, rapport et appel chaque mois',
             "chaque mois, préavis d'un mois",
-            '650 € ou 1 200 € par mois',
+            '650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé',
           ],
         ],
       },
@@ -156,8 +156,7 @@ const data: OffreData = {
         },
         {
           titre: 'Audit SEO et GEO',
-          // À confirmer : délai de l'audit (« délai annoncé pendant le diagnostic » en attendant)
-          duree: 'délai annoncé pendant le diagnostic',
+          duree: 'délai annoncé pendant le diagnostic offert',
           livrable: 'rapport, carte des recherches, relevé des IA',
           texte:
             'Exploration du site, indexation, vitesse, accès des robots de Google, de Bing et des IA ; recherches locales (« à Rennes », « en Ille-et-Vilaine ») ; fiche Google ; qui est cité par ChatGPT, Perplexity, Gemini et Google sur les questions de vos clients.',
@@ -205,7 +204,7 @@ const data: OffreData = {
   faq: [
     {
       q: 'Combien coûte un consultant SEO à Rennes ?',
-      a: "Chez moi, l'audit SEO et GEO coûte 1 500 € et le suivi mensuel 650 € ou 1 200 € par mois, sans engagement annuel. Le relevé de visibilité, à 390 €, permet de commencer plus petit. Les rendez-vous à Rennes et en Ille-et-Vilaine sont sans frais de déplacement. TVA non applicable, article 293 B du CGI. Ces prix sont les mêmes partout.",
+      a: "Chez moi, l'audit SEO et GEO coûte 1 500 € et le suivi mensuel 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé, sans engagement annuel. Le relevé de visibilité, à 390 €, permet de commencer plus petit. Les rendez-vous à Rennes et en Ille-et-Vilaine sont sans frais de déplacement. TVA non applicable, article 293 B du CGI. Ces prix sont les mêmes partout.",
     },
     {
       q: 'Quelle différence entre un consultant SEO et une agence SEO à Rennes ?',
@@ -233,7 +232,7 @@ const data: OffreData = {
     },
   ],
   liens: [
-    { href: '/accompagnement-seo', label: 'Accompagnement SEO mensuel : 650 € ou 1 200 € par mois' },
+    { href: '/accompagnement-seo', label: 'Accompagnement SEO mensuel : dès 650 € par mois' },
     { href: '/reponses/combien-coute-un-audit-seo', label: 'Combien coûte un audit SEO ?' },
     { href: '/consultant-geo-rennes', label: 'Consultant GEO à Rennes : être cité par ChatGPT et les IA' },
   ],
@@ -249,8 +248,8 @@ const data: OffreData = {
     offers: [
       offrePrix('Relevé de visibilité', 390),
       offrePrix('Audit SEO et GEO', 1500),
-      offreMensuelle('Accompagnement SEO mensuel, suivi local', 650),
-      offreMensuelle('Accompagnement SEO mensuel, suivi complet', 1200),
+      offreMensuelle('Suivi SEO mensuel, site vitrine local', 650),
+      offreMensuelle('Suivi SEO mensuel, site plus grand ou marché plus disputé', 1200),
     ],
   },
   noeuds: [rennesNode],

@@ -49,8 +49,8 @@ const PRESTATIONS: { icone: IconName; title: string; prix: string; pitch: string
   {
     icone: 'chart',
     title: 'Suivi SEO mensuel',
-    prix: '650 € ou 1 200 € par mois',
-    pitch: "Je fais le travail chaque mois : optimisations, contenus, suivi des positions et des citations dans les IA.",
+    prix: 'dès 650 € par mois',
+    pitch: "Je fais le travail chaque mois : optimisations, contenus, suivi des positions et des citations dans les IA. 650 € par mois pour un site vitrine local, 1 200 € par mois pour un site plus grand ou un marché plus disputé.",
     href: '/accompagnement-seo',
   },
   {
