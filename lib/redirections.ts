@@ -6,13 +6,31 @@ const REDIRECTIONS: Record<string, string> = Object.fromEntries(
   Object.entries(table as Record<string, string>).filter(([source]) => source.startsWith('/')),
 )
 
+const sansBarre = (chemin: string) => (chemin.length > 1 ? chemin.replace(/\/$/, '') : chemin)
+
 export function estRedirige(href: string): boolean {
-  return href.split(/[?#]/)[0].replace(/\/$/, '') in REDIRECTIONS
+  return sansBarre(href.split(/[?#]/)[0]) in REDIRECTIONS
 }
 
-/** Adresse finale d'un lien interne : suit la redirection si la page a été fusionnée. */
+/** Destination finale d'un chemin redirigé : suit toutes les redirections (garde contre les boucles). */
+function cibleFinale(chemin: string): string | undefined {
+  const vus = new Set<string>()
+  let courant = sansBarre(chemin)
+  let cible: string | undefined
+  while (courant in REDIRECTIONS) {
+    if (vus.has(courant)) return undefined // boucle : on laisse le lien tel quel
+    vus.add(courant)
+    cible = REDIRECTIONS[courant]
+    if (!cible.startsWith('/')) break // destination externe (Audiaa)
+    courant = sansBarre(cible)
+  }
+  return cible
+}
+
+/** Adresse finale d'un lien interne : suit la redirection, jusqu'à la page finale, si la page a été fusionnée. */
 export function lienFinal(href: string): string {
   const [chemin, reste = ''] = href.split(/(?=[?#])/)
-  const cible = REDIRECTIONS[chemin.replace(/\/$/, '')]
+  if (!chemin.startsWith('/')) return href
+  const cible = cibleFinale(chemin)
   return cible ? cible + reste : href
 }

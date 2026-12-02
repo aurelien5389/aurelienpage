@@ -14,7 +14,7 @@ Vous avez compris l'enjeu : vos clients posent leurs questions à ChatGPT, Perpl
 
 Objectif : supprimer tout ce qui empêche les IA de trouver et de lire vos pages. C'est la semaine qui a le plus d'effet pour le moins d'effort.
 
-1. **Robots.txt.** Vérifiez qu'OAI-SearchBot, Claude-SearchBot et PerplexityBot ne sont pas bloqués. Un robot de recherche bloqué, c'est une IA qui ne peut pas vous citer ([OpenAI](https://developers.openai.com/api/docs/bots)). Modèles prêts à copier : [référentiel des robots d'IA](/ressources/robots-ia).
+1. **Robots.txt.** Vérifiez qu'OAI-SearchBot, Claude-SearchBot et PerplexityBot ne sont pas bloqués. Un robot de recherche bloqué, c'est une IA qui ne peut pas vous citer ([OpenAI](https://developers.openai.com/api/docs/bots)). Le rôle de chaque robot : [quels robots d'IA explorent mon site ?](/reponses/robots-ia-faut-il-les-bloquer).
 2. **Pare-feu et CDN.** Demandez à votre hébergeur si une protection anti-robots filtre ces visiteurs ; OpenAI et Perplexity publient leurs adresses IP pour les autoriser.
 3. **Bing.** Inscrivez le site sur Bing Webmaster Tools par import depuis la Search Console ([Bing](https://blogs.bing.com/webmaster/september-2019/Import-sites-from-Search-Console-to-Bing-Webmaster-Tools)) et soumettez le sitemap.
 4. **Texte lisible.** Affichez le code source de vos pages clés : la réponse, les prix et la FAQ doivent y figurer en texte.
@@ -27,7 +27,7 @@ Objectif : savoir précisément sur quelles questions vous voulez être cité, e
 
 1. **Listez 20 questions** que vos clients posent avant d'acheter : choix d'un prestataire, prix, comparaison, définition. Des exemples par métier sont dans [les questions à suivre, secteur par secteur](/ressources/questions-geo-par-secteur).
 2. **Associez une page** de votre site à chaque question. Les questions sans page sont notées à part.
-3. **Faites le premier relevé** : chaque question posée à ChatGPT avec recherche, Perplexity, Claude, Gemini, et les AI Overviews de Google. Notez qui est cité. Utilisez le [modèle de relevé GEO](/ressources/modele-releve-geo).
+3. **Faites le premier relevé** : chaque question posée à ChatGPT avec recherche, Perplexity, Claude, Gemini, et les AI Overviews de Google. Notez qui est cité. Utilisez le [modèle de relevé GEO](/blog/mesurer-visibilite-geo).
 4. **Calculez votre part de voix** de départ : réponses qui vous citent sur réponses qui affichent des sources.
 
 **Livrable de la semaine :** la liste de questions, le premier relevé, la part de voix de départ.
@@ -36,7 +36,7 @@ Objectif : savoir précisément sur quelles questions vous voulez être cité, e
 
 Objectif : reprendre les cinq pages qui comptent le plus, celles des questions de choix et de prix.
 
-Pour chacune, appliquez le [gabarit de page que les IA peuvent citer](/ressources/gabarit-page-reponse) :
+Pour chacune, appliquez la structure du [guide pour structurer un contenu GEO](/blog/structurer-contenu-geo) :
 
 - **La réponse en tête**, en 40 à 60 mots qui se comprennent seuls.
 - **Des intertitres en questions**, chacun suivi d'une phrase-réponse.
@@ -54,7 +54,7 @@ Objectif : travailler les sources tierces et installer un suivi qui dure.
 1. **Relisez votre relevé** : quels sites sont cités à votre place ? Annuaires, comparatifs, médias, forums.
 2. **Demandez à figurer** dans les annuaires et comparatifs pertinents, avec une fiche exacte. Mettez à jour votre fiche Google Business Profile si vous avez une clientèle locale : Google indique que des informations complètes et exactes aident à apparaître dans les résultats locaux ([Google](https://support.google.com/business/answer/7091?hl=fr)).
 3. **Harmonisez votre identité** : même nom, même description, mêmes coordonnées sur votre site, LinkedIn et les annuaires.
-4. **Installez la mesure** : un canal IA dans Google Analytics 4 ([voir comment](/reponses/trafic-ia-google-analytics-4)) et une date fixe chaque mois pour refaire le relevé.
+4. **Installez la mesure** : un canal IA dans Google Analytics 4 ([voir comment](/blog/mesurer-visibilite-geo)) et une date fixe chaque mois pour refaire le relevé.
 
 **Livrable de la semaine :** liste des sites tiers contactés, mesure en place, date du prochain relevé.
 

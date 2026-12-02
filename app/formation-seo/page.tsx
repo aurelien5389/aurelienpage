@@ -212,6 +212,10 @@ const data: OffreData = {
       a: "Pas les miennes. Le CPF exige une formation qui mène à une certification enregistrée, et un OPCO ne finance que des organismes qui ont la certification qualité Qualiopi (articles L6323-6 et L6316-1 du Code du travail). Je n'ai pas cette certification à ce jour. L'entreprise paie la formation sur son propre budget, comme une prestation.",
     },
     {
+      q: 'Comment vérifier une formation avant de compter sur un financement ?',
+      a: "Posez trois questions à l'organisme, et demandez des preuves écrites. Est-il certifié Qualiopi ? Demandez le certificat et sa date de validité : sans lui, ni OPCO ni CPF. La formation prépare-t-elle à une certification enregistrée ? Demandez son intitulé et son numéro au répertoire : sans elle, pas de CPF. Enfin, interrogez votre OPCO : chacun fixe ses propres règles de prise en charge (montants, publics, durées). Faites ces vérifications avant de signer : un refus après la formation laisse la facture à l'entreprise.",
+    },
+    {
       q: 'Quelle formation SEO suivre à Rennes ou à Laval ?',
       a: "Une formation qui travaille sur votre propre site, avec un formateur qui pratique le SEO. Je viens dans vos locaux à Rennes, à Laval ou ailleurs en Ille-et-Vilaine et en Mayenne, sans frais de déplacement. La journée coûte 890 € pour un groupe jusqu'à 6 personnes, et vous repartez avec une liste d'actions classées pour votre site.",
     },

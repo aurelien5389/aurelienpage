@@ -33,7 +33,7 @@ Ce que j'observe sur les sites que je suis : un site neuf ou peu exploré met pl
 
 Deux pièges fréquents : juger trop tôt, au bout de quelques jours, et attribuer une hausse à la dernière action alors qu'elle vient d'une autre. Notez la date de chaque modification : c'est ce qui permet ensuite de relier une évolution à sa cause.
 
-Pour la visibilité dans les IA, le délai dépend d'autres facteurs. Voir [combien de temps pour être cité par ChatGPT](/reponses/combien-de-temps-pour-etre-cite-par-chatgpt).`,
+Pour la visibilité dans les IA, le délai dépend d'autres facteurs. Voir [comment être cité par ChatGPT et Perplexity](/reponses/comment-etre-cite-par-chatgpt-et-perplexity).`,
     },
   ],
   tableau: {
@@ -67,7 +67,7 @@ Pour la visibilité dans les IA, le délai dépend d'autres facteurs. Voir [comb
       a: "Pas forcément. Les IA cherchent au moment de la question, donc une page bien explorée peut être reprise rapidement. Mais elles s'appuient sur les mêmes index que la recherche classique : sans exploration ni indexation, il n'y a rien à citer. Les deux avancent ensemble.",
     },
   ],
-  voirAussi: ['combien-de-temps-pour-etre-cite-par-chatgpt', 'difference-seo-geo', 'part-de-voix-dans-les-ia'],
+  voirAussi: ['comment-etre-cite-par-chatgpt-et-perplexity', 'difference-seo-geo', 'part-de-voix-dans-les-ia'],
   publie: '2026-10-04',
 }
 

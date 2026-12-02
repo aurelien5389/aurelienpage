@@ -94,6 +94,6 @@ Trois règles, tirées de ce que j'observe sur les sites que je suis :
 
 1. **Choisissez-en 20 à 30**, avec au moins dix questions de choix et de prix.
 2. **Associez chaque question à une page** de votre site. Une question sans page, c'est une page à créer.
-3. **Faites un premier relevé** sur ChatGPT, Perplexity, Claude, Gemini et les AI Overviews, puis un par mois. Le calcul de la part de voix est expliqué dans le [modèle de relevé](/ressources/modele-releve-geo) et dans [qu'est-ce que la part de voix dans les IA](/reponses/part-de-voix-dans-les-ia).
+3. **Faites un premier relevé** sur ChatGPT, Perplexity, Claude, Gemini et les AI Overviews, puis un par mois. Le calcul de la part de voix est expliqué dans le [modèle de relevé](/blog/mesurer-visibilite-geo) et dans [qu'est-ce que la part de voix dans les IA](/reponses/part-de-voix-dans-les-ia).
 
 Le [plan GEO en 30 jours](/ressources/plan-geo-30-jours) place ce travail en semaine 2. Si vous voulez que je construise et suive cette liste avec vous, c'est la première étape de l'[audit GEO](/prestations/audit-geo).

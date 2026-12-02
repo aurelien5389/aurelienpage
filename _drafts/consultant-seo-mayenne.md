@@ -66,7 +66,7 @@ TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : c
 Oui, sans frais, dans tout le nord du département. Le diagnostic et la restitution peuvent se faire chez vous ; le reste du travail se fait à distance.
 
 **Ma fiche Google suffit-elle, sans site ?**
-Pour la carte Google, elle fait beaucoup. Pour les IA, non : elles s'appuient sur des pages, et une fiche seule leur donne peu de matière. Un site court et précis reste un atout. Le [guide du SEO local](/blog/seo-local-google-my-business) détaille la fiche.
+Pour la carte Google, elle fait beaucoup. Pour les IA, non : elles s'appuient sur des pages, et une fiche seule leur donne peu de matière. Un site court et précis reste un atout. Le [guide du SEO local](/blog/entreprise-locale-recommandee-par-ia) détaille la fiche.
 
 **Mon activité est saisonnière : quand commencer ?**
 Avant la saison, pas pendant. Les corrections de fiche se voient en quelques semaines, les pages et la notoriété se construisent sur des mois. Les délais habituels sont dans [combien de temps pour avoir des résultats en SEO](/reponses/combien-de-temps-resultats-seo).

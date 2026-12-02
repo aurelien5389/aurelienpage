@@ -1,4 +1,4 @@
-// Zones d'intervention : page mère /zones-intervention, une page par région, les pages villes dessous.
+// Zones d'intervention : une page par région, les pages villes dessous.
 // Modalités validées par Aurélien : siège à Laval, présent à Rennes. Sans frais à Laval, Rennes et
 // dans leurs environs, avec frais de déplacement ailleurs dans le Grand Ouest, à distance ailleurs
 // (déplacement ponctuel possible, frais facturés en plus, au réel).
@@ -22,10 +22,15 @@ export interface Region {
   /** Libellé de lien */
   label: string
   villes: Ville[]
+  /** Villes desservies sans page propre (citées dans les données structurées de la page régionale) */
+  villesSansPage?: string[]
 }
 
-export const ZONES_PATH = '/zones-intervention'
+// La page /zones-intervention est redirigée vers /consultant-seo-a-distance (refonte 2027, lot 3).
+export const ZONES_PATH = '/consultant-seo-a-distance'
 
+// Seules les villes qui ont leur propre page sont listées dans « villes ». Les autres villes desservies
+// (pages redirigées vers la page régionale au lot 3) restent nommées dans « villesSansPage ».
 const REGIONS_DECLAREES: Region[] = [
   {
     id: 'bretagne',
@@ -36,34 +41,21 @@ const REGIONS_DECLAREES: Region[] = [
       { slug: 'rennes', nom: 'Rennes', modalite: 'sans-frais' },
       { slug: 'saint-malo', nom: 'Saint-Malo', modalite: 'sans-frais' },
       { slug: 'dinard', nom: 'Dinard', modalite: 'sans-frais' },
-      { slug: 'cancale', nom: 'Cancale', modalite: 'sans-frais' },
-      { slug: 'dinan', nom: 'Dinan', modalite: 'sans-frais' },
       { slug: 'vitre', nom: 'Vitré', modalite: 'sans-frais' },
       { slug: 'fougeres', nom: 'Fougères', modalite: 'sans-frais' },
-      { slug: 'saint-brieuc', nom: 'Saint-Brieuc', modalite: 'deplacement' },
-      { slug: 'lannion', nom: 'Lannion', modalite: 'deplacement' },
-      { slug: 'vannes', nom: 'Vannes', modalite: 'deplacement' },
-      { slug: 'lorient', nom: 'Lorient', modalite: 'deplacement' },
-      { slug: 'quimper', nom: 'Quimper', modalite: 'deplacement' },
-      { slug: 'brest', nom: 'Brest', modalite: 'deplacement' },
     ],
+    villesSansPage: ['Cancale', 'Dinan', 'Saint-Brieuc', 'Lannion', 'Vannes', 'Lorient', 'Quimper', 'Brest'],
   },
   {
+    // La page régionale /consultant-seo-pays-de-la-loire est redirigée vers Laval (lot 3)
     id: 'pays-de-la-loire',
-    path: '/consultant-seo-pays-de-la-loire',
+    path: '/consultant-seo-laval',
     nom: 'Pays de la Loire',
-    label: 'Consultant SEO en Pays de la Loire',
+    label: 'Consultant SEO à Laval et en Mayenne',
     villes: [
       { slug: 'laval', nom: 'Laval', modalite: 'sans-frais' },
       { slug: 'mayenne', nom: 'Mayenne', modalite: 'sans-frais' },
       { slug: 'chateau-gontier', nom: 'Château-Gontier', modalite: 'sans-frais' },
-      { slug: 'nantes', nom: 'Nantes', modalite: 'deplacement' },
-      { slug: 'saint-nazaire', nom: 'Saint-Nazaire', modalite: 'deplacement' },
-      { slug: 'la-baule', nom: 'La Baule', modalite: 'deplacement' },
-      { slug: 'angers', nom: 'Angers', modalite: 'deplacement' },
-      { slug: 'cholet', nom: 'Cholet', modalite: 'deplacement' },
-      { slug: 'saumur', nom: 'Saumur', modalite: 'deplacement' },
-      { slug: 'le-mans', nom: 'Le Mans', modalite: 'deplacement' },
     ],
   },
   {
@@ -73,7 +65,6 @@ const REGIONS_DECLAREES: Region[] = [
     label: 'Consultant SEO à distance, partout en France',
     villes: [
       { slug: 'bordeaux', nom: 'Bordeaux', modalite: 'distance' },
-      { slug: 'caen', nom: 'Caen', modalite: 'distance' },
     ],
   },
 ]
@@ -134,29 +125,14 @@ export function modaliteTexte(ville: Ville): string {
 /** Villes voisines affichées sur chaque page ville (maillage de proximité). Laval et Rennes,
  *  les deux bases, reviennent souvent : ce sont les pages à faire monter en priorité. */
 export const VOISINS: Record<string, string[]> = {
-  laval: ['mayenne', 'chateau-gontier', 'vitre', 'rennes', 'le-mans', 'angers'],
-  mayenne: ['laval', 'chateau-gontier', 'fougeres', 'le-mans'],
-  'chateau-gontier': ['laval', 'mayenne', 'angers', 'vitre'],
-  rennes: ['laval', 'vitre', 'fougeres', 'saint-malo', 'nantes', 'vannes'],
+  laval: ['mayenne', 'chateau-gontier', 'vitre', 'rennes'],
+  mayenne: ['laval', 'chateau-gontier', 'fougeres'],
+  'chateau-gontier': ['laval', 'mayenne', 'vitre'],
+  rennes: ['laval', 'vitre', 'fougeres', 'saint-malo'],
   vitre: ['rennes', 'laval', 'fougeres', 'chateau-gontier'],
   fougeres: ['rennes', 'vitre', 'laval', 'mayenne'],
-  'saint-malo': ['dinard', 'cancale', 'dinan', 'rennes'],
-  dinard: ['saint-malo', 'dinan', 'cancale', 'rennes'],
-  cancale: ['saint-malo', 'dinard', 'dinan', 'rennes'],
-  dinan: ['dinard', 'saint-malo', 'saint-brieuc', 'rennes'],
-  'saint-brieuc': ['lannion', 'dinan', 'rennes', 'brest'],
-  lannion: ['saint-brieuc', 'brest', 'dinan', 'rennes'],
-  brest: ['quimper', 'lannion', 'lorient', 'rennes'],
-  quimper: ['brest', 'lorient', 'vannes', 'rennes'],
-  lorient: ['vannes', 'quimper', 'brest', 'rennes'],
-  vannes: ['lorient', 'rennes', 'nantes', 'saint-nazaire'],
-  nantes: ['saint-nazaire', 'la-baule', 'angers', 'cholet', 'rennes', 'laval'],
-  'saint-nazaire': ['la-baule', 'nantes', 'vannes', 'rennes'],
-  'la-baule': ['saint-nazaire', 'nantes', 'vannes', 'dinard'],
-  angers: ['saumur', 'cholet', 'chateau-gontier', 'laval', 'nantes', 'le-mans'],
-  cholet: ['angers', 'nantes', 'saumur', 'laval'],
-  saumur: ['angers', 'cholet', 'le-mans', 'laval'],
-  'le-mans': ['laval', 'angers', 'mayenne', 'saumur'],
+  'saint-malo': ['dinard', 'rennes'],
+  dinard: ['saint-malo', 'rennes'],
 }
 
 /** Liens « Consultant SEO à … » vers les villes voisines d'une ville */

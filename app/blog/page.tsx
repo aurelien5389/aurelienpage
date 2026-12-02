@@ -46,7 +46,7 @@ const DOSSIERS: Dossier[] = [
     titre: 'Être trouvé dans sa ville',
     articles: [
       { href: '/blog/entreprise-locale-recommandee-par-ia', label: 'Comment être trouvé sur Google Maps et cité par les IA ?' },
-      { href: '/blog/entreprise-absente-google-chatgpt', label: "Pourquoi mon entreprise n'apparaît pas sur Google ?" },
+      { href: '/blog/entreprise-absente-google-chatgpt', label: "Pourquoi mon entreprise n'apparaît pas sur Google ni dans ChatGPT ?" },
       { href: '/reponses/combien-de-temps-resultats-seo', label: 'Combien de temps pour voir les résultats du SEO ?' },
       { href: '/pourquoi-consultant-seo', label: 'Consultant SEO ou agence : comment choisir ?' },
     ],

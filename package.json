@@ -9,7 +9,8 @@
     "start": "next start",
     "lint": "next lint",
     "dates": "node scripts/gen-content-dates.mjs",
-    "indexnow": "node scripts/indexnow.mjs"
+    "indexnow": "node scripts/indexnow.mjs",
+    "test:redirections": "node scripts/test-redirections.mjs"
   },
   "dependencies": {
     "next": "14.2.35",

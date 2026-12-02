@@ -35,7 +35,7 @@ const r: Reponse = {
 - **OpenAI** : OAI-SearchBot fait apparaître les sites dans la recherche de ChatGPT ; ChatGPT-User visite une page à la demande d'un utilisateur ; GPTBot collecte des pages pour l'entraînement des modèles ([OpenAI](${S.openai.href})).
 - **Anthropic** : Claude-SearchBot sert à la qualité des résultats de recherche de Claude ; Claude-User visite une page quand un utilisateur pose une question ; ClaudeBot collecte du contenu qui peut servir à l'entraînement ([Anthropic](${S.anthropic.href})).
 - **Perplexity** : PerplexityBot fait apparaître et lie les sites dans les résultats, et Perplexity précise qu'il ne sert pas à entraîner des modèles ; Perplexity-User visite une page à la demande d'un utilisateur ([Perplexity](${S.perplexity.href})).
-- **Google** : pas de robot dédié. **Google-Extended** est un simple jeton du robots.txt. Il contrôle l'usage de vos pages pour entraîner les modèles Gemini et pour l'ancrage des réponses de Gemini ; il n'a aucun effet sur l'inclusion ni le classement dans Google Search ([Google](${S.googleCrawlers.href})).
+- **Google** : pas de robot dédié. Googlebot explore pour la recherche, AI Overviews et AI Mode compris ([Google Search Central](${S.googleIa.href})). **Google-Extended** est un simple jeton du robots.txt, sans user-agent propre : il n'apparaît jamais dans vos journaux. Il contrôle l'usage de vos pages pour entraîner les modèles Gemini et pour l'ancrage des réponses de Gemini ; il n'a aucun effet sur l'inclusion ni le classement dans Google Search ([Google](${S.googleCrawlers.href})).
 - **Bing** : Bingbot explore pour Bing, et donc pour Copilot ([Bing](${S.bingCrawlers.href})).`,
     },
     {
@@ -54,7 +54,24 @@ Mon conseil pour un site d'entreprise qui cherche des clients : tout autoriser. 
 
 ${EXEMPLE_ROBOTS}
 
-Trois limites à connaître. Les robots qui agissent pour un utilisateur ne suivent pas toujours le robots.txt : OpenAI indique que ses règles « peuvent ne pas s'appliquer » à ChatGPT-User, et Perplexity que Perplexity-User les ignore en général ([OpenAI](${S.openai.href}), [Perplexity](${S.perplexity.href})). Anthropic prévient que le blocage par adresse IP peut ne pas fonctionner de façon fiable ([Anthropic](${S.anthropic.href})). Enfin, vérifiez le pare-feu de votre hébergeur : ce que j'observe sur les sites que je suis, c'est qu'une protection anti-robots peut bloquer ces visiteurs sans que le robots.txt y soit pour rien.`,
+Trois limites à connaître. Les robots qui agissent pour un utilisateur ne suivent pas toujours le robots.txt : OpenAI indique que ses règles « peuvent ne pas s'appliquer » à ChatGPT-User, et Perplexity que Perplexity-User les ignore en général ([OpenAI](${S.openai.href}), [Perplexity](${S.perplexity.href})). Anthropic prévient que le blocage par adresse IP peut ne pas fonctionner de façon fiable ([Anthropic](${S.anthropic.href})). Enfin, vérifiez le pare-feu de votre hébergeur : ce que j'observe sur les sites que je suis, c'est qu'une protection anti-robots peut bloquer ces visiteurs sans que le robots.txt y soit pour rien.
+
+Pour tout bloquer, passez les six robots de l'exemple en Disallow : le site disparaît alors des réponses de ChatGPT, de Claude et de Perplexity. Ne bloquez jamais Googlebot, qui vous retirerait de Google entier.
+
+Après chaque modification, quatre contrôles :
+
+1. **Le fichier est en ligne** à l'adresse votre-site.fr/robots.txt, un fichier par sous-domaine ([Anthropic](${S.anthropic.href})).
+2. **Le pare-feu ou le CDN laisse passer les robots autorisés.** OpenAI et Perplexity publient leurs plages d'adresses IP pour les mettre en liste blanche ([OpenAI](${S.openai.href}), [Perplexity](${S.perplexity.href})).
+3. **Le délai.** OpenAI indique environ 24 heures pour qu'un changement du robots.txt s'applique à ses robots ([OpenAI](${S.openai.href})).
+4. **Vos journaux de serveur** montrent des visites des robots autorisés dans les semaines qui suivent.`,
+    },
+    {
+      h2: 'Faut-il aussi créer un fichier llms.txt ?',
+      corps: `Ce n'est pas nécessaire. Le llms.txt est un fichier Markdown placé à la racine du site, qui le résume pour les modèles de langage ; son site officiel le présente comme **une proposition**, pas un standard ([llmstxt.org](${S.llmstxt.href})). Il ne contrôle pas l'accès des robots : c'est le rôle du robots.txt.
+
+Google écrit qu'aucun fichier texte pour l'IA ni balisage particulier n'est requis pour ses fonctionnalités IA ([Google Search Central](${S.googleIa.href})). OpenAI, Anthropic et Perplexity documentent le robots.txt, pas le llms.txt ([OpenAI](${S.openai.href}), [Anthropic](${S.anthropic.href}), [Perplexity](${S.perplexity.href})). Je n'y ai trouvé aucune mention d'une lecture de ce fichier par leurs moteurs.
+
+Le créer coûte peu et ne présente pas de risque connu ; j'en publie un sur ce site. Mais il passe après l'accès des robots, l'indexation par Google et Bing, et des pages qui répondent clairement.`,
     },
   ],
   tableau: {
@@ -68,11 +85,13 @@ Trois limites à connaître. Les robots qui agissent pour un utilisateur ne suiv
       ['Claude-User', 'Anthropic', 'Visite à la demande d’un utilisateur', 'Non'],
       ['ClaudeBot', 'Anthropic', 'Collecte pouvant servir à l’entraînement', 'Au choix'],
       ['PerplexityBot', 'Perplexity', 'Résultats de Perplexity (pas d’entraînement)', 'Non, si vous voulez être cité'],
+      ['Perplexity-User', 'Perplexity', 'Visite à la demande d’un utilisateur', 'Non (ignore en général le robots.txt)'],
+      ['Googlebot', 'Google', 'Recherche Google, AI Overviews et AI Mode compris', 'Non : vous sortiriez de Google'],
       ['Google-Extended', 'Google', 'Entraînement et ancrage de Gemini (jeton robots.txt)', 'Au choix, effet sur Gemini'],
       ['Bingbot', 'Microsoft', 'Index de Bing, utilisé par Copilot', 'Non'],
     ],
   },
-  sources: [S.openai, S.anthropic, S.perplexity, S.googleCrawlers, S.bingCrawlers, S.bingChat],
+  sources: [S.openai, S.anthropic, S.perplexity, S.googleCrawlers, S.googleIa, S.bingCrawlers, S.bingChat, S.llmstxt],
   fiche: {
     href: '/prestations/audit-geo',
     label: 'Audit GEO',
@@ -90,10 +109,18 @@ Trois limites à connaître. Les robots qui agissent pour un utilisateur ne suiv
     },
     {
       q: 'Comment savoir si ces robots visitent mon site ?',
-      a: "Dans les journaux de votre serveur ou de votre hébergeur : chaque visite indique le nom du robot. Une analyse de logs montre lesquels passent, à quelle fréquence et sur quelles pages.",
+      a: "Dans les journaux de votre serveur ou de votre hébergeur : chaque visite indique le nom du robot. Une analyse de logs montre lesquels passent, à quelle fréquence et sur quelles pages. Seul Google-Extended n'y apparaît jamais, puisque c'est un jeton et non un robot.",
+    },
+    {
+      q: 'Faut-il lister les robots d’IA si mon robots.txt autorise déjà tout ?',
+      a: "Ce n'est pas obligatoire : une règle générale qui autorise tout s'applique aussi à eux. Les lister rend votre choix explicite et évite qu'une règle ajoutée plus tard les bloque par erreur.",
+    },
+    {
+      q: 'llms.txt remplace-t-il robots.txt ?',
+      a: `Non. Le robots.txt indique aux robots ce qu'ils ont le droit d'explorer, et c'est lui que les éditeurs d'IA documentent ([OpenAI](${S.openai.href})). Le llms.txt propose seulement un résumé du site ([llmstxt.org](${S.llmstxt.href})).`,
     },
   ],
-  voirAussi: ['comment-etre-cite-par-chatgpt-et-perplexity', 'faut-il-creer-un-fichier-llms-txt', 'qu-est-ce-que-le-geo'],
+  voirAussi: ['comment-etre-cite-par-chatgpt-et-perplexity', 'donnees-structurees-ia', 'qu-est-ce-que-le-geo'],
   publie: '2026-10-04',
 }
 

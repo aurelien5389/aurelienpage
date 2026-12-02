@@ -42,7 +42,7 @@ Création d'une architecture thématique cohérente. Articles de blog, pages de 
 Construction d'un profil de liens thématisé, partnerships avec médias bordelais, relations avec influenceurs sectoriels, guest posts pertinents. Du vrai netlinking, pas du spam de PBN.
 
 ### GEO & IA Search, Mon différenciant 2026
-Positionnement spécifique dans les AI Overviews, stratégie pour Perplexity et autres moteurs génératifs, visibilité augmentée. C'est là que 30-40% de vos clients potentiels cherchent en 2026. [Découvrir GEO & IA Search](/blog/geo-ia-search-ai-overviews)
+Positionnement spécifique dans les AI Overviews, stratégie pour Perplexity et autres moteurs génératifs, visibilité augmentée. C'est là que 30-40% de vos clients potentiels cherchent en 2026. [Découvrir GEO & IA Search](/blog/ia-search-moteurs-reponses)
 
 ## Consultant freelance vs. agence SEO : pourquoi la différence compte
 
@@ -79,7 +79,7 @@ Depuis 2025, les AI Overviews et Perplexity transforment la recherche. Pour une 
 - Devancent les agences nationales qui ne comprennent pas encore la GEO
 - Captent des leads qualifiés issus de la recherche augmentée
 
-La plupart de vos concurrents ignorent la GEO. C'est votre avantage compétitif. [En savoir plus sur la GEO et IA Search](/blog/geo-ia-search-ai-overviews)
+La plupart de vos concurrents ignorent la GEO. C'est votre avantage compétitif. [En savoir plus sur la GEO et IA Search](/blog/ia-search-moteurs-reponses)
 
 ## Ma méthode de travail
 

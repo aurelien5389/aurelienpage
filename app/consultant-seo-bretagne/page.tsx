@@ -15,7 +15,9 @@ export const metadata = lieuMetadata(
   'Consultant SEO et GEO présent à Rennes, en déplacement dans toute la Bretagne. Mêmes prix partout, affichés. Diagnostic offert de 30 minutes en visio.',
 )
 
-const villesBretagne = (REGIONS.find((r) => r.id === 'bretagne')?.villes ?? []).map((v) => ville(v.nom))
+const BRETAGNE = REGIONS.find((r) => r.id === 'bretagne')
+// Toutes les villes desservies, y compris celles dont la page est redirigée ici (Brest, Vannes…)
+const villesBretagne = [...(BRETAGNE?.villes ?? []).map((v) => v.nom), ...(BRETAGNE?.villesSansPage ?? [])].map((nom) => ville(nom))
 
 const data: OffreData = {
   path: PATH,

@@ -3,6 +3,7 @@ import { seoTitle } from '@/lib/titles'
 import { notFound } from 'next/navigation'
 import ReponseLayout from '@/components/ReponseLayout'
 import { REPONSES, getReponse, reponseLien, reponseDates } from '@/lib/reponses'
+import { estRedirige } from '@/lib/redirections'
 import type { Lien } from '@/lib/reponses/types'
 
 interface Props {
@@ -29,6 +30,7 @@ export function generateMetadata({ params }: Props): Metadata {
 export default function ReponsePage({ params }: Props) {
   const r = getReponse(params.slug)
   if (!r) notFound()
-  const voirAussi = (r.voirAussi ?? []).map(reponseLien).filter((l): l is Lien => Boolean(l))
+  // Jamais de lien vers une réponse fusionnée (redirigée au lot 3)
+  const voirAussi = (r.voirAussi ?? []).map(reponseLien).filter((l): l is Lien => Boolean(l) && !estRedirige((l as Lien).href))
   return <ReponseLayout r={r} dates={reponseDates(r)} voirAussi={voirAussi} />
 }

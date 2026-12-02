@@ -5,7 +5,8 @@ import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import JsonLd from '@/components/JsonLd'
 import { renderInline } from '@/components/MarkdownRenderer'
-import { REPONSES, THEMES } from '@/lib/reponses'
+import { REPONSES as TOUTES, THEMES } from '@/lib/reponses'
+import { estRedirige } from '@/lib/redirections'
 import { SITE_URL, breadcrumbSchema, pageGraph } from '@/lib/schema'
 import styles from './page.module.css'
 
@@ -19,6 +20,9 @@ export const metadata: Metadata = {
   alternates: { canonical: `${SITE_URL}/reponses` },
   openGraph: { title: seoTitle(TITLE), description: DESCRIPTION, url: `${SITE_URL}/reponses` },
 }
+
+// Les réponses fusionnées au lot 3 gardent leur fichier source mais sont redirigées : jamais listées
+const REPONSES = TOUTES.filter((r) => !estRedirige(`/reponses/${r.slug}`))
 
 export default function ReponsesIndex() {
   const itemList = {

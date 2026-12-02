@@ -75,6 +75,7 @@ const data: OffreData = {
       titre: 'Combien de mots doit faire un article SEO ?',
       paragraphes: [
         `Aucun nombre fixe. Google le dit dans ses conseils aux rédacteurs : il n'a pas de nombre de mots préféré, et écrire pour atteindre un nombre de mots est un mauvais signe ([Google Search Central](${GOOGLE_CONTENU_UTILE})). Un article doit répondre complètement à sa question, puis s'arrêter. Une définition tient en 300 mots ; un guide de méthode peut en demander 2 000.`,
+        "Pour savoir si un texte est trop court ou trop long, regardez le lecteur, pas le compteur. **Trop court** : la page reçoit des impressions dans la Search Console mais peu de clics, ou il manque un exemple, une étape, une source. **Trop long** : la réponse arrive tard, noyée dans l'introduction. Les IA, elles, reprennent des passages : ce que j'observe sur les sites que je suis, c'est qu'un texte long et dilué est moins cité qu'un texte qui répond net en tête, puis développe.",
       ],
     },
     {
@@ -83,9 +84,11 @@ const data: OffreData = {
       titre: 'Comment choisir les sujets à écrire ?',
       liste: [
         "**Partir des questions de vos clients** : celles qu'ils posent au téléphone, en rendez-vous, aux IA.",
+        "**Couvrir les étapes de la décision** : comprendre (« qu'est-ce que… »), comparer (« quelle différence entre… »), décider (« combien coûte… », « qui choisir à… »). Les pages proches de la décision passent avant les articles de culture générale : ce sont elles qui amènent des demandes.",
         '**Lire la Search Console** : les recherches pour lesquelles votre site apparaît déjà sans être cliqué.',
         '**Une page par intention** : deux pages sur la même recherche se font concurrence.',
         '**Un calendrier tenable** : une page par mois bien faite vaut mieux que quatre pages creuses.',
+        '**Reprendre avant de créer** : une page existante qui reçoit des impressions sans clics gagne souvent plus à être reprise (réponse plus nette, exemple, source, date) qu’une page nouvelle sur un sujet voisin.',
       ],
     },
     {
@@ -140,6 +143,14 @@ const data: OffreData = {
     {
       q: 'Combien de mots doit faire un article SEO ?',
       a: "Aucun nombre fixe. Google indique qu'il n'a pas de nombre de mots préféré, et qu'écrire pour atteindre un nombre de mots n'aide pas. Un article doit répondre complètement à la question de son lecteur, puis s'arrêter. Une définition tient en quelques centaines de mots ; un guide de méthode en demande davantage.",
+    },
+    {
+      q: "Une page de service doit-elle être aussi longue qu'un article ?",
+      a: "Non. Une page de service doit permettre de décider : ce que vous faites, pour qui, où, combien, en combien de temps, et comment démarrer. Un tableau clair et une FAQ tirée des vraies questions de vos clients valent mieux qu'un long texte de présentation. L'article, lui, explique une méthode ou répond à une question en détail.",
+    },
+    {
+      q: 'Faut-il rallonger les anciens articles ?',
+      a: "Seulement pour ajouter ce qui manque : une réponse plus claire en tête, un exemple, une source, une mise à jour datée. Rallonger pour rallonger dilue la réponse, pour le lecteur comme pour les IA qui cherchent un passage précis. Commencez par les articles qui reçoivent des impressions dans la Search Console sans être cliqués.",
     },
     {
       q: 'Rédigez-vous sur tous les sujets ?',

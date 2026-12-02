@@ -124,6 +124,14 @@ Une page orpheline ne reçoit aucun lien interne. Elle peut figurer dans le site
 
 Comptez les clics depuis l'accueil. Une page de service à cinq clics reçoit moins d'exploration et moins de poids qu'une page à deux clics. Les pages qui comptent pour vos demandes doivent être liées depuis le menu, l'accueil ou une page forte.
 
+### Les liens vont-ils vers vos pages prioritaires ?
+
+Un outil d'exploration compte les liens internes reçus par chaque page. Les pages les plus liées sont celles que votre propre site présente comme importantes. Si ce sont les mentions légales et de vieux articles plutôt que vos pages de service, rééquilibrez : ajoutez des liens depuis le texte des articles vers les offres qu'ils concernent. Un lien placé dans le corps d'un texte, à côté d'un sujet proche, dit plus sur la page visée qu'un lien répété dans le pied de page.
+
+### Le menu est-il fait de vrais liens ?
+
+Google suit les liens écrits comme des balises `<a>` avec une adresse `href` ([Google Search Central](https://developers.google.com/search/docs/crawling-indexing/links-crawlable)). Un menu ou des boutons qui ne fonctionnent qu'avec du JavaScript peuvent laisser des pages hors de portée du robot. Vérifiez dans l'inspection d'URL de la Search Console que vos pages principales sont bien découvertes.
+
 ### Les ancres décrivent-elles la page visée ?
 
 Exportez les liens internes et leurs ancres. Remplacez « cliquez ici » ou « en savoir plus » par quelques mots qui disent de quoi parle la page. Variez les formulations sans répéter la même expression partout.
@@ -138,7 +146,9 @@ Un lien interne vers une page en 404 ou vers une redirection fait perdre du temp
 
 ### Faut-il organiser le site en cocon sémantique ?
 
-Le cocon sémantique regroupe les pages d'un même sujet autour d'une page mère, reliées entre elles. L'idée est utile : une page par recherche, des liens entre pages proches, pas deux pages sur la même recherche. Pour un site de PME, une rubrique par service, reliée à ses articles, suffit souvent.
+Le cocon sémantique, notion popularisée en France par Laurent Bourrelly, regroupe les pages d'un même sujet autour d'une page mère, reliées entre elles. L'idée est utile : une page par recherche, des liens entre pages proches, pas deux pages sur la même recherche. Pour un site de PME, une rubrique par service, reliée à ses articles, suffit souvent.
+
+Un exemple pour un plombier : la page mère « Dépannage plomberie à Rennes » ; des pages filles « Fuite d'eau », « Chauffe-eau », « Débouchage » ; des articles qui répondent aux questions de prix et de délai. Chaque page fille renvoie vers la mère, la mère vers chaque fille, et les articles vers la page de service qu'ils concernent. Avant de créer une page, vérifiez dans votre tableau de mots-clés qu'aucune autre ne vise déjà la même recherche.
 
 ## Comment auditer les liens entrants (audit netlinking) ?
 
@@ -217,6 +227,12 @@ Rarement. Google indique que la plupart des sites n'ont pas besoin de l'outil de
 
 **Qu'est-ce qu'une page orpheline ?**
 C'est une page de votre site qui ne reçoit aucun lien depuis vos autres pages. Elle peut figurer dans le sitemap, mais Google la trouve mal et la juge peu importante. Pour la repérer, comparez les pages trouvées en suivant les liens à celles du sitemap. Ensuite, liez-la depuis une page proche, ou supprimez-la si elle ne sert plus.
+
+**Combien de liens internes mettre dans un article ?**
+Il n'existe pas de nombre fixe. Chaque lien doit aider le lecteur à aller plus loin : vers la page de service concernée, vers un article qui détaille une notion, vers une page proche. En pratique, quelques liens placés dans le texte suffisent souvent. Forcer des liens pour atteindre un quota dilue ceux qui comptent.
+
+**Le maillage interne peut-il remplacer les liens venus d'autres sites ?**
+Non. Les liens internes répartissent l'importance que votre site a déjà entre vos pages, et aident Google à les trouver. Ils ne disent pas que d'autres sites vous recommandent. Le maillage et les liens entrants se complètent : le premier se corrige vite et gratuitement, le second se construit dans la durée.
 
 **Quelle différence entre un audit SEO et un audit GEO ?**
 L'audit SEO part de votre site : exploration, indexation, contenus, liens. L'audit GEO part des réponses des IA : quelles questions de vos clients, qui est cité, pourquoi pas vous. Les deux se complètent, parce qu'une page doit d'abord être indexée pour être reprise par une IA. Dans mon offre, ils sont réunis dans un seul audit à 790 €. TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027.

@@ -67,7 +67,7 @@ Enfin, être cité ne veut pas dire être recommandé. Relisez le contexte : une
       a: 'Non, elle les complète. Les positions, impressions et clics de la Search Console restent la mesure du SEO ; la part de voix mesure la présence dans les réponses des IA.',
     },
   ],
-  voirAussi: ['difference-audit-seo-audit-geo', 'combien-de-temps-pour-etre-cite-par-chatgpt', 'difference-seo-geo'],
+  voirAussi: ['difference-audit-seo-audit-geo', 'comment-etre-cite-par-chatgpt-et-perplexity', 'difference-seo-geo'],
   publie: '2026-10-04',
 }
 

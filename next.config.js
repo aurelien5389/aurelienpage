@@ -26,8 +26,30 @@ const FUSIONS = Object.fromEntries(
 )
 const fusionRedirects = () =>
   Object.entries(FUSIONS).map(([source, destination]) => ({ source, destination, statusCode: 301 }))
-// Une ancienne redirection qui menait vers une page fusionnée mène directement à la destination finale
-const sansChaine = (r) => (FUSIONS[r.destination] ? { ...r, destination: FUSIONS[r.destination] } : r)
+
+// Une redirection qui mène vers une page elle-même redirigée mène directement à la destination finale,
+// quel que soit le nombre de sauts (05-seo-geo.md, partie 9.3). Toutes les règles comptent, pas seulement
+// celles du fichier de configuration. Une boucle fait échouer la configuration au lieu de partir en ligne.
+const sansBarre = (p) => (p.length > 1 ? p.replace(/\/$/, '') : p)
+function destinationFinale(destination, table) {
+  const vus = new Set()
+  let courant = destination
+  while (courant.startsWith('/') && table.has(sansBarre(courant))) {
+    if (vus.has(sansBarre(courant))) throw new Error(`Boucle de redirections : ${[...vus, courant].join(' -> ')}`)
+    vus.add(sansBarre(courant))
+    courant = table.get(sansBarre(courant))
+  }
+  return courant
+}
+function sansChaine(regles) {
+  // Première règle d'une source = celle que Next.js applique
+  const table = new Map()
+  for (const r of regles) if (!table.has(sansBarre(r.source))) table.set(sansBarre(r.source), r.destination)
+  const sources = new Set()
+  return regles
+    .filter((r) => !sources.has(r.source) && sources.add(r.source))
+    .map((r) => ({ ...r, destination: destinationFinale(r.destination, table) }))
+}
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
@@ -35,7 +57,7 @@ const nextConfig = {
     formats: ['image/avif', 'image/webp'],
   },
   async redirects() {
-    return [
+    return sansChaine([
       ...fusionRedirects(),
       ...blogDuplicateRedirects(),
       // Pages rédaction fusionnées dans /redaction-web
@@ -316,7 +338,7 @@ const nextConfig = {
         destination: '/blog/tendances-seo-2026',
         permanent: true,
       },
-    ].map(sansChaine)
+    ])
   },
   async headers() {
     return [

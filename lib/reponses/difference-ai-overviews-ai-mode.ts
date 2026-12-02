@@ -7,7 +7,7 @@ const r: Reponse = {
   theme: 'Moteurs et IA',
   titre: 'Quelle différence entre AI Overviews et AI Mode de Google ?',
   metaDescription:
-    "AI Overviews résume l'idée principale d'un sujet, AI Mode répond aux questions nuancées qui demandaient plusieurs recherches. Ce qui change pour votre site, d'après Google.",
+    "AI Overviews résume l'idée principale d'un sujet, AI Mode répond aux questions nuancées. Ce qui change pour votre site et votre trafic, d'après Google.",
   reponse:
     "Les **AI Overviews** donnent un résumé généré pour saisir vite l'idée principale d'un sujet, avec des liens pour aller plus loin. Le **AI Mode** répond de façon complète aux questions nuancées qui demandaient auparavant plusieurs recherches : explorer, raisonner, comparer. Pour votre site, la règle est la même : une page indexée et éligible à un extrait.",
   sections: [
@@ -31,6 +31,12 @@ Les contrôles sont aussi les mêmes : les balises nosnippet, data-nosnippet, ma
 
 Côté mesure, le trafic venu des deux est compté dans le rapport Performances de la Search Console, avec le reste de la recherche web ([Google Search Central](${S.googleIa.href})). Pour savoir si vous êtes cité, il faut relever les réponses : voir [la part de voix dans les IA](/reponses/part-de-voix-dans-les-ia).`,
     },
+    {
+      h2: 'Font-elles baisser le trafic de votre site ?',
+      corps: `Ça dépend des requêtes, et seule la mesure le dit. Google affirme que le volume total de clics organiques vers les sites est resté **relativement stable** d'une année sur l'autre, et que la qualité moyenne des clics a augmenté. Des études de tiers annoncent des baisses ; Google conteste leur méthode ([Blog Google](${S.googleAiClicks.href})). C'est la position de Google, sur l'ensemble du web : elle ne dit rien de votre site.
+
+Les pages les plus exposées répondent à une définition ou à une question simple, puisqu'une AI Overview sert à saisir vite l'idée principale ([Google Search Central](${S.googleIa.href})). Pour le vérifier, comparez deux périodes dans la Search Console, requête par requête. Repérez celles dont les **impressions tiennent mais dont le taux de clic baisse**, puis tapez-les : si une AI Overview s'affiche, l'enjeu devient d'y être cité.`,
+    },
   ],
   tableau: {
     titre: 'AI Overviews ou AI Mode : que comparer ?',
@@ -44,7 +50,7 @@ Côté mesure, le trafic venu des deux est compté dans le rapport Performances 
       ['Comment s’exclure', 'nosnippet, data-nosnippet, max-snippet, noindex', 'Les mêmes'],
     ],
   },
-  sources: [S.googleIa],
+  sources: [S.googleIa, S.googleAiClicks],
   fiche: {
     href: '/prestations/consultant-seo-geo',
     label: 'Consultant SEO et GEO',
@@ -57,15 +63,15 @@ Côté mesure, le trafic venu des deux est compté dans le rapport Performances 
       a: `Non. Google-Extended concerne l'entraînement et l'ancrage des modèles Gemini, et n'a pas d'effet sur Google Search ([Google](${S.googleCrawlers.href})). Pour limiter l'usage de vos pages dans la recherche, Google renvoie à nosnippet, max-snippet ou noindex ([Google Search Central](${S.googleIa.href})).`,
     },
     {
-      q: 'Les AI Overviews font-elles baisser le trafic ?',
-      a: 'La question est traitée dans [les AI Overviews font-elles baisser le trafic des sites](/reponses/ai-overviews-baisse-de-trafic).',
+      q: 'Être cité dans une AI Overview apporte-t-il des visites ?',
+      a: `Parfois. Google présente les AI Overviews comme un point de départ vers des liens pour en savoir plus ([Google Search Central](${S.googleIa.href})), mais aucun clic n'est garanti. Sur les requêtes où le taux de clic baisse, être la source citée devient aussi important qu'être cliqué.`,
     },
     {
       q: 'Faut-il créer des pages spéciales pour le AI Mode ?',
       a: `Non. Google indique qu'il n'existe ni exigence supplémentaire ni optimisation spéciale pour ses fonctionnalités IA ([Google Search Central](${S.googleIa.href})). Ce qui aide, ce sont des pages qui répondent précisément à des questions précises, parce que le query fan-out découpe une demande en sous-questions.`,
     },
   ],
-  voirAussi: ['ai-overviews-baisse-de-trafic', 'qu-est-ce-que-le-geo', 'difference-seo-geo'],
+  voirAussi: ['part-de-voix-dans-les-ia', 'qu-est-ce-que-le-geo', 'difference-seo-geo'],
   publie: '2026-10-04',
 }
 

@@ -36,7 +36,7 @@ Posez ces questions vous-même à ChatGPT et à Google : si vous n'apparaissez p
 
 **La carte pour les commerces.** Pour les commerces et les services du centre historique, la fiche Google Business Profile et les avis font l'essentiel : catégorie exacte, horaires, photos, réponses. Google classe les fiches selon la pertinence, la distance et la notoriété ([Aide Google Business Profile](https://support.google.com/business/answer/7091?hl=fr)).
 
-Pour la suite, un [accompagnement mensuel](/accompagnement-seo), ou une [formation GEO](/formation-geo) de votre équipe pour écrire vous-mêmes les pages que les IA reprennent.
+Pour la suite, un [accompagnement mensuel](/accompagnement-seo), ou une [formation SEO et GEO](/formation-seo) de votre équipe pour écrire vous-mêmes les pages que les IA reprennent.
 
 ## Comment se passe une mission à Fougères ?
 
@@ -60,7 +60,7 @@ TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : c
 ## Questions fréquentes
 
 **Comment présenter un savoir-faire technique pour qu'une IA le cite ?**
-Avec une page par métier ou par procédé, qui répond en tête à la question de l'acheteur, donne des éléments concrets (matériaux, capacités, délais) et indique qui parle. Le [gabarit de page](/ressources/gabarit-page-reponse) en donne la structure.
+Avec une page par métier ou par procédé, qui répond en tête à la question de l'acheteur, donne des éléments concrets (matériaux, capacités, délais) et indique qui parle. Le [guide pour structurer un contenu GEO](/blog/structurer-contenu-geo) en donne la structure.
 
 **Intervenez-vous à Saint-Aubin-du-Cormier et Louvigné-du-Désert ?**
 Oui, sans frais de déplacement.

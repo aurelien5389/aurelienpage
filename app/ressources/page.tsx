@@ -12,7 +12,7 @@ import { SITE_URL, breadcrumbSchema, pageGraph } from '@/lib/schema'
 import styles from './page.module.css'
 
 const PATH = '/ressources'
-const TITLE = 'Ressources GEO et SEO gratuites : guides, checklists, modèles · Aurélien PAGE'
+const TITLE = 'Ressources GEO et SEO gratuites : guides et modèles · Aurélien PAGE'
 const DESCRIPTION =
   "Comprendre et démarrer le GEO : positions officielles de Google, OpenAI et Anthropic, plan en 30 jours, checklist, gabarit de page, robots d'IA, modèles de relevé. Gratuit et sourcé."
 
@@ -39,9 +39,9 @@ const OUTILS_GROUPES = [
         texte: 'Les termes de la recherche par IA définis simplement : AI Overviews, part de voix, query fan-out, RAG…',
       },
       {
-        href: '/ressources/robots-ia',
-        titre: "Référentiel des robots d'IA et modèles de robots.txt",
-        texte: "Rôle de chaque robot d'OpenAI, d'Anthropic, de Perplexity, de Google et de Bing, effet d'un blocage, trois modèles prêts à copier.",
+        href: '/reponses/robots-ia-faut-il-les-bloquer',
+        titre: "Quels robots d'IA explorent mon site ?",
+        texte: "Rôle de chaque robot d'OpenAI, d'Anthropic, de Perplexity, de Google et de Bing, et lesquels bloquer.",
       },
     ],
   },
@@ -60,9 +60,9 @@ const OUTILS_GROUPES = [
         texte: 'Accès des robots, indexation, format des pages, crédibilité, présence externe, mesure : chaque point avec son test.',
       },
       {
-        href: '/ressources/gabarit-page-reponse',
-        titre: 'Gabarit de page que les IA peuvent citer',
-        texte: 'La structure à copier : réponse en tête, intertitres en questions, tableau, sources, FAQ.',
+        href: '/blog/structurer-contenu-geo',
+        titre: 'Structurer son contenu pour être cité par les IA',
+        texte: 'La structure à reprendre : réponse en tête, intertitres en questions, tableau, sources, FAQ.',
       },
     ],
   },
@@ -76,14 +76,9 @@ const OUTILS_GROUPES = [
         texte: 'Exemples de questions clients pour sept secteurs, en fichier CSV, pour construire votre liste.',
       },
       {
-        href: '/ressources/modele-releve-geo',
-        titre: 'Modèle de relevé GEO (tableau à télécharger)',
-        texte: 'Un tableau CSV gratuit pour relever chaque mois si les IA vous citent, et la formule de la part de voix.',
-      },
-      {
-        href: '/reponses/trafic-ia-google-analytics-4',
-        titre: 'Le trafic des IA dans Google Analytics 4',
-        texte: 'Où trouver le canal « Assistant IA » et comment créer votre propre canal IA.',
+        href: '/blog/mesurer-visibilite-geo',
+        titre: 'Mesurer sa visibilité dans les IA (modèle de relevé à télécharger)',
+        texte: 'La méthode, les métriques et un tableau CSV gratuit pour relever chaque mois si les IA vous citent.',
       },
     ],
   },
@@ -93,7 +88,6 @@ const OUTILS = OUTILS_GROUPES.flatMap((g) => g.items)
 
 const GUIDES = [
   { href: '/blog/lexique-geo', titre: 'Lexique GEO', texte: 'Les termes de la recherche par IA, définis et sourcés.' },
-  { href: '/blog/audit-geo-etape-par-etape', titre: 'Faire un audit GEO, étape par étape', texte: 'La méthode complète, de la liste de questions au plan d’action.' },
   { href: '/blog/audit-seo', titre: 'Faire un audit SEO', texte: 'Technique, contenu, popularité : la méthode de diagnostic.' },
   { href: '/reponses', titre: 'Réponses courtes et sourcées', texte: 'Les questions SEO et GEO les plus fréquentes, réponse en tête de page.' },
 ]

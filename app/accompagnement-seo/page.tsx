@@ -123,7 +123,7 @@ const data: OffreData = {
       titre: 'Que contient le rapport SEO mensuel ?',
       chapeau: 'Quelques pages, lisibles sans connaître le SEO.',
       liste: [
-        '**Impressions et clics par page**, relevés dans la Search Console, comparés au mois précédent.',
+        "**Impressions et clics par page**, relevés dans la Search Console, comparés au mois précédent et, dès qu'il y a un an d'historique, au même mois de l'année d'avant. Les recherches sur votre nom sont séparées des autres : elles suivent votre notoriété, pas le travail de référencement.",
         '**Positions** sur les recherches choisies ensemble au départ.',
         '**Demandes reçues** (formulaires, appels) relevées dans Google Analytics 4, quand votre site les mesure.',
         '**Citations dans les IA**, mesurées sur la même liste de questions chaque mois.',
@@ -212,6 +212,14 @@ const data: OffreData = {
     {
       q: 'Que contient le rapport SEO mensuel ?',
       a: 'Quelques pages lisibles sans connaître le SEO : impressions et clics par page dans la Search Console, positions sur les recherches choisies au départ, demandes reçues quand votre site les mesure, citations dans les IA sur une liste fixe de questions, actions menées avec leur date, et plan du mois suivant. Je le commente pendant l\'appel ou le rendez-vous mensuel.',
+    },
+    {
+      q: 'Quels indicateurs SEO suivre chaque mois ?',
+      a: "Quatre suffisent : les impressions et les clics de la Search Console, les positions sur les recherches choisies au départ, les demandes reçues (formulaires, appels) et les citations dans les IA. Je compare chaque mois au précédent, et au même mois de l'année d'avant quand l'historique existe, car beaucoup d'activités ont des saisons. Les scores d'autorité ou le nombre total de mots-clés classés n'aident pas à décider : je ne les mets pas dans le rapport.",
+    },
+    {
+      q: "Comment juger le compte rendu d'un prestataire SEO ?",
+      a: "Posez quatre questions. Les indicateurs suivis sont-ils ceux fixés au départ, sur vos recherches prioritaires ? Le prestataire explique-t-il les baisses comme les hausses : saison, mise à jour de Google, problème technique ? Les actions du mois suivent-elles le plan de l'audit ? Les demandes reçues progressent-elles avec le reste ? Un rapport rempli de chiffres qui montent pendant que vos demandes stagnent ne vous dit rien d'utile.",
     },
     {
       q: 'Intervenez-vous directement sur mon site ?',

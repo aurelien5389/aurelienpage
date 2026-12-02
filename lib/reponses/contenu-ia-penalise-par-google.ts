@@ -69,7 +69,7 @@ Ce que j'observe sur les sites que je suis : les IA qui citent des sources, comm
       a: "Les relire une par une : vérifier les faits, ajouter ce que vous seul savez (exemples, chiffres sourcés, expérience), fusionner ou retirer celles qui n'apportent rien, avec une redirection si elles ont des liens.",
     },
   ],
-  voirAussi: ['qu-est-ce-que-le-geo', 'difference-seo-geo', 'faut-il-creer-un-fichier-llms-txt'],
+  voirAussi: ['qu-est-ce-que-le-geo', 'difference-seo-geo', 'robots-ia-faut-il-les-bloquer'],
   publie: '2026-10-04',
 }
 

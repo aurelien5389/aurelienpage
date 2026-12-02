@@ -14,7 +14,7 @@ Vous avez lu les guides, vous savez ce qu'est le GEO. Reste à savoir où en est
 
 | # | Point de contrôle | Comment vérifier |
 |---|---|---|
-| 1 | OAI-SearchBot, Claude-SearchBot et PerplexityBot ne sont pas bloqués dans le robots.txt | Lire votre-site.fr/robots.txt ; voir le [référentiel des robots d'IA](/ressources/robots-ia) |
+| 1 | OAI-SearchBot, Claude-SearchBot et PerplexityBot ne sont pas bloqués dans le robots.txt | Lire votre-site.fr/robots.txt ; voir [quels robots d'IA explorent mon site ?](/reponses/robots-ia-faut-il-les-bloquer) |
 | 2 | Le pare-feu ou le CDN laisse passer ces robots | Demander à l'hébergeur ; comparer avec les IP publiées par OpenAI et Perplexity |
 | 3 | Le texte important est dans le HTML envoyé par le serveur | Afficher le code source de la page et y chercher la réponse |
 | 4 | Aucune page clé n'exige une connexion ou un clic pour afficher son texte | Ouvrir la page en navigation privée |
@@ -24,7 +24,7 @@ Vous avez lu les guides, vous savez ce qu'est le GEO. Reste à savoir où en est
 | # | Point de contrôle | Comment vérifier |
 |---|---|---|
 | 5 | Les pages clés sont indexées par Google | Search Console, inspection d'URL |
-| 6 | Le site est inscrit sur Bing Webmaster Tools | Import depuis la Search Console ; voir [ChatGPT et Bing](/reponses/chatgpt-utilise-t-il-bing) |
+| 6 | Le site est inscrit sur Bing Webmaster Tools | Import depuis la Search Console ; voir [comment être cité par ChatGPT et Perplexity ?](/reponses/comment-etre-cite-par-chatgpt-et-perplexity) |
 | 7 | Le sitemap est soumis à Google et à Bing | Rapports Sitemaps des deux consoles |
 | 8 | Chaque page publiée ou modifiée est signalée avec IndexNow | Journal d'envoi IndexNow |
 
@@ -62,16 +62,16 @@ Méthode détaillée : [comment rédiger un contenu que les IA reprennent](/blog
 
 | # | Point de contrôle | Comment vérifier |
 |---|---|---|
-| 22 | Une liste fixe de 20 à 30 questions clients existe | Fichier de suivi ; voir le [modèle de relevé](/ressources/modele-releve-geo) |
+| 22 | Une liste fixe de 20 à 30 questions clients existe | Fichier de suivi ; voir le [modèle de relevé](/blog/mesurer-visibilite-geo) |
 | 23 | Un relevé est fait chaque mois sur ChatGPT, Perplexity, Claude, Gemini et les AI Overviews | Historique des relevés |
 | 24 | La part de voix est calculée et suivie dans le temps | Voir [la part de voix dans les IA](/reponses/part-de-voix-dans-les-ia) |
-| 25 | Le trafic venu des IA est isolé dans Google Analytics 4 | Canal « Assistant IA » ; voir [le trafic de ChatGPT dans GA4](/reponses/trafic-ia-google-analytics-4) |
+| 25 | Le trafic venu des IA est isolé dans Google Analytics 4 | Canal « Assistant IA » ; voir [comment mesurer sa visibilité dans les IA ?](/blog/mesurer-visibilite-geo) |
 
 ## Par où commencer si beaucoup de cases restent vides ?
 
 Par les blocs 1 et 2, dans l'ordre. Ce sont souvent des corrections de quelques minutes, et elles conditionnent tout le reste. Viennent ensuite les points 9 et 10 sur vos cinq questions les plus importantes, puis le point 22 pour pouvoir mesurer vos progrès.
 
-La démarche complète, de la liste de questions au plan d'action, est dans [comment faire un audit GEO de son site](/blog/audit-geo-etape-par-etape). Si vous préférez déléguer, je passe ces 25 points en revue lors d'un [audit GEO](/prestations/audit-geo).
+La démarche complète, de la liste de questions au plan d'action, est dans [comment mesurer la visibilité de sa marque dans les IA ?](/blog/mesurer-visibilite-geo). Si vous préférez déléguer, je passe ces 25 points en revue lors d'un [audit GEO](/prestations/audit-geo).
 
 ## Sources
 

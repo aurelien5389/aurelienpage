@@ -70,7 +70,7 @@ Ce que j'observe sur les sites que je suis : le plus utile pour les IA n'est pas
       a: "Person pour vous-même, ProfessionalService pour l'activité, Service pour chaque prestation, Course pour chaque formation, Article pour les contenus, FAQPage pour les questions visibles, BreadcrumbList pour la navigation. Reliez-les entre eux par des identifiants (@id) pour qu'ils décrivent une seule et même entité.",
     },
   ],
-  voirAussi: ['robots-ia-faut-il-les-bloquer', 'faut-il-creer-un-fichier-llms-txt', 'qu-est-ce-que-le-geo'],
+  voirAussi: ['robots-ia-faut-il-les-bloquer', 'comment-etre-cite-par-chatgpt-et-perplexity', 'qu-est-ce-que-le-geo'],
   publie: '2026-10-04',
 }
 

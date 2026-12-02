@@ -285,7 +285,7 @@ export default function HomePage() {
                 plusieurs IA, puis je note qui est cité, à quelle fréquence, et pourquoi.
               </p>
               <p className={styles.testAide}>
-                <strong>Votre site n&apos;apparaît pas ?</strong> On regarde pourquoi en 30 minutes.
+                <strong>Votre site n&apos;apparaît pas ?</strong> On regarde pourquoi en 30 minutes, ou lisez d&apos;abord <Link href="/blog/entreprise-absente-google-chatgpt" className={styles.lienTexte}>pourquoi une entreprise n&apos;apparaît pas sur Google ni dans ChatGPT</Link>.
               </p>
             </div>
             <TestGeo />

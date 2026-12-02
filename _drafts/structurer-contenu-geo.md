@@ -14,7 +14,7 @@ J'ai été journaliste web avant d'être consultant. On m'a appris à écrire un
 
 Par morceaux, au service d'une question. Google explique que ses fonctionnalités IA peuvent lancer plusieurs recherches liées, sur des sous-thèmes, avant de composer une réponse : c'est le **query fan-out** ([Google Search Central](https://developers.google.com/search/docs/appearance/ai-features)). ChatGPT réécrit lui aussi la question en une ou plusieurs requêtes ciblées ([Aide OpenAI](https://help.openai.com/en/articles/9237897-chatgpt-search)).
 
-Votre page n'est donc pas lue de haut en bas. Le moteur y cherche le paragraphe qui répond à **une** sous-question. Un passage qui commence par « Comme nous l'avons vu plus haut… » ne peut pas être repris : il dépend d'un contexte que l'IA n'a pas.
+Votre page n'est donc pas lue de haut en bas. Le moteur y cherche le paragraphe qui répond à **une** sous-question. Un passage qui commence par « Comme nous l'avons vu plus haut… » ne peut pas être repris : il dépend d'un contexte que l'IA n'a pas. Et l'extrait repris est court : chez Claude, le texte cité fait 150 caractères au plus ([Anthropic](https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool)).
 
 ## Comment écrire un passage que l'IA peut citer ?
 
@@ -40,7 +40,7 @@ Autour des questions de vos lecteurs. Quelques principes que j'applique sur chaq
 - **Une FAQ visible** reprend les questions connexes, avec des réponses courtes.
 - **Le texte important est dans le HTML** envoyé par le serveur, pas chargé par un script.
 
-Sur la longueur, Google est clair : il n'a **pas de nombre de mots préféré** ([Google Search Central](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)). Voir [combien de mots doit contenir un article](/reponses/combien-de-mots-article-seo).
+Sur la longueur, Google est clair : il n'a **pas de nombre de mots préféré** ([Google Search Central](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)). Voir [combien de mots doit faire un article SEO](/redaction-web#longueur).
 
 ## Comment rendre le contenu digne de confiance ?
 
@@ -59,6 +59,60 @@ Si vous utilisez l'IA pour rédiger, relisez et vérifiez tout : Google rappelle
 
 À être compris, pas à être choisi. Google utilise les données structurées pour comprendre le contenu des pages ([Google Search Central](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data)), mais précise qu'aucune donnée structurée spéciale n'est nécessaire pour ses fonctionnalités IA ([Google Search Central](https://developers.google.com/search/docs/appearance/ai-features)). Balisez l'auteur, l'article et la FAQ visible, de façon cohérente avec le texte. Le détail est dans [les données structurées aident-elles à être cité par les IA](/reponses/donnees-structurees-ia).
 
+## Quel gabarit de page utiliser ?
+
+Celui-ci, que j'utilise pour les [réponses de ce site](/reponses). Copiez-le, remplacez les crochets, et gardez une page par question.
+
+```
+# [La question exacte, telle que vos clients la posent] ?
+
+[Réponse directe en 40 à 60 mots. La première phrase répond.
+Elle contient le fait principal : un prix, un délai, un oui ou un non,
+une définition. Elle se comprend sans lire la suite.]
+
+## [Première sous-question] ?
+
+[Phrase-réponse en une ligne.] [Explication en 3 à 5 phrases,
+avec un chiffre sourcé si possible (lien vers la source officielle).]
+
+## [Deuxième sous-question] ?
+
+[Phrase-réponse.] [Explication, ou liste numérotée si ce sont des étapes.]
+
+## [Troisième sous-question, souvent : combien ça coûte ou combien de temps] ?
+
+[Phrase-réponse avec le chiffre.] [Ce qui fait varier ce chiffre.]
+
+| [Critère] | [Option A] | [Option B] |
+|---|---|---|
+| [Ligne 1] | [...] | [...] |
+
+## [Titre de la FAQ : deux ou trois questions liées]
+
+[Question liée, en gras, terminée par un point d'interrogation]
+[Réponse en 2 phrases.]
+
+## [Sources]
+
+- [Nom de la source officielle](lien)
+
+[Auteur : nom, fonction, lien vers sa page de présentation]
+[Mis à jour : mois et année]
+```
+
+| Bloc | Rôle pour les IA | Erreur fréquente |
+|---|---|---|
+| Titre = la question | Correspond à la requête de l'utilisateur | Un titre de marque ou un jeu de mots |
+| Réponse de 40 à 60 mots en tête | Le passage le plus facile à citer | Une introduction qui raconte avant de répondre |
+| Intertitres en questions | Chaque section répond à une sous-question | Des intertitres vagues (« Nos atouts ») |
+| Phrase-réponse sous chaque intertitre | L'extrait cité tient en une phrase | La réponse arrive au troisième paragraphe |
+| Tableau | Compare ou énumère sans ambiguïté | Une comparaison noyée dans le texte |
+| Sources liées | Rend la phrase vérifiable | Des chiffres sans origine |
+| Auteur et date | Signale qui parle et si c'est à jour | Une page sans date, ou une date figée |
+| FAQ | Couvre les variantes de la question | Des questions que personne ne pose |
+
+Un exemple : pour la question « combien coûte un audit SEO ? », la réponse de tête de ce site tient en deux phrases, le prix puis ce qu'il comprend. Voyez la page : [combien coûte un audit SEO](/reponses/combien-coute-un-audit-seo). À éviter : « Le prix d'un audit SEO dépend de nombreux facteurs que nous allons détailler dans cet article. » Cette phrase ne répond à rien ; une IA ira chercher la réponse ailleurs.
+
 ## Que vérifier avant de publier ?
 
 **Structure**
@@ -76,5 +130,6 @@ Si vous utilisez l'IA pour rédiger, relisez et vérifiez tout : Google rappelle
 - Le contenu est dans le HTML rendu par le serveur.
 - Les robots de recherche des IA accèdent à la page.
 - Le balisage décrit uniquement ce qui est visible.
+- La page est signalée à Google (Search Console) et à Bing ([IndexNow](https://www.indexnow.org/)).
 
-Ces règles s'apprennent vite quand on les applique à ses propres pages. C'est le cœur de ma [formation GEO](/formation-geo), construite sur vos contenus.
+Ces règles s'apprennent vite quand on les applique à ses propres pages. C'est le cœur de ma [formation SEO et GEO](/formation-seo), construite sur vos contenus. Si vous préférez que je reprenne vos pages avec ce gabarit, voyez la [rédaction web SEO](/redaction-web).

@@ -71,7 +71,7 @@ Concentrez ensuite ce budget sur peu de campagnes et peu de mots-clés : mieux v
       a: "Oui, si le budget de départ suffit à obtenir des données. Démarrez sur les mots-clés les plus proches d'une intention d'achat, mesurez les conversions, puis augmentez sur ce qui fonctionne plutôt que d'élargir tout de suite.",
     },
   ],
-  voirAussi: ['difference-seo-geo', 'combien-de-temps-resultats-seo', 'ai-overviews-baisse-de-trafic'],
+  voirAussi: ['difference-seo-geo', 'combien-de-temps-resultats-seo', 'difference-ai-overviews-ai-mode'],
   publie: '2026-10-04',
 }
 

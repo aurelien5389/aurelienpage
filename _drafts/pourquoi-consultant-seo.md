@@ -47,7 +47,7 @@ Elles reprennent celles que Google recommande dans sa documentation ([Google Sea
 | Que contiennent vos livrables ? | Une description écrite : ce qui est vérifié, ce que vous recevez, sous quelle forme |
 | Respectez-vous les règles de Google ? | Un oui argumenté, sans technique cachée |
 | Quels résultats attendez-vous, dans quel délai, et comment les mesurez-vous ? | Des indicateurs précis et un délai réaliste, pas une position garantie |
-| Comment allez-vous comprendre mon secteur et ma ville ? | Une méthode : vos clients, vos concurrents, les recherches de votre zone |
+| Quelle est votre expérience dans mon secteur, dans ma ville ? | Des exemples comparables, ou une méthode pour combler l'écart : vos clients, vos concurrents, les recherches de votre zone |
 | Comment allons-nous communiquer ? | Un rythme fixe et un interlocuteur nommé |
 | Me montrerez-vous toutes les modifications faites sur mon site ? | Oui, par écrit |
 
@@ -57,6 +57,7 @@ Elles reprennent celles que Google recommande dans sa documentation ([Google Sea
 - **Un e-mail non sollicité** qui vous annonce des problèmes graves sur votre site.
 - **Une « relation privilégiée » avec Google**, ou une méthode secrète.
 - **Des réseaux de liens**, ou des inscriptions dans des milliers d'annuaires.
+- **L'obligation de mettre un lien vers le prestataire** sur votre site.
 - **Une promesse de citations dans ChatGPT.** OpenAI précise que le placement dans ses résultats n'est pas garanti ([Aide OpenAI](https://help.openai.com/en/articles/9237897-chatgpt-search)).
 - **Des comptes au nom du prestataire.** Votre Search Console, votre fiche Google et votre compte Google Ads doivent rester à votre nom.
 
@@ -74,7 +75,7 @@ Demandez la liste des questions suivies et la méthode de relevé. S'il ne peut 
 
 Pas forcément. Un audit se fait sur vos données, pas dans vos locaux. La proximité compte pour la relation : un diagnostic en face à face, une restitution devant votre équipe, une formation. Si ces moments comptent pour vous, choisissez quelqu'un qui peut venir.
 
-Je suis basé entre Rennes et Laval (siège à Laval, Mayenne). Je viens sans frais en Ille-et-Vilaine et en Mayenne, et je travaille à distance ailleurs. Pages : [Rennes](/consultant-seo-rennes) · [Laval (Mayenne)](/consultant-seo-laval) · [Saint-Malo](/consultant-seo-saint-malo) · [Dinard](/consultant-seo-dinard) · [Bretagne](/consultant-seo-bretagne) · [À distance](/consultant-seo-a-distance)
+Je suis basé entre Rennes et Laval (siège à Laval, Mayenne). Je viens sans frais en Ille-et-Vilaine et en Mayenne, et je travaille à distance ailleurs. Pages : [Rennes](/consultant-seo-rennes) · [Laval (Mayenne)](/consultant-seo-laval) · [Saint-Malo et Dinard](/consultant-seo-saint-malo) · [Bretagne](/consultant-seo-bretagne) · [À distance](/consultant-seo-a-distance)
 
 ## Combien coûte un consultant SEO, et une agence ?
 
@@ -111,6 +112,9 @@ Posez-lui les questions que Google recommande : le contenu des livrables, le res
 
 **Un consultant SEO peut-il garantir la première position ?**
 Non. Google l'écrit dans sa documentation : personne ne peut garantir la première place dans ses résultats. Un consultant sérieux promet une méthode, des livrables et une mesure, pas une position. Il en va de même pour les IA : aucun prestataire ne peut garantir que ChatGPT ou Perplexity citeront votre entreprise.
+
+**Combien de temps avant de voir des résultats ?**
+Google indique que certains changements prennent effet en quelques heures, d'autres en plusieurs mois, et conseille d'attendre quelques semaines avant de juger. Un consultant sérieux vous donne un ordre de grandeur par type d'action, pas une date. Le détail : [combien de temps pour voir les résultats du SEO ?](/reponses/combien-de-temps-resultats-seo)
 
 **Comment tester un consultant avant de s'engager ?**
 Avec un premier échange sur votre propre site. Je propose un diagnostic offert de 30 minutes, en visio ou par téléphone : vous voyez comment je travaille, et vous repartez avec 2 ou 3 actions prioritaires. Si vous voulez une mesure écrite avant un audit, le relevé de visibilité coûte 190 €, déduit de l'audit commandé sous 30 jours. TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027.

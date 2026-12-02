@@ -85,7 +85,7 @@ En posant régulièrement la même liste de questions aux IA et en relevant qui 
 Les deux, toujours ensemble. L'audit couvre le SEO technique, les contenus et la visibilité dans les IA, avec un seul plan d'action. Si votre SEO est déjà solide, la part GEO du travail est simplement plus importante.
 
 **Proposez-vous une formation GEO à Rennes ?**
-Oui, pour les équipes marketing et communication, dans vos locaux : robots des IA, écriture de pages citables, mesure de la part de voix. Comptez 890 € la journée, pour un groupe jusqu'à 6 personnes. TVA non applicable, article 293 B du CGI. Le programme est sur la fiche [formation GEO](/formation-geo).
+Oui, pour les équipes marketing et communication, dans vos locaux : robots des IA, écriture de pages citables, mesure de la part de voix. Comptez 890 € la journée, pour un groupe jusqu'à 6 personnes. TVA non applicable, article 293 B du CGI. Le programme est sur la fiche [formation SEO et GEO](/formation-seo).
 
 **Intervenez-vous ailleurs qu'à Rennes ?**
 Oui. Le GEO se travaille à distance comme le SEO. Je me déplace à Rennes et en Ille-et-Vilaine sans frais, et plus loin avec des frais de déplacement. La page [consultant SEO à Rennes](/consultant-seo-rennes) décrit l'intervention sur place.

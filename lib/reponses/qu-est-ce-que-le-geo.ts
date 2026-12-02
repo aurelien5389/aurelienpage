@@ -74,7 +74,7 @@ La mesure, elle, change vraiment. Google compte le trafic issu des AI Overviews 
     },
     {
       q: 'Faut-il un fichier llms.txt pour faire du GEO ?',
-      a: 'Non. Google écrit qu’aucun fichier spécial n’est nécessaire pour ses fonctionnalités IA. Le détail est dans [faut-il créer un fichier llms.txt](/reponses/faut-il-creer-un-fichier-llms-txt).',
+      a: 'Non. Google écrit qu’aucun fichier spécial n’est nécessaire pour ses fonctionnalités IA. Le détail est dans [quels robots d’IA explorent mon site](/reponses/robots-ia-faut-il-les-bloquer).',
     },
   ],
   voirAussi: ['difference-seo-geo', 'comment-etre-cite-par-chatgpt-et-perplexity', 'robots-ia-faut-il-les-bloquer'],

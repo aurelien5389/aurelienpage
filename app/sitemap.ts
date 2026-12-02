@@ -6,6 +6,7 @@ import { getContentDates } from '@/lib/content-dates'
 import { SITE_URL } from '@/lib/schema'
 import { REPONSES, reponseDates } from '@/lib/reponses'
 import { isNoindex } from '@/lib/indexation'
+import { estRedirige } from '@/lib/redirections'
 
 // Pages exclues du sitemap (noindex ou techniques)
 const EXCLUDED = new Set(['/mentions-legales', '/merci'])
@@ -42,23 +43,24 @@ function staticRoutes(dir = 'app', route = ''): { route: string; pageFile: strin
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const pages = staticRoutes()
-    .filter((p) => !EXCLUDED.has(p.route) && !isNoindex(p.route))
+    .filter((p) => !EXCLUDED.has(p.route) && !isNoindex(p.route) && !estRedirige(p.route))
     .map(({ route, pageFile }) => ({
       url: route === '/' ? SITE_URL : `${SITE_URL}${route}`,
       lastModified: getContentDates(sourceFiles(route, pageFile)).modified,
     }))
 
-  const blogPages = getBlogDrafts().filter((d) => !isNoindex(d.slug)).map((d) => ({
+  const blogPages = getBlogDrafts().filter((d) => !isNoindex(d.slug) && !estRedirige(d.slug)).map((d) => ({
     url: `${SITE_URL}${d.slug}`,
     lastModified: getContentDates([`_drafts${d.slug.replace('/blog', '')}.md`]).modified,
   }))
 
-  const ressourcePages = getRessourceDrafts().map((d) => ({
+  const ressourcePages = getRessourceDrafts().filter((d) => !estRedirige(d.slug)).map((d) => ({
     url: `${SITE_URL}${d.slug}`,
     lastModified: getContentDates([`_drafts${d.slug.replace('/ressources', '')}.md`]).modified,
   }))
 
-  const reponsePages = REPONSES.map((r) => ({
+  // Les réponses fusionnées au lot 3 gardent leur fichier source mais sont redirigées : hors sitemap
+  const reponsePages = REPONSES.filter((r) => !estRedirige(`/reponses/${r.slug}`)).map((r) => ({
     url: `${SITE_URL}/reponses/${r.slug}`,
     lastModified: reponseDates(r).modified,
   }))

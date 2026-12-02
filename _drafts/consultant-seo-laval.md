@@ -81,7 +81,7 @@ Oui : le volet IA est détaillé sur la page [consultant SEO et GEO à Laval](/c
 Cela se vérifie recherche par recherche, pas à l'échelle de la ville. Pendant le diagnostic, je regarde qui apparaît sur vos recherches locales, sur la carte Google et dans les réponses des IA, et avec quelles pages. Sur les marchés nationaux, la concurrence ne dépend pas de Laval : elle se mesure requête par requête.
 
 **Intervenez-vous dans le reste de la Mayenne ?**
-Oui, sans frais de déplacement : [Mayenne](/consultant-seo-mayenne), [Château-Gontier](/consultant-seo-chateau-gontier), Évron, Ernée et les communes autour de Laval. La carte complète est sur la page [zones d'intervention](/zones-intervention).
+Oui, sans frais de déplacement : [Mayenne](/consultant-seo-mayenne), [Château-Gontier](/consultant-seo-chateau-gontier), Évron, Ernée et les communes autour de Laval. Ailleurs en France, je travaille à distance : voir [consultant SEO à distance](/consultant-seo-a-distance).
 
 **Combien de temps avant de voir des résultats ?**
 Une fiche Google corrigée ou une page débloquée peut agir vite ; une page réécrite se juge après quelques semaines. Personne ne peut garantir un délai : ce qui le fait varier est expliqué dans [combien de temps pour avoir des résultats en SEO](/reponses/combien-de-temps-resultats-seo).

@@ -71,7 +71,7 @@ Google met en garde contre les prestataires qui garantissent un classement : per
     },
     {
       q: 'Un audit SEO est-il finançable par le CPF ou un OPCO ?',
-      a: "Non. C'est une prestation de conseil, pas une formation. Les financements du CPF et des OPCO sont réservés aux actions de formation dispensées par des organismes certifiés. Si vous voulez former votre équipe, voir [une formation SEO est-elle finançable](/reponses/formation-seo-cpf-opco).",
+      a: "Non. C'est une prestation de conseil, pas une formation. Les financements du CPF et des OPCO sont réservés aux actions de formation dispensées par des organismes certifiés. Si vous voulez former votre équipe, voir [la formation SEO et GEO](/formation-seo#financement).",
     },
     {
       q: 'Combien de temps dure un audit SEO ?',

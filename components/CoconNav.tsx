@@ -69,7 +69,7 @@ export default function CoconNav({ path }: Props) {
         <p className={styles.coconFiche}>
           Prestation liée : <Link href={cocon.fiche.href} className={styles.coconFicheLien}>{cocon.fiche.label}</Link>
           {' · '}
-          En local : <Link href={cocon.local.href.replace('rennes', 'laval')} className={styles.coconFicheLien}>{cocon.local.label.replace('Rennes', 'Laval')}</Link>
+          En local : <Link href="/consultant-seo-laval" className={styles.coconFicheLien}>Consultant SEO et GEO à Laval</Link>
           {' · '}
           <Link href={cocon.local.href} className={styles.coconFicheLien}>{cocon.local.label}</Link>
           {' · '}

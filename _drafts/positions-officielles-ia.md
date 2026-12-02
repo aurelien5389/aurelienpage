@@ -1,6 +1,6 @@
 ---
 slug: "/ressources/positions-officielles-ia"
-title: "GEO : ce que disent officiellement Google, OpenAI, Anthropic, Perplexity et Microsoft"
+title: "GEO : les positions officielles de Google, OpenAI et Anthropic"
 meta-description: "Les positions officielles des éditeurs d'IA sur les sites web : robots, conditions pour être cité, contenus rédigés avec l'IA, llms.txt, mesure. Chaque point avec sa source."
 ---
 
@@ -59,16 +59,16 @@ Sur le GEO, on lit beaucoup d'affirmations sans source : « ChatGPT passe par Bi
 
 ## Et le fichier llms.txt ?
 
-C'est une **proposition** de format pour résumer un site à destination des modèles de langage ([llmstxt.org](https://llmstxt.org/)). Aucun des éditeurs ci-dessus ne le présente, dans les pages citées ici, comme une condition pour être cité. Le détail est dans [faut-il créer un fichier llms.txt](/reponses/faut-il-creer-un-fichier-llms-txt).
+C'est une **proposition** de format pour résumer un site à destination des modèles de langage ([llmstxt.org](https://llmstxt.org/)). Aucun des éditeurs ci-dessus ne le présente, dans les pages citées ici, comme une condition pour être cité. Le détail est dans [quels robots d'IA explorent mon site ?](/reponses/robots-ia-faut-il-les-bloquer).
 
 ## Que retenir pour votre site ?
 
 Quatre règles découlent directement de ces positions :
 
-1. **Autorisez les robots de recherche** (OAI-SearchBot, Claude-SearchBot, PerplexityBot, Googlebot, Bingbot), dans le robots.txt et dans le pare-feu. Les modèles sont dans le [référentiel des robots d'IA](/ressources/robots-ia).
+1. **Autorisez les robots de recherche** (OAI-SearchBot, Claude-SearchBot, PerplexityBot, Googlebot, Bingbot), dans le robots.txt et dans le pare-feu. Le rôle de chaque robot est expliqué dans [quels robots d'IA explorent mon site ?](/reponses/robots-ia-faut-il-les-bloquer).
 2. **Faites indexer vos pages par Google et par Bing**, et signalez chaque mise à jour avec IndexNow.
 3. **Écrivez des passages qui se comprennent seuls**, sourcés, datés : c'est ce qui est cité, en 150 caractères chez Claude.
-4. **Mesurez, ne promettez pas** : aucun éditeur ne garantit une place. Le [modèle de relevé](/ressources/modele-releve-geo) sert à suivre votre présence dans le temps.
+4. **Mesurez, ne promettez pas** : aucun éditeur ne garantit une place. Le [modèle de relevé](/blog/mesurer-visibilite-geo) sert à suivre votre présence dans le temps.
 
 Pour appliquer ces règles à votre site, commencez par le [plan GEO en 30 jours](/ressources/plan-geo-30-jours), ou demandez un [audit GEO](/prestations/audit-geo).
 

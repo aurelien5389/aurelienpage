@@ -31,7 +31,7 @@ D'autres exemples sont dans la ressource [questions à suivre dans les IA, secte
 ## Ce que je fais pour une entreprise de Saint-Malo
 
 - **[Audit SEO et GEO](/prestations/audit-geo)** : site, fiche Google, présence sur les sites tiers, relevé des réponses des IA sur vos questions, plan d'action.
-- **SEO local** : fiche Google Business Profile complète, catégories, photos, réponses aux avis, cohérence de vos informations partout sur le web. La méthode est dans [le guide du SEO local et de la fiche Google](/blog/seo-local-google-my-business).
+- **SEO local** : fiche Google Business Profile complète, catégories, photos, réponses aux avis, cohérence de vos informations partout sur le web. La méthode est dans [le guide du SEO local et de la fiche Google](/blog/entreprise-locale-recommandee-par-ia).
 - **[Rédaction web](/redaction-web)** : pages qui répondent aux questions des visiteurs (accès, prix, saison, spécialités), avec des informations exactes et à jour.
 - **[Accompagnement mensuel](/accompagnement-seo)** pour suivre la saison, les avis et votre visibilité dans les IA.
 

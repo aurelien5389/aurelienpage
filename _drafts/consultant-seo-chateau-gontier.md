@@ -63,7 +63,7 @@ TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : c
 Oui. Un candidat cherche aussi l'entreprise sur Google et demande parfois à une IA ce qu'elle sait d'elle. Une page carrières claire et à jour fait partie du travail pour une PME industrielle.
 
 **Intervenez-vous à Craon et Sablé-sur-Sarthe ?**
-Oui. Pour Angers, voir la page [consultant SEO à Angers](/consultant-seo-angers).
+Oui, depuis Laval. Voir la page [consultant SEO à Laval](/consultant-seo-laval).
 
 **Mon marché est national : une page locale sert-elle à quelque chose ?**
 La page locale sert à la carte Google et aux acheteurs qui cherchent un fournisseur dans la région. Pour le marché national, ce sont vos pages métiers qui travaillent, et c'est là que va l'essentiel de l'effort. Les deux sont dans le même plan d'action.

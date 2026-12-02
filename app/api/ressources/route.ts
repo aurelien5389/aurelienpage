@@ -20,7 +20,7 @@ const RESSOURCES = [
   { href: '/ressources/modele-releve-geo.csv', titre: 'Modèle de relevé GEO (CSV)' },
   { href: '/ressources/questions-geo-par-secteur.csv', titre: 'Questions à suivre, secteur par secteur (CSV)' },
   { href: '/ressources/plan-geo-30-jours', titre: 'Plan GEO en 30 jours' },
-  { href: '/ressources/gabarit-page-reponse', titre: 'Gabarit de page que les IA peuvent citer' },
+  { href: '/blog/structurer-contenu-geo', titre: 'Structurer son contenu pour être cité par les IA' },
   { href: '/ressources/positions-officielles-ia', titre: 'Ce que disent officiellement les éditeurs d’IA' },
 ]
 
