@@ -91,6 +91,14 @@ export default function RootLayout({
       <head>
         <meta name="linkavista" content="827c28e9c1345e8c219346980b36d6ff361aa478" />
         <meta name="verify" content="8hWJhvVS3AmROevU4ByjnfuHGkh0v5nF" />
+        {/* File d'attente gtag seulement : aucune requête ni cookie tant que gtag.js n'est pas chargé.
+            gtag.js n'est chargé qu'après consentement (components/Consentement.tsx). Placer js et config
+            en tête de file garantit que les événements envoyés avant le chargement partent bien. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','${'G-ZVYC2J060V'}');`,
+          }}
+        />
       </head>
       <body>
         {/* Google Analytics : chargé seulement après consentement (components/Consentement.tsx) */}

@@ -8,6 +8,7 @@ import styles from './Consentement.module.css'
 declare global {
   interface Window {
     dataLayer?: unknown[]
+    gtag?: (...args: unknown[]) => void
     [cle: `ga-disable-${string}`]: boolean | undefined
   }
 }
@@ -19,12 +20,7 @@ function chargerGa() {
   window[`ga-disable-${GA_ID}`] = false
   if (gaCharge) return
   gaCharge = true
-  window.dataLayer = window.dataLayer || []
-  // Même file d'attente que SourceTracker.suivre : les événements déjà en file partent au chargement
-  // eslint-disable-next-line prefer-rest-params
-  const gtag = function () { window.dataLayer!.push(arguments) } as unknown as (...a: unknown[]) => void
-  gtag('js', new Date())
-  gtag('config', GA_ID)
+  // La file gtag (js, config) est déjà en place dans le <head> du layout : il ne reste qu'à charger gtag.js
   const s = document.createElement('script')
   s.async = true
   s.src = `https://www.googletagmanager.com/gtag/js?id=${GA_ID}`
@@ -66,8 +62,8 @@ export default function Consentement() {
     <div className={styles.bandeau} role="dialog" aria-modal="false" aria-labelledby="consentement-titre" aria-describedby="consentement-texte">
       <p id="consentement-titre" className={styles.titre}>Mesure d&apos;audience</p>
       <p id="consentement-texte" className={styles.texte}>
-        J&apos;aimerais mesurer la fréquentation du site avec Google Analytics, qui dépose des cookies. Rien n&apos;est
-        chargé sans votre accord. Votre choix est gardé 6 mois et modifiable à tout moment en bas de page.{' '}
+        J&apos;aimerais mesurer la fréquentation du site avec Google Analytics, qui dépose des cookies.
+        Rien n&apos;est chargé sans votre accord. Vous pourrez changer d&apos;avis en bas de page.{' '}
         <Link href="/mentions-legales#cookies" className={styles.lien}>En savoir plus</Link>
       </p>
       <div className={styles.actions}>
