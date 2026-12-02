@@ -1,94 +1,155 @@
-import type { Metadata } from 'next'
-import { seoTitle } from '@/lib/titles'
-import FicheLayout, { type FicheData } from '@/components/FicheLayout'
+import { OffreLayout, type OffreData } from '@/components/FicheLayout'
 import { getContentDates } from '@/lib/content-dates'
-import { REGIONS, villesLiens } from '@/lib/zones'
-import { SRC, PARCOURS, BALISE, METHODE, DIAGNOSTIC, DEMARRAGE, FINANCEMENT_CONSEIL, DEROULE_ZONE, TARIF_ZONE, OUTILS_ZONE, offrePrix, offreMensuelle } from '@/lib/fiche-commun'
+import { REGIONS } from '@/lib/zones'
+import {
+  LIEU_PARENT, LIEU_ECRIRE, lieuMetadata, carteLieu, sectionPrix, sectionResultats, derouleLieu, quiRepond, RENVOI_ADS, schemaLieu, ville, zone, GBP_CRITERES,
+} from '@/lib/lieu-commun'
+
+// Page régionale (refonte/textes-lot-2b.md, partie B.9). Page cible des échanges de liens en attente : adresse inchangée.
 
 const PATH = '/consultant-seo-bretagne'
-const URL = `https://aurelienpage.fr${PATH}`
-const TITLE = 'Consultant SEO et GEO en Bretagne : Rennes, Saint-Malo, Vitré, Brest · Aurélien PAGE'
-const DESCRIPTION =
-  "Consultant SEO et GEO présent à Rennes (siège à Laval), en déplacement dans toute la Bretagne. Audit SEO et GEO 790 €, suivi mensuel dès 390 € par mois. Diagnostic offert de 30 minutes."
-const REGION = REGIONS.find((r) => r.id === 'bretagne')!
 
-export const metadata: Metadata = {
-  title: seoTitle(TITLE),
-  description: DESCRIPTION,
-  alternates: { canonical: URL },
-  openGraph: { title: seoTitle(TITLE), description: DESCRIPTION, url: URL },
-}
+export const metadata = lieuMetadata(
+  PATH,
+  'Consultant SEO en Bretagne : Rennes, Brest, Vannes',
+  'Consultant SEO et GEO présent à Rennes, en déplacement dans toute la Bretagne. Mêmes prix partout, affichés. Diagnostic offert de 30 minutes en visio.',
+)
 
-const data: FicheData = {
+const villesBretagne = (REGIONS.find((r) => r.id === 'bretagne')?.villes ?? []).map((v) => ville(v.nom))
+
+const data: OffreData = {
   path: PATH,
-  parent: { name: "Zones d'intervention", path: '/zones-intervention' },
+  parent: LIEU_PARENT,
   nom: 'Bretagne',
+  etiquette: 'Bretagne · de Rennes à Brest · sur place ou à distance',
   h1: 'Consultant SEO en Bretagne',
   resume:
-    "**Quel consultant SEO en Bretagne ?** Je suis **consultant SEO et GEO**, présent à Rennes, avec mon siège à Laval. Je me déplace **sans frais à Rennes, Vitré, Fougères, Saint-Malo, Dinard, Cancale et Dinan**, et **avec frais à Saint-Brieuc, Lannion, Vannes, Lorient, Quimper et Brest**. Relevé de visibilité 190 €, audit SEO et GEO 790 €, suivi mensuel 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI. Premier échange : un diagnostic offert de 30 minutes.",
-  identite: [
-    { label: 'Public', valeur: 'Entreprises bretonnes : PME, commerces et e-commerce, cabinets, tourisme, collectivités' },
-    { label: 'Prérequis', valeur: 'Un site en ligne' },
-    { label: 'Sans frais de déplacement', valeur: '[Rennes](/consultant-seo-rennes), [Vitré](/consultant-seo-vitre), [Fougères](/consultant-seo-fougeres), [Saint-Malo](/consultant-seo-saint-malo), [Dinard](/consultant-seo-dinard), Cancale, Dinan' },
-    { label: 'Avec déplacement', valeur: 'Saint-Brieuc, Lannion, [Vannes](/consultant-seo-vannes), Lorient, Quimper, [Brest](/consultant-seo-brest) : frais de déplacement au réel, annoncés avant la mission' },
-    { label: 'Prix', valeur: TARIF_ZONE },
-    { label: 'Financement', valeur: FINANCEMENT_CONSEIL },
-    { label: 'Livrables', valeur: "Rapport d'audit, relevé de visibilité dans les IA, plan d'action, reporting mensuel" },
+    "Consultant SEO et GEO présent à Rennes, je réalise l'audit SEO et GEO de votre site pour 790 €, partout en Bretagne, puis un suivi à 390 € ou 790 € par mois si vous le souhaitez. Le prix est le même à Brest qu'à Rennes. Premier échange : un diagnostic offert de 30 minutes, en visio ou par téléphone.",
+  secondaire: LIEU_ECRIRE,
+  presence:
+    "Présent à Rennes, siège à Laval. Sans frais de déplacement en Ille-et-Vilaine, à Dinard et à Dinan. À Saint-Brieuc, Lannion, Vannes, Lorient, Quimper et Brest : frais de déplacement facturés en plus, au réel, annoncés avant.",
+  carte: carteLieu('Mes prix en Bretagne'),
+  blocs: [
+    sectionPrix({
+      titre: 'Combien coûte un consultant SEO en Bretagne ?',
+      chapeau: "Le même prix à Brest qu'à Rennes. Seuls les frais de déplacement changent, et seulement si vous voulez me voir sur place.",
+      restitution: 'en visio, ou dans vos locaux (frais de déplacement au réel hors de la zone sans frais)',
+      scene: {
+        illustration: {
+          nom: 'diagnostic-offert',
+          alt: 'Dessin : Aurélien Page en appel visio avec une commerçante, un carnet ouvert devant lui.',
+        },
+        titre: 'Brest, Quimper ou Vannes ? On commence en visio.',
+        texte:
+          'Le diagnostic offert de 30 minutes se fait en visio ou par téléphone, où que vous soyez en Bretagne. Je ne me déplace que pour les moments où la présence change quelque chose : la restitution de l\'audit ou un atelier.',
+        lien: LIEU_ECRIRE,
+      },
+    }),
+    {
+      type: 'section',
+      id: 'pour-qui',
+      titre: 'Pour quelles entreprises bretonnes ?',
+      chapeau: 'Pour celles qui ont un site et veulent qu\'il leur amène des demandes, de Rennes au Finistère.',
+      liste: [
+        '**PME et sociétés de services**, qui veulent sortir quand un client cherche leur métier suivi de leur ville.',
+        "**Cabinets et professions libérales**, dont les clients comparent avant d'appeler.",
+        '**Artisans du bâtiment**, pour qui la fiche Google pèse autant que le site.',
+        '**Commerces, hébergements et restaurants de la côte**, dont une partie des clients vient de loin.',
+        '**Industriels et entreprises agroalimentaires** qui vendent hors de Bretagne.',
+      ],
+    },
+    {
+      type: 'section',
+      id: 'exemples',
+      titre: 'Quelles recherches de vos clients bretons ?',
+      paragraphes: ['Vos clients tapent un besoin et une ville, ou posent la question à une IA. Voici le type de recherches que je relève :'],
+      liste: [
+        '« expert-comptable Vannes », « menuisier Brest », « plombier Saint-Brieuc » sur Google ;',
+        '« Quel architecte à Lorient pour une extension de maison ? » posée à ChatGPT ;',
+        '« Quel paysagiste près de Quimper ? » posée à Perplexity ou dans les AI Overviews de Google.',
+      ],
+      suite: ['Ce sont des exemples de questions, pas des clients. Je construis votre liste avec vous pendant le diagnostic.'],
+    },
+    {
+      type: 'section',
+      id: 'consultant-breton',
+      titre: 'Faut-il un consultant breton pour le SEO local en Bretagne ?',
+      paragraphes: [
+        `Non, mais il faut connaître vos recherches. Sur une recherche locale, ${GBP_CRITERES}. Ces critères sont les mêmes à Brest et à Rennes.`,
+        "Ce qui change d'une ville à l'autre, ce sont les recherches de vos clients, les annuaires et les médias locaux où il est utile de figurer. Les IA s'en servent aussi : quand on demande à ChatGPT un prestataire à Lorient, il cite votre site, votre fiche, des annuaires, des articles.",
+      ],
+    },
+    {
+      type: 'section',
+      id: 'consultant-ou-agence',
+      titre: 'Consultant SEO ou agence SEO en Bretagne ?',
+      chapeau: 'Vous cherchez une agence SEO à Brest, à Vannes ou à Rennes ? Partez de votre besoin, pas de la distance.',
+      liste: [
+        '**Un consultant SEO** : vous parlez à la personne qui audite, recommande et mesure. Adapté quand vous avez une équipe ou un prestataire web pour appliquer.',
+        '**Une agence SEO** : plusieurs métiers et plus de capacité de production. Adaptée aux gros volumes de contenus ou aux refontes complètes.',
+      ],
+      suite: [
+        "Une agence installée à Brest peut aussi venir dans vos locaux plus souvent que moi. Si vous avez besoin d'une présence chaque semaine dans le Finistère, choisissez un prestataire sur place. Si vous voulez un audit et un suivi à prix fixe, avec une restitution en visio, comparez. La méthode : [Consultant SEO ou agence : comment choisir ?](/pourquoi-consultant-seo)",
+      ],
+    },
+    { type: 'bandeau', texte: 'Vous êtes à Brest, à Vannes ou à Saint-Brieuc ? Le diagnostic se fait en visio, en 30 minutes.' },
+    sectionResultats(
+      'Le délai ne dépend pas de la distance : un audit restitué en visio produit les mêmes corrections qu\'un audit restitué sur place. Il dépend de votre point de départ et de la concurrence sur vos recherches, ville par ville.',
+    ),
+    derouleLieu({
+      titre: 'Déroulé de la mission en Bretagne',
+      etape1: 'En visio ou par téléphone, où que vous soyez en Bretagne. Votre site, vos concurrents, ce que vous visez.',
+      restitution: 'une réunion, en visio ou dans vos locaux (frais de déplacement au réel hors de la zone sans frais)',
+    }),
+    quiRepond("J'ai fait mes études à Rennes et j'y travaille aujourd'hui, avec mon siège à Laval."),
+    // Bloc « Preuves » masqué tant qu'aucune preuve n'existe (avis Google, cas mesuré : à fournir).
+    {
+      type: 'section',
+      id: 'villes',
+      titre: "Où j'interviens en Bretagne ?",
+      chapeau:
+        'Partout en Bretagne, sur place ou à distance. Les frais de déplacement, quand il y en a, sont facturés en plus, au réel, et annoncés avant le rendez-vous.',
+      liste: [
+        "**Sans frais de déplacement** : [Rennes](/consultant-seo-rennes) et l'Ille-et-Vilaine, [Vitré](/consultant-seo-vitre), [Fougères](/consultant-seo-fougeres), [Saint-Malo](/consultant-seo-saint-malo), [Dinard](/consultant-seo-dinard), Cancale, Dinan.",
+        '**Brest et Quimper** : diagnostic, audit et suivi à distance ; restitution ou atelier sur place avec frais au réel.',
+        '**Vannes et Lorient** : mêmes conditions.',
+        '**Saint-Brieuc et Lannion** : mêmes conditions.',
+      ],
+      suite: ['[GEO à Rennes](/consultant-geo-rennes) · [À distance](/consultant-seo-a-distance)'],
+    },
   ],
-  pourquoiTitre: 'Pourquoi le SEO local compte pour une entreprise bretonne ?',
-  pourquoi: [
-    "Une grande partie des clients d'une entreprise bretonne la cherche avec un nom de ville : « expert-comptable Vannes », « formation Brest », « location Saint-Malo ». Sur ces recherches, Google classe les résultats locaux selon trois critères qu'il documente : la **pertinence** de la fiche par rapport à la recherche, la **distance** avec la personne qui cherche, et la **proéminence**, c'est-à-dire la notoriété de l'établissement ([Google](" + SRC.gbpLocal.href + ")).",
-    "Les IA posent la même question autrement. Quand on demande à ChatGPT ou à Perplexity un prestataire à Quimper ou à Lorient, ils cherchent sur le web et citent des sources : votre site, votre fiche d'établissement, des annuaires, des articles de presse locale. Le travail consiste à être présent et cohérent partout où ces réponses vont puiser. La méthode est dans [comment une entreprise locale peut-elle être recommandée par les IA](/blog/entreprise-locale-recommandee-par-ia).",
-    "Être présent à Rennes, avec un siège à Laval, permet de venir sur place pour les moments qui comptent : le diagnostic, la restitution de l'audit devant votre équipe, un atelier. Le reste se fait à distance, sans perte de qualité.",
-  ],
-  derouleTitre: 'Comment se déroule une mission en Bretagne ?',
-  deroule: DEROULE_ZONE,
-  pourquoiMoi: [PARCOURS, METHODE, BALISE],
-  outils: OUTILS_ZONE,
-  modalites: [
-    DIAGNOSTIC,
-    "Rencontre possible à Rennes, ou dans vos locaux en Bretagne, frais de déplacement annoncés à l'avance hors de la zone sans frais.",
-    DEMARRAGE,
-  ],
-  zones: { titre: 'Villes bretonnes avec une page dédiée', liens: villesLiens(REGION) },
   faq: [
     {
+      q: 'Combien coûte un consultant SEO en Bretagne ?',
+      a: 'Chez moi, le prix est le même partout en Bretagne : audit SEO et GEO à 790 €, suivi mensuel à 390 € ou 790 € par mois, relevé de visibilité à 190 €. TVA non applicable, article 293 B du CGI. Seuls les frais de déplacement s\'ajoutent, au réel, si vous voulez me voir sur place à Brest, Quimper, Lorient, Vannes, Saint-Brieuc ou Lannion.',
+    },
+    {
       q: 'Vous déplacez-vous à Brest ou à Quimper ?',
-      a: "Oui, pour le diagnostic, la restitution ou un atelier, avec des frais de déplacement en plus, au réel. Le travail courant de l'audit et du suivi se fait à distance.",
+      a: "Oui, pour les moments où la présence compte : la restitution de l'audit devant votre équipe, ou un atelier. Les frais de déplacement sont facturés en plus, au réel, et annoncés avant le rendez-vous. Le diagnostic, l'audit et le suivi se font à distance, en visio, avec les mêmes livrables écrits que sur place.",
     },
     {
       q: 'Faut-il un consultant breton pour travailler le SEO local en Bretagne ?',
-      a: "Non, mais connaître les villes et leurs recherches aide. Les critères du classement local de Google (pertinence, distance, proéminence) sont les mêmes partout ; ce qui change, ce sont les requêtes, les annuaires et les médias locaux à viser.",
+      a: "Non, mais il faut connaître vos recherches locales. Google classe les résultats locaux selon les mêmes critères partout : pertinence, distance et notoriété. Ce qui change d'une ville à l'autre, ce sont les recherches de vos clients, les annuaires et les médias locaux qui comptent. Je construis cette liste avec vous pendant le diagnostic, puis je la mesure pendant l'audit.",
     },
     {
-      q: 'Quel budget prévoir pour le SEO d’une entreprise bretonne ?',
-      a: "Le relevé de visibilité coûte 190 €, l'audit SEO et GEO 790 €, le suivi mensuel 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI. Les prix du marché sont comparés dans [combien coûte un audit SEO](/reponses/combien-coute-un-audit-seo).",
+      q: 'Quelle différence entre un consultant SEO et une agence SEO à Brest ?',
+      a: 'Avec un consultant SEO, vous parlez à la personne qui audite, recommande et mesure. Une agence SEO réunit plusieurs métiers et produit davantage. Une agence installée à Brest peut aussi venir dans vos locaux plus souvent. Si vous avez besoin d\'une présence chaque semaine, choisissez-la. Si vous voulez un audit et un suivi à prix fixe, comparez les deux.',
+    },
+    {
+      q: 'Peut-on faire tout le travail à distance ?',
+      a: "Oui. Ce qu'un audit examine est en ligne : votre site, la Search Console, votre fiche Google, les réponses des IA. La restitution se fait très bien en visio, avec les personnes qui appliqueront les actions. Le déplacement sert surtout quand votre équipe préfère une réunion en face à face. Vous choisissez, et les frais éventuels sont annoncés avant.",
     },
   ],
   liens: [
+    { href: '/prestations/consultant-seo-geo', label: "Audit SEO et GEO : ce qu'il contient" },
+    { href: '/blog/entreprise-locale-recommandee-par-ia', label: 'Comment être trouvé sur Google Maps et cité par les IA ?' },
     { href: '/consultant-seo-rennes', label: 'Consultant SEO à Rennes' },
-    { href: '/consultant-geo-rennes', label: 'Consultant GEO à Rennes' },
-    { href: '/consultant-seo-pays-de-la-loire', label: 'Consultant SEO en Pays de la Loire' },
-    { href: '/blog/entreprise-locale-recommandee-par-ia', label: 'Comment une entreprise locale peut-elle être recommandée par les IA ?' },
-    { href: '/blog/seo-local-google-my-business', label: 'SEO local et Google Business Profile' },
-    { href: '/zones-intervention', label: "Toutes mes zones d'intervention" },
   ],
-  sources: [SRC.gbpLocal, SRC.googleSeo],
-  schema: {
-    '@type': 'Service',
-    name: 'Consultant SEO et GEO en Bretagne',
-    serviceType: 'Audit et accompagnement SEO et GEO',
-    areaServed: [{ '@type': 'AdministrativeArea', name: 'Bretagne' }, ...REGION.villes.map((v) => ({ '@type': 'City', name: v.nom }))],
-    offers: [
-      offrePrix('Relevé de visibilité', 190),
-      offrePrix('Audit SEO et GEO', 790),
-      offreMensuelle('Suivi SEO mensuel, site vitrine local', 390),
-      offreMensuelle('Suivi SEO mensuel, site plus grand ou marché plus disputé', 790),
-    ],
-  },
+  renvoi: RENVOI_ADS,
+  schema: schemaLieu('Consultant SEO en Bretagne', [zone('Bretagne'), ...villesBretagne]),
   dates: getContentDates([`app${PATH}/page.tsx`]),
 }
 
 export default function Page() {
-  return <FicheLayout data={data} />
+  return <OffreLayout data={data} />
 }

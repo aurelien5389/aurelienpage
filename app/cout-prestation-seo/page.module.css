@@ -317,3 +317,33 @@
   white-space: nowrap;
   border: 0;
 }
+
+/* Résumé citable sous le H1 (refonte 2027, lot 2a) */
+.artResume {
+  margin: 0 0 1.25rem;
+  font-size: 1.125rem;
+  line-height: 1.65;
+  color: var(--color-encre);
+}
+
+/* Bandeau au milieu : un seul bouton jaune à l'écran */
+.artBandeau {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 2rem 0;
+  padding: 20px;
+  border-radius: var(--rayon-s);
+  background: var(--color-pale);
+}
+
+.artBandeauTexte {
+  flex: 1 1 18rem;
+  margin: 0;
+  font-weight: 700;
+  font-size: 1.0625rem;
+  line-height: 1.5;
+  color: var(--color-encre);
+}

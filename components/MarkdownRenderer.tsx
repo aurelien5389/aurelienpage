@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { Fragment } from 'react'
 import styles from './MarkdownRenderer.module.css'
 import { lienFinal } from '@/lib/redirections'
+import { CALENDLY_URL } from '@/components/DiagnosticCTA'
 
 // Lien partenaire ouvert dans le même onglet (échange de liens Digital 64)
 const SAME_TAB_LINK_PREFIX = 'https://www.digital64.fr/'
@@ -193,6 +194,46 @@ export default function MarkdownRenderer({ content }: Props) {
               ))}
             </tbody>
           </table>
+        </div>
+      )
+      continue
+    }
+
+    // Encadré : lignes « > … » consécutives (« En bref », encart contextuel, « Qui répond ? »).
+    // Une ligne « > » vide sépare deux paragraphes de l'encadré.
+    if (/^>/.test(line)) {
+      flushParagraph(); flushUl(); flushOl()
+      const paras: string[][] = [[]]
+      while (i < lines.length && /^>/.test(lines[i])) {
+        const txt = lines[i].replace(/^>\s?/, '').trim()
+        if (txt) paras[paras.length - 1].push(txt)
+        else if (paras[paras.length - 1].length) paras.push([])
+        i++
+      }
+      i--
+      const q = idx++
+      elements.push(
+        <aside key={`bq-${q}`} className={styles.mdEncadre}>
+          {paras.filter((p) => p.length).map((p, j) => (
+            <p key={j} className={styles.mdEncadrePara}>{renderInline(p.join(' '), `bq-${q}-${j}`)}</p>
+          ))}
+        </aside>
+      )
+      continue
+    }
+
+    // Bandeau diagnostic au fil du texte : « [[diagnostic]] Phrase du bandeau »
+    const bandeau = line.match(/^\[\[diagnostic\]\]\s*(.*)$/)
+    if (bandeau) {
+      flushParagraph(); flushUl(); flushOl()
+      const b = idx++
+      elements.push(
+        <div key={`diag-${b}`} className={styles.mdBandeau}>
+          <p className={styles.mdBandeauTexte}>{renderInline(bandeau[1], `diag-${b}`)}</p>
+          <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="btn btn-primaire">
+            Réserver mon diagnostic offert
+            <span className={styles.srOnly}> (ouvre le calendrier de réservation)</span>
+          </a>
         </div>
       )
       continue

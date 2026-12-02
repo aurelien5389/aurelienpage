@@ -1,95 +1,116 @@
-# Métadonnées de la page
-
-**Slug / URL :** `/pourquoi-consultant-seo`
-
-**H1 :** Pourquoi faire appel à un consultant SEO ?
-
-**Intention de recherche :**
-Requête cible : "pourquoi faire appel à un consultant SEO" / "consultant SEO utilité" / "consultant SEO vs agence SEO" / "faire appel expert SEO"
-Cible : dirigeants, responsables marketing et entrepreneurs qui s'interrogent sur la valeur d'un consultant SEO avant de prendre une décision d'achat. Intention commerciale MOFU/BOFU.
-
+---
+slug: "/pourquoi-consultant-seo"
+title: "Consultant SEO ou agence : comment choisir ?"
+meta-description: "Consultant SEO ou agence ? Ce que chacun apporte, les questions que Google conseille de poser, les signaux d'alerte et ce qu'il faut obtenir avant de signer."
 ---
 
-# Pourquoi faire appel à un consultant SEO ?
+# Consultant SEO ou agence : comment choisir ?
 
-Le SEO est l'un de ces sujets où chacun pense pouvoir se débrouiller seul, jusqu'au moment où le trafic organique stagne, où une mise à jour Google impacte les positions, ou où la concurrence prend la première page sur les requêtes clés. À ce stade, la question n'est plus "est-ce qu'on a besoin d'un consultant SEO ?", mais "aurait-on dû y penser plus tôt ?".
+> **En bref :** Un consultant SEO fait lui-même le travail et vous parle directement. Une agence SEO réunit plusieurs métiers et produit davantage. Choisissez selon votre besoin : comprendre et corriger un site de PME, ou produire beaucoup de contenus. Dans les deux cas, posez les questions que Google conseille, et refusez toute garantie de position.
 
-Faire appel à un consultant SEO, c'est investir dans une expertise qui vous évite les erreurs coûteuses, accélère les résultats, et vous libère pour vous concentrer sur votre cœur de métier.
+## Qu'est-ce qui différencie un consultant SEO d'une agence ?
 
-## Le SEO en 2026 : une discipline plus complexe que jamais
+| | Consultant SEO | Agence SEO |
+|---|---|---|
+| Votre interlocuteur | La personne qui fait le travail | Souvent un chef de projet, entre vous et l'équipe |
+| Qui fait le travail | Le consultant lui-même | Plusieurs personnes : technicien, rédacteurs, chef de projet |
+| Capacité | Limitée au temps d'une personne | Plus grande : gros volumes, plusieurs sites |
+| Métiers réunis | Le SEO, parfois un métier voisin | Souvent développement, rédaction, graphisme, publicité |
+| Ce qui pèse dans le prix | Le temps du consultant | Le temps de l'équipe, plus le commercial, le chef de projet et les locaux |
+| Engagement | Variable : à lire dans le contrat | Variable : à lire dans le contrat |
 
-Le référencement naturel n'a jamais été aussi technique, aussi évolutif, et aussi stratégique. En quelques années, le SEO s'est enrichi de nouvelles dimensions qui exigent une expertise à jour permanente.
+Ni l'un ni l'autre n'est meilleur par nature. La question utile est : de quoi votre site a-t-il besoin, et qui fera vraiment le travail ?
 
-**Les mises à jour algorithmiques s'accélèrent.** Google déploie des milliers de changements par an, dont plusieurs Core Updates majeures qui peuvent redistribuer significativement les positions. Les Helpful Content Updates de 2022-2024 ont notamment sanctionné des milliers de sites produisant du contenu généré en masse sans valeur ajoutée réelle.
+## Quand une agence répond-elle mieux ?
 
-**Les Core Web Vitals sont devenus des facteurs de ranking officiels.** LCP, INP (qui a remplacé le FID en mars 2024) et CLS mesurent l'expérience utilisateur en conditions réelles. Optimiser ces métriques demande une expertise technique qui va bien au-delà du contenu.
+- Votre site compte des milliers de pages et demande dix contenus par semaine.
+- Vous voulez confier à un seul prestataire la refonte, le design, le développement et le référencement.
+- Vous visez plusieurs pays et plusieurs langues.
+- Vous avez besoin de quelqu'un disponible tous les jours, avec une équipe de remplacement.
 
-**L'IA Search change les règles du jeu.** Depuis 2024, Google AI Overviews génère des réponses directement dans les SERPs pour de nombreuses requêtes informatives. Perplexity, ChatGPT Search et Bing Copilot captent une part croissante des recherches. Optimiser pour ces moteurs génératifs, ce qu'on appelle le **GEO (Generative Engine Optimization)**, est une compétence nouvelle que peu de professionnels maîtrisent réellement.
+Je travaille seul, et je le dis. Si votre projet entre dans ces cas, je vous oriente vers une agence pendant le diagnostic.
 
-Un consultant SEO compétent en 2026 ne se contente plus d'optimiser les balises title et de construire des backlinks. Il pilote une stratégie complète qui couvre le SEO technique, le contenu, l'autorité, l'expérience utilisateur, et la visibilité dans les moteurs génératifs.
+## Pourquoi faire appel à un consultant SEO ?
 
-## Ce qu'un consultant SEO apporte concrètement
+- **Pour savoir ce qui bloque.** Un audit transforme « on n'est pas bien référencés » en une liste : pages non indexées, pages clés sans liens internes, fiche Google incomplète, robots des IA bloqués.
+- **Avant une refonte.** Google conseille de faire appel à un expert le plus tôt possible, idéalement avant de refaire un site ([Google Search Central](https://developers.google.com/search/docs/fundamentals/do-i-need-seo)). Une refonte sans redirections peut faire perdre en quelques semaines le trafic de plusieurs années.
+- **Après une baisse de trafic.** Erreur technique, mise à jour de Google ou concurrent qui progresse : le diagnostic demande de croiser les données de la Search Console.
+- **Pour comprendre ce qui est fait.** Un consultant vous explique chaque recommandation, et votre équipe peut en appliquer une partie seule.
+- **Pour être cité par les IA.** Le GEO repose sur le SEO, avec en plus l'accès des robots des IA et la mesure des citations.
 
-### Un diagnostic précis, pas des suppositions
+## Quelles questions poser avant de choisir ?
 
-La première intervention d'un consultant SEO est un **audit complet** de votre site : état de l'indexation, profil de backlinks, performance technique, qualité du contenu, analyse de la concurrence sur vos requêtes cibles. Cet état des lieux transforme des suppositions ("on n'est pas bien référencés") en diagnostics actionnables ("vos 3 pages pilier sont en profondeur 5, vos pages stratégiques ne reçoivent aucun lien interne, et votre LCP est à 4,2 secondes sur mobile").
+Celles que Google recommande dans sa documentation ([Google Search Central](https://developers.google.com/search/docs/fundamentals/do-i-need-seo)), avec ce qu'une bonne réponse doit contenir.
 
-Sans ce diagnostic, les actions SEO sont des coups dans le vide.
+| Question à poser | Une bonne réponse |
+|---|---|
+| Pouvez-vous me montrer des exemples de travaux ? | Des livrables réels (rapport d'audit, plan d'action), même anonymisés |
+| Respectez-vous les règles de Google ? | Un oui argumenté, sans technique cachée |
+| Quels résultats attendez-vous, dans quel délai, et comment les mesurez-vous ? | Des indicateurs précis et un délai réaliste, pas une position garantie |
+| Quelle est votre expérience dans mon secteur, dans ma ville ? | Des exemples comparables, ou une méthode pour combler l'écart |
+| Comment allons-nous communiquer ? | Un rythme fixe et un interlocuteur nommé |
+| Me montrerez-vous toutes les modifications faites sur mon site ? | Oui, par écrit |
 
-### Une stratégie adaptée à vos objectifs et votre secteur
+## Quels signaux doivent vous alerter ?
 
-Il n'existe pas de stratégie SEO universelle. Un cabinet de conseil en management, un prestataire de formation professionnelle et une startup SaaS n'ont pas les mêmes requêtes cibles, les mêmes concurrents, ni les mêmes leviers d'acquisition. Un consultant SEO conçoit une stratégie sur mesure, mots-clés prioritaires, architecture éditoriale, plan de netlinking, adaptée à votre secteur, votre audience et vos ressources.
+- **Une garantie de première position.** Google l'écrit : personne ne peut garantir la première place.
+- **Un e-mail non sollicité** qui vous annonce des problèmes graves sur votre site.
+- **Une « relation privilégiée » avec Google**, ou une méthode secrète.
+- **Des réseaux de liens**, ou des inscriptions dans des milliers d'annuaires.
+- **Une promesse de citations dans ChatGPT.** OpenAI précise que le placement dans ses résultats n'est pas garanti ([Aide OpenAI](https://help.openai.com/en/articles/9237897-chatgpt-search)).
+- **Des comptes au nom du prestataire.** Votre Search Console, votre fiche Google et votre compte Google Ads doivent rester à votre nom.
 
-### L'évitement des erreurs techniques coûteuses
+[[diagnostic]] Vous comparez plusieurs propositions ? En 30 minutes, je vous aide à les lire, même si vous ne retenez pas la mienne.
 
-Les erreurs SEO techniques les plus fréquentes ne sont pas anodines : un fichier robots.txt mal configuré peut bloquer l'indexation de l'ensemble du site ; une migration sans plan de redirections peut faire disparaître des années de travail en quelques jours ; un contenu dupliqué non géré dilue l'autorité de vos pages. Ces erreurs sont courantes, difficiles à détecter sans expertise, et coûteuses à corriger après coup.
+## Que doit savoir faire un consultant GEO en plus ?
 
-Un consultant SEO les identifie avant qu'elles ne causent des dommages, ou les corrige rapidement quand elles sont déjà en place.
+1. **Contrôler l'accès des robots des IA**, distincts de Googlebot : OAI-SearchBot pour ChatGPT, Claude-SearchBot pour Claude, PerplexityBot pour Perplexity. Bloquer l'un d'eux retire le site des réponses de l'IA concernée ([OpenAI](https://developers.openai.com/api/docs/bots)). Le détail : [robots d'IA, que faut-il autoriser ?](/reponses/robots-ia-faut-il-les-bloquer)
+2. **Mesurer votre présence dans les réponses**, sur une liste fixe de questions, IA par IA. C'est la [part de voix](/reponses/part-de-voix-dans-les-ia).
+3. **Écrire ou reprendre des pages que les IA citent** : réponse directe, sources, auteur identifié.
 
-### Des résultats mesurables et un suivi rigoureux
+Demandez à voir un relevé type. S'il n'en a pas, il fait du SEO, ce qui est déjà utile, mais pas du GEO.
 
-Le SEO n'est pas une boîte noire. Un consultant sérieux définit des KPIs clairs dès le départ (positions sur les requêtes cibles, trafic organique, impressions Search Console, taux de conversion depuis le canal organique) et produit des rapports réguliers qui montrent l'évolution réelle des performances, pas des métriques vanité sans impact business.
+## Faut-il un consultant près de chez vous ?
 
-### Un gain de temps réel
+Pas forcément. Un audit se fait sur vos données, pas dans vos locaux. La proximité compte pour la relation : un diagnostic en face à face, une restitution devant votre équipe, une formation. Si ces moments comptent pour vous, choisissez quelqu'un qui peut venir.
 
-Apprendre le SEO en autodidacte pour atteindre un niveau opérationnel demande des centaines d'heures. Et en les investissant, vous n'êtes jamais certain d'apprendre les bonnes pratiques actuelles plutôt que des techniques obsolètes. Faire appel à un consultant, c'est accéder directement à une expertise opérationnelle que vous n'aurez pas à construire vous-même.
+Je suis basé entre Rennes et Laval (siège à Laval, Mayenne). Je viens sans frais en Ille-et-Vilaine et en Mayenne, et je travaille à distance ailleurs. Pages : [Rennes](/consultant-seo-rennes) · [Laval (Mayenne)](/consultant-seo-laval) · [Saint-Malo et Dinard](/consultant-seo-saint-malo) · [Bretagne](/consultant-seo-bretagne) · [À distance](/consultant-seo-a-distance)
 
-## Consultant SEO freelance ou agence SEO : quelle différence ?
+## Combien coûte un consultant SEO, et une agence ?
 
-**L'agence SEO** mobilise une équipe pluridisciplinaire (techniciens, rédacteurs, chefs de projet, commerciaux). Elle convient aux entreprises avec des besoins importants et réguliers, des projets multi-canaux, ou des équipes en interne à piloter. Son inconvénient : un coût plus élevé, une relation souvent moins directe avec les opérationnels, et un turnover parfois important sur vos dossiers.
+Les agences qui publient le prix de leurs audits annoncent de 600 € à 6 000 € hors taxes ([SeoMix](https://www.seomix.fr/combien-coute-un-audit-seo/), [SEO Monkey](https://www.seo-monkey.fr/tarif-audit-seo/), relevés le 6 novembre 2026). Les consultants freelances de Rennes affichent de 350 € à 2 500 € (relevé du 6 novembre 2026). Chez moi : audit SEO et GEO à 790 €, suivi à 390 € ou 790 € par mois, sans engagement. TVA non applicable, article 293 B du CGI.
 
-**Le [consultant SEO freelance](/consultant-seo-freelance)** offre un interlocuteur unique, qui maîtrise l'ensemble du dossier de bout en bout. La relation est directe, les décisions rapides, et la personnalisation maximale. C'est la solution privilégiée par les PME, les ETI, et les équipes marketing qui souhaitent un regard expert externe sans les structures d'une agence.
+Comparez des propositions qui décrivent les mêmes livrables. Un audit qui se limite à un export d'outil et un audit avec un plan d'action classé ne vendent pas la même chose.
 
-**La bonne question** n'est pas "agence ou freelance ?" mais "quel niveau d'implication et de personnalisation me convient ?" Pour la plupart des projets de taille intermédiaire, un consultant SEO freelance senior offre le meilleur rapport expertise/flexibilité/coût.
+Tous mes prix et les repères du marché : [combien coûte une prestation SEO ?](/cout-prestation-seo)
 
-## À quel moment faire appel à un consultant SEO ?
+## Que faut-il obtenir avant de signer ?
 
-**Au lancement d'un nouveau site** : structurer l'architecture, les URLs, les redirections et la stratégie de mots-clés dès le départ évite des corrections coûteuses plus tard.
+- Le périmètre écrit : pages, recherches, questions suivies dans les IA.
+- Les livrables, avec un exemple.
+- Le délai, et le prix total, sans « à préciser ».
+- Le nom de la personne qui fait le travail.
+- La propriété des comptes et des contenus : à votre nom.
+- La durée d'engagement et le préavis.
 
-**Lors d'une refonte** : une migration sans accompagnement SEO est l'une des causes les plus fréquentes de pertes de trafic brutales. Un consultant sécurise la migration et protège votre trafic existant.
+> **Qui répond ?** Aurélien Page, consultant SEO depuis 2020, ancien journaliste web, basé entre Rennes et Laval. Je travaille seul : la personne qui audite est celle qui fait le travail et vous rend compte. Je ne promets ni position ni nombre de citations. [Mon parcours](/a-propos)
 
-**Après une chute de trafic inexpliquée** : pénalité manuelle, impact d'une Core Update, erreur technique, le diagnostic nécessite une expertise que peu de généralistes possèdent.
+## Questions fréquentes
 
-**Pour accélérer une croissance organique** : si votre site génère déjà du trafic mais que vous souhaitez passer à l'échelle, un consultant identifie les leviers à activer pour doubler ou tripler les résultats.
+**Consultant SEO ou agence : que choisir pour une PME ?**
+Pour un site de PME, un consultant SEO suffit souvent : un audit, un plan d'action, puis un suivi mensuel ou une équipe qui applique. Une agence convient mieux aux gros volumes de contenus, aux sites de milliers de pages, ou quand la refonte, le design et le référencement doivent passer par un seul prestataire. Le besoin décide, pas le statut.
 
-**Face à la montée en puissance de l'IA Search** : si vous n'êtes pas encore visible dans les AI Overviews, Perplexity et ChatGPT Search sur vos requêtes prioritaires, c'est une opportunité, et un risque, que vous ne pouvez pas ignorer longtemps.
+**Un consultant SEO coûte-t-il moins cher qu'une agence ?**
+Souvent, oui, parce qu'il facture son temps sans commercial, chef de projet ni locaux à couvrir. Les audits d'agences publiés vont de 600 € à 6 000 € hors taxes ; ceux des consultants rennais, de 350 € à 2 500 € (relevés du 6 novembre 2026). Comparez toujours à livrables égaux, et vérifiez si la TVA s'ajoute.
 
-## Les missions d'un consultant SEO
+**Pourquoi faire appel à un consultant SEO ?**
+Pour savoir ce qui bloque votre site, dans quel ordre le corriger, et mesurer l'effet. Google conseille de faire appel à un expert le plus tôt possible, avant une refonte ou un lancement. Un consultant est utile aussi après une baisse de trafic, ou pour que votre entreprise soit citée par les IA comme ChatGPT ou Perplexity.
 
-Un consultant SEO accompagne ses clients sur un spectre large de missions :
+**Comment vérifier le sérieux d'un consultant SEO ?**
+Posez-lui les questions que Google recommande : des exemples de travaux, le respect des règles de Google, les résultats attendus et leur délai, la façon de communiquer. Méfiez-vous d'une garantie de position, d'une promesse de citation dans ChatGPT, d'une méthode secrète, ou de comptes ouverts à son nom plutôt qu'au vôtre.
 
-**Audit SEO** : diagnostic complet de l'état technique, du contenu, du profil de liens et de l'expérience utilisateur. Point de départ de toute stratégie.
+**Un consultant SEO peut-il garantir la première position ?**
+Non. Google l'écrit dans sa documentation : personne ne peut garantir la première place dans ses résultats. Un consultant sérieux promet une méthode, des livrables et une mesure, pas une position. Il en va de même pour les IA : aucun prestataire ne peut garantir que ChatGPT ou Perplexity citeront votre entreprise.
 
-**Stratégie de mots-clés et architecture éditoriale** : identification des requêtes cibles prioritaires, organisation en clusters thématiques, planification des contenus à produire.
-
-**Optimisation technique** : vitesse de chargement, Core Web Vitals, structure des URLs, maillage interne, balises canoniques, robots.txt, données structurées.
-
-**Stratégie de contenu** : brief de contenu, accompagnement des rédacteurs, mise à jour des contenus existants, optimisation pour les moteurs génératifs (GEO).
-
-**Netlinking** : audit du profil de liens, stratégie d'acquisition (guest blogging, linkbaiting, partenariats éditoriaux), analyse concurrentielle.
-
-**SEO local** : optimisation Google Business Profile, cohérence NAP, landing pages géo-ciblées.
-
-**[Suivi et reporting mensuel](/accompagnement-seo)** : mise en place du tableau de bord de performance, reporting mensuel, ajustements stratégiques.
-
-Vous souhaitez évaluer si une mission de conseil SEO correspond à vos besoins ? Découvrez mes [prestations de consultant SEO & GEO](/prestations/consultant-seo-geo) ou [contactez-moi](/#contact) pour un premier échange sans engagement.
+**Comment tester un consultant avant de s'engager ?**
+Avec un premier échange sur votre propre site. Je propose un diagnostic offert de 30 minutes, en visio ou par téléphone : vous voyez comment je travaille, et vous repartez avec 2 ou 3 actions prioritaires. Si vous voulez une mesure écrite avant un audit, le relevé de visibilité coûte 190 €, déduit de l'audit commandé sous 30 jours.

@@ -87,7 +87,7 @@ export function offrePrix(name: string, price: number) {
 export const SUIVI_LOCAL_DESCRIPTION =
   'Fiche Google tenue à jour, une page de service ou de ville créée ou réécrite par mois, contrôle technique mensuel, suivi de 15 recherches Google et de 5 questions aux IA, compte rendu écrit et appel de 30 minutes.'
 export const SUIVI_COMPLET_DESCRIPTION =
-  'Tout le suivi local, plus 2 contenus nouveaux et 2 pages améliorées par mois, 3 heures de technique, suivi de 40 recherches Google et de 15 questions aux IA avec la part de voix, démarches de liens locaux, point trimestriel sur 3 concurrents, rendez-vous mensuel de 45 minutes et tableau de bord.'
+  'Tout le suivi local, plus 2 contenus nouveaux et 2 pages améliorées par mois, 3 heures de technique, suivi de 40 recherches Google et de 15 questions aux IA avec la part de voix, démarches pour obtenir des liens locaux (annuaires, partenaires, presse locale), point trimestriel sur 3 concurrents, rendez-vous mensuel de 45 minutes et tableau de bord.'
 
 export function offreMensuelle(name: string, price: number, description?: string) {
   return {

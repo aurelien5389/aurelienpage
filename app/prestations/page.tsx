@@ -1,151 +1,342 @@
 import type { Metadata } from 'next'
-import { seoTitle } from '@/lib/titles'
 import Link from 'next/link'
+import { seoTitle } from '@/lib/titles'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
-import DiagnosticCTA from '@/components/DiagnosticCTA'
+import DiagnosticCTA, { CALENDLY_URL, REASSURANCE } from '@/components/DiagnosticCTA'
 import JsonLd from '@/components/JsonLd'
-import { breadcrumbSchema, pageGraph } from '@/lib/schema'
-import { LANCEMENT } from '@/lib/fiche-commun'
-import Icon, { type IconName } from '@/components/Icon'
+import Icon from '@/components/Icon'
+import Illustration from '@/components/Illustration'
+import { insecables } from '@/components/FicheLayout'
+import { renderInline } from '@/components/MarkdownRenderer'
+import { SITE_URL, breadcrumbSchema, faqNode, pageGraph, webPageNode } from '@/lib/schema'
+import { getContentDates } from '@/lib/content-dates'
+import { LANCEMENT, TVA } from '@/lib/fiche-commun'
 import styles from './page.module.css'
 
+// Hub « Offres » : l'échelle des offres. Title sans « prix » ni « tarif » (ne pas concurrencer /cout-prestation-seo).
+// Textes : refonte/textes-lot-2a.md, partie 3. Les Offer restent portées par les fiches (pas de doublon de prix ici).
+// L'emplacement réservé du lot 4 reste éteint : aucun texte, aucun secteur nommé.
+
+const PATH = '/prestations'
+const URL = `${SITE_URL}${PATH}`
+const TITLE = 'Offres : SEO, GEO et Google Ads'
+const H1 = 'Mes offres : SEO, GEO, Google Ads et formation'
 const DESCRIPTION =
-  "Relevé de visibilité 190 €, audit SEO et GEO 790 €, suivi dès 390 € par mois, Google Ads, formation. Ce que contient chaque offre."
+  'Relevé de visibilité 190 €, audit SEO et GEO 790 €, suivi dès 390 € par mois, Google Ads, formation. Ce que contient chaque offre, et par où commencer.'
 
 export const metadata: Metadata = {
-  title: seoTitle('Offres : SEO, GEO et Google Ads'),
+  title: seoTitle(TITLE),
   description: DESCRIPTION,
-  alternates: { canonical: 'https://aurelienpage.fr/prestations' },
-  openGraph: {
-    title: seoTitle('Offres : SEO, GEO et Google Ads'),
-    description: DESCRIPTION,
-    url: 'https://aurelienpage.fr/prestations',
-  },
+  alternates: { canonical: URL },
+  openGraph: { title: seoTitle(TITLE), description: DESCRIPTION, url: URL },
 }
 
-// Prix du brief du 02/12/2026 (refonte/06-plan-de-refonte.md, partie 5)
-const PRESTATIONS: { icone: IconName; title: string; prix: string; pitch: string; href: string }[] = [
+const CALENDRIER = ' (ouvre le calendrier de réservation)'
+const md = (s: string, key: string) => renderInline(insecables(s), key)
+
+interface Marche {
+  nom: string
+  pourQui: string
+  recevez: string
+  delai: string
+  prix: string
+  /** Sans lien : la marche du diagnostic ouvre le calendrier */
+  lien?: { href: string; label: string }
+}
+
+const MARCHES: Marche[] = [
   {
-    icone: 'search',
-    title: 'Consultant SEO et GEO',
-    prix: 'Audit 790 €, suivi dès 390 € par mois',
-    pitch: "Être trouvé sur Google et cité par les IA quand un client cherche votre métier, à Rennes, à Laval ou à distance.",
-    href: '/prestations/consultant-seo-geo',
+    nom: 'Diagnostic offert',
+    pourQui: 'Vous ne savez pas par où commencer',
+    recevez: '30 minutes en visio ou par téléphone, 2 ou 3 actions prioritaires',
+    delai: 'sous 48 h ouvrées',
+    prix: 'Offert',
   },
   {
-    icone: 'sparkles',
-    title: 'Relevé de visibilité',
-    prix: '190 €',
-    pitch: "20 recherches locales, votre fiche Google, 10 questions posées à 3 IA, 3 concurrents, 5 actions. PDF et appel de 30 minutes. Déduit de l'audit commandé dans les 30 jours.",
-    href: '/prestations/audit-geo',
+    nom: 'Relevé de visibilité',
+    pourQui: 'Vous voulez une mesure écrite avant de vous engager',
+    recevez: '20 recherches locales, fiche Google, 10 questions posées à 3 IA, 3 concurrents, 5 actions classées. PDF et appel de 30 minutes',
+    delai: '5 jours ouvrés',
+    prix: "190 €, déduit de l'audit commandé sous 30 jours",
+    lien: { href: '/prestations/consultant-seo-geo#releve', label: 'Voir le relevé à 190 €' },
   },
   {
-    icone: 'file',
-    title: 'Audit SEO et GEO',
+    nom: 'Audit SEO et GEO',
+    pourQui: 'Votre site existe mais apporte peu de demandes',
+    recevez: "Technique, contenus, recherches, fiche Google, citations dans les IA, plan d'action classé, restitution en réunion",
+    delai: 'annoncé pendant le diagnostic',
     prix: '790 €',
-    pitch: "Technique, contenus, mots-clés, fiche Google et citations dans les IA. Un plan d'action classé par impact et par effort.",
-    href: '/prestations/consultant-seo-geo#audit',
+    lien: { href: '/prestations/consultant-seo-geo', label: "Voir l'audit SEO et GEO" },
   },
   {
-    icone: 'chart',
-    title: 'Suivi SEO mensuel',
-    prix: 'dès 390 € par mois',
-    pitch: "Suivi local à 390 € par mois : fiche Google tenue à jour, une page créée ou réécrite chaque mois, contrôle technique, 15 recherches Google et 5 questions aux IA suivies, compte rendu et appel. Suivi complet à 790 € par mois, pour un site plus grand ou un marché plus disputé : en plus, 2 contenus nouveaux et 2 pages améliorées par mois, 3 heures de technique, liens locaux, rendez-vous de 45 minutes. Sans engagement.",
-    href: '/accompagnement-seo',
+    nom: 'Accompagnement SEO mensuel',
+    pourQui: 'Vous voulez quelqu\'un qui fait le travail chaque mois',
+    recevez:
+      'Suivi local : fiche Google, une page par mois, contrôle technique, compte rendu et appel. Suivi complet : en plus, 2 contenus nouveaux et 2 pages améliorées par mois, 3 heures de technique, démarches pour obtenir des liens locaux, rendez-vous de 45 minutes',
+    delai: "chaque mois, préavis d'un mois",
+    prix: '390 € par mois (site vitrine local) ou 790 € par mois (site plus grand ou marché plus disputé)',
+    lien: { href: '/accompagnement-seo', label: "Voir l'accompagnement" },
   },
   {
-    icone: 'megaphone',
-    title: 'Consultant Google Ads',
-    prix: 'Suivi dès 290 € par mois, mise en place offerte avec au moins 3 mois de suivi (sinon 290 €)',
-    pitch: "Mise en place du compte, puis suivi chaque semaine. Budget publicitaire en plus, payé directement à Google.",
-    href: '/consultant-google-ads',
-  },
-  {
-    icone: 'cap',
-    title: 'Formation SEO et GEO',
-    prix: '890 € la journée',
-    pitch: "Une journée dans vos locaux, sur votre site, pour un groupe jusqu'à 6 personnes.",
-    href: '/formation-seo',
+    nom: 'Publicité Google Ads',
+    pourQui: 'Vous avez besoin de demandes dans les prochaines semaines',
+    recevez: 'Mise en place du compte et document remis, puis optimisations chaque semaine, rapport mensuel et appel de 30 minutes',
+    delai: "chaque mois, préavis d'un mois",
+    prix:
+      'Mise en place offerte avec au moins 3 mois de suivi (sinon 290 €), puis 290 € par mois jusqu\'à 1 500 € de budget, 450 € de 1 500 à 4 000 €. Budget publicitaire en plus, payé directement à Google',
+    lien: { href: '/consultant-google-ads', label: "Voir l'offre Google Ads" },
   },
 ]
 
+const PAR_OU: [string, string][] = [
+  ['« Je ne sais pas si mon site a un problème. »', 'Le diagnostic offert, puis le relevé à 190 € si une mesure écrite vous rassure'],
+  ['« Je sais que je ne sors pas sur Google ni dans les IA, je veux savoir pourquoi. »', "L'audit SEO et GEO à 790 €"],
+  ['« J\'ai un audit, je veux quelqu\'un pour l\'appliquer. »', 'Le suivi à 390 € ou 790 € par mois'],
+  [
+    '« Il me faut des demandes le mois prochain. »',
+    'Google Ads, mise en place offerte avec au moins 3 mois de suivi, puis 290 € par mois, budget publicitaire en plus',
+  ],
+  ['« Je veux que mon équipe sache le faire. »', 'La formation à 890 € la journée'],
+]
+
+const NE_FAIS_PAS = [
+  'La création ou la refonte de sites. Je travaille sur votre site existant, avec votre prestataire web.',
+  "La publicité sur d'autres plateformes que Google Ads.",
+  "Les contrats annuels : tous mes suivis se résilient avec un préavis d'un mois.",
+  'Les promesses de position, de citation ou de nombre de contacts.',
+]
+
+const FAQ = [
+  {
+    q: 'Par quelle offre commencer ?',
+    a: 'Par le diagnostic offert de 30 minutes, en visio ou par téléphone. Nous regardons votre site, vos concurrents et ce que vous visez, et je vous donne 2 ou 3 actions prioritaires. Je vous dis ensuite si un relevé à 190 €, un audit à 790 € ou de la publicité vous servirait, ou si rien de tout cela ne vous servirait.',
+  },
+  {
+    q: 'Le diagnostic offert vous engage-t-il à quelque chose ?',
+    a: 'Non. Le diagnostic est un échange de 30 minutes, offert, sans engagement ni relance insistante. Vous repartez avec 2 ou 3 actions que vous pouvez appliquer seul. Si une offre payante vous servirait, je vous dis laquelle et à quel prix, puis je vous envoie une proposition écrite au prix affiché sur le site.',
+  },
+  {
+    q: 'Vos prix comprennent-ils la TVA ?',
+    a: 'Je ne facture pas de TVA : TVA non applicable, article 293 B du CGI. Le prix affiché est donc celui que vous payez. Chez un prestataire qui facture la TVA, il faut ajouter 20 % au prix hors taxes, ce qui compte pour une entreprise qui ne la récupère pas.',
+  },
+  {
+    q: 'Peut-on arrêter un suivi à tout moment ?',
+    a: "Oui. Le suivi SEO mensuel et le suivi Google Ads se résilient avec un préavis d'un mois, sans pénalité ni durée minimale. Je conseille 3 mois avant de juger un suivi SEO, parce que Google et les IA mettent du temps à prendre en compte les changements, mais vous restez libre d'arrêter avant.",
+  },
+]
+
+// Liste des offres pour les données structurées (chaque élément pointe vers sa fiche)
+const OFFRES_LISTE = [
+  { name: 'Diagnostic offert de 30 minutes', path: '/contact' },
+  { name: 'Relevé de visibilité', path: '/prestations/consultant-seo-geo#releve' },
+  { name: 'Audit SEO et GEO', path: '/prestations/consultant-seo-geo' },
+  { name: 'Accompagnement SEO mensuel', path: '/accompagnement-seo' },
+  { name: 'Publicité Google Ads', path: '/consultant-google-ads' },
+  { name: 'Formation SEO et GEO', path: '/formation-seo' },
+]
+
+function BoutonDiagnostic({ variante }: { variante: 'primaire' | 'secondaire' }) {
+  return (
+    <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className={`btn btn-${variante}`}>
+      Réserver mon diagnostic offert
+      <span className={styles.srOnly}>{CALENDRIER}</span>
+    </a>
+  )
+}
+
 export default function PrestationsPage() {
+  const dates = getContentDates([`app${PATH}/page.tsx`])
+  const graph = pageGraph(
+    webPageNode(PATH, TITLE, dates, { '@type': 'CollectionPage', mainEntity: { '@id': `${URL}#offres` } }),
+    {
+      '@type': 'ItemList',
+      '@id': `${URL}#offres`,
+      name: 'Offres d\'Aurélien Page',
+      itemListElement: OFFRES_LISTE.map((o, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: o.name,
+        url: `${SITE_URL}${o.path}`,
+      })),
+    },
+    faqNode(FAQ),
+    breadcrumbSchema([{ name: 'Offres', path: PATH }]),
+  )
+
   return (
     <>
       <Header />
-      <JsonLd schema={pageGraph(breadcrumbSchema([{ name: 'Offres', path: '/prestations' }]))} />
-      <main className={styles.hubMain}>
-        {/* Hero */}
+      <JsonLd schema={graph} />
+      <main id="contenu" className={styles.hubMain}>
+        <div className={styles.hubFil}>
+          <nav aria-label="Fil d'Ariane" className={styles.hubFilNav}>
+            <Link href="/" className={styles.hubFilLien}>Accueil</Link>
+            <span aria-hidden="true">›</span>
+            <span className={styles.hubFilActuel}>Offres</span>
+          </nav>
+        </div>
+
+        {/* Premier écran */}
         <section className={styles.hubHero}>
           <div className={styles.hubInner}>
             <div className={styles.hubHeroBloc}>
-              <p className={styles.hubEyebrow}>
-                Offres
-              </p>
-              <h1 className={styles.hubH1}>
-                Mes offres : SEO, GEO, Google Ads et formation
-              </h1>
+              <p className={styles.hubEyebrow}>Offres</p>
+              <h1 className={styles.hubH1}>{H1}</h1>
               <p className={styles.hubChapo}>
-                Être trouvé sur Google, cité par les IA et visible en publicité. Chaque offre a un prix connu
-                d&apos;avance. Conseil et formation à Claude :{' '}
-                <a href="https://www.audiaa.fr" className={styles.hubLienAudiaa}>Audiaa</a>.
+                Être trouvé sur Google, être cité par les IA, ou obtenir des demandes par la publicité. Chaque offre a son
+                contenu, son délai et son prix, connus avant le premier appel. Si vous hésitez, commencez par le diagnostic
+                offert : je vous dis laquelle vous servirait, ou si aucune ne vous servirait.
               </p>
+              <div className={styles.hubActions} data-cta-principal>
+                <BoutonDiagnostic variante="primaire" />
+              </div>
+              <p className={styles.hubSecondaire}>
+                <Link href="/contact#ecrire" className="lien-fleche">
+                  Écrire en deux lignes <Icon name="arrow" size={18} />
+                </Link>
+              </p>
+              <p className={styles.hubReassurance}>{REASSURANCE}</p>
             </div>
-            <DiagnosticCTA variant="banner" />
           </div>
         </section>
 
-        {/* Cards */}
-        <section className={styles.hubCartes}>
+        {/* L'échelle des offres */}
+        <section className={styles.hubSection} aria-labelledby="echelle">
           <div className={styles.hubInner}>
-            <div className={styles.hubGrille}>
-              {PRESTATIONS.map((p) => (
-                <Link key={p.href} href={p.href} className={styles.hubCarte}>
-                  <Icon name={p.icone} size={28} className={styles.hubCartePicto} />
-                  <h2 className={styles.hubCarteTitre}>
-                    {p.title}
-                  </h2>
-                  <p className={styles.hubCartePitch}>
-                    <strong>{p.prix}</strong>
-                  </p>
-                  <p className={styles.hubCartePitch}>
-                    {p.pitch}
-                  </p>
-                  <span className={styles.hubCarteLien}>
-                    En savoir plus <Icon name="arrow" size={18} />
-                  </span>
+            <h2 id="echelle" className={styles.hubH2}>Cinq marches, de la première mesure au suivi</h2>
+            <p className={styles.hubTexte}>Vous montez seulement si la marche d&apos;avant l&apos;a justifié.</p>
+            <ol className={styles.hubMarches}>
+              {MARCHES.map((m, i) => (
+                <li key={m.nom} className={styles.hubMarche}>
+                  <span className={styles.hubNum} aria-hidden="true">{i + 1}</span>
+                  <h3 className={styles.hubMarcheTitre}>{m.nom}</h3>
+                  <p className={styles.hubMarchePrix}>{md(m.prix, `prix-${i}`)}</p>
+                  <dl className={styles.hubMarcheInfos}>
+                    <div>
+                      <dt>Pour qui</dt>
+                      <dd>{md(m.pourQui, `qui-${i}`)}</dd>
+                    </div>
+                    <div>
+                      <dt>Ce que vous recevez</dt>
+                      <dd>{md(m.recevez, `rec-${i}`)}</dd>
+                    </div>
+                    <div>
+                      <dt>Délai</dt>
+                      <dd>{md(m.delai, `del-${i}`)}</dd>
+                    </div>
+                  </dl>
+                  <div className={styles.hubMarchePied}>
+                    {m.lien ? (
+                      <Link href={m.lien.href} className="lien-fleche">
+                        {insecables(m.lien.label)} <Icon name="arrow" size={18} />
+                      </Link>
+                    ) : (
+                      // Un seul bouton jaune à l'écran : celui du premier écran. Ici, bouton bordé.
+                      <BoutonDiagnostic variante="secondaire" />
+                    )}
+                  </div>
+                </li>
+              ))}
+            </ol>
+            <p className={styles.hubMention}>{TVA}</p>
+            <p className={styles.hubMention}>{LANCEMENT}</p>
+          </div>
+        </section>
+
+        {/* Formation : carte à part */}
+        <section className={styles.hubSection} aria-labelledby="formation">
+          <div className={styles.hubInner}>
+            <div className={styles.hubFormation}>
+              <div className={styles.hubFormationDessin}>
+                <Illustration
+                  nom="atelier-geo"
+                  alt="Dessin : Aurélien Page anime un atelier devant un écran qui affiche une réponse d'IA, face à quatre participants."
+                  sizes="(min-width: 900px) 28rem, 100vw"
+                />
+              </div>
+              <div>
+                <h2 id="formation" className={styles.hubH2}>Former votre équipe</h2>
+                <p className={styles.hubTexte}>
+                  {insecables(
+                    "Une journée de formation SEO et GEO dans vos locaux, sur votre propre site, pour un groupe jusqu'à 6 personnes. Trois ateliers au choix, selon le niveau de l'équipe. 890 € la journée, pour le groupe.",
+                  )}
+                </p>
+                <p className={styles.hubMention}>{TVA}</p>
+                <Link href="/formation-seo" className="lien-fleche">
+                  Voir la formation SEO et GEO <Icon name="arrow" size={18} />
                 </Link>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Par où commencer */}
+        <section className={styles.hubSection} aria-labelledby="commencer">
+          <div className={styles.hubInner}>
+            <h2 id="commencer" className={styles.hubH2}>Par où commencer ?</h2>
+            <div className={styles.hubTableWrap} tabIndex={0} role="region" aria-label="Tableau : par où commencer ?">
+              <table className="tableau">
+                <thead>
+                  <tr>
+                    <th scope="col">Ce que vous me dites</th>
+                    <th scope="col">Ce que je propose</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {PAR_OU.map(([dit, propose], i) => (
+                    <tr key={i}>
+                      <th scope="row">{dit}</th>
+                      <td>{md(propose, `par-ou-${i}`)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        {/* Offres combinées */}
+        <section className={styles.hubSection} aria-labelledby="combinees">
+          <div className={styles.hubInner}>
+            <h2 id="combinees" className={styles.hubH2}>Référencement et publicité ensemble ?</h2>
+            <p className={styles.hubTexte}>
+              {insecables(
+                'Les deux suivis s\'additionnent au prix affiché, sans remise : 390 € et 290 €, soit 680 € par mois, ou 790 € et 290 €, soit 1 080 € par mois, budget publicitaire en plus. Ce que vous y gagnez, c\'est le travail commun : je ne vous fais pas payer des clics sur des recherches où vous sortez déjà en naturel, et vous avez un seul compte rendu.',
+              )}
+            </p>
+            <p className={styles.hubMention}>{TVA}</p>
+          </div>
+        </section>
+
+        {/* Ce que je ne propose pas */}
+        <section className={styles.hubSection} aria-labelledby="pas">
+          <div className={styles.hubInner}>
+            <h2 id="pas" className={styles.hubH2}>Ce que je ne propose pas</h2>
+            <ul className={styles.hubListe}>
+              {NE_FAIS_PAS.map((l) => (
+                <li key={l}>{l}</li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        {/* FAQ : texte visible = données structurées */}
+        <section className={styles.hubSection} aria-labelledby="faq">
+          <div className={styles.hubInner}>
+            <h2 id="faq" className={styles.hubH2}>Questions fréquentes</h2>
+            <div className={styles.hubFaq}>
+              {FAQ.map((f, i) => (
+                <details key={f.q} className="faq">
+                  <summary>{f.q}</summary>
+                  <p className={styles.hubTexte}>{md(f.a, `faq-${i}`)}</p>
+                </details>
               ))}
             </div>
-            <p className={styles.hubCartePitch}>TVA non applicable, article 293 B du CGI. {LANCEMENT}</p>
           </div>
         </section>
 
-        {/* CTA final */}
-        <section className={styles.hubFinal}>
-          <div className={styles.hubFinalInner}>
-            <h2 className={styles.hubFinalTitre}>
-              Vous avez un projet en tête ?
-            </h2>
-            <p className={styles.hubFinalChapo}>
-              Décrivez-moi votre contexte en deux lignes. Je vous dis quelle offre convient, et à quel prix.
-            </p>
-            <div className={styles.hubFinalActions}>
-              <Link href="/contact" className={styles.hubBtnPrim}>
-                Écrire en deux lignes
-              </Link>
-              <a
-                href="https://linkedin.com/in/aurelienpage"
-                target="_blank"
-                rel="noopener noreferrer"
-                className={styles.hubBtnSec}
-              >
-                LinkedIn ↗
-              </a>
-            </div>
-          </div>
-        </section>
+        <DiagnosticCTA variant="section" />
       </main>
       <Footer />
     </>

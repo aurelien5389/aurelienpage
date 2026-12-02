@@ -225,3 +225,31 @@
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+.blogIdxChapoLien {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Encart contextuel sous chaque dossier : une phrase, l'offre liée, un lien (jamais un deuxième bouton jaune) */
+.blogIdxEncart {
+  margin-top: 1rem;
+  padding: 1rem 1.25rem;
+  border-left: 4px solid var(--color-filet);
+  border-radius: 0 var(--rayon-s) var(--rayon-s) 0;
+  background: var(--color-pale);
+}
+
+.blogIdxEncartTexte {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: var(--color-encre);
+}
+
+.blogIdxEncartTva {
+  margin: 0.5rem 0 0;
+  font-size: 0.8125rem;
+  color: var(--color-encre-2);
+}

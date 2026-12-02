@@ -1,124 +1,140 @@
-import type { Metadata } from 'next'
-import { seoTitle } from '@/lib/titles'
-import FicheLayout, { type FicheData } from '@/components/FicheLayout'
+import { OffreLayout, type OffreData } from '@/components/FicheLayout'
 import { getContentDates } from '@/lib/content-dates'
-import { REGIONS, villesLiens } from '@/lib/zones'
-import { SRC, PARCOURS, BALISE, METHODE, DIAGNOSTIC, DEMARRAGE, FINANCEMENT_CONSEIL, TARIF_ZONE, OUTILS_ZONE, offrePrix, offreMensuelle } from '@/lib/fiche-commun'
+import { SRC } from '@/lib/fiche-commun'
+import {
+  LIEU_PARENT, LIEU_ECRIRE, lieuMetadata, carteLieu, sectionPrix, sectionResultats, derouleDistance, quiRepond, RENVOI_ADS, schemaLieu,
+} from '@/lib/lieu-commun'
+
+// Page « où je travaille » : à distance partout en France, sur place autour de Rennes et de Laval
+// (refonte/textes-lot-2b.md, partie B.11). Reçoit les 301 des grandes villes (config/redirections-seo.json).
 
 const PATH = '/consultant-seo-a-distance'
-const URL = `https://aurelienpage.fr${PATH}`
-const TITLE = 'Consultant SEO à distance : audit et suivi SEO et GEO partout en France · Aurélien PAGE'
-const DESCRIPTION =
-  "Consultant SEO et GEO freelance à distance, pour Paris, Lyon, Bordeaux, Lille, Toulouse et toute la France. Audit 790 €, suivi dès 390 € par mois, en visioconférence. Diagnostic offert."
-const REGION = REGIONS.find((r) => r.id === 'distance')!
 
-export const metadata: Metadata = {
-  title: seoTitle(TITLE),
-  description: DESCRIPTION,
-  alternates: { canonical: URL },
-  openGraph: { title: seoTitle(TITLE), description: DESCRIPTION, url: URL },
-}
+export const metadata = lieuMetadata(
+  PATH,
+  'Consultant SEO à distance, partout en France',
+  'Audit et suivi SEO et GEO à distance, partout en France, et sur place autour de Rennes et de Laval. Prix affichés, diagnostic offert de 30 minutes en visio.',
+)
 
-const data: FicheData = {
+const data: OffreData = {
   path: PATH,
-  parent: { name: "Zones d'intervention", path: '/zones-intervention' },
+  parent: LIEU_PARENT,
   nom: 'À distance',
+  etiquette: 'Partout en France · visio · sur place autour de Rennes et de Laval',
   h1: 'Consultant SEO à distance, partout en France',
   resume:
-    "**Un consultant SEO à distance, est-ce efficace ?** Oui : un audit SEO et GEO se fait sur vos données, pas dans vos locaux. Je suis **consultant SEO et GEO freelance basé à Laval et à Rennes** et j'accompagne à distance des entreprises de **Paris, Lyon, Bordeaux, Lille, Toulouse** et de toute la France. Relevé de visibilité 190 €, audit 790 €, suivi mensuel 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé, mêmes livrables que sur place. TVA non applicable, article 293 B du CGI.",
-  identite: [
-    { label: 'Public', valeur: 'PME, e-commerce, médias, sites de services, partout en France' },
-    { label: 'Prérequis', valeur: 'Un site en ligne et un accès à la Google Search Console (je vous guide pour le donner)' },
-    { label: 'Format', valeur: 'Visioconférence, documents partagés, accès en lecture à vos outils. Déplacement ponctuel possible, frais de déplacement en plus' },
-    { label: 'Prix', valeur: TARIF_ZONE },
-    { label: 'Financement', valeur: FINANCEMENT_CONSEIL },
-    { label: 'Livrables', valeur: "Rapport d'audit, relevé de visibilité dans les IA, plan d'action classé par impact, reporting mensuel" },
+    "Consultant SEO et GEO, je réalise à distance l'audit SEO et GEO de votre site pour 790 €, puis un suivi à 390 € ou 790 € par mois, où que soit votre entreprise. Les livrables sont les mêmes que sur place. Premier échange : un diagnostic offert de 30 minutes, en visio ou par téléphone.",
+  secondaire: LIEU_ECRIRE,
+  presence:
+    'Siège à Laval, présent à Rennes. Sur place sans frais autour de ces deux villes ; ailleurs, à distance, avec un déplacement possible, frais facturés en plus, au réel.',
+  carte: carteLieu('Mes prix, à distance ou sur place'),
+  blocs: [
+    sectionPrix({
+      titre: 'Combien coûte un consultant SEO à distance ?',
+      chapeau: 'Le même prix que sur place. À distance, rien ne s\'ajoute.',
+      restitution: 'en visio',
+      scene: {
+        illustration: {
+          nom: 'diagnostic-offert',
+          alt: 'Dessin : Aurélien Page en appel visio avec une commerçante, un carnet ouvert devant lui.',
+        },
+        titre: 'Tout commence par 30 minutes en visio.',
+        texte:
+          'Écran partagé, votre site ouvert, vos concurrents à côté. En 30 minutes, je vous dis où vous en êtes sur Google et dans les IA, et les deux ou trois actions qui comptent d\'abord.',
+      },
+    }),
+    {
+      type: 'section',
+      id: 'pourquoi-distance',
+      titre: 'Pourquoi le SEO et le GEO se travaillent bien à distance ?',
+      paragraphes: [
+        "Tout ce qu'un audit examine est en ligne : l'exploration du site, l'indexation dans la Search Console et dans Bing Webmaster Tools, la vitesse des pages, les contenus, les liens. Le relevé des IA consiste à poser les questions de vos clients à ChatGPT, Perplexity, Gemini et Google : il se fait d'où que l'on soit.",
+        "Une mission à distance réussit grâce à l'organisation : un interlocuteur de votre côté, des accès donnés dès le départ, une réunion de restitution où l'on décide, puis un point chaque mois. Les livrables sont écrits, pour que votre équipe avance sans moi entre deux réunions.",
+      ],
+    },
+    {
+      type: 'section',
+      id: 'pour-qui',
+      titre: 'Pour quelles entreprises ?',
+      liste: [
+        '**PME hors du Grand Ouest**, à Paris, Lyon, Lille, Toulouse, Bordeaux ou ailleurs, qui veulent un consultant joignable et des prix connus d\'avance.',
+        "**Entreprises à plusieurs sites**, qui ont besoin d'une page et d'une fiche Google solides par ville.",
+        '**Équipes marketing internes** qui appliquent elles-mêmes et cherchent un regard extérieur, chaque mois.',
+      ],
+    },
+    {
+      type: 'section',
+      id: 'ou-je-travaille',
+      titre: 'Où je travaille, et à quelles conditions ?',
+      tableau: {
+        colonnes: ['Modalité', 'Où', 'Conditions'],
+        lignes: [
+          [
+            'Sur place, sans frais',
+            "[Laval](/consultant-seo-laval), [Mayenne](/consultant-seo-mayenne), [Château-Gontier](/consultant-seo-chateau-gontier) et toute la Mayenne ; [Rennes](/consultant-seo-rennes), [Vitré](/consultant-seo-vitre), [Fougères](/consultant-seo-fougeres) et l'Ille-et-Vilaine ; [Saint-Malo](/consultant-seo-saint-malo), [Dinard](/consultant-seo-dinard), Cancale, Dinan",
+            'Diagnostic, restitution et réunions importantes dans vos locaux',
+          ],
+          [
+            'Sur place, avec frais',
+            'Reste de la [Bretagne](/consultant-seo-bretagne) (Brest, Quimper, Lorient, Vannes, Saint-Brieuc, Lannion), Nantes, Angers, Le Mans',
+            'Travail courant à distance ; frais de déplacement facturés en plus, au réel, annoncés avant',
+          ],
+          [
+            'À distance',
+            'Paris, Lyon, Lille, Toulouse, [Bordeaux](/consultant-seo-bordeaux), Strasbourg, Marseille, Nice, Montpellier, Caen, et partout en France',
+            'Visio, documents partagés, accès à vos outils ; déplacement ponctuel possible, frais en plus, au réel',
+          ],
+        ],
+      },
+    },
+    {
+      type: 'section',
+      id: 'consultant-ou-agence',
+      titre: 'Consultant à distance ou agence de votre ville ?',
+      paragraphes: [
+        "Une agence de votre ville peut venir dans vos locaux chaque semaine et produire beaucoup de contenus. Un consultant à distance vous donne un seul interlocuteur, qui fait le travail lui-même, à prix fixé d'avance. Si la présence régulière compte pour vous, choisissez une agence proche. Sinon, comparez ce qui est fait chaque mois, par qui, et ce que vous recevez : [Consultant SEO ou agence : comment choisir ?](/pourquoi-consultant-seo)",
+      ],
+    },
+    { type: 'bandeau', texte: 'Où que vous soyez, 30 minutes en visio suffisent pour savoir où vous en êtes.' },
+    sectionResultats(
+      `Avant de choisir, Google conseille de demander au prestataire des exemples de travaux, s'il respecte les consignes de Google et quels résultats il attend, dans quel délai ([Google Search Central](${SRC.googleSeo.href})). Ces questions valent à distance comme en face à face. Posez-les-moi pendant le diagnostic.`,
+    ),
+    derouleDistance('Déroulé de la mission, à distance', 'vos concurrents', 'recherches de vos clients'),
+    quiRepond('Je suis basé entre Rennes et Laval, et je travaille à distance avec les entreprises plus éloignées.'),
+    // Bloc « Preuves » masqué tant qu'aucune preuve n'existe (avis Google, cas mesuré : à fournir).
   ],
-  pourquoiTitre: 'Pourquoi le SEO et le GEO se travaillent bien à distance ?',
-  pourquoi: [
-    "Tout ce qu'un audit examine est accessible en ligne : l'exploration du site par un robot, l'indexation dans la Search Console et dans Bing Webmaster Tools, la vitesse des pages, les contenus, les liens. Le relevé GEO consiste à poser les questions de vos clients à ChatGPT, Perplexity, Claude, Gemini et Google : il se fait d'où que l'on soit.",
-    "Ce qui fait la réussite d'une mission à distance, c'est l'organisation : un interlocuteur côté client, des accès donnés dès le départ, une réunion de restitution où l'on décide, puis un point mensuel. C'est ce cadre que je propose, avec des livrables écrits que votre équipe peut reprendre sans moi.",
-    `Avant de choisir, Google conseille de demander au prestataire des exemples de travaux, s'il respecte les consignes de Google et quels résultats il attend, dans quel délai ([Google Search Central](${SRC.googleSeo.href})). Ces questions valent à distance comme en face à face : voir [comment choisir un consultant SEO ou GEO](/blog/choisir-consultant-seo-geo).`,
-  ],
-  derouleTitre: 'Comment se déroule une mission à distance ?',
-  deroule: [
-    {
-      titre: 'Diagnostic offert en visioconférence',
-      duree: '30 minutes',
-      livrable: "premières pistes et périmètre de l'audit",
-      texte: 'Nous regardons ensemble votre site, vos objectifs et vos concurrents, écran partagé.',
-    },
-    {
-      titre: 'Accès aux outils',
-      duree: 'au démarrage',
-      livrable: 'liste des accès nécessaires',
-      texte: 'Google Search Console, outil d’audience, CMS si j’interviens directement. Je vous envoie la marche à suivre pour chaque accès.',
-    },
-    {
-      titre: 'Audit SEO et GEO',
-      duree: 'délai annoncé pendant le diagnostic offert',
-      livrable: 'rapport d’audit et relevé de visibilité dans les IA',
-      texte: 'Exploration, indexation, accès des robots de Google, de Bing et des IA, mots-clés, contenus, relevé de qui est cité par les IA sur les questions de vos clients.',
-    },
-    {
-      titre: 'Restitution en visioconférence',
-      duree: 'une réunion',
-      livrable: "plan d'action classé par impact et par effort",
-      texte: 'Avec les personnes qui appliqueront les actions : développeur, rédacteurs, direction. Vous repartez avec un plan écrit.',
-    },
-    {
-      titre: 'Suivi mensuel (optionnel)',
-      duree: 'chaque mois',
-      livrable: 'reporting et point mensuel en visioconférence',
-      texte: 'Mise en œuvre, contrôle des résultats, relevé de part de voix dans les IA, ajustement des priorités.',
-    },
-  ],
-  pourquoiMoi: [PARCOURS, METHODE, BALISE],
-  outils: OUTILS_ZONE,
-  modalites: [
-    DIAGNOSTIC,
-    'Proposition écrite après le diagnostic, au prix affiché. Aucun frais de déplacement, sauf rencontre sur place demandée.',
-    DEMARRAGE,
-  ],
-  zones: { titre: 'Villes avec une page dédiée', liens: villesLiens(REGION) },
   faq: [
     {
       q: 'Peut-on faire un audit SEO entièrement à distance ?',
-      a: "Oui. Les données viennent de votre site, de la Search Console, de Bing Webmaster Tools et des réponses des IA. Une rencontre n'apporte rien à l'analyse ; elle sert surtout à la restitution, qui se fait très bien en visioconférence.",
+      a: "Oui. Les données viennent de votre site, de la Search Console, de Bing Webmaster Tools, de votre fiche Google et des réponses des IA. Une rencontre n'apporte rien à l'analyse. Elle sert surtout à la restitution, qui se fait très bien en visio, avec les personnes qui appliqueront les actions. Vous recevez les mêmes livrables écrits que sur place.",
+    },
+    {
+      q: 'Combien coûte un consultant SEO à distance ?',
+      a: "Le même prix que sur place : audit SEO et GEO à 790 €, suivi mensuel à 390 € par mois pour un site vitrine local ou 790 € par mois pour un site plus grand, relevé de visibilité à 190 €. TVA non applicable, article 293 B du CGI. À distance, il n'y a aucun frais de déplacement à ajouter.",
     },
     {
       q: 'Vous déplacez-vous à Paris ou à Lyon ?',
-      a: "Ponctuellement, avec des frais de déplacement en plus : pour une restitution devant un comité, une formation en présentiel ou un atelier. La plupart des missions se déroulent entièrement à distance.",
+      a: 'Ponctuellement, si vous le demandez : pour une restitution devant un comité ou une formation dans vos locaux. Les frais de déplacement sont alors facturés en plus, au réel, et annoncés avant. La plupart des missions se font entièrement à distance. Autour de Rennes et de Laval, je me déplace sans frais.',
     },
     {
       q: 'Comment travaille-t-on au quotidien avec un consultant à distance ?',
-      a: "Par une réunion de lancement, des documents partagés, un canal d'échange (e-mail ou messagerie) et un point mensuel. Les recommandations sont écrites et classées par priorité pour que votre équipe puisse avancer entre deux réunions.",
+      a: 'Par une réunion de lancement, des documents partagés, des échanges par e-mail et un point mensuel en visio. Vous me donnez des accès en lecture à vos outils, et en écriture seulement si j\'interviens sur le site. Les recommandations sont écrites et classées par priorité, pour que votre équipe avance entre deux réunions.',
+    },
+    {
+      q: "Pouvez-vous travailler le SEO local d'une ville que vous ne connaissez pas ?",
+      a: 'Oui, avec une méthode plutôt qu\'une impression. Je construis avec vous la liste des recherches de vos clients, je relève qui sort sur Google, sur la carte et dans les IA, puis je compare avec vos pages et votre fiche Google. Vous connaissez votre ville ; je mesure ce que les moteurs en montrent.',
     },
   ],
   liens: [
-    { href: '/consultant-seo-freelance', label: 'Consultant SEO freelance : prix et déroulé' },
-    { href: '/prestations/audit-geo', label: 'Audit GEO : votre visibilité dans les IA' },
+    { href: '/consultant-seo-freelance', label: 'Consultant SEO freelance' },
+    { href: '/consultant-seo-bordeaux', label: 'Consultant SEO à Bordeaux, à distance' },
     { href: '/accompagnement-seo', label: 'Accompagnement SEO mensuel' },
-    { href: '/blog/choisir-consultant-seo-geo', label: 'Comment choisir un consultant SEO ou GEO ?' },
-    { href: '/consultant-seo-rennes', label: 'Consultant SEO à Rennes' },
-    { href: '/zones-intervention', label: "Toutes mes zones d'intervention" },
   ],
-  sources: [SRC.googleSeo],
-  schema: {
-    '@type': 'Service',
-    name: 'Consultant SEO et GEO à distance',
-    serviceType: 'Audit et accompagnement SEO et GEO',
-    areaServed: { '@type': 'Country', name: 'France' },
-    offers: [
-      offrePrix('Relevé de visibilité', 190),
-      offrePrix('Audit SEO et GEO', 790),
-      offreMensuelle('Suivi SEO mensuel, site vitrine local', 390),
-      offreMensuelle('Suivi SEO mensuel, site plus grand ou marché plus disputé', 790),
-    ],
-  },
+  renvoi: RENVOI_ADS,
+  schema: schemaLieu('Consultant SEO à distance', [{ '@type': 'Country', name: 'France' }]),
   dates: getContentDates([`app${PATH}/page.tsx`]),
 }
 
 export default function Page() {
-  return <FicheLayout data={data} />
+  return <OffreLayout data={data} />
 }

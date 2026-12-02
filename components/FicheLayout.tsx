@@ -428,6 +428,8 @@ export interface OffreBandeau {
 export interface OffreQuiRepond {
   type: 'qui-repond'
   texte: string
+  /** Titre de l'encart (par défaut « Qui répond ? ») */
+  titre?: string
 }
 
 export type OffreBloc = OffreSection | OffreDeroule | OffreBandeau | OffreQuiRepond
@@ -457,7 +459,8 @@ export interface OffreData {
   secondaire?: OffreLien
   /** Phrase de présence réelle (pages de lieu) */
   presence?: string
-  carte: OffreCarte
+  /** Carte de prix de la colonne collante. Absente : page d'offre sans grille (ex. rédaction web) */
+  carte?: OffreCarte
   blocs: OffreBloc[]
   faq: { q: string; a: string }[]
   liens: OffreLien[]
@@ -709,11 +712,13 @@ export function OffreLayout({ data }: { data: OffreData }) {
           </header>
 
           {/* Colonne collante sur bureau : la carte de prix seule. Sous 1 100 px, elle suit le premier écran. */}
-          <aside className={styles.offreAside} aria-label="Prix">
-            <div className={styles.offreAsideInner}>
-              <CartePrix carte={data.carte} />
-            </div>
-          </aside>
+          {data.carte && (
+            <aside className={styles.offreAside} aria-label="Prix">
+              <div className={styles.offreAsideInner}>
+                <CartePrix carte={data.carte} />
+              </div>
+            </aside>
+          )}
 
           <article className={styles.offreContenu}>
             <nav aria-label="Sommaire" className={styles.offreSommaireBureau}>
@@ -737,7 +742,7 @@ export function OffreLayout({ data }: { data: OffreData }) {
               if (b.type === 'qui-repond')
                 return (
                   <aside key={`qui-${i}`} aria-labelledby="qui-repond" className={styles.offreQui}>
-                    <h2 id="qui-repond" className={styles.offreQuiTitre}>Qui répond ?</h2>
+                    <h2 id="qui-repond" className={styles.offreQuiTitre}>{b.titre ?? 'Qui répond ?'}</h2>
                     <p className={styles.fichePara}>{md(b.texte, 'qui')}</p>
                     <Link href="/a-propos" className="lien-fleche">
                       Mon parcours <Icon name="arrow" size={18} />
@@ -755,7 +760,7 @@ export function OffreLayout({ data }: { data: OffreData }) {
                           <h3 className={styles.ficheH3}>{e.titre}</h3>
                           <p className={styles.fichePara}>{md(e.texte, `${b.id}-${n}`)}</p>
                           <p className={styles.ficheEtapeMeta}>
-                            <span><strong>Durée :</strong> {md(e.duree, `${b.id}-du-${n}`)}</span>
+                            {e.duree && <span><strong>Durée :</strong> {md(e.duree, `${b.id}-du-${n}`)}</span>}
                             <span><strong>Livrable :</strong> {md(e.livrable, `${b.id}-li-${n}`)}</span>
                           </p>
                         </div>

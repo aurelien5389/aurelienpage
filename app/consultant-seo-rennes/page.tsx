@@ -191,13 +191,13 @@ const data: OffreData = {
         "Sans frais de déplacement dans toute l'Ille-et-Vilaine. Plus loin, à distance ou sur place avec frais de déplacement au réel, annoncés avant le rendez-vous.",
       liste: [
         '**Rennes Métropole** : Cesson-Sévigné, Saint-Grégoire, Bruz, Chantepie, Pacé, Saint-Jacques-de-la-Lande. Rendez-vous dans vos locaux, sans frais.',
-        '**Vitré** : sur la route entre Rennes et Laval, sans frais. Les entreprises vitréennes ont la même question que les rennaises : sortir sur « métier + Vitré » et dans les réponses des IA.',
-        "**Fougères** : dans le nord de l'Ille-et-Vilaine, sans frais. Audit et restitution sur place, suivi à distance.",
+        '**[Vitré](/consultant-seo-vitre)** : sur la route entre Rennes et Laval, sans frais. Les entreprises vitréennes ont la même question que les rennaises : sortir sur « métier + Vitré » et dans les réponses des IA.',
+        "**[Fougères](/consultant-seo-fougeres)** : dans le nord de l'Ille-et-Vilaine, sans frais. Audit et restitution sur place, suivi à distance.",
         '**Nantes** : à distance, ou sur place avec frais de déplacement. Même offre, mêmes prix.',
         '**Saint-Nazaire et La Baule** : à distance, avec un rendez-vous sur place quand il est utile, frais de déplacement en plus.',
       ],
       suite: [
-        '[Consultant SEO et GEO à Laval (Mayenne)](/consultant-seo-laval) · [Consultant GEO à Rennes](/consultant-geo-rennes) · [Saint-Malo et Dinard](/consultant-seo-saint-malo) · [Toute la Bretagne](/consultant-seo-bretagne) · [À distance, partout en France](/consultant-seo-a-distance)',
+        '[Consultant SEO et GEO à Laval (Mayenne)](/consultant-seo-laval) · [Consultant GEO à Rennes](/consultant-geo-rennes) · [Saint-Malo](/consultant-seo-saint-malo) · [Dinard](/consultant-seo-dinard) · [Toute la Bretagne](/consultant-seo-bretagne) · [À distance, partout en France](/consultant-seo-a-distance)',
       ],
     },
   ],

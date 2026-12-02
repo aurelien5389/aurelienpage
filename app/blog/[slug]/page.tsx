@@ -14,6 +14,12 @@ interface Props {
   params: { slug: string }
 }
 
+// Articles passés au gabarit de la refonte (04-ux.md, partie 4.4) : nom court du fil d'Ariane,
+// sujets (Article.about) et bandeau diagnostic avant le maillage. Les autres suivent au lot 3.
+const GABARIT_REFONTE: Record<string, { fil: string; about: string[] }> = {
+  'audit-seo': { fil: 'Audit SEO', about: ['audit SEO', 'maillage interne', 'netlinking'] },
+}
+
 export async function generateStaticParams() {
   const drafts = getBlogDrafts()
   return drafts.map((d) => ({
@@ -50,9 +56,13 @@ export default function BlogPostPage({ params }: Props) {
   }
 
   const relatedLinks = getBlogRelatedLinks(params.slug)
+  const refonte = GABARIT_REFONTE[params.slug]
 
   return (
     <BlogPostLayout
+      fil={refonte?.fil}
+      about={refonte?.about}
+      ctaAvantMaillage={Boolean(refonte)}
       h1={draft.h1}
       body={draft.body}
       slug={params.slug}

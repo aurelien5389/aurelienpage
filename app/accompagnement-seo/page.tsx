@@ -81,7 +81,7 @@ const data: OffreData = {
           [
             'Liens',
             'Non compris',
-            "Démarches pour obtenir des liens locaux. Un achat éventuel se fait avec votre accord, refacturé sans marge",
+            'Démarches pour obtenir des liens locaux (annuaires, partenaires, presse locale)',
           ],
           ['Concurrents', 'Non compris', 'Un point sur 3 concurrents chaque trimestre'],
           [
@@ -198,7 +198,7 @@ const data: OffreData = {
     },
     {
       q: 'Quelle différence entre les deux niveaux de suivi ?',
-      a: 'Le suivi local, à 390 € par mois, convient à un site vitrine local : fiche Google tenue à jour (2 publications par mois, photos, réponses aux avis), une page de service ou de ville créée ou réécrite chaque mois, contrôle technique mensuel et corrections simples, suivi de 15 recherches Google et de 5 questions posées aux IA, compte rendu écrit et appel de 30 minutes. Le suivi complet, à 790 € par mois, convient à un site plus grand ou à un marché plus disputé. Il reprend tout le suivi local et ajoute 2 contenus nouveaux et 2 pages existantes améliorées par mois, 3 heures de travail technique, le suivi de 40 recherches Google et de 15 questions aux IA avec la part de voix, des démarches pour obtenir des liens locaux, un point sur 3 concurrents chaque trimestre, un rendez-vous mensuel de 45 minutes et un tableau de bord.',
+      a: 'Le suivi local, à 390 € par mois, convient à un site vitrine local : fiche Google tenue à jour (2 publications par mois, photos, réponses aux avis), une page de service ou de ville créée ou réécrite chaque mois, contrôle technique mensuel et corrections simples, suivi de 15 recherches Google et de 5 questions posées aux IA, compte rendu écrit et appel de 30 minutes. Le suivi complet, à 790 € par mois, convient à un site plus grand ou à un marché plus disputé. Il reprend tout le suivi local et ajoute 2 contenus nouveaux et 2 pages existantes améliorées par mois, 3 heures de travail technique, le suivi de 40 recherches Google et de 15 questions aux IA avec la part de voix, des démarches pour obtenir des liens locaux (annuaires, partenaires, presse locale), un point sur 3 concurrents chaque trimestre, un rendez-vous mensuel de 45 minutes et un tableau de bord.',
     },
     {
       q: 'Y a-t-il un engagement de durée ?',

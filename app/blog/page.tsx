@@ -5,203 +5,186 @@ import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import DiagnosticCTA from '@/components/DiagnosticCTA'
 import JsonLd from '@/components/JsonLd'
-import { breadcrumbSchema, pageGraph, personRef } from '@/lib/schema'
+import Icon from '@/components/Icon'
+import { insecables } from '@/components/FicheLayout'
+import { SITE_URL, breadcrumbSchema, pageGraph, personRef } from '@/lib/schema'
 import { getBlogDrafts } from '@/lib/draft-parser'
+import { getReponse } from '@/lib/reponses'
 import { isNoindex } from '@/lib/indexation'
 import { estRedirige } from '@/lib/redirections'
+import { TVA } from '@/lib/fiche-commun'
 import styles from './page.module.css'
 
+// Page protégée (lien acheté) : même adresse, sujet « blog SEO ».
+// Textes : refonte/textes-lot-2a.md, partie 7. Liste réduite aux articles gardés, en quatre dossiers,
+// un encart contextuel par dossier. Les articles non listés restent en ligne à leur adresse
+// jusqu'à leur fusion (lot 3) : aucun n'est supprimé ici.
+
+const TITLE = 'Blog SEO et GEO : guides et méthodes'
+const DESCRIPTION =
+  'Guides de référencement pour les PME : audit SEO, SEO local, visibilité dans ChatGPT et les IA. Méthodes sourcées, écrites par un consultant de terrain.'
+
 export const metadata: Metadata = {
-  title: seoTitle('Blog SEO : guides, méthodes et stratégies'),
-  description:
-    'Articles de référence sur le SEO technique, la stratégie de contenu, le netlinking, le GEO et l\'IA Search. Par Aurélien PAGE, consultant SEO/GEO freelance.',
+  title: seoTitle(TITLE),
+  description: DESCRIPTION,
   alternates: { canonical: 'https://aurelienpage.fr/blog' },
-  openGraph: {
-    title: seoTitle('Blog SEO : guides, méthodes et stratégies'),
-    description: 'Articles de référence sur le SEO technique, la stratégie de contenu, le netlinking, le GEO et l\'IA Search.',
-    url: 'https://aurelienpage.fr/blog',
-  },
+  openGraph: { title: seoTitle(TITLE), description: DESCRIPTION, url: 'https://aurelienpage.fr/blog' },
 }
 
-// Rubriques du blog : seuls les slugs sont listés ici, les titres viennent des articles.
-// Tout article absent de ces rubriques apparaît automatiquement dans « Autres guides ».
-const RUBRIQUES: { label: string; slugs: string[] }[] = [
+interface Dossier {
+  id: string
+  titre: string
+  /** Intitulés : H1 prévus après les réécritures du lot 3 */
+  articles: { href: string; label: string }[]
+  encart: { texte: string; lien: { href: string; label: string }; tva?: boolean }
+}
+
+const DOSSIERS: Dossier[] = [
   {
-    label: 'GEO et recherche par IA',
-    slugs: [
-      'geo-ia-search-ai-overviews',
-      'chatgpt-search-geo',
-      'site-absent-reponses-chatgpt',
-      'ia-search-moteurs-reponses',
-      'structurer-contenu-geo',
-      'mesurer-visibilite-geo',
-      'audit-geo-etape-par-etape',
-      'lexique-geo',
-      'google-eeat',
+    id: 'ville',
+    titre: 'Être trouvé dans sa ville',
+    articles: [
+      { href: '/blog/entreprise-locale-recommandee-par-ia', label: 'Comment être trouvé sur Google Maps et cité par les IA ?' },
+      { href: '/blog/entreprise-absente-google-chatgpt', label: "Pourquoi mon entreprise n'apparaît pas sur Google ?" },
+      { href: '/reponses/combien-de-temps-resultats-seo', label: 'Combien de temps pour voir les résultats du SEO ?' },
+      { href: '/pourquoi-consultant-seo', label: 'Consultant SEO ou agence : comment choisir ?' },
     ],
+    encart: {
+      texte: 'Vous voulez savoir où vous sortez dans votre ville, sur Google et dans les IA ? Le relevé de visibilité coûte 190 €, livré sous 5 jours ouvrés.',
+      lien: { href: '/prestations/consultant-seo-geo#releve', label: 'Voir le relevé à 190 €' },
+    },
   },
   {
-    label: 'Fondamentaux SEO',
-    slugs: ['quest-ce-que-le-seo', 'fonctionnement-moteurs-recherche', 'apprendre-le-seo-principes-debutants', 'serp-typologies-intentions-recherche', 'lexique-seo'],
-  },
-  {
-    label: 'SEO technique',
-    slugs: [
-      'seo-technique-core-web-vitals',
-      'crawler-seo',
-      'indexabilite-seo',
-      'robots-txt-meta-robots',
-      'balise-canonique',
-      'codes-http-seo',
-      'donnees-structurees-schema-org',
-      'fil-ariane-seo',
-      'page-orpheline-seo',
-      'pagination-seo',
-      'analyse-logs-seo',
-      'google-search-console',
+    id: 'ia',
+    titre: 'Être cité par les IA',
+    articles: [
+      { href: '/blog/ia-search-moteurs-reponses', label: 'Comment adapter sa stratégie SEO à la recherche par IA ?' },
+      { href: '/blog/structurer-contenu-geo', label: 'Comment rédiger un contenu que les IA reprennent ?' },
+      { href: '/blog/lexique-geo', label: 'Lexique GEO : les termes de la recherche par IA expliqués' },
+      { href: '/reponses/qu-est-ce-que-le-geo', label: "Qu'est-ce que le GEO ?" },
+      { href: '/reponses/comment-etre-cite-par-chatgpt-et-perplexity', label: 'Comment être cité par ChatGPT, Perplexity et Claude ?' },
     ],
+    encart: {
+      texte: "Les IA citent vos concurrents plutôt que vous ? L'audit SEO et GEO, à 790 €, dit pourquoi et quoi faire d'abord.",
+      lien: { href: '/prestations/consultant-seo-geo', label: "Voir l'audit SEO et GEO" },
+    },
   },
   {
-    label: 'Stratégie de contenu et rédaction',
-    slugs: [
-      'strategie-contenu-seo',
-      'choisir-mots-cles-seo',
-      'seo-on-page-optimisation',
-      'cocon-semantique-maillage-interne',
-      'rediger-bon-article-blog',
-      'rediger-titre-seo',
-      'techniques-redaction-web',
-      'formes-contenus-redaction-web',
-      'fautes-orthographe-redaction-web',
-      'copywriter-eviter-syndrome-page-blanche',
-      'calendrier-editorial',
+    id: 'mesurer',
+    titre: 'Mesurer et auditer',
+    articles: [
+      { href: '/blog/audit-seo', label: 'Audit SEO : la méthode complète' },
+      { href: '/blog/mesurer-visibilite-geo', label: 'Comment savoir si ChatGPT cite votre entreprise ?' },
+      { href: '/reponses/combien-coute-un-audit-seo', label: 'Combien coûte un audit SEO ?' },
+      { href: '/reponses/difference-audit-seo-audit-geo', label: 'Quelle différence entre un audit SEO et un audit GEO ?' },
     ],
+    encart: {
+      texte: "Vous préférez qu'on fasse l'audit pour vous ? Audit SEO et GEO, 790 €, prix ferme.",
+      lien: { href: '/prestations/audit-geo', label: "Voir l'audit GEO" },
+    },
   },
-  { label: 'Netlinking et autorité', slugs: ['netlinking-backlinks-pagerank'] },
   {
-    label: 'Audit, pilotage et stratégie',
-    slugs: ['audit-seo', 'erreurs-seo-frequentes', '10-secrets-seo', 'reporting-seo-kpis', 'seo-startups', 'seo-local-google-my-business', 'entreprise-locale-recommandee-par-ia', 'choisir-consultant-seo-geo', 'tendances-seo-2026'],
+    id: 'publicite',
+    titre: 'Publicité Google',
+    articles: [
+      { href: '/reponses/budget-minimum-google-ads', label: 'Quel budget Google Ads par mois pour une PME ?' },
+      { href: '/blog/google-ads-ou-seo', label: 'Google Ads ou SEO : par quoi commencer ?' },
+      { href: '/blog/suivi-conversions-google-ads', label: 'Comment vérifier le suivi des conversions Google Ads ?' },
+      { href: '/blog/google-ads-artisans', label: 'Google Ads pour artisans : budget et premiers pas' },
+    ],
+    encart: {
+      texte: 'Besoin de demandes dès le mois prochain ? Mise en place Google Ads offerte avec au moins 3 mois de suivi, puis 290 € par mois, budget publicitaire en plus, payé à Google.',
+      lien: { href: '/consultant-google-ads', label: "Voir l'offre Google Ads" },
+      tva: true,
+    },
   },
-  { label: 'Métier', slugs: ['devenir-consultant-seo-freelance', 'optimiser-profil-malt'] },
-  { label: 'IA et automatisation', slugs: ['automatisation-ia-no-code-entreprise'] },
 ]
 
-// Les articles hors index (lib/indexation.ts) sont regroupés en fin de page, dans la bibliothèque.
-function getClusters() {
-  const drafts = getBlogDrafts()
-  const titles = new Map(drafts.map((d) => [d.slug.replace('/blog/', ''), d.h1 || d.title]))
-  const horsIndex = (slug: string) => isNoindex(`/blog/${slug}`)
-  const listed = new Set(RUBRIQUES.flatMap((r) => r.slugs))
-  const autres = Array.from(titles.keys()).filter((slug) => !listed.has(slug) && !horsIndex(slug))
-  const ordre = [...RUBRIQUES.flatMap((r) => r.slugs), ...Array.from(titles.keys())]
-  // Les articles fusionnés par redirection (config/redirections-seo.json) ne sont plus listés
-  const bibliotheque = Array.from(new Set(ordre)).filter((slug) => titles.has(slug) && horsIndex(slug) && !estRedirige(`/blog/${slug}`))
-  return [
-    ...RUBRIQUES.map((r) => ({ label: r.label, slugs: r.slugs.filter((slug) => !horsIndex(slug)) })),
-    ...(autres.length ? [{ label: 'Autres guides', slugs: autres }] : []),
-    ...(bibliotheque.length ? [{ label: 'Bibliothèque SEO : fondamentaux, technique et rédaction', slugs: bibliotheque }] : []),
-  ]
-    .map((r) => ({
-      label: r.label,
-      articles: r.slugs.filter((slug) => titles.has(slug)).map((slug) => ({ slug, title: titles.get(slug) as string })),
-    }))
-    .filter((r) => r.articles.length > 0)
-}
-
-const schema = {
-  '@context': 'https://schema.org',
-  '@type': 'Blog',
-  name: 'Blog SEO · Aurélien PAGE',
-  url: 'https://aurelienpage.fr/blog',
-  author: personRef,
+// Un lien n'est affiché que si sa page existe, est indexable et n'est pas redirigée
+// (les articles prévus au lot 3 apparaissent d'eux-mêmes une fois publiés).
+function dossiersPublies() {
+  const blog = new Set(getBlogDrafts().map((d) => d.slug))
+  const existe = (href: string) => {
+    if (isNoindex(href) || estRedirige(href)) return false
+    if (href.startsWith('/blog/')) return blog.has(href)
+    if (href.startsWith('/reponses/')) return Boolean(getReponse(href.slice('/reponses/'.length)))
+    return true
+  }
+  return DOSSIERS.map((d) => ({ ...d, articles: d.articles.filter((a) => existe(a.href)) })).filter((d) => d.articles.length > 0)
 }
 
 export default function BlogPage() {
-  const CLUSTERS = getClusters()
+  const dossiers = dossiersPublies()
+  const articlesBlog = dossiers.flatMap((d) => d.articles).filter((a) => a.href.startsWith('/blog/'))
+  const schema = {
+    '@type': 'Blog',
+    '@id': `${SITE_URL}/blog#blog`,
+    name: 'Blog SEO et GEO · Aurélien Page',
+    url: `${SITE_URL}/blog`,
+    author: personRef,
+    blogPost: articlesBlog.map((a) => ({ '@id': `${SITE_URL}${a.href}#article` })),
+  }
+
   return (
     <>
       <Header />
-      <JsonLd schema={pageGraph(schema, breadcrumbSchema([{ name: 'Blog SEO', path: '/blog' }]))} />
+      <JsonLd schema={pageGraph(schema, breadcrumbSchema([{ name: 'Ressources', path: '/ressources' }, { name: 'Blog', path: '/blog' }]))} />
       <main className={styles.blogIdxMain}>
-        {/* Breadcrumb */}
         <div className={styles.blogIdxFil}>
           <div className={styles.blogIdxFilInner}>
             <nav aria-label="Fil d'Ariane" className={styles.blogIdxFilNav}>
               <Link href="/" className={styles.blogIdxFilLien}>Accueil</Link>
               <span aria-hidden="true">›</span>
-              <span className={styles.blogIdxFilActuel}>Blog SEO</span>
+              <Link href="/ressources" className={styles.blogIdxFilLien}>Ressources</Link>
+              <span aria-hidden="true">›</span>
+              <span className={styles.blogIdxFilActuel}>Blog</span>
             </nav>
           </div>
         </div>
 
-        {/* Hero */}
         <section className={styles.blogIdxHero}>
           <div className={styles.blogIdxInner}>
             <div className={styles.blogIdxHeroBloc}>
-              <p className={styles.blogIdxEyebrow}>
-                Blog SEO
-              </p>
-              <h1 className={styles.blogIdxH1}>
-                Guides SEO, méthodes et stratégies
-              </h1>
+              <p className={styles.blogIdxEyebrow}>Blog</p>
+              <h1 className={styles.blogIdxH1}>Blog SEO et GEO : être trouvé sur Google et cité par les IA</h1>
               <p className={styles.blogIdxChapo}>
-                Méthodes de référencement naturel, de GEO et de stratégie de contenu, avec leurs sources officielles.
-                Pour les réponses courtes, voir la rubrique <Link href="/reponses" className={styles.blogIdxFilLien}>Réponses SEO et GEO</Link>.
+                Des guides pour les dirigeants de PME et leurs équipes. Chaque article répond à une question précise et
+                cite ses sources : documentation de Google, de Bing, d&apos;OpenAI, d&apos;Anthropic, textes de loi. Pour une
+                réponse en trois lignes, voyez les{' '}
+                <Link href="/reponses" className={styles.blogIdxChapoLien}>réponses SEO et GEO</Link>.
               </p>
             </div>
           </div>
         </section>
 
-        {/* Clusters */}
         <section className={styles.blogIdxClusters}>
           <div className={styles.blogIdxClustersInner}>
-            {CLUSTERS.map((cluster) => (
-              <div key={cluster.label}>
-                <h2 className={styles.blogIdxClusterTitre}>
-                  {cluster.label}
-                </h2>
+            {dossiers.map((d) => (
+              <section key={d.id} aria-labelledby={`dossier-${d.id}`}>
+                <h2 id={`dossier-${d.id}`} className={styles.blogIdxClusterTitre}>{d.titre}</h2>
                 <ul className={styles.blogIdxGrille}>
-                  {cluster.articles.map((article) => (
-                    <li key={article.slug}>
-                      <Link href={`/blog/${article.slug}`} className={styles.blogIdxCarte}>
+                  {d.articles.map((a) => (
+                    <li key={a.href}>
+                      <Link href={a.href} className={styles.blogIdxCarte}>
                         <span className={styles.blogIdxFleche} aria-hidden="true">→</span>
-                        <span className={styles.blogIdxCarteTitre}>
-                          {article.title}
-                        </span>
+                        <span className={styles.blogIdxCarteTitre}>{a.label}</span>
                       </Link>
                     </li>
                   ))}
                 </ul>
-              </div>
+                <div className={styles.blogIdxEncart}>
+                  <p className={styles.blogIdxEncartTexte}>{insecables(d.encart.texte)}</p>
+                  <Link href={d.encart.lien.href} className="lien-fleche">
+                    {insecables(d.encart.lien.label)} <Icon name="arrow" size={18} />
+                  </Link>
+                  {d.encart.tva && <p className={styles.blogIdxEncartTva}>{TVA}</p>}
+                </div>
+              </section>
             ))}
           </div>
         </section>
 
-        {/* Link to prestation hub */}
-        <section className={styles.blogIdxPresta}>
-          <div className={styles.blogIdxInner}>
-            <p className={styles.blogIdxPrestaTitre}>
-              Mes prestations
-            </p>
-            <div className={styles.blogIdxPrestaListe}>
-              <Link href="/prestations/consultant-seo-geo" className={styles.blogIdxPrestaLien}>
-                → Consultant SEO & GEO
-              </Link>
-              <Link href="/pourquoi-consultant-seo" className={styles.blogIdxPrestaLien}>
-                → Pourquoi faire appel à un consultant SEO ?
-              </Link>
-              <Link href="/cout-prestation-seo" className={styles.blogIdxPrestaLien}>
-                → Tarifs SEO
-              </Link>
-            </div>
-          </div>
-        </section>
-
-        <section className={styles.blogIdxCta}>
-          <div className={styles.blogIdxInner}>
-            <DiagnosticCTA variant="banner" />
-          </div>
-        </section>
+        <DiagnosticCTA variant="section" />
       </main>
       <Footer />
     </>

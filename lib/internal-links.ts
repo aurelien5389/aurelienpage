@@ -229,15 +229,12 @@ const BLOG_RELATED: Record<string, InternalLink[]> = {
     { href: '/blog/audit-seo', label: 'Audit SEO : méthode complète' },
     { href: '/blog/seo-technique-core-web-vitals', label: 'SEO technique : les fondations' },
   ],
+  // Dossier « Mesurer et auditer » (refonte/textes-lot-2a.md, partie 8, fin d'article)
   'audit-seo': [
-    { href: '/accompagnement-seo', label: "Accompagnement SEO mensuel" },
-    { href: '/reponses/difference-audit-seo-audit-geo', label: "Réponse : audit SEO ou audit GEO, quelle différence ?" },
-    { href: '/blog/seo-technique-core-web-vitals', label: 'SEO technique : les fondations' },
-    { href: '/blog/google-search-console', label: 'Google Search Console : guide complet' },
-    { href: '/blog/netlinking-backlinks-pagerank', label: 'Netlinking et backlinks : construire votre autorité' },
-    { href: '/blog/erreurs-seo-frequentes', label: 'Les 10 erreurs SEO les plus fréquentes' },
-    { href: '/pourquoi-consultant-seo', label: 'Pourquoi faire appel à un consultant SEO ?' },
-    { href: '/cout-prestation-seo', label: 'Combien coûte une prestation SEO ?' },
+    { href: '/blog/mesurer-visibilite-geo', label: 'Comment savoir si ChatGPT cite votre entreprise ?' },
+    { href: '/reponses/combien-coute-un-audit-seo', label: 'Combien coûte un audit SEO ?' },
+    { href: '/reponses/difference-audit-seo-audit-geo', label: 'Quelle différence entre un audit SEO et un audit GEO ?' },
+    { href: '/prestations/audit-geo', label: 'Audit GEO' },
   ],
   'devenir-consultant-seo-freelance': [
     { href: '/pourquoi-consultant-seo', label: 'Pourquoi faire appel à un consultant SEO ?' },
@@ -407,10 +404,33 @@ const BLOG_RELATED: Record<string, InternalLink[]> = {
 
 // Related links for local city pages
 const NEARBY_CITIES: Record<string, InternalLink[]> = {
+  // Pages de lieu de la refonte 2027 (refonte/textes-lot-2b.md) : mêmes voisins que les blocs « Où j'interviens »
   rennes: [
-    { href: '/consultant-seo-brest', label: 'Consultant SEO à Brest' },
+    { href: '/consultant-seo-laval', label: 'Consultant SEO à Laval' },
+    { href: '/consultant-seo-vitre', label: 'Consultant SEO à Vitré' },
+    { href: '/consultant-seo-fougeres', label: 'Consultant SEO à Fougères' },
     { href: '/consultant-seo-saint-malo', label: 'Consultant SEO à Saint-Malo' },
-    { href: '/consultant-seo-vannes', label: 'Consultant SEO à Vannes' },
+    { href: '/consultant-seo-dinard', label: 'Consultant SEO à Dinard' },
+  ],
+  mayenne: [
+    { href: '/consultant-seo-laval', label: 'Consultant SEO à Laval' },
+    { href: '/consultant-seo-chateau-gontier', label: 'Consultant SEO à Château-Gontier' },
+    { href: '/consultant-seo-fougeres', label: 'Consultant SEO à Fougères' },
+  ],
+  'chateau-gontier': [
+    { href: '/consultant-seo-laval', label: 'Consultant SEO à Laval' },
+    { href: '/consultant-seo-mayenne', label: 'Consultant SEO à Mayenne' },
+    { href: '/consultant-seo-vitre', label: 'Consultant SEO à Vitré' },
+  ],
+  vitre: [
+    { href: '/consultant-seo-rennes', label: 'Consultant SEO à Rennes' },
+    { href: '/consultant-seo-laval', label: 'Consultant SEO à Laval' },
+    { href: '/consultant-seo-fougeres', label: 'Consultant SEO à Fougères' },
+  ],
+  fougeres: [
+    { href: '/consultant-seo-rennes', label: 'Consultant SEO à Rennes' },
+    { href: '/consultant-seo-vitre', label: 'Consultant SEO à Vitré' },
+    { href: '/consultant-seo-mayenne', label: 'Consultant SEO à Mayenne' },
   ],
   nantes: [
     { href: '/consultant-seo-saint-nazaire', label: 'Consultant SEO à Saint-Nazaire' },
@@ -422,9 +442,10 @@ const NEARBY_CITIES: Record<string, InternalLink[]> = {
     { href: '/consultant-seo-lorient', label: 'Consultant SEO à Lorient' },
   ],
   laval: [
+    { href: '/consultant-seo-mayenne', label: 'Consultant SEO à Mayenne' },
+    { href: '/consultant-seo-chateau-gontier', label: 'Consultant SEO à Château-Gontier' },
+    { href: '/consultant-seo-vitre', label: 'Consultant SEO à Vitré' },
     { href: '/consultant-seo-rennes', label: 'Consultant SEO à Rennes' },
-    { href: '/consultant-seo-le-mans', label: 'Consultant SEO au Mans' },
-    { href: '/consultant-seo-angers', label: 'Consultant SEO à Angers' },
   ],
   'le-mans': [
     { href: '/consultant-seo-nantes', label: 'Consultant SEO à Nantes' },
@@ -441,9 +462,9 @@ const NEARBY_CITIES: Record<string, InternalLink[]> = {
     { href: '/consultant-seo-rennes', label: 'Consultant SEO à Rennes' },
   ],
   'saint-malo': [
-    { href: '/consultant-seo-rennes', label: 'Consultant SEO à Rennes' },
     { href: '/consultant-seo-dinard', label: 'Consultant SEO à Dinard' },
-    { href: '/consultant-seo-nantes', label: 'Consultant SEO à Nantes' },
+    { href: '/consultant-seo-rennes', label: 'Consultant SEO à Rennes' },
+    { href: '/consultant-seo-bretagne', label: 'Consultant SEO en Bretagne' },
   ],
   'saint-nazaire': [
     { href: '/consultant-seo-nantes', label: 'Consultant SEO à Nantes' },
@@ -461,14 +482,15 @@ const NEARBY_CITIES: Record<string, InternalLink[]> = {
   dinard: [
     { href: '/consultant-seo-saint-malo', label: 'Consultant SEO à Saint-Malo' },
     { href: '/consultant-seo-rennes', label: 'Consultant SEO à Rennes' },
+    { href: '/consultant-seo-bretagne', label: 'Consultant SEO en Bretagne' },
   ],
   // Bordeaux reçoit un lien externe : ses liens sortants vont vers les pages à faire monter
   bordeaux: [
     { href: '/consultant-seo-rennes', label: 'Consultant SEO à Rennes' },
     { href: '/consultant-geo-rennes', label: 'Consultant GEO à Rennes' },
     { href: '/consultant-seo-laval', label: 'Consultant SEO à Laval' },
-    { href: '/consultant-seo-saint-malo', label: 'Consultant SEO à Saint-Malo' },
     { href: '/consultant-seo-a-distance', label: 'Consultant SEO à distance' },
+    { href: '/consultant-seo-freelance', label: 'Consultant SEO freelance' },
   ],
   caen: [
     { href: '/consultant-seo-saint-malo', label: 'Consultant SEO à Saint-Malo' },

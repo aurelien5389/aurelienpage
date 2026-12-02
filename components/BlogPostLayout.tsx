@@ -3,7 +3,7 @@ import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import DiagnosticCTA, { CALENDLY_URL } from '@/components/DiagnosticCTA'
 import JsonLd from '@/components/JsonLd'
-import MarkdownRenderer from '@/components/MarkdownRenderer'
+import MarkdownRenderer, { renderInline } from '@/components/MarkdownRenderer'
 import AuthorBio from '@/components/AuthorBio'
 import CoconNav from '@/components/CoconNav'
 import RessourcesEmail from '@/components/RessourcesEmail'
@@ -30,12 +30,49 @@ interface Props {
   offre?: boolean
   /** Nœuds de données structurées ajoutés au graphe de la page (ex. présence locale) */
   noeuds?: Record<string, unknown>[]
+  /** Nom court de la page dans le fil d'Ariane. Par défaut le H1 */
+  fil?: string
+  /** Sujets de l'article (propriété `about` du nœud Article) */
+  about?: string[]
+  /** Page d'offre : lien texte à la place du téléphone sous le bouton principal */
+  secondaire?: { href: string; label: string }
+  /** Gabarit article de la refonte (04-ux.md, partie 4.4) : bandeau diagnostic avant le maillage */
+  ctaAvantMaillage?: boolean
+}
+
+// « En bref » en tête du texte (ligne « > **En bref :** … ») : affiché sous le H1, l'auteur et la date
+const EN_BREF = /^>\s*\*\*En bref\s*:\*\*\s*([^\n]+(?:\n>[^\n]*)*)\n*/
+
+function extraireEnBref(body: string): { enBref: string | null; reste: string } {
+  const m = body.match(EN_BREF)
+  if (!m) return { enBref: null, reste: body }
+  const enBref = m[1]
+    .split('\n')
+    .map((l) => l.replace(/^>\s?/, '').trim())
+    .filter(Boolean)
+    .join(' ')
+  return { enBref, reste: body.slice(m[0].length) }
 }
 
 const BLOG_PARENT: Crumb = { name: 'Blog SEO', path: '/blog' }
 
-export default function BlogPostLayout({ h1, body, slug, relatedLinks: allRelated, dates, path, parent = BLOG_PARENT, offre = false, noeuds = [] }: Props) {
+export default function BlogPostLayout({
+  h1,
+  body: bodyComplet,
+  slug,
+  relatedLinks: allRelated,
+  dates,
+  path,
+  parent = BLOG_PARENT,
+  offre = false,
+  noeuds = [],
+  fil,
+  about,
+  secondaire,
+  ctaAvantMaillage = false,
+}: Props) {
   const pagePath = path ?? `/blog/${slug}`
+  const { enBref, reste: body } = extraireEnBref(bodyComplet)
   // « À lire aussi » ne garde que les liens hors du cocon, déjà listés par CoconNav
   const cocon = getCocon(pagePath)
   const dansLeCocon = new Set(cocon ? [cocon.mere.href, cocon.fiche.href, cocon.local.href, ...cocon.pages.map((p) => p.href)] : [])
@@ -53,8 +90,9 @@ export default function BlogPostLayout({ h1, body, slug, relatedLinks: allRelate
     mainEntityOfPage: url,
     image: `${SITE_URL}/og-default.png`,
     inLanguage: 'fr-FR',
+    ...(about?.length ? { about: about.map((name) => ({ '@type': 'Thing', name })) } : {}),
   }
-  const crumbs = breadcrumbSchema([...(parent ? [parent] : []), { name: h1, path: pagePath }])
+  const crumbs = breadcrumbSchema([...(parent ? [parent] : []), { name: fil ?? h1, path: pagePath }])
   // FAQPage uniquement pour les questions réellement affichées dans l'article
   const faq = faqNode(extractFaq(body))
 
@@ -75,7 +113,7 @@ export default function BlogPostLayout({ h1, body, slug, relatedLinks: allRelate
                   <span aria-hidden="true">›</span>
                 </>
               )}
-              <span className={styles.blogFilActuel}>{h1}</span>
+              <span className={styles.blogFilActuel}>{fil ?? h1}</span>
             </nav>
           </div>
         </div>
@@ -97,6 +135,13 @@ export default function BlogPostLayout({ h1, body, slug, relatedLinks: allRelate
                 <span aria-hidden="true">·</span>
                 <time dateTime={dates.modified}>Mis à jour en {formatMonthYear(dates.modified)}</time>
               </div>
+              {enBref && (
+                <aside aria-label="En bref" className={styles.blogEnBref}>
+                  <p className={styles.blogEnBrefTexte}>
+                    <strong>En bref :</strong> {renderInline(enBref, 'en-bref')}
+                  </p>
+                </aside>
+              )}
               {offre && (
                 <>
                   <div className={styles.blogActions} data-cta-principal>
@@ -104,9 +149,15 @@ export default function BlogPostLayout({ h1, body, slug, relatedLinks: allRelate
                       Réserver mon diagnostic offert
                       <span className={styles.srOnly}> (ouvre le calendrier de réservation)</span>
                     </a>
-                    <a href={CONTACT.telHref} className="btn btn-secondaire">
-                      <Icon name="phone" size={18} /> {CONTACT.telAffiche}
-                    </a>
+                    {secondaire ? (
+                      <Link href={secondaire.href} className="lien-fleche">
+                        {secondaire.label} <Icon name="arrow" size={18} />
+                      </Link>
+                    ) : (
+                      <a href={CONTACT.telHref} className="btn btn-secondaire">
+                        <Icon name="phone" size={18} /> {CONTACT.telAffiche}
+                      </a>
+                    )}
                   </div>
                   <p className={styles.blogReassurance}>
                     30 min · visio ou téléphone · offert · réponse sous 48 h ouvrées
@@ -120,6 +171,8 @@ export default function BlogPostLayout({ h1, body, slug, relatedLinks: allRelate
             <MarkdownRenderer content={body} />
           </div>
         </article>
+
+        {ctaAvantMaillage && <DiagnosticCTA variant="section" />}
 
         {/* Ressources GEO par e-mail : sur les ressources et les articles des dossiers GEO */}
         {(pagePath.startsWith('/ressources/') || getCocon(pagePath)?.famille === 'GEO') && <RessourcesEmail />}
@@ -146,7 +199,7 @@ export default function BlogPostLayout({ h1, body, slug, relatedLinks: allRelate
           </section>
         )}
 
-        <DiagnosticCTA variant="section" />
+        {!ctaAvantMaillage && <DiagnosticCTA variant="section" />}
       </main>
       <Footer />
     </>
