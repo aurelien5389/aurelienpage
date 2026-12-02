@@ -158,7 +158,7 @@ export const COCONS: Cocon[] = [
       { href: '/reponses/combien-de-temps-resultats-seo', label: 'Combien de temps pour voir les résultats du SEO ?' },
       { href: '/blog/mesurer-visibilite-geo', label: 'Comment savoir si ChatGPT cite votre entreprise ?' },
       { href: '/reponses/difference-audit-seo-audit-geo', label: 'Quelle différence entre un audit SEO et un audit GEO ?' },
-      { href: '/netlinking-relations-presse', label: 'Netlinking et relations presse' },
+      { href: '/netlinking-relations-presse', label: 'Netlinking : achat de liens et de citations pour les IA' },
       // Redirigés au lot 3 (A_REDIRIGER_LOT_3) : gardés dans le dossier pour leur propre maillage, jamais affichés
       { href: '/blog/reporting-seo-kpis', label: 'Reporting SEO mensuel : les KPIs qui comptent' },
       { href: '/blog/tendances-seo-2026', label: 'Tendances SEO : ce qui compte vraiment' },

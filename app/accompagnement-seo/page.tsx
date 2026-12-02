@@ -93,7 +93,7 @@ const data: OffreData = {
       },
       suite: [
         "**Ce qui n'est compris dans aucun des deux** : la refonte du site, la publicité, les outils payants à votre nom.",
-        "**Achat de liens** : aucun des deux suivis n'inclut d'achat de liens ou d'articles. Pour une campagne de liens et de presse, voir [netlinking et relations presse](/netlinking-relations-presse).",
+        "**Achat de liens** : aucun des deux suivis n'inclut d'achat de liens ou d'articles. Pour acheter des liens et des citations pour les IA sur les plateformes de netlinking, voir [netlinking : achat de liens et de citations](/netlinking-relations-presse).",
         '**Point de départ** : un audit SEO et GEO à 790 €, ou au moins le relevé de visibilité à 190 € pour un site vitrine local. Le premier mois sert à fixer le plan avec vous.',
         "**Engagement** : sans engagement, préavis d'un mois. Je vous conseille 3 mois de suivi pour juger des premiers effets, sans vous y obliger.",
       ],

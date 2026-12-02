@@ -169,7 +169,7 @@ const BLOG_RELATED: Record<string, InternalLink[]> = {
     { href: '/blog/audit-seo', label: 'Audit SEO : méthode complète' },
     { href: '/blog/seo-technique-core-web-vitals', label: 'SEO technique : les fondations indispensables' },
     { href: '/blog/seo-on-page-optimisation', label: 'SEO on-page : éléments clés à optimiser' },
-    { href: '/netlinking-relations-presse', label: 'Netlinking et relations presse' },
+    { href: '/netlinking-relations-presse', label: 'Netlinking : achat de liens et de citations pour les IA' },
     { href: '/blog/choisir-mots-cles-seo', label: 'Comment choisir les bons mots-clés ?' },
     { href: '/blog/analyse-logs-seo', label: 'Analyse de logs SEO : comprendre Googlebot' },
   ],
@@ -208,7 +208,7 @@ const BLOG_RELATED: Record<string, InternalLink[]> = {
   'google-eeat': [
     { href: '/blog/geo-ia-search-ai-overviews', label: 'Comment apparaître dans les AI Overviews de Google ?' },
     { href: '/blog/strategie-contenu-seo', label: 'Stratégie de contenu SEO' },
-    { href: '/netlinking-relations-presse', label: 'Netlinking et relations presse' },
+    { href: '/netlinking-relations-presse', label: 'Netlinking : achat de liens et de citations pour les IA' },
     { href: '/prestations/consultant-seo-geo', label: 'Prestations SEO & GEO · Aurélien PAGE' },
   ],
   'fonctionnement-moteurs-recherche': [

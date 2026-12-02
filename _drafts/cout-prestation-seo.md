@@ -24,7 +24,7 @@ Les mêmes prix pour tous, sur chaque page d'offre. Google conseille de demander
 
 **Publicité Google Ads**, si vous en ajoutez : mise en place offerte si vous gardez le suivi au moins 3 mois (sinon 290 €), puis 290 € par mois jusqu'à 1 500 € de budget publicitaire par mois, 450 € par mois de 1 500 à 4 000 €. Le budget publicitaire n'est pas compris : vous le payez directement à Google. Détail sur la page [consultant Google Ads](/consultant-google-ads).
 
-**Liens et presse** : plan à 390 €, puis campagne à 390 € par mois, sans engagement. Les frais extérieurs (articles sponsorisés, diffusion de communiqué) s'ajoutent et vous les payez directement, sans marge. Détail sur la page [netlinking et relations presse](/netlinking-relations-presse).
+**Liens et citations pour les IA** (achat d'articles sponsorisés et de mentions sur les plateformes de netlinking) : plan à 390 €, puis campagne à 390 € par mois, sans engagement. Le prix des articles s'ajoute et vous le payez directement à la plateforme ou au site, sans marge. Détail sur la page [netlinking : achat de liens et de citations pour les IA](/netlinking-relations-presse).
 
 **Ce qui n'est pas compris** : la création ou la refonte de votre site, l'achat de liens ou d'articles, le budget publicitaire.
 
