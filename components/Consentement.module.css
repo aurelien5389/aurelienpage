@@ -1,0 +1,85 @@
+/* Bandeau de consentement : au-dessus de la barre mobile (z-index 30), sans bloquer la lecture. */
+.bandeau {
+  position: fixed;
+  left: 12px;
+  right: 12px;
+  bottom: calc(12px + env(safe-area-inset-bottom));
+  z-index: 40;
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 18px 18px 16px;
+  background: var(--color-surface);
+  color: var(--color-encre);
+  border: 1.5px solid var(--color-encre);
+  border-radius: var(--rayon-s, 10px);
+  box-shadow: 4px 4px 0 var(--color-encre);
+}
+
+.titre {
+  margin: 0 0 6px;
+  font-family: var(--font-titre), sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.texte {
+  margin: 0 0 14px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--color-encre);
+}
+
+.lien {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Les deux choix ont exactement le même poids visuel (exigence CNIL : refuser aussi simple qu'accepter) */
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.bouton {
+  width: 100%;
+  padding: 0 12px;
+}
+
+.bouton:focus-visible,
+.lien:focus-visible {
+  outline: 3px solid var(--color-filet);
+  outline-offset: 2px;
+}
+
+/* Mobile : au-dessus de la barre fixe « Appeler · Réserver » (environ 70 px), plus compact */
+@media (max-width: 899px) {
+  .bandeau {
+    left: 8px;
+    right: 8px;
+    bottom: calc(78px + env(safe-area-inset-bottom));
+    padding: 12px 14px;
+  }
+  .titre { font-size: 16px; margin-bottom: 4px; }
+  .texte { font-size: 15px; margin-bottom: 10px; }
+  .bouton { min-height: 44px; }
+}
+
+/* Sur grand écran : à droite, pour ne pas masquer l'appel à l'action du haut de page, à gauche de la bulle du chatbot */
+@media (min-width: 1024px) {
+  .bandeau {
+    left: auto;
+    right: 96px;
+    bottom: 24px;
+    max-width: 440px;
+  }
+}
+
+/* Écrans mobiles courts (moins de 640 px de haut) : en haut, sous l'en-tête, pour ne pas masquer le bouton principal */
+@media (max-width: 899px) and (max-height: 640px) {
+  .bandeau {
+    top: 68px;
+    bottom: auto;
+  }
+}

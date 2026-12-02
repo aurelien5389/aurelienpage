@@ -108,3 +108,11 @@
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+/* Lien « Gérer les cookies » : un bouton qui a l'apparence des autres liens du bas de page */
+button.piedLienBas {
+  background: none;
+  border: 0;
+  font: inherit;
+  cursor: pointer;
+}

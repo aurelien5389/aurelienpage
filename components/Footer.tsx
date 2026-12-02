@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { GererCookies } from '@/components/Consentement'
 import AvailabilityBadge from '@/components/AvailabilityBadge'
 import styles from './Footer.module.css'
 
@@ -96,6 +97,7 @@ export default function Footer() {
               LinkedIn
             </a>
             <Link href="/mentions-legales" className={styles.piedLienBas}>Mentions légales</Link>
+            <GererCookies className={styles.piedLienBas} />
             <a href="#" className={styles.piedLienBas}>Retour en haut ↑</a>
           </div>
         </div>
