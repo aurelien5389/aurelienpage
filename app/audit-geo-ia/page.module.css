@@ -1,0 +1,445 @@
+/* /audit-geo-ia : page d'atterrissage Google Ads (campagne GEO France).
+   Pas de menu : barre minimale avec le téléphone, un seul objectif (diagnostic offert). */
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ---------- Barre ---------- */
+.barre {
+  border-bottom: 1px solid var(--color-bord);
+  background: var(--color-fond);
+  padding: 0.75rem 1.25rem;
+}
+
+.barreInner {
+  max-width: 75rem;
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.marque {
+  margin: 0;
+  font-family: var(--font-titre);
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--color-encre);
+  line-height: 1.2;
+}
+
+.marqueSous {
+  display: block;
+  font-family: var(--font-corps);
+  font-weight: 400;
+  font-size: 14px;
+  color: var(--color-encre-2);
+}
+
+.tel {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 700;
+  color: var(--color-encre);
+  text-decoration: none;
+  white-space: nowrap;
+  min-height: 44px;
+}
+
+.tel:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Structure ---------- */
+.main {
+  padding-top: 0;
+}
+
+.inner {
+  max-width: 75rem;
+  margin-inline: auto;
+}
+
+.etroit {
+  max-width: 48rem;
+}
+
+.bloc {
+  padding: 3.5rem 1.25rem;
+}
+
+.blocPale {
+  background: var(--color-surface);
+  border-block: 1px solid var(--color-bord);
+}
+
+.centre {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 2rem;
+  text-align: center;
+}
+
+/* ---------- Héro ---------- */
+.hero {
+  padding: 2.5rem 1.25rem 3.5rem;
+}
+
+.heroInner {
+  max-width: 75rem;
+  margin-inline: auto;
+  display: grid;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.heroDessin {
+  width: 100%;
+  height: auto;
+}
+
+.surtitre {
+  margin: 0 0 0.75rem;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.h1 {
+  margin: 0 0 1.25rem;
+  font-size: clamp(2rem, 1.4rem + 2.4vw, 3.25rem);
+  line-height: 1.1;
+  color: var(--color-encre);
+}
+
+.resume {
+  margin: 0 0 1.75rem;
+  max-width: 38rem;
+  font-size: 19px;
+  line-height: 1.55;
+  color: var(--color-encre-2);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.reassurance {
+  margin: 0.75rem 0 0;
+  font-size: 15px;
+  color: var(--color-encre-2);
+}
+
+.preuves {
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+  font-size: 16px;
+  color: var(--color-encre);
+}
+
+.preuves li,
+.liste li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.preuves svg,
+.liste svg {
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+  color: var(--color-ok);
+}
+
+/* ---------- Typographie ---------- */
+.h2 {
+  margin: 0 0 1.5rem;
+  font-size: clamp(1.75rem, 1.3rem + 1.6vw, 2.5rem);
+  line-height: 1.15;
+  color: var(--color-encre);
+}
+
+.para {
+  margin: 0 0 1rem;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--color-encre-2);
+}
+
+.para:last-child {
+  margin-bottom: 0;
+}
+
+.para a {
+  color: var(--color-encre);
+  text-decoration: underline;
+}
+
+.mention {
+  margin: 1.5rem 0 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--color-encre-2);
+}
+
+/* ---------- Cartes situations ---------- */
+.cartes {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.carte {
+  padding: 1.5rem;
+  border: 1px solid var(--color-bord);
+  border-radius: 12px;
+  background: var(--color-fond);
+}
+
+.carteTitre {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-titre);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-encre);
+}
+
+/* ---------- Offres ---------- */
+.offres {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.offre {
+  padding: 1.75rem;
+  border: 1px solid var(--color-bord);
+  border-radius: 12px;
+  background: var(--color-fond);
+}
+
+.offreForte {
+  border: 2px solid var(--color-encre);
+  box-shadow: var(--ombre-carte);
+}
+
+.offreNom {
+  margin: 0;
+  font-family: var(--font-titre);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-encre);
+}
+
+.offrePrix {
+  margin: 0.25rem 0 0.5rem;
+  font-family: var(--font-titre);
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--color-encre);
+}
+
+.offreFor {
+  margin: 0 0 1.25rem;
+  font-size: 16px;
+  color: var(--color-encre-2);
+}
+
+.liste {
+  list-style: none;
+  margin: 0 0 1.25rem;
+  padding: 0;
+  display: grid;
+  gap: 0.6rem;
+  font-size: 16px;
+  color: var(--color-encre);
+}
+
+.offreDelai {
+  margin: 0;
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-bord);
+  font-size: 15px;
+  color: var(--color-encre-2);
+}
+
+/* ---------- Étapes ---------- */
+.etapes {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.etape {
+  padding: 1.5rem;
+  border: 1px solid var(--color-bord);
+  border-radius: 12px;
+  background: var(--color-fond);
+}
+
+.etapeNum {
+  display: inline-grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  margin-bottom: 0.75rem;
+  border-radius: 50%;
+  background: var(--color-encre);
+  color: var(--color-fond);
+  font-weight: 700;
+}
+
+.etapeDuree {
+  margin: 0 0 0.75rem;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+/* ---------- Auteur ---------- */
+.auteur {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.photo {
+  border-radius: 50%;
+}
+
+/* ---------- FAQ ---------- */
+.faq {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.question {
+  border: 1px solid var(--color-bord);
+  border-radius: 12px;
+  background: var(--color-fond);
+  padding: 0 1.25rem;
+}
+
+.questionTitre {
+  cursor: pointer;
+  padding: 1.1rem 0;
+  font-weight: 700;
+  font-size: 17px;
+  color: var(--color-encre);
+  min-height: 44px;
+}
+
+.question[open] .questionTitre {
+  padding-bottom: 0.5rem;
+}
+
+.question .para {
+  padding-bottom: 1.1rem;
+}
+
+/* ---------- Final ---------- */
+.final {
+  padding: 3.5rem 1.25rem;
+}
+
+.h2Final {
+  margin: 0 0 1rem;
+  font-size: clamp(1.75rem, 1.3rem + 1.6vw, 2.5rem);
+  line-height: 1.15;
+  text-align: center;
+  color: var(--color-encre);
+}
+
+.chapeauFinal {
+  margin: 0 auto;
+  max-width: 36rem;
+  font-size: 18px;
+  text-align: center;
+  color: var(--color-encre-2);
+}
+
+.reassuranceFinal {
+  margin: 0;
+  font-size: 15px;
+  color: var(--color-encre-2);
+}
+
+.reassuranceFinal a {
+  color: var(--color-encre);
+  font-weight: 700;
+}
+
+.formulaire {
+  margin-top: 3rem;
+}
+
+/* ---------- Pied ---------- */
+.pied {
+  padding: 2rem 1.25rem;
+  border-top: 1px solid var(--color-bord);
+  font-size: 14px;
+  color: var(--color-encre-2);
+  text-align: center;
+}
+
+.pied p {
+  margin: 0 0 0.5rem;
+}
+
+.piedLiens a,
+.piedBouton {
+  color: var(--color-encre-2);
+  text-decoration: underline;
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
+}
+
+/* ---------- Grands écrans ---------- */
+@media (min-width: 900px) {
+  .hero {
+    padding: 4rem 2rem 5rem;
+  }
+  .heroInner {
+    grid-template-columns: 1.1fr 1fr;
+    gap: 4rem;
+  }
+  .bloc,
+  .final {
+    padding: 5rem 2rem;
+  }
+  .cartes,
+  .etapes {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .offres {
+    grid-template-columns: 1fr 1fr;
+  }
+  .preuves {
+    grid-template-columns: 1fr 1fr;
+  }
+}

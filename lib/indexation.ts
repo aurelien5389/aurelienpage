@@ -4,7 +4,8 @@
 // la liste est vide. Pour sortir une page de l'index sans la rediriger : ajouter son chemin ici.
 import type { Metadata } from 'next'
 
-export const NOINDEX_PATHS = new Set<string>([])
+// /audit-geo-ia : page d'atterrissage des annonces Google Ads (campagne GEO France), hors index et hors sitemap
+export const NOINDEX_PATHS = new Set<string>(['/audit-geo-ia'])
 
 export function isNoindex(path: string): boolean {
   return NOINDEX_PATHS.has(path)
