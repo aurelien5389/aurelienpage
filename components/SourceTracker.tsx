@@ -1,32 +1,69 @@
 'use client'
 
 import { useEffect } from 'react'
+import { EVT_ACCEPTE, EVT_REFUSE, lireChoix } from '@/lib/consentement'
 
-// Mesure des demandes venues des IA.
-// 1. Au premier chargement de la session : mémorise le référent et l'utm_source (sessionStorage).
-// 2. Si la source est une IA (ChatGPT, Perplexity, Gemini, Claude, Copilot) : envoie un événement
-//    Google Analytics « source_ia » (une fois par session).
-// 3. Ajoute des paramètres UTM aux liens Calendly au moment du clic, pour retrouver la source
-//    dans l'export des rendez-vous (Calendly accepte utm_source, utm_medium, utm_campaign, utm_content).
-// 4. Compte les demandes dans Google Analytics : « clic_telephone », « clic_email », « clic_calendly »
-//    (ici), « formulaire_contact » (Contact.tsx) et « ressources_email » (RessourcesEmail.tsx).
+// Source des visites, mesure des demandes et prise de rendez-vous.
+// 1. Source de la visite (référent, utm_source, gclid, page d'entrée) : relevée en mémoire au premier
+//    chargement, écrite dans le navigateur (sessionStorage) SEULEMENT après « Accepter » (article 82).
+//    Sans accord, elle reste en mémoire le temps de la navigation sur le site et n'est transmise que si
+//    le visiteur envoie le formulaire de contact.
+// 2. Si la source est une IA (ChatGPT, Perplexity, Gemini, Claude, Copilot) : événement « source_ia ».
+//    Les événements partent dans la file gtag ; ils ne sont envoyés que si GA4 est chargé (après accord).
+// 3. Liens Calendly : UTM ajoutés, puis ouverture de la fenêtre Calendly sur la page. Le script Calendly
+//    n'est chargé qu'à ce clic. Rendez-vous confirmé : « generate_lead » (methode=calendly).
+//    Sans JavaScript, ou si le script ne charge pas, le lien ouvre Calendly dans un nouvel onglet.
+// 4. Demandes comptées : « clic_telephone », « clic_email », « clic_calendly » (ici),
+//    « generate_lead » et « formulaire_contact » (Contact.tsx), « ressources_email » (RessourcesEmail.tsx).
 
 export const CLE_REFERENT = 'ap_referrer'
 export const CLE_UTM = 'ap_utm_source'
 export const CLE_PAGE = 'ap_landing'
+export const CLE_GCLID = 'ap_gclid'
+
+type Source = { referrer: string; utmSource: string; landing: string; gclid: string }
 
 const HOTES_IA = ['chatgpt.com', 'chat.openai.com', 'perplexity.ai', 'gemini.google.com', 'claude.ai', 'copilot.microsoft.com']
+const CALENDLY_JS = 'https://assets.calendly.com/assets/external/widget.js'
+const CALENDLY_CSS = 'https://assets.calendly.com/assets/external/widget.css'
 
-export function lireSource(): { referrer: string; utmSource: string; landing: string } {
+// Source relevée au premier chargement de la page (mémoire seulement, rien d'écrit sur le terminal)
+let memoire: Source | null = null
+
+function ecrire(src: Source) {
   try {
-    return {
-      referrer: sessionStorage.getItem(CLE_REFERENT) || '',
-      utmSource: sessionStorage.getItem(CLE_UTM) || '',
-      landing: sessionStorage.getItem(CLE_PAGE) || '',
+    sessionStorage.setItem(CLE_REFERENT, src.referrer)
+    sessionStorage.setItem(CLE_UTM, src.utmSource)
+    sessionStorage.setItem(CLE_PAGE, src.landing)
+    if (src.gclid) sessionStorage.setItem(CLE_GCLID, src.gclid)
+  } catch {
+    // Stockage indisponible : la source reste en mémoire
+  }
+}
+
+function effacer() {
+  try {
+    ;[CLE_REFERENT, CLE_UTM, CLE_PAGE, CLE_GCLID].forEach((k) => sessionStorage.removeItem(k))
+  } catch {
+    // rien à faire
+  }
+}
+
+export function lireSource(): Source {
+  try {
+    const page = sessionStorage.getItem(CLE_PAGE)
+    if (page !== null) {
+      return {
+        referrer: sessionStorage.getItem(CLE_REFERENT) || '',
+        utmSource: sessionStorage.getItem(CLE_UTM) || '',
+        landing: page,
+        gclid: sessionStorage.getItem(CLE_GCLID) || '',
+      }
     }
   } catch {
-    return { referrer: '', utmSource: '', landing: '' }
+    // stockage indisponible
   }
+  return memoire || { referrer: '', utmSource: '', landing: '', gclid: '' }
 }
 
 /** Hôte de l'IA d'origine (ex. « chatgpt.com »), ou chaîne vide */
@@ -39,11 +76,11 @@ export function sourceIa(referrer: string, utmSource: string): string {
 declare global {
   interface Window {
     dataLayer?: unknown[]
+    Calendly?: { initPopupWidget: (o: { url: string }) => void }
   }
 }
 
-// Même file d'attente que le script GA du layout (gtag.js lit des objets `arguments`) :
-// l'événement part quand gtag.js est chargé, même si ce composant s'exécute avant.
+// Même file d'attente que la file gtag du layout : l'événement part quand gtag.js est chargé (après accord).
 const gtag = function () {
   window.dataLayer = window.dataLayer || []
   // eslint-disable-next-line prefer-rest-params
@@ -51,7 +88,7 @@ const gtag = function () {
 } as unknown as (...args: unknown[]) => void
 
 /**
- * Envoie un événement de demande à Google Analytics (formulaire envoyé, clic téléphone, clic Calendly…).
+ * Envoie un événement de demande à Google Analytics (formulaire envoyé, clic téléphone, rendez-vous…).
  * Aucune donnée personnelle : seulement la page et la source de la visite.
  */
 export function suivre(evenement: string, params: Record<string, string> = {}) {
@@ -67,29 +104,75 @@ export function suivre(evenement: string, params: Record<string, string> = {}) {
   }
 }
 
+let calendlyPromesse: Promise<void> | null = null
+function chargerCalendly(): Promise<void> {
+  if (window.Calendly) return Promise.resolve()
+  if (calendlyPromesse) return calendlyPromesse
+  const promesse = new Promise<void>((ok, ko) => {
+    const css = document.createElement('link')
+    css.rel = 'stylesheet'
+    css.href = CALENDLY_CSS
+    document.head.appendChild(css)
+    const s = document.createElement('script')
+    s.src = CALENDLY_JS
+    s.async = true
+    s.onload = () => (window.Calendly ? ok() : ko(new Error('Calendly absent')))
+    s.onerror = () => ko(new Error('Calendly non chargé'))
+    document.head.appendChild(s)
+  })
+  // En cas d'échec, on autorise une nouvelle tentative au clic suivant
+  promesse.catch(() => {
+    calendlyPromesse = null
+  })
+  calendlyPromesse = promesse
+  return promesse
+}
+
 export default function SourceTracker() {
   useEffect(() => {
+    let premiere = false
+    if (!memoire) {
+      const params = new URLSearchParams(window.location.search)
+      memoire = {
+        referrer: document.referrer || '',
+        utmSource: params.get('utm_source') || '',
+        landing: window.location.pathname,
+        gclid: params.get('gclid') || '',
+      }
+      premiere = true
+    }
     let dejaStocke = false
     try {
       dejaStocke = sessionStorage.getItem(CLE_PAGE) !== null
-      if (!dejaStocke) {
-        const utm = new URLSearchParams(window.location.search).get('utm_source') || ''
-        sessionStorage.setItem(CLE_REFERENT, document.referrer || '')
-        sessionStorage.setItem(CLE_UTM, utm)
-        sessionStorage.setItem(CLE_PAGE, window.location.pathname)
-      }
     } catch {
-      // Stockage indisponible (navigation privée, blocage) : on continue sans mémoriser
+      // stockage indisponible
     }
+    if (!dejaStocke && lireChoix() === 'accepte') ecrire(memoire)
+
+    const onAccepte = () => {
+      try {
+        if (sessionStorage.getItem(CLE_PAGE) === null && memoire) ecrire(memoire)
+      } catch {
+        // stockage indisponible
+      }
+    }
+    window.addEventListener(EVT_ACCEPTE, onAccepte)
+    window.addEventListener(EVT_REFUSE, effacer)
 
     const { referrer, utmSource } = lireSource()
-    const ia = sourceIa(referrer || document.referrer, utmSource)
-    if (ia && !dejaStocke) {
+    const ia = sourceIa(referrer, utmSource)
+    if (ia && premiere && !dejaStocke) {
       gtag('event', 'source_ia', { ia_source: ia, page_location: window.location.href })
     }
 
-    // Liens Calendly : UTM ajoutés au clic (liens rendus par le serveur, donc intouchés dans le HTML)
-    // Les mêmes clics sont comptés comme demandes : téléphone, e-mail, prise de rendez-vous.
+    // Rendez-vous confirmé dans la fenêtre Calendly
+    const onMessage = (e: MessageEvent) => {
+      if (e.origin !== 'https://calendly.com') return
+      const ev = (e.data && (e.data as { event?: string }).event) || ''
+      if (ev === 'calendly.event_scheduled') suivre('generate_lead', { methode: 'calendly' })
+    }
+    window.addEventListener('message', onMessage)
+
     const onClick = (ev: MouseEvent) => {
       const lien = (ev.target as Element | null)?.closest?.('a[href]') as HTMLAnchorElement | null
       if (!lien) return
@@ -98,23 +181,36 @@ export default function SourceTracker() {
       if (href.startsWith('mailto:')) return suivre('clic_email')
       if (!href.startsWith('https://calendly.com/')) return
       suivre('clic_calendly')
-      const a = lien
+      let url = lien.href
       try {
-        const url = new URL(a.href)
-        if (url.searchParams.has('utm_source')) return
-        const src = lireSource()
-        const origine = sourceIa(src.referrer, src.utmSource) || src.utmSource || (src.referrer ? new URL(src.referrer).hostname : 'direct')
-        url.searchParams.set('utm_source', origine)
-        url.searchParams.set('utm_medium', 'site')
-        url.searchParams.set('utm_campaign', 'diagnostic-offert')
-        url.searchParams.set('utm_content', window.location.pathname)
-        a.href = url.toString()
+        const u = new URL(lien.href)
+        if (!u.searchParams.has('utm_source')) {
+          const src = lireSource()
+          const origine = sourceIa(src.referrer, src.utmSource) || src.utmSource || (src.referrer ? new URL(src.referrer).hostname : 'direct')
+          u.searchParams.set('utm_source', origine)
+          u.searchParams.set('utm_medium', 'site')
+          u.searchParams.set('utm_campaign', 'diagnostic-offert')
+          u.searchParams.set('utm_content', window.location.pathname)
+        }
+        url = u.toString()
+        lien.href = url
       } catch {
         // URL invalide : lien laissé tel quel
       }
+      // Clic avec une touche de modification (nouvel onglet volontaire) : comportement normal du lien
+      if (ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.button !== 0) return
+      ev.preventDefault()
+      chargerCalendly()
+        .then(() => window.Calendly?.initPopupWidget({ url }))
+        .catch(() => window.open(url, '_blank', 'noopener'))
     }
     document.addEventListener('click', onClick, true)
-    return () => document.removeEventListener('click', onClick, true)
+    return () => {
+      document.removeEventListener('click', onClick, true)
+      window.removeEventListener('message', onMessage)
+      window.removeEventListener(EVT_ACCEPTE, onAccepte)
+      window.removeEventListener(EVT_REFUSE, effacer)
+    }
   }, [])
 
   return null

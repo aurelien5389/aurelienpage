@@ -73,7 +73,7 @@ export default function AProposPage() {
           </nav>
 
           <header className={styles.apEntete}>
-            <Image src="/photo.jpg" alt="Aurélien Page" width={96} height={96} className={styles.apPhoto} priority />
+            <Image src="/aurelien-illustre.jpg" alt="Portrait dessiné d'Aurélien Page" width={96} height={96} className={styles.apPhoto} priority />
             <div>
               <h1 className={styles.apH1}>Aurélien Page, consultant SEO, GEO et SEA à Laval et Rennes</h1>
               <p className={styles.apResume}>

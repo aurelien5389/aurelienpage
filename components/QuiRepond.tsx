@@ -8,7 +8,7 @@ import styles from './QuiRepond.module.css'
 export default function QuiRepond() {
   return (
     <aside aria-label="Qui répond" className={styles.auteur}>
-      <Image src="/photo.jpg" alt="Aurélien Page" width={64} height={64} className={styles.photo} />
+      <Image src="/aurelien-illustre.jpg" alt="Portrait dessiné d'Aurélien Page" width={64} height={64} className={styles.photo} />
       <div>
         <p className={styles.titre}>Qui répond</p>
         <p className={styles.texte}>

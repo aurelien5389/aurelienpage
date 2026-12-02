@@ -3,10 +3,11 @@
 import { useEffect, useState } from 'react'
 import Icon from '@/components/Icon'
 import { CALENDLY_URL } from '@/components/DiagnosticCTA'
-import { CONTACT } from '@/config/contact'
+import Link from 'next/link'
 import styles from './MobileCta.module.css'
 
-// Barre d'action fixée en bas de l'écran sur mobile : Appeler · Réserver le diagnostic.
+// Barre d'action fixée en bas de l'écran sous 1 024 px : Écrire (secondaire) · Réserver le diagnostic (principal).
+// Téléphone en lien ailleurs (en-tête, menu, coordonnées) : arbitrage C5 du plan de refonte.
 // Masquée tant que l'appel à l'action principal de la page (data-cta-principal) est visible,
 // ou sur les 400 premiers pixels s'il n'y en a pas. Masquée en CSS sur ordinateur.
 export default function MobileCta() {
@@ -29,13 +30,13 @@ export default function MobileCta() {
 
   return (
     <div className={`${styles.fixe} ${visible ? styles.visible : ''}`} aria-hidden={visible ? undefined : true}>
-      <a href={CONTACT.telHref} className={`btn btn-secondaire ${styles.appeler}`} tabIndex={visible ? 0 : -1}>
-        <Icon name="phone" size={20} />
-        Appeler
-      </a>
+      <Link href="/contact#ecrire" className={`btn btn-secondaire ${styles.appeler}`} tabIndex={visible ? 0 : -1}>
+        <Icon name="mail" size={20} />
+        Écrire
+      </Link>
       <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className={`btn btn-primaire ${styles.reserver}`} tabIndex={visible ? 0 : -1}>
         <Icon name="calendar" size={20} />
-        Réserver 30 min
+        Réserver 30 min offertes
       </a>
     </div>
   )

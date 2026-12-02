@@ -15,8 +15,8 @@ export default function AuthorBio() {
     <aside aria-label="À propos de l'auteur" className={styles.bioAside}>
       <div className={styles.bioCarte}>
         <Image
-          src="/photo.jpg"
-          alt="Aurélien PAGE, consultant SEO & Marketing Digital"
+          src="/aurelien-illustre.jpg"
+          alt="Portrait dessiné d'Aurélien Page"
           width={80}
           height={80}
           className={styles.bioPortrait}

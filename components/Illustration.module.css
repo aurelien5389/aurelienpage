@@ -1,0 +1,39 @@
+/* Le papier des dessins est au ton exact du fond du site (#F5F8FA) : pas de cadre, le dessin se fond dans la page. */
+.image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.seule {
+  width: 100%;
+}
+
+/* Sous 1 100 px : dessin recadré sur ses deux tiers gauches (le tiers droit est vide), puis le texte */
+.scene .image {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: 0% 50%;
+}
+
+.texte {
+  margin-top: 20px;
+}
+
+/* À partir de 1 100 px : le texte se pose dans le tiers droit vide du dessin */
+@media (min-width: 1100px) {
+  .scene {
+    position: relative;
+  }
+  .scene .image {
+    aspect-ratio: 16 / 9;
+  }
+  .texte {
+    position: absolute;
+    top: 50%;
+    right: 2%;
+    width: 31%;
+    margin: 0;
+    transform: translateY(-50%);
+  }
+}

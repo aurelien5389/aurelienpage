@@ -8,11 +8,17 @@ import { CALENDLY_URL } from '@/components/DiagnosticCTA'
 import { CONTACT } from '@/config/contact'
 import styles from './Header.module.css'
 
-// Réponses et Blog sont rangés sous Ressources (hub /ressources) : l'onglet reste actif sur ces sections.
-const NAV_LINKS: { label: string; href: string; aussi?: string[] }[] = [
-  { label: 'Prestations', href: '/prestations' },
+// Menu de la refonte 2027 (refonte/06-plan-de-refonte.md, arbitrage C2).
+// « Consultant SEO » reste actif sur les pages d'offre SEO et les pages de lieu ; Ressources sur le blog et les réponses.
+const NAV_LINKS: { label: string; href: string; aussi?: string[]; prefixes?: string[] }[] = [
+  {
+    label: 'Consultant SEO',
+    href: '/prestations/consultant-seo-geo',
+    aussi: ['/accompagnement-seo', '/formation-seo', '/prestations', '/prestations/audit-geo', '/redaction-web', '/consultant-seo-freelance', '/pourquoi-consultant-seo'],
+    prefixes: ['/consultant-seo-', '/consultant-geo-'],
+  },
+  { label: 'Consultant Google Ads', href: '/consultant-google-ads' },
   { label: 'Tarifs', href: '/cout-prestation-seo' },
-  { label: 'Formations', href: '/formation-seo', aussi: ['/formation-geo'] },
   { label: 'Ressources', href: '/ressources', aussi: ['/reponses', '/blog'] },
   { label: 'À propos', href: '/a-propos' },
 ]
@@ -41,7 +47,8 @@ export default function Header() {
 
   const closeMenu = useCallback(() => setMenuOpen(false), [])
   const correspond = (href: string) => pathname === href || (href !== '/' && pathname.startsWith(href + '/'))
-  const isActive = (link: { href: string; aussi?: string[] }) => correspond(link.href) || (link.aussi || []).some(correspond)
+  const isActive = (link: { href: string; aussi?: string[]; prefixes?: string[] }) =>
+    correspond(link.href) || (link.aussi || []).some(correspond) || (link.prefixes || []).some((p) => pathname.startsWith(p))
 
   return (
     <>
@@ -69,9 +76,14 @@ export default function Header() {
             </a>
             <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className={`btn btn-primaire ${styles.navContact}`}>
               Diagnostic offert
-              <span className={styles.srOnly}> (ouvre Calendly dans un nouvel onglet)</span>
+              <span className={styles.srOnly}> (ouvre le calendrier de réservation)</span>
             </a>
           </nav>
+
+          <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className={`btn btn-primaire ${styles.ctaTablette}`}>
+            Diagnostic offert
+            <span className={styles.srOnly}> (ouvre le calendrier de réservation)</span>
+          </a>
 
           <a href={CONTACT.telHref} className={styles.telMobile} aria-label={`Appeler le ${CONTACT.telAffiche}`}>
             <Icon name="phone" size={20} />
@@ -93,6 +105,9 @@ export default function Header() {
       {menuOpen && (
         <div id="mobile-menu" className={styles.menuMobile}>
           <nav className={styles.menuMobileNav} aria-label="Navigation mobile">
+            <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" onClick={closeMenu} className={`btn btn-primaire ${styles.menuContact}`}>
+              Réserver mon diagnostic offert
+            </a>
             {NAV_LINKS.map((link) => (
               <Link key={link.href} href={link.href} onClick={closeMenu} className={styles.menuLien}>
                 {link.label}
@@ -101,9 +116,6 @@ export default function Header() {
             <Link href="/contact" onClick={closeMenu} className={styles.menuLien}>
               Contact
             </Link>
-            <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" onClick={closeMenu} className={`btn btn-primaire ${styles.menuContact}`}>
-              Réserver mon diagnostic offert
-            </a>
             <a href={CONTACT.telHref} className={`btn btn-secondaire ${styles.menuTel}`}>
               <Icon name="phone" size={20} /> {CONTACT.telAffiche}
             </a>

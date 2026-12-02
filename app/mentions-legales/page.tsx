@@ -42,13 +42,13 @@ export default function MentionsLegales() {
                 </h2>
                 <div className={styles.mlListe}>
                   <p><span className={styles.mlFort}>Nom :</span> Aurélien PAGE</p>
-                  <p><span className={styles.mlFort}>Statut :</span> Consultant freelance : [Forme juridique à compléter : auto-entrepreneur / SASU / EURL]</p>
+                  <p><span className={styles.mlFort}>Statut :</span> Entrepreneur individuel (micro-entrepreneur), consultant indépendant</p>
                   <p><span className={styles.mlFort}>SIRET :</span> 823 524 731 00036</p>
                   <p><span className={styles.mlFort}>Adresse :</span> Laval (siège), Mayenne, France</p>
                   <p>
                     <span className={styles.mlFort}>Email :</span>{' '}
-                    <a href="mailto:aurelienpage89@gmail.com" className={styles.mlLien}>
-                      aurelienpage89@gmail.com
+                    <a href="mailto:contact@aurelienpage.fr" className={styles.mlLien}>
+                      contact@aurelienpage.fr
                     </a>
                   </p>
                   <p>
@@ -115,8 +115,8 @@ export default function MentionsLegales() {
                     Informatique et Libertés, vous disposez d&apos;un droit d&apos;accès, de rectification,
                     d&apos;effacement et d&apos;opposition aux données vous concernant. Pour exercer ces
                     droits, contactez :{' '}
-                    <a href="mailto:aurelienpage89@gmail.com" className={styles.mlLienCyan}>
-                      aurelienpage89@gmail.com
+                    <a href="mailto:contact@aurelienpage.fr" className={styles.mlLienCyan}>
+                      contact@aurelienpage.fr
                     </a>
                   </p>
                   <p>

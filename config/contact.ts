@@ -3,5 +3,5 @@
 export const CONTACT = {
   telAffiche: '07 81 98 11 14',
   telHref: 'tel:+33781981114',
-  email: 'aurelienpage89@gmail.com',
+  email: 'contact@aurelienpage.fr',
 }

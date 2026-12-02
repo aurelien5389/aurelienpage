@@ -26,5 +26,17 @@ yarn-error.log*
 # vercel
 .vercel
 
+# netlinking et audit : hors dépôt public
+netlinking/
+AUDIT-SEO-*.md
+NETLINKING-BRIEFS-*.md
+.claude/agents/netlinking.md
+.claude/skills/netlinking/
+.claude/settings.local.json
+
 # TypeScript incremental build
 *.tsbuildinfo
+prospection/
+
+# refonte 2027 : livrables de travail hors dépôt public
+refonte/

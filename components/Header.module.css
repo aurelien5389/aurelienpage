@@ -214,3 +214,18 @@
     display: inline-flex;
   }
 }
+
+/* Bouton diagnostic compact sur tablette (640 à 1 023 px) : l'en-tête n'avait aucun bouton à ces largeurs */
+.ctaTablette {
+  display: none;
+}
+@media (min-width: 640px) and (max-width: 1023px) {
+  .ctaTablette {
+    display: inline-flex;
+    min-height: 44px;
+    padding: 0 16px;
+    font-size: 15px;
+    margin-left: auto;
+    margin-right: 8px;
+  }
+}

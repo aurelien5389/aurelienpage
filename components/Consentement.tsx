@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-import { GA_ID, EVT_OUVRIR, enregistrerChoix, lireChoix, type Choix } from '@/lib/consentement'
+import { GA_ID, EVT_OUVRIR, EVT_ACCEPTE, EVT_REFUSE, enregistrerChoix, lireChoix, type Choix } from '@/lib/consentement'
 import styles from './Consentement.module.css'
 
 declare global {
@@ -53,6 +53,7 @@ export default function Consentement() {
     enregistrerChoix(choix)
     if (choix === 'accepte') chargerGa()
     else couperGa()
+    window.dispatchEvent(new Event(choix === 'accepte' ? EVT_ACCEPTE : EVT_REFUSE))
     setVisible(false)
   }
 

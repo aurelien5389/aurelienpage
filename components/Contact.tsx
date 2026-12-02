@@ -1,5 +1,6 @@
 'use client'
 
+import { CONTACT } from '@/config/contact'
 import { useEffect, useState, type FormEvent } from 'react'
 import { useAntiRobot } from './useAntiRobot'
 import Icon, { type IconName } from '@/components/Icon'
@@ -286,7 +287,7 @@ export default function Contact({ niveauTitre = 2 }: Props) {
           </form>
 
           <div className={styles.coordsBox}>
-            <ContactItem icon="mail" label="Email" value="aurelienpage89@gmail.com" href="mailto:aurelienpage89@gmail.com" />
+            <ContactItem icon="mail" label="Email" value={CONTACT.email} href={`mailto:${CONTACT.email}`} />
             <ContactItem icon="phone" label="Téléphone" value="07 81 98 11 14" href="tel:+33781981114" />
             <ContactItem icon="linkedin" label="LinkedIn" value="linkedin.com/in/aurelienpage" href="https://linkedin.com/in/aurelienpage" external />
             <div className={styles.coordItem}>

@@ -31,7 +31,7 @@
   background: var(--color-surface);
 }
 
-@media (min-width: 900px) {
+@media (min-width: 1024px) {
   .fixe {
     display: none;
   }

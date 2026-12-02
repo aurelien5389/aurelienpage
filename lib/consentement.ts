@@ -8,6 +8,10 @@ export const CLE_CONSENTEMENT = 'ap_consentement'
 export const DUREE_CHOIX_MS = 182 * 24 * 60 * 60 * 1000 // 6 mois
 /** Événement du navigateur qui rouvre le bandeau (lien « Gérer les cookies » du pied de page). */
 export const EVT_OUVRIR = 'ap-consentement-ouvrir'
+/** Événement émis quand le visiteur accepte (SourceTracker mémorise alors la source de la visite). */
+export const EVT_ACCEPTE = 'ap-consentement-accepte'
+/** Événement émis quand le visiteur refuse ou retire son accord (SourceTracker efface la source mémorisée). */
+export const EVT_REFUSE = 'ap-consentement-refuse'
 
 export type Choix = 'accepte' | 'refuse'
 

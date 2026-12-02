@@ -142,7 +142,7 @@ export default function HomePage() {
                   <span className={`${styles.source} ${styles.sourceVous}`}>votre-site.fr ?</span>
                 </div>
                 <div className={styles.bulleMoi}>
-                  <Image src="/photo.jpg" alt="" width={56} height={56} className={styles.moiPhoto} priority />
+                  <Image src="/aurelien-illustre.jpg" alt="" width={56} height={56} className={styles.moiPhoto} priority />
                   <p className={styles.moiTexte}>
                     Je vérifie si vous êtes cité, et je vous aide à y entrer.
                     <span className={styles.moiStatut}>
@@ -292,7 +292,7 @@ export default function HomePage() {
         {/* 8. À propos */}
         <section id="about" className={`${styles.section} ${styles.sectionSurface}`} aria-labelledby="apropos">
           <div className={`${styles.inner} ${styles.apropos}`}>
-            <Image src="/photo.jpg" alt="" width={120} height={120} className={styles.aproposPhoto} />
+            <Image src="/aurelien-illustre.jpg" alt="" width={120} height={120} className={styles.aproposPhoto} />
             <div>
               <h2 id="apropos" className={styles.h2}>À propos</h2>
               <p className={styles.aproposTexte}>
