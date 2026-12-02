@@ -137,6 +137,7 @@ const data: OffreData = {
         '**Ereferer** : articles sponsorisés sur des sites partenaires, avec beaucoup de blogs à petit prix.',
         '**RocketLinks** : une plateforme d\'achat d\'articles sponsorisés parmi les plus anciennes en France.',
         '**Semjuice** : un réseau de sites partenaires et des campagnes de liens confiées de bout en bout.',
+        '**Soumettre** : une plateforme qui annonce plus de 80 000 médias partenaires, avec des offres de liens, de visibilité dans les IA et de relations presse digitales.',
       ],
       suite: [
         "Les chiffres sont ceux que les plateformes annoncent. Le même site est parfois vendu sur plusieurs d'entre elles, à des prix différents : je compare avant de vous proposer une commande.",
@@ -257,7 +258,7 @@ const data: OffreData = {
     },
     {
       q: 'Sur quelles plateformes achetez-vous les articles ?',
-      a: "Sur des plateformes françaises d'articles sponsorisés, par exemple Paper.club, Getfluence, Linkavista, Ereferer, RocketLinks ou Semjuice. Je choisis selon votre thématique et le site visé, et je compare le prix d'un même site d'une plateforme à l'autre. Vous payez la plateforme ou le site directement.",
+      a: "Sur des plateformes françaises d'articles sponsorisés, par exemple Paper.club, Getfluence, Linkavista, Ereferer, RocketLinks, Semjuice ou Soumettre. Je choisis selon votre thématique et le site visé, et je compare le prix d'un même site d'une plateforme à l'autre. Vous payez la plateforme ou le site directement.",
     },
     {
       q: 'Combien de liens faut-il par mois ?',
