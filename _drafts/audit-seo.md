@@ -152,7 +152,7 @@ Un exemple pour un plombier : la page mère « Dépannage plomberie à Rennes »
 
 ## Comment auditer les liens entrants (audit netlinking) ?
 
-Un audit netlinking regarde quels sites renvoient vers le vôtre, avec quelles ancres, et si ces liens vous aident ou vous exposent. Commencez par l'outil gratuit : le rapport « Liens » de la Search Console, qui montre les liens que Google connaît. Les outils payants (Ahrefs, Semrush, Majestic) complètent la vue.
+Un audit netlinking regarde quels sites renvoient vers le vôtre, avec quelles ancres, et si ces liens vous aident ou vous exposent. Commencez par l'outil gratuit : le rapport « Liens » de la Search Console, qui montre les liens que Google connaît. Les outils payants (Ahrefs, Semrush, Majestic) complètent la vue. La procédure détaillée, contrôle par contrôle : [comment faire un audit netlinking ?](/blog/audit-netlinking)
 
 ### Quels sites parlent de vous ?
 

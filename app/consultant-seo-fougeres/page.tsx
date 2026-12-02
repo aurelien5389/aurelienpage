@@ -124,7 +124,7 @@ const data: OffreData = {
         '**Vitré** : sans frais. Voir [consultant SEO à Vitré](/consultant-seo-vitre).',
         '**Mayenne et le nord de la Mayenne** : sans frais. Voir [consultant SEO à Mayenne](/consultant-seo-mayenne).',
       ],
-      suite: ['[Rennes](/consultant-seo-rennes) · [Vitré](/consultant-seo-vitre) · [Mayenne](/consultant-seo-mayenne)'],
+      suite: ['[Consultant SEO à Rennes](/consultant-seo-rennes) · [Consultant SEO à Vitré](/consultant-seo-vitre) · [Consultant SEO à Mayenne](/consultant-seo-mayenne)'],
     },
   ],
   faq: [

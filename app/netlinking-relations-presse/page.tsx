@@ -170,7 +170,7 @@ const data: OffreData = {
         },
       ],
       suite: [
-        "Pour les ancres : surtout votre nom et votre adresse, quelques mots descriptifs, rarement le mot-clé exact. Pour vérifier vos liens actuels : [la méthode d'audit des liens entrants](/blog/audit-seo).",
+        "Pour les ancres : surtout votre nom et votre adresse, quelques mots descriptifs, rarement le mot-clé exact. Pour vérifier vos liens actuels : [la méthode d'audit des liens entrants](/blog/audit-netlinking).",
       ],
     },
     {

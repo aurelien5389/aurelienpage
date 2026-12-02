@@ -131,7 +131,7 @@ const data: OffreData = {
         '**Dinan** : sans frais, de l\'autre côté de la Rance.',
         '**Dinard** : sans frais. Voir [consultant SEO à Dinard](/consultant-seo-dinard).',
       ],
-      suite: ['[Dinard](/consultant-seo-dinard) · [Rennes](/consultant-seo-rennes) · [Bretagne](/consultant-seo-bretagne)'],
+      suite: ['[Consultant SEO à Dinard](/consultant-seo-dinard) · [Consultant SEO à Rennes](/consultant-seo-rennes) · [Consultant SEO en Bretagne](/consultant-seo-bretagne)'],
     },
   ],
   faq: [

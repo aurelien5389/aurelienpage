@@ -18,6 +18,14 @@ interface Props {
 // sujets (Article.about) et bandeau diagnostic avant le maillage. Les autres suivent au lot 3.
 const GABARIT_REFONTE: Record<string, { fil: string; about: string[] }> = {
   'audit-seo': { fil: 'Audit SEO', about: ['audit SEO', 'maillage interne', 'netlinking'] },
+  'audit-netlinking': { fil: 'Audit netlinking', about: ['netlinking', 'backlinks', 'Google Search Console'] },
+  'optimiser-fiche-google-business-profile': {
+    fil: 'Fiche Google Business Profile',
+    about: ['Google Business Profile', 'référencement local'],
+  },
+  'google-ads-ou-seo': { fil: 'Google Ads ou SEO', about: ['Google Ads', 'référencement naturel'] },
+  'suivi-conversions-google-ads': { fil: 'Suivi des conversions Google Ads', about: ['Google Ads', 'suivi des conversions'] },
+  'google-ads-artisans': { fil: 'Google Ads pour artisans', about: ['Google Ads', 'artisans', 'publicité locale'] },
 }
 
 export async function generateStaticParams() {

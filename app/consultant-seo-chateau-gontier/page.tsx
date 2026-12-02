@@ -123,7 +123,7 @@ const data: OffreData = {
         '**Laval et le reste de la Mayenne** : sans frais. Voir [consultant SEO et GEO à Laval](/consultant-seo-laval).',
         '**Angers et au-delà de la Mayenne** : à distance, ou sur place avec frais de déplacement facturés en plus, au réel.',
       ],
-      suite: ['[Laval](/consultant-seo-laval) · [Mayenne](/consultant-seo-mayenne) · [Vitré](/consultant-seo-vitre)'],
+      suite: ['[Consultant SEO et GEO à Laval (Mayenne)](/consultant-seo-laval) · [Consultant SEO à Mayenne](/consultant-seo-mayenne) · [Consultant SEO à Vitré](/consultant-seo-vitre)'],
     },
   ],
   faq: [

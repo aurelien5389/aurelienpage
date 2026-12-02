@@ -157,11 +157,11 @@ const data: OffreData = {
       titre: "Où j'interviens pour le GEO ?",
       chapeau: 'Le GEO se mesure en ligne, d\'où que l\'on soit. Je viens sur place quand la présence change quelque chose.',
       liste: [
-        "**Rennes Métropole et l'Ille-et-Vilaine**, dont [Vitré](/consultant-seo-vitre) et [Fougères](/consultant-seo-fougeres) : sans frais de déplacement.",
+        "**Rennes Métropole et l'Ille-et-Vilaine**, dont Vitré et Fougères : sans frais de déplacement. Voir [consultant SEO à Vitré](/consultant-seo-vitre) et [consultant SEO à Fougères](/consultant-seo-fougeres).",
         '**Nantes** : à distance, ou sur place avec des frais de déplacement facturés en plus, au réel. Même offre, mêmes prix.',
         '**Laval et la Mayenne** : sans frais. Voir le GEO à Laval sur la page [consultant SEO et GEO à Laval](/consultant-seo-laval).',
       ],
-      suite: ['[Rennes](/consultant-seo-rennes) · [Laval](/consultant-seo-laval) · [À distance](/consultant-seo-a-distance)'],
+      suite: ['[Consultant SEO à Rennes](/consultant-seo-rennes) · [Consultant SEO et GEO à Laval (Mayenne)](/consultant-seo-laval) · [Consultant SEO à distance](/consultant-seo-a-distance)'],
     },
   ],
   faq: [

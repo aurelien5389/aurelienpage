@@ -191,13 +191,13 @@ const data: OffreData = {
         "Sans frais de déplacement dans toute l'Ille-et-Vilaine. Plus loin, à distance ou sur place avec frais de déplacement au réel, annoncés avant le rendez-vous.",
       liste: [
         '**Rennes Métropole** : Cesson-Sévigné, Saint-Grégoire, Bruz, Chantepie, Pacé, Saint-Jacques-de-la-Lande. Rendez-vous dans vos locaux, sans frais.',
-        '**[Vitré](/consultant-seo-vitre)** : sur la route entre Rennes et Laval, sans frais. Les entreprises vitréennes ont la même question que les rennaises : sortir sur « métier + Vitré » et dans les réponses des IA.',
-        "**[Fougères](/consultant-seo-fougeres)** : dans le nord de l'Ille-et-Vilaine, sans frais. Audit et restitution sur place, suivi à distance.",
+        '**Vitré** : sur la route entre Rennes et Laval, sans frais. Les entreprises vitréennes ont la même question que les rennaises : sortir sur « métier + Vitré » et dans les réponses des IA. Voir [consultant SEO à Vitré](/consultant-seo-vitre).',
+        "**Fougères** : dans le nord de l'Ille-et-Vilaine, sans frais. Audit et restitution sur place, suivi à distance. Voir [consultant SEO à Fougères](/consultant-seo-fougeres).",
         '**Nantes** : à distance, ou sur place avec frais de déplacement. Même offre, mêmes prix.',
         '**Saint-Nazaire et La Baule** : à distance, avec un rendez-vous sur place quand il est utile, frais de déplacement en plus.',
       ],
       suite: [
-        '[Consultant SEO et GEO à Laval (Mayenne)](/consultant-seo-laval) · [Consultant GEO à Rennes](/consultant-geo-rennes) · [Saint-Malo](/consultant-seo-saint-malo) · [Dinard](/consultant-seo-dinard) · [Toute la Bretagne](/consultant-seo-bretagne) · [À distance, partout en France](/consultant-seo-a-distance)',
+        '[Consultant SEO et GEO à Laval (Mayenne)](/consultant-seo-laval) · [Consultant GEO à Rennes](/consultant-geo-rennes) · [Consultant SEO à Saint-Malo](/consultant-seo-saint-malo) · [Consultant SEO à Dinard](/consultant-seo-dinard) · [Consultant SEO en Bretagne](/consultant-seo-bretagne) · [Consultant SEO à distance, partout en France](/consultant-seo-a-distance)',
       ],
     },
   ],

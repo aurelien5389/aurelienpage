@@ -12,6 +12,7 @@ import { renderInline } from '@/components/MarkdownRenderer'
 import { SITE_URL, personRef, breadcrumbSchema, pageGraph, faqNode, webPageNode, plainText, type Crumb } from '@/lib/schema'
 import { formatMonthYear, type ContentDates } from '@/lib/content-dates'
 import { getCoconsDeFiche } from '@/lib/cocons'
+import CoconNav from '@/components/CoconNav'
 import Illustration, { type NomIllustration } from '@/components/Illustration'
 import { TVA } from '@/lib/fiche-commun'
 import styles from './FicheLayout.module.css'
@@ -821,6 +822,9 @@ export function OffreLayout({ data }: { data: OffreData }) {
             </section>
           </article>
         </div>
+
+        {/* Maillage du dossier (lib/cocons.ts) : mère, filles, villes voisines, dossiers voisins */}
+        <CoconNav path={data.path} variante="offre" />
 
         {/* Bandeau final commun (refonte/textes-lot-1.md, partie 8.4). Dessin à partir de 1 100 px seulement. */}
         <section className={styles.final} aria-labelledby="final-titre">

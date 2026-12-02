@@ -124,7 +124,7 @@ const data: OffreData = {
         '**Ambrières-les-Vallées, Lassay-les-Châteaux, Villaines-la-Juhel** : sans frais. Diagnostic et restitution chez vous, suivi à distance.',
         "**Fougères** : de l'autre côté de la limite avec l'Ille-et-Vilaine, sans frais. Voir [consultant SEO à Fougères](/consultant-seo-fougeres).",
       ],
-      suite: ['[Laval](/consultant-seo-laval) · [Château-Gontier](/consultant-seo-chateau-gontier) · [Fougères](/consultant-seo-fougeres)'],
+      suite: ['[Consultant SEO et GEO à Laval (Mayenne)](/consultant-seo-laval) · [Consultant SEO à Château-Gontier](/consultant-seo-chateau-gontier) · [Consultant SEO à Fougères](/consultant-seo-fougeres)'],
     },
   ],
   faq: [

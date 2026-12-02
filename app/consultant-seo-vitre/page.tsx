@@ -124,7 +124,7 @@ const data: OffreData = {
         '**Châteaubourg et La Guerche-de-Bretagne** : sans frais.',
         '**Fougères** : sans frais. Voir [consultant SEO à Fougères](/consultant-seo-fougeres).',
       ],
-      suite: ['[Rennes](/consultant-seo-rennes) · [Laval](/consultant-seo-laval) · [Fougères](/consultant-seo-fougeres)'],
+      suite: ['[Consultant SEO à Rennes](/consultant-seo-rennes) · [Consultant SEO et GEO à Laval (Mayenne)](/consultant-seo-laval) · [Consultant SEO à Fougères](/consultant-seo-fougeres)'],
     },
   ],
   faq: [

@@ -21,12 +21,21 @@ import coutAudit from './combien-coute-un-audit-seo'
 import etreCite from './comment-etre-cite-par-chatgpt-et-perplexity'
 import etreCiteClaude from './comment-etre-cite-par-claude'
 import traficIaGa4 from './trafic-ia-google-analytics-4'
+import coutSuivi from './combien-coute-un-suivi-seo'
+import coutAuditGeo from './combien-coute-un-audit-geo'
+import coutBacklink from './combien-coute-un-backlink'
+import tarifAds from './tarif-consultant-google-ads'
+import referencementLocal from './qu-est-ce-que-le-referencement-local'
 
 export const REPONSES: Reponse[] = [
   quEstCeQueLeGeo,
   differenceSeoGeo,
+  referencementLocal,
   differenceAuditSeoAuditGeo,
   coutAudit,
+  coutSuivi,
+  coutAuditGeo,
+  coutBacklink,
   robotsIa,
   llmsTxt,
   contenuIa,
@@ -42,13 +51,16 @@ export const REPONSES: Reponse[] = [
   financement,
   aiTrafic,
   budgetAds,
+  tarifAds,
   nombreMots,
 ]
 
 /** Ordre d'affichage des rubriques sur /reponses */
 export const THEMES = [
   'Comprendre le GEO',
+  'Référencement local',
   'Moteurs et IA',
+  'Tarifs',
   'Audits',
   'Mesure et délais',
   'Robots et technique',

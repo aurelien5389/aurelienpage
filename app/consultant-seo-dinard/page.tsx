@@ -127,7 +127,7 @@ const data: OffreData = {
         '**Saint-Lunaire et Saint-Briac-sur-Mer** : sans frais.',
         '**Saint-Malo** : sans frais. Voir [consultant SEO à Saint-Malo](/consultant-seo-saint-malo).',
       ],
-      suite: ['[Saint-Malo](/consultant-seo-saint-malo) · [Rennes](/consultant-seo-rennes) · [Bretagne](/consultant-seo-bretagne)'],
+      suite: ['[Consultant SEO à Saint-Malo](/consultant-seo-saint-malo) · [Consultant SEO à Rennes](/consultant-seo-rennes) · [Consultant SEO en Bretagne](/consultant-seo-bretagne)'],
     },
   ],
   faq: [

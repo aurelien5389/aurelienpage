@@ -7,7 +7,7 @@ import MarkdownRenderer, { renderInline, typoFr } from '@/components/MarkdownRen
 import AuthorBio from '@/components/AuthorBio'
 import CoconNav from '@/components/CoconNav'
 import RessourcesEmail from '@/components/RessourcesEmail'
-import { getCocon } from '@/lib/cocons'
+import { adressesDuCocon, getCocon } from '@/lib/cocons'
 import Icon from '@/components/Icon'
 import type { InternalLink } from '@/lib/internal-links'
 import { SITE_URL, personRef, breadcrumbSchema, pageGraph, faqNode, type Crumb } from '@/lib/schema'
@@ -79,7 +79,7 @@ export default function BlogPostLayout({
   const { enBref, reste: body } = extraireEnBref(bodyComplet)
   // « À lire aussi » ne garde que les liens hors du cocon, déjà listés par CoconNav
   const cocon = getCocon(pagePath)
-  const dansLeCocon = new Set(cocon ? [cocon.mere.href, cocon.fiche.href, cocon.local.href, ...cocon.pages.map((p) => p.href)] : [])
+  const dansLeCocon = new Set(cocon ? adressesDuCocon(cocon) : [])
   const relatedLinks = allRelated.filter((l) => !dansLeCocon.has(l.href))
   const url = `${SITE_URL}${pagePath}`
   const schema = {

@@ -17,19 +17,25 @@ Référence pour toute page créée ou reprise pendant le chantier GEO. À relir
 - Une observation de terrain sans source officielle est présentée comme telle (« ce que j'observe sur les sites que je suis »), sans chiffre.
 - Mots-clés importants en gras, sans répétition forcée. Liens internes mis en évidence.
 - Aucun texte important injecté par JavaScript : résumés, prix, FAQ et tableaux sont dans le HTML rendu côté serveur.
-- Rien d'inventé : ni prix, ni client, ni témoignage, ni résultat, ni chiffre. Information manquante : Aurélien ne complétera pas, donc on reformule sans elle (« précisé dans le devis », « sur devis ») ou on retire le bloc. Aucun [À COMPLÉTER] ne reste en ligne.
+- Rien d'inventé : ni prix, ni client, ni témoignage, ni résultat, ni chiffre. Information manquante : Aurélien ne complétera pas, donc on reformule sans elle ou on retire le bloc (jamais « sur devis » pour un prix). Aucun [À COMPLÉTER] ne reste en ligne.
 - Exemples de missions : uniquement des faits du CV (section Expériences), sans nom de client ni d'employeur.
 - Aucun client ni employeur cité comme référence sans accord écrit d'Aurélien.
 
-### Tarifs (grille validée, voir GEO-PLAN-AURELIENPAGE.md)
+### Tarifs (grille de lancement 2027, voir refonte/_contexte.md, partie 2)
+Valables pour les 10 premiers clients ou jusqu'au 31/03/2027, au premier des deux termes. Prix sans TVA : toujours suivis de « TVA non applicable, article 293 B du CGI », jamais « HT », jamais « sur devis », pas de prix barré. Le diagnostic de 30 minutes reste offert.
+
 | Prestation | Formulation |
 |---|---|
-| Audit SEO et GEO | 800 à 2 500 € selon la taille du site. L'audit GEO n'est pas vendu seul |
-| Accompagnement SEO mensuel | à partir de 500 €/mois, jusqu'à 2 000 €/mois, au-delà sur devis |
-| Formation SEO | 300 € les 2 h, 450 à 600 € le module de 3 à 4 h, parcours sur devis |
-| Rédaction d'article | 150 à 350 € ; juridique 200 à 400 € |
-| Formation GEO | même grille que la formation SEO (module GEO de 2 à 3 h) ; équipe sur devis |
-| Google Ads (SEA), chef de projet digital | sur devis |
+| Relevé de visibilité (Google et IA) | 190 €, déduit de l'audit s'il est commandé dans les 30 jours |
+| Audit SEO et GEO | 790 €. L'audit GEO n'est pas vendu seul : il est compris dans cet audit |
+| Accompagnement SEO mensuel | 390 € par mois (site vitrine local, contenu allégé) ou 790 € par mois, sans engagement |
+| Google Ads, mise en place | offerte avec au moins 3 mois de suivi, sinon 290 € |
+| Google Ads, suivi | 290 € par mois jusqu'à 1 500 € de budget publicitaire, 450 € par mois de 1 500 à 4 000 € ; budget publicitaire à part, payé directement à Google |
+| Formation SEO et GEO | 890 € la journée, par groupe jusqu'à 6 personnes, dans les locaux du client |
+| Organismes de formation | mêmes prix que pour les PME |
+
+Retirés de la grille tant qu'Aurélien ne les a pas validés : demi-journée, formation de 2 h, rédaction d'article, chef de projet digital. Après le 31/03/2027, les pages qui citent ces prix sont à reformuler.
+
 
 ---
 

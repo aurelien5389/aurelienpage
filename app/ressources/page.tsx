@@ -7,7 +7,7 @@ import Footer from '@/components/Footer'
 import JsonLd from '@/components/JsonLd'
 import DiagnosticCTA from '@/components/DiagnosticCTA'
 import RessourcesEmail from '@/components/RessourcesEmail'
-import { COCONS } from '@/lib/cocons'
+import { COCONS, FAMILLES } from '@/lib/cocons'
 import { SITE_URL, breadcrumbSchema, pageGraph } from '@/lib/schema'
 import styles from './page.module.css'
 
@@ -166,23 +166,31 @@ export default function RessourcesPage() {
             </ul>
           </section>
 
-          {(['GEO', 'SEO', 'Publicité'] as const).map((famille) => (
+          {FAMILLES.map(({ id: famille, titre }) => (
             <section key={famille} aria-labelledby={`dossiers-${famille}`} className={styles.resSection}>
-              <h2 id={`dossiers-${famille}`} className={styles.resH2}>Dossiers {famille}</h2>
+              <h2 id={`dossiers-${famille}`} className={styles.resH2}>{titre}</h2>
               <div className={styles.resDossiers}>
                 {COCONS.filter((c) => c.famille === famille && !isNoindex(c.mere.href)).map((c) => (
                   <div key={c.id} className={styles.resDossier}>
                     <h3 className={styles.resH3}>{c.titre}</h3>
                     <p className={styles.resDepart}>
-                      Guide de départ : <Link href={c.mere.href} className={styles.resLien}>{c.mere.label}</Link>
+                      Page principale : <Link href={c.mere.href} className={styles.resLien}>{c.mere.label}</Link>
+                      {c.pilier && !isNoindex(c.pilier.href) && (
+                        <>
+                          {' · '}
+                          <Link href={c.pilier.href} className={styles.resLien}>{c.pilier.label}</Link>
+                        </>
+                      )}
                     </p>
-                    <ul className={styles.resSousListe}>
-                      {c.pages.filter((p) => !isNoindex(p.href)).map((p) => (
-                        <li key={p.href}>
-                          <Link href={p.href} className={styles.resSousLien}>{p.label}</Link>
-                        </li>
-                      ))}
-                    </ul>
+                    {c.pages.some((p) => !isNoindex(p.href)) && (
+                      <ul className={styles.resSousListe}>
+                        {c.pages.filter((p) => !isNoindex(p.href)).map((p) => (
+                          <li key={p.href}>
+                            <Link href={p.href} className={styles.resSousLien}>{p.label}</Link>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
                   </div>
                 ))}
               </div>

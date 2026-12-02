@@ -11,7 +11,7 @@ import { robotsFor } from '@/lib/indexation'
 import { S } from '@/lib/reponses/sources'
 import { SRC, TVA, LANCEMENT, offrePrix, offreMensuelle, SUIVI_LOCAL_DESCRIPTION, SUIVI_COMPLET_DESCRIPTION } from '@/lib/fiche-commun'
 
-export const LIEU_PARENT = { name: 'Consultant SEO', path: '/prestations/consultant-seo-geo' }
+export const LIEU_PARENT = { name: 'Consultant SEO et GEO', path: '/prestations/consultant-seo-geo' }
 export const LIEU_ECRIRE: OffreLien = { href: '/contact?besoin=seo-geo#ecrire', label: 'Écrire en deux lignes' }
 
 /** Balises d'une page de lieu : title sans prix (seoTitle ajoute la marque si elle tient), meta sans prix */
@@ -48,7 +48,7 @@ export function carteLieu(titre: string, vedette: 'audit' | 'releve' = 'audit'):
 const SUITE_PRIX = [
   "Hors prix : la création ou la refonte du site, l'achat de liens, la publicité.",
   `${TVA} ${LANCEMENT}`,
-  "[Ce qui fait varier le prix d'une prestation SEO, et les repères du marché](/cout-prestation-seo)",
+  "[Tarif d'un consultant SEO : ce qui fait varier le prix](/cout-prestation-seo)",
 ]
 
 /** A.9 : encart relevé, texte écrit par chaque page (sans illustration) */

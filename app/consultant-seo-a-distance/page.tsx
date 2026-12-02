@@ -70,17 +70,17 @@ const data: OffreData = {
         lignes: [
           [
             'Sur place, sans frais',
-            "[Laval](/consultant-seo-laval), [Mayenne](/consultant-seo-mayenne), [Château-Gontier](/consultant-seo-chateau-gontier) et toute la Mayenne ; [Rennes](/consultant-seo-rennes), [Vitré](/consultant-seo-vitre), [Fougères](/consultant-seo-fougeres) et l'Ille-et-Vilaine ; [Saint-Malo](/consultant-seo-saint-malo), [Dinard](/consultant-seo-dinard), Cancale, Dinan",
+            "[Consultant SEO et GEO à Laval](/consultant-seo-laval), [Consultant SEO à Mayenne](/consultant-seo-mayenne), [Consultant SEO à Château-Gontier](/consultant-seo-chateau-gontier) et toute la Mayenne ; [Consultant SEO à Rennes](/consultant-seo-rennes), [Consultant SEO à Vitré](/consultant-seo-vitre), [Consultant SEO à Fougères](/consultant-seo-fougeres) et l'Ille-et-Vilaine ; [Consultant SEO à Saint-Malo](/consultant-seo-saint-malo), [Consultant SEO à Dinard](/consultant-seo-dinard), Cancale, Dinan",
             'Diagnostic, restitution et réunions importantes dans vos locaux',
           ],
           [
             'Sur place, avec frais',
-            'Reste de la [Bretagne](/consultant-seo-bretagne) (Brest, Quimper, Lorient, Vannes, Saint-Brieuc, Lannion), Nantes, Angers, Le Mans',
+            'Reste de la Bretagne ([Consultant SEO en Bretagne](/consultant-seo-bretagne) : Brest, Quimper, Lorient, Vannes, Saint-Brieuc, Lannion), Nantes, Angers, Le Mans',
             'Travail courant à distance ; frais de déplacement facturés en plus, au réel, annoncés avant',
           ],
           [
             'À distance',
-            'Paris, Lyon, Lille, Toulouse, [Bordeaux](/consultant-seo-bordeaux), Strasbourg, Marseille, Nice, Montpellier, Caen, et partout en France',
+            'Paris, Lyon, Lille, Toulouse, [Consultant SEO à Bordeaux](/consultant-seo-bordeaux), Strasbourg, Marseille, Nice, Montpellier, Caen, et partout en France',
             'Visio, documents partagés, accès à vos outils ; déplacement ponctuel possible, frais en plus, au réel',
           ],
         ],

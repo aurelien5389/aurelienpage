@@ -4,7 +4,7 @@ import { S } from './sources'
 const r: Reponse = {
   slug: 'combien-coute-un-audit-seo',
   question: 'Combien coûte un audit SEO ?',
-  theme: 'Audits',
+  theme: 'Tarifs',
   titre: 'Combien coûte un audit SEO ?',
   metaDescription:
     "Mon audit SEO et GEO coûte 790 €. Ce qu'il contient, ce qui fait varier les prix du marché, et quand un relevé à 190 € suffit pour commencer.",

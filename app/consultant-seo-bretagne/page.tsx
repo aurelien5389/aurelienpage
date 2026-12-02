@@ -131,12 +131,14 @@ const data: OffreData = {
       chapeau:
         'Partout en Bretagne, sur place ou à distance. Les frais de déplacement, quand il y en a, sont facturés en plus, au réel, et annoncés avant le rendez-vous.',
       liste: [
-        "**Sans frais de déplacement** : [Rennes](/consultant-seo-rennes) et l'Ille-et-Vilaine, [Vitré](/consultant-seo-vitre), [Fougères](/consultant-seo-fougeres), [Saint-Malo](/consultant-seo-saint-malo), [Dinard](/consultant-seo-dinard), Cancale, Dinan.",
+        "**Sans frais de déplacement** : Rennes et l'Ille-et-Vilaine, Vitré, Fougères, Saint-Malo, Dinard, Cancale, Dinan.",
         '**Brest et Quimper** : diagnostic, audit et suivi à distance ; restitution ou atelier sur place avec frais au réel.',
         '**Vannes et Lorient** : mêmes conditions.',
         '**Saint-Brieuc et Lannion** : mêmes conditions.',
       ],
-      suite: ['[GEO à Rennes](/consultant-geo-rennes) · [À distance](/consultant-seo-a-distance)'],
+      suite: [
+        '[Consultant SEO à Rennes](/consultant-seo-rennes) · [Consultant SEO à Vitré](/consultant-seo-vitre) · [Consultant SEO à Fougères](/consultant-seo-fougeres) · [Consultant SEO à Saint-Malo](/consultant-seo-saint-malo) · [Consultant SEO à Dinard](/consultant-seo-dinard) · [Consultant GEO à Rennes](/consultant-geo-rennes) · [Consultant SEO à distance](/consultant-seo-a-distance)',
+      ],
     },
   ],
   faq: [

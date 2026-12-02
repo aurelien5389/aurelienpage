@@ -151,7 +151,7 @@ const data: OffreData = {
         '**Le Mans et Angers** : à distance, ou sur place avec frais de déplacement au réel. Même offre, mêmes prix.',
       ],
       suite: [
-        '[Rennes](/consultant-seo-rennes) · [Mayenne](/consultant-seo-mayenne) · [Château-Gontier](/consultant-seo-chateau-gontier) · [Vitré](/consultant-seo-vitre) · [À distance](/consultant-seo-a-distance)',
+        '[Consultant SEO à Rennes](/consultant-seo-rennes) · [Consultant SEO à Mayenne](/consultant-seo-mayenne) · [Consultant SEO à Château-Gontier](/consultant-seo-chateau-gontier) · [Consultant SEO à Vitré](/consultant-seo-vitre) · [Consultant SEO à distance](/consultant-seo-a-distance)',
       ],
     },
   ],

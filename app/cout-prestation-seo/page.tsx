@@ -9,6 +9,7 @@ import JsonLd from '@/components/JsonLd'
 import MarkdownRenderer from '@/components/MarkdownRenderer'
 import QuiRepond from '@/components/QuiRepond'
 import Icon from '@/components/Icon'
+import CoconNav from '@/components/CoconNav'
 import { insecables } from '@/components/FicheLayout'
 import { parseDraft, extractFaq } from '@/lib/draft-parser'
 import { draftDates, formatMonthYear } from '@/lib/content-dates'
@@ -85,14 +86,14 @@ const ECHELLE: Marche[] = [
     prix: '190 €',
     recevez: '20 recherches locales, fiche Google, 10 questions posées à 3 IA, 3 concurrents, 5 actions classées. PDF et appel de 30 minutes',
     delai: '5 jours ouvrés',
-    lien: { href: '/prestations/consultant-seo-geo#releve', label: 'Le relevé' },
+    lien: { href: '/prestations/consultant-seo-geo#releve', label: 'Relevé de visibilité' },
   },
   {
     nom: 'Audit SEO et GEO',
     prix: '790 €',
     recevez: "Technique, contenus, recherches, fiche Google, citations dans les IA, plan d'action classé, restitution en réunion",
     delai: 'annoncé pendant le diagnostic',
-    lien: { href: '/prestations/consultant-seo-geo', label: "L'audit" },
+    lien: { href: '/prestations/consultant-seo-geo', label: 'Audit SEO et GEO' },
   },
   {
     nom: 'Suivi mensuel',
@@ -101,7 +102,7 @@ const ECHELLE: Marche[] = [
     recevez:
       'Fiche Google, une page créée ou réécrite par mois, contrôle technique, compte rendu et appel. Suivi complet : en plus, 2 contenus nouveaux et 2 pages améliorées par mois',
     delai: "sans engagement, préavis d'un mois",
-    lien: { href: '/accompagnement-seo', label: 'Le suivi' },
+    lien: { href: '/accompagnement-seo', label: 'Accompagnement SEO mensuel' },
   },
 ]
 const DEDUCTION = "190 € déduits de l'audit commandé sous 30 jours"
@@ -241,6 +242,9 @@ export default function Page() {
             )}
           </div>
         </article>
+
+        {/* Maillage du dossier « Tarifs et choix d'un consultant SEO » (lib/cocons.ts) */}
+        <CoconNav path={PATH} variante="offre" />
 
         <section className={styles.artCta}>
           <div className={styles.artInner}>
