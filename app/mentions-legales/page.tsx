@@ -146,6 +146,12 @@ export default function MentionsLegales() {
                     sont traitées par Google Ireland Limited et peuvent être transférées aux États-Unis.
                   </p>
                   <p>
+                    Si vous arrivez sur le site depuis une annonce Google Ads et que vous acceptez, Google peut
+                    aussi déposer les cookies _gcl_* (durée maximale de 90 jours). Ils servent seulement à savoir
+                    si l&apos;annonce a amené une demande de contact. Je n&apos;utilise pas vos données pour vous
+                    montrer des publicités personnalisées.
+                  </p>
+                  <p>
                     Votre choix est enregistré dans votre navigateur pendant 6 mois, puis redemandé. Vous
                     pouvez le modifier à tout moment avec le lien « Gérer les cookies » en bas de chaque page.
                   </p>

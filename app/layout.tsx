@@ -91,11 +91,12 @@ export default function RootLayout({
         <meta name="linkavista" content="827c28e9c1345e8c219346980b36d6ff361aa478" />
         <meta name="verify" content="8hWJhvVS3AmROevU4ByjnfuHGkh0v5nF" />
         {/* File d'attente gtag seulement : aucune requête ni cookie tant que gtag.js n'est pas chargé.
+            Consent Mode v2 : tout est refusé par défaut, puis mis à jour au clic sur « Accepter ».
             gtag.js n'est chargé qu'après consentement (components/Consentement.tsx). Placer js et config
             en tête de file garantit que les événements envoyés avant le chargement partent bien. */}
         <script
           dangerouslySetInnerHTML={{
-            __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','${GA_ID}',{allow_google_signals:false,allow_ad_personalization_signals:false});`,
+            __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});gtag('js',new Date());gtag('config','${GA_ID}',{allow_google_signals:false,allow_ad_personalization_signals:false});`,
           }}
         />
       </head>

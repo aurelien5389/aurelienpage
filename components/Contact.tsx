@@ -79,7 +79,7 @@ function valider(v: Valeurs): Erreurs {
   return e
 }
 
-export default function Contact() {
+export default function Contact({ besoinInitial }: { besoinInitial?: string } = {}) {
   const router = useRouter()
   const [etat, setEtat] = useState<Etat>('idle')
   const [valeurs, setValeurs] = useState<Valeurs>(VIDE)
@@ -97,9 +97,10 @@ export default function Contact() {
     setTechnique(lireSource())
     // Besoin pré-rempli depuis la page d'origine : /contact?besoin=google-ads
     const brut = new URLSearchParams(window.location.search).get('besoin')?.toLowerCase() || ''
-    const besoin = ALIAS_BESOIN[brut] || brut
+    // Sinon, besoin fixé par la page qui intègre le formulaire (ex. page d'annonce /audit-geo-ia)
+    const besoin = ALIAS_BESOIN[brut] || brut || besoinInitial || ''
     if (BESOINS.some((b) => b.value === besoin)) setValeurs((v) => ({ ...v, besoin }))
-  }, [])
+  }, [besoinInitial])
 
   useEffect(() => {
     if (resume.length > 0 || etat === 'erreur-envoi' || etat === 'erreur-robot') resumeRef.current?.focus()
