@@ -42,7 +42,7 @@ Six critères ont été retenus :
 
 | Plateforme | Interface en français | Tâches phares | Prix et frais | Refus des tâches non conformes | API |
 |---|---|---|---|---|---|
-| Hitworkers | Oui | Tests, sondages, données, annotation, visibilité en ligne | Dès 0,15 $ par tâche, plus 10 % de frais | Oui, sauf deux offres de clics | Oui, plus MCP et n8n |
+| [Hitworkers](https://hitworkers.com) | Oui | Tests, sondages, données, annotation, visibilité en ligne | Dès 0,15 $ par tâche, plus 10 % de frais | Oui, sauf deux offres de clics | Oui, plus MCP et n8n |
 | Clickworker | Non communiqué | Données, étiquetage, sondages, tests | Non communiqué, sur devis | Non communiqué | Oui |
 | Microworkers | Non, anglais | Données, sondages, modération, annotation | 7,5 % de frais (offre Basic) | Oui | Oui |
 | Prolific | Non communiqué | Études et sondages | Environ 42,8 % de frais pour les entreprises | Oui, en cas de négligence | Oui |
@@ -53,7 +53,7 @@ Six critères ont été retenus :
 
 ### Hitworkers
 
-[Hitworkers](https://hitworkers.com) propose une interface en français et un fonctionnement en libre-service. Vous rechargez un solde par carte, à partir de 10 $. Chaque tâche coûte au moins 0,15 $, plus 10 % de frais de plateforme, sans abonnement, d'après sa page de tarifs et sa documentation.
+Hitworkers propose une interface en français et un fonctionnement en libre-service. Vous rechargez un solde par carte, à partir de 10 $. Chaque tâche coûte au moins 0,15 $, plus 10 % de frais de plateforme, sans abonnement, d'après sa page de tarifs et sa documentation.
 
 **Forces :** chaque preuve refusée est remboursée sur le solde, selon ses conditions de vente. Les campagnes sont relues par l'équipe avant leur mise en ligne. L'API, le serveur MCP et le connecteur n8n intéressent les équipes qui automatisent.
 
@@ -63,13 +63,13 @@ Six critères ont été retenus :
 
 ### Clickworker
 
-Clickworker, société allemande, propose surtout un service géré, sur devis. Son libre-service se limite aux sondages ([self-service](https://www.clickworker.com/self-service/)). Le prix dépend du temps passé et du niveau de qualité demandé ([FAQ clients](https://www.clickworker.com/customer-faq/)).
+Clickworker, société allemande, propose surtout un service géré, sur devis. Son libre-service se limite aux sondages. Le prix dépend du temps passé et du niveau de qualité demandé, selon sa FAQ clients.
 
 **Pour qui :** un projet de données important, que vous préférez confier de bout en bout.
 
 ### Microworkers
 
-Microworkers prélève 7,5 % de frais sur une campagne simple, plus 0,75 $ par campagne approuvée. Vous ne payez pas les tâches notées non satisfaisantes ([FAQ](https://www.microworkers.com/faq.php)). Des groupes de travailleurs choisis et des tests de qualification renforcent la qualité.
+Microworkers prélève 7,5 % de frais sur une campagne simple, plus 0,75 $ par campagne approuvée. Vous ne payez pas les tâches notées non satisfaisantes, indique sa FAQ. Des groupes de travailleurs choisis et des tests de qualification renforcent la qualité.
 
 **Limites :** tout est en anglais. Une tâche que vous ne notez pas à temps est validée d'office.
 
@@ -77,19 +77,19 @@ Microworkers prélève 7,5 % de frais sur une campagne simple, plus 0,75 $ par c
 
 ### Prolific
 
-Prolific sert la recherche et les études. Les frais tournent autour de 42,8 % pour les entreprises, et la rémunération minimale des participants est fixée à 6 £ de l'heure ([tarifs](https://www.prolific.com/pricing)). Plus de 300 filtres permettent de cibler un profil précis.
+Prolific sert la recherche et les études. Les frais tournent autour de 42,8 % pour les entreprises, et la rémunération minimale des participants est fixée à 6 £ de l'heure, d'après sa page de tarifs. Plus de 300 filtres permettent de cibler un profil précis.
 
 **Pour qui :** un sondage ou une étude qui exige un panel fiable, y compris en France.
 
 ### Toloka
 
-Toloka s'est recentrée sur les données pour l'IA : évaluation de modèles, jeux de données, red teaming ([plateforme](https://toloka.ai/platform)). Le contrat ne prévoit pas de rejet : si le résultat déçoit, il faut relancer un projet ([contrat self-service](https://toloka.ai/legal/self-service-agreement)).
+Toloka s'est recentrée sur les données pour l'IA : évaluation de modèles, jeux de données, red teaming. Son contrat self-service ne prévoit pas de rejet : si le résultat déçoit, il faut relancer un projet.
 
 **Pour qui :** une équipe technique qui entraîne ou évalue un modèle.
 
 ### Wirk
 
-Wirk, service français, combine une IA d'extraction de documents et une communauté de freelances ([accueil](https://www.wirk.io/)). Les formules vont d'une offre gratuite à 5 000 € par mois hors taxes ([tarifs](https://wirk.io/tarifs/)).
+Wirk, service français, combine une IA d'extraction de documents et une communauté de freelances. Selon sa page de tarifs, les formules vont d'une offre gratuite à 5 000 € par mois hors taxes.
 
 **Pour qui :** un volume régulier de documents à saisir ou à traiter.
 
