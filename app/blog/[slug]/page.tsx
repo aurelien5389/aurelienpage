@@ -76,6 +76,7 @@ export default function BlogPostPage({ params }: Props) {
       slug={params.slug}
       relatedLinks={relatedLinks}
       dates={draftDates(params.slug)}
+      sponsorise={draft.sponsorise}
     />
   )
 }

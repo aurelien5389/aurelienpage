@@ -7,6 +7,8 @@ export interface DraftContent {
   metaDescription: string
   h1: string
   body: string
+  /** Article sponsorisé (front matter « sponsorise: true ») : mention visible et H1 sans retouche */
+  sponsorise?: boolean
 }
 
 function extractYamlFrontmatter(raw: string): Partial<DraftContent> & { rest: string } {
@@ -19,7 +21,8 @@ function extractYamlFrontmatter(raw: string): Partial<DraftContent> & { rest: st
   const metaDescription = (
     fm.match(/meta[-_]description:\s*(.+)/) || []
   )[1]?.trim().replace(/^['"]|['"]$/g, '')
-  return { slug, title, metaDescription, rest }
+  const sponsorise = /^sponsorise:\s*true\s*$/m.test(fm)
+  return { slug, title, metaDescription, sponsorise, rest }
 }
 
 function extractHeaderSection(raw: string): Partial<DraftContent> & { rest: string } {
@@ -67,6 +70,7 @@ export function parseDraft(filename: string): DraftContent {
   let title: string | undefined
   let metaDescription: string | undefined
   let h1: string | undefined
+  let sponsorise = false
   let bodyRaw: string
 
   // Try YAML frontmatter first
@@ -75,6 +79,7 @@ export function parseDraft(filename: string): DraftContent {
     slug = parsed.slug
     title = parsed.title
     metaDescription = parsed.metaDescription
+    sponsorise = Boolean(parsed.sponsorise)
     bodyRaw = parsed.rest || ''
   } else {
     const parsed = extractHeaderSection(raw)
@@ -103,6 +108,7 @@ export function parseDraft(filename: string): DraftContent {
     metaDescription: metaDescription || firstParagraph(bodyRaw),
     h1: h1 || title || '',
     body: bodyRaw,
+    ...(sponsorise ? { sponsorise } : {}),
   }
 }
 

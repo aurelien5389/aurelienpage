@@ -82,16 +82,18 @@ function renderInlineBrut(text: string, key: string | number): React.ReactNode {
         </code>
       )
     } else {
+      // Lien sponsorisé : [ancre](https://exemple.com "sponsored") donne rel="sponsored", même onglet
+      const sponsorise = earliest[3].match(/^(\S+)\s+"sponsored"$/)
       // Un lien vers une page fusionnée pointe directement vers sa destination (pas de redirection)
-      const href = lienFinal(earliest[3])
+      const href = lienFinal(sponsorise ? sponsorise[1] : earliest[3])
       const isExternal = href.startsWith('http')
-      const nouvelOnglet = isExternal && !href.startsWith(SAME_TAB_LINK_PREFIX)
+      const nouvelOnglet = isExternal && !sponsorise && !href.startsWith(SAME_TAB_LINK_PREFIX)
       parts.push(
         isExternal ? (
           <a
             key={`${key}-l-${i}`}
             href={href}
-            {...(nouvelOnglet ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+            {...(sponsorise ? { rel: 'sponsored' } : nouvelOnglet ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
             className={styles.mdLien}
           >
             {earliest[2]}

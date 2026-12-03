@@ -38,6 +38,8 @@ interface Props {
   secondaire?: { href: string; label: string }
   /** Gabarit article de la refonte (04-ux.md, partie 4.4) : bandeau diagnostic avant le maillage */
   ctaAvantMaillage?: boolean
+  /** Article sponsorisé : mention « Article sponsorisé » au-dessus du titre, H1 imposé rendu tel quel */
+  sponsorise?: boolean
 }
 
 // « En bref » en tête du texte (ligne « > **En bref :** … ») : affiché sous le H1, l'auteur et la date
@@ -74,6 +76,7 @@ export default function BlogPostLayout({
   about,
   secondaire,
   ctaAvantMaillage = false,
+  sponsorise = false,
 }: Props) {
   const pagePath = path ?? `/blog/${slug}`
   const { enBref, reste: body } = extraireEnBref(bodyComplet)
@@ -135,7 +138,8 @@ export default function BlogPostLayout({
         <article className={styles.blogArticle}>
           <div className={styles.blogInner}>
             <header className={styles.blogEntete}>
-              <h1 className={styles.blogH1}>{typoFr(h1)}</h1>
+              {sponsorise && <p className={styles.blogSponsorise}>Article sponsorisé</p>}
+              <h1 className={styles.blogH1}>{sponsorise ? h1 : typoFr(h1)}</h1>
               <div className={styles.blogMeta}>
                 <span className={styles.blogAuteur}>
                   <Icon name="user" size={18} />
