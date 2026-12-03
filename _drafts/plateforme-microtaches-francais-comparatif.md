@@ -23,7 +23,7 @@ Une microtâche est un travail court, découpé, que beaucoup de personnes peuve
 - **Annotation pour l'IA :** étiqueter des images ou des textes, noter les réponses d'un modèle.
 - **Modération :** trier des commentaires ou des contenus envoyés par des utilisateurs.
 
-Le principe reste le même partout. Vous rédigez une consigne, vous fixez un prix par tâche, des personnes l'exécutent et envoient une preuve. Vous validez ou refusez.
+Le principe reste le même partout. Vous rédigez une consigne, vous fixez un prix par tâche, des personnes l'exécutent et envoient une preuve. Vous validez ou refusez. [Hitworkers](https://hitworkers.com), par exemple, fonctionne ainsi avec une interface en français.
 
 ## Les critères de comparaison
 
@@ -42,7 +42,7 @@ Six critères ont été retenus :
 
 | Plateforme | Interface en français | Tâches phares | Prix et frais | Refus des tâches non conformes | API |
 |---|---|---|---|---|---|
-| [Hitworkers](https://hitworkers.com) | Oui | Tests, sondages, données, annotation, visibilité en ligne | Dès 0,15 $ par tâche, plus 10 % de frais | Oui, sauf deux offres de clics | Oui, plus MCP et n8n |
+| Hitworkers | Oui | Tests, sondages, données, annotation, visibilité en ligne | Dès 0,15 $ par tâche, plus 10 % de frais | Oui, sauf deux offres de clics | Oui, plus MCP et n8n |
 | Clickworker | Non communiqué | Données, étiquetage, sondages, tests | Non communiqué, sur devis | Non communiqué | Oui |
 | Microworkers | Non, anglais | Données, sondages, modération, annotation | 7,5 % de frais (offre Basic) | Oui | Oui |
 | Prolific | Non communiqué | Études et sondages | Environ 42,8 % de frais pour les entreprises | Oui, en cas de négligence | Oui |
