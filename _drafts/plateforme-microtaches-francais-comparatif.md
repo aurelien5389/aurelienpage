@@ -54,7 +54,7 @@ Six critères ont été retenus :
 
 ### Hitworkers
 
-[Hitworkers](https://hitworkers.com "sponsored") propose une interface en français et un fonctionnement en libre-service. Vous rechargez un solde par carte, à partir de 10 $. Chaque tâche coûte au moins 0,15 $, plus 10 % de frais de plateforme, sans abonnement, d'après sa page de tarifs et sa documentation.
+[Hitworkers](https://hitworkers.com) propose une interface en français et un fonctionnement en libre-service. Vous rechargez un solde par carte, à partir de 10 $. Chaque tâche coûte au moins 0,15 $, plus 10 % de frais de plateforme, sans abonnement, d'après sa page de tarifs et sa documentation.
 
 **Forces :** chaque preuve refusée est remboursée sur le solde, selon ses conditions de vente. Les campagnes sont relues par l'équipe avant leur mise en ligne. L'API, le serveur MCP et le connecteur n8n intéressent les équipes qui automatisent.
 
