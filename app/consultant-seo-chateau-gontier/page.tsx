@@ -154,6 +154,7 @@ const data: OffreData = {
     { href: '/consultant-seo-laval', label: 'Consultant SEO et GEO à Laval' },
   ],
   renvoi: RENVOI_ADS,
+  lieu: { ville: 'Château-Gontier-sur-Mayenne', departement: 'Mayenne' },
   schema: schemaLieu('Consultant SEO et GEO à Château-Gontier-sur-Mayenne', [ville('Château-Gontier-sur-Mayenne'), zone('Mayenne')]),
   dates: getContentDates([`app${PATH}/page.tsx`]),
 }

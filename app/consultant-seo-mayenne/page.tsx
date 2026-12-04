@@ -155,6 +155,7 @@ const data: OffreData = {
     { href: '/consultant-seo-laval', label: 'Consultant SEO et GEO à Laval' },
   ],
   renvoi: RENVOI_ADS,
+  lieu: { ville: 'Mayenne', departement: 'Mayenne' },
   schema: schemaLieu('Consultant SEO et GEO à Mayenne', [ville('Mayenne'), ville('Ernée'), ville('Lassay-les-Châteaux')]),
   dates: getContentDates([`app${PATH}/page.tsx`]),
 }

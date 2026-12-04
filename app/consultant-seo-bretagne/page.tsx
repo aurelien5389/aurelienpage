@@ -169,6 +169,7 @@ const data: OffreData = {
     { href: '/consultant-seo-rennes', label: 'Consultant SEO à Rennes' },
   ],
   renvoi: RENVOI_ADS,
+  lieu: { departement: 'Bretagne', zone: 'Toute la Bretagne, sur place ou à distance : déplacement sans frais en Ille-et-Vilaine et à Dinan, frais au réel ailleurs' },
   schema: schemaLieu('Consultant SEO en Bretagne', [zone('Bretagne'), ...villesBretagne]),
   dates: getContentDates([`app${PATH}/page.tsx`]),
 }

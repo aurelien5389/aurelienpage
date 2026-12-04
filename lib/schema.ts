@@ -128,6 +128,42 @@ export function pageGraph(...nodes: (Node | null | undefined | false)[]) {
   return { '@context': 'https://schema.org', '@graph': [...SITE_NODES, ...own] }
 }
 
+// Profil Malt d'Aurélien : À COMPLÉTER. Ajouté à sameAs sur les pages villes dès qu'il est renseigné.
+export const MALT_URL = ''
+
+/** Zone d'une page ville : la ville (absente pour une région) et son département ou sa région */
+export interface LieuSchema {
+  path: string
+  ville?: string
+  /** Département (« Mayenne », « Ille-et-Vilaine ») ou région (« Bretagne ») */
+  departement: string
+}
+
+/**
+ * Graphe JSON-LD d'une page ville : mêmes nœuds que pageGraph (adresses, jobTitle et ProfessionalService du site
+ * inchangés), avec la ville et son département (la région pour Bretagne) en tête de l'areaServed du nœud Service.
+ * Sur les pages Rennes, le ProfessionalService Rennes porte déjà cette zone : rien n'est modifié.
+ * Le profil Malt est ajouté à sameAs de Person dès que MALT_URL est renseigné. Aucune note ni aucun avis.
+ */
+export function lieuGraph(lieu: LieuSchema, ...nodes: (Node | null | undefined | false)[]) {
+  const person = MALT_URL ? { ...personNode, sameAs: [...personNode.sameAs, MALT_URL] } : personNode
+  const own = nodes.filter((n): n is Node => Boolean(n)).map(({ '@context': _c, ...rest }) => rest)
+  const zone = [
+    ...(lieu.ville ? [{ '@type': 'City', name: lieu.ville }] : []),
+    { '@type': 'AdministrativeArea', name: lieu.departement },
+  ]
+  const aDejaSaZone = own.some((n) => n['@type'] === 'ProfessionalService')
+  // La ville et le département passent en tête ; les communes déjà déclarées sur le Service sont conservées.
+  const fusion = (existant: unknown) => {
+    const avant = Array.isArray(existant) ? (existant as Node[]) : existant ? [existant as Node] : []
+    const cle = (z: Node) => `${z['@type']}|${z.name}`
+    const vus = new Set(zone.map(cle))
+    return [...zone, ...avant.filter((z) => !vus.has(cle(z)))]
+  }
+  const noeudsPage = aDejaSaZone ? own : own.map((n) => (n['@type'] === 'Service' ? { ...n, areaServed: fusion(n.areaServed) } : n))
+  return { '@context': 'https://schema.org', '@graph': [websiteNode, person, businessNode, audiaaNode, ...noeudsPage] }
+}
+
 export interface Crumb {
   name: string
   path: string

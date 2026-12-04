@@ -155,6 +155,7 @@ const data: OffreData = {
     { href: '/consultant-seo-rennes', label: 'Consultant SEO à Rennes' },
   ],
   renvoi: RENVOI_ADS,
+  lieu: { ville: 'Fougères', departement: 'Ille-et-Vilaine' },
   schema: schemaLieu('Consultant SEO et GEO à Fougères', [ville('Fougères'), ville('Saint-Aubin-du-Cormier'), ville('Louvigné-du-Désert')]),
   dates: getContentDates([`app${PATH}/page.tsx`]),
 }

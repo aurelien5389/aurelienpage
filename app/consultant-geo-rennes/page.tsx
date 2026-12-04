@@ -219,6 +219,7 @@ const data: OffreData = {
     { href: '/consultant-seo-rennes', label: 'Consultant SEO à Rennes' },
   ],
   renvoi: RENVOI_ADS,
+  lieu: { ville: 'Rennes', departement: 'Ille-et-Vilaine' },
   schema: schemaLieu('Consultant GEO à Rennes', [ville('Rennes'), zone('Ille-et-Vilaine')]),
   noeuds: [rennesNode],
   dates: getContentDates([`app${PATH}/page.tsx`]),

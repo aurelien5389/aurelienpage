@@ -287,6 +287,7 @@ const data: OffreData = {
     { href: '/consultant-geo-rennes', label: 'Consultant GEO à Rennes : être cité par ChatGPT et les IA' },
   ],
   renvoi: 'Besoin de demandes plus vite ? La publicité Google Ads a sa page : [consultant Google Ads](/consultant-google-ads).',
+  lieu: { ville: 'Rennes', departement: 'Ille-et-Vilaine' },
   schema: {
     '@type': 'Service',
     name: 'Consultant SEO à Rennes',

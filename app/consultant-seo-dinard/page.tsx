@@ -158,6 +158,7 @@ const data: OffreData = {
     { href: '/consultant-seo-saint-malo', label: 'Consultant SEO et GEO à Saint-Malo' },
   ],
   renvoi: RENVOI_ADS,
+  lieu: { ville: 'Dinard', departement: 'Ille-et-Vilaine' },
   schema: schemaLieu('Consultant SEO à Dinard', [ville('Dinard'), ville('Saint-Lunaire'), ville('Saint-Briac-sur-Mer')]),
   dates: getContentDates([`app${PATH}/page.tsx`]),
 }

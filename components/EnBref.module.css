@@ -1,0 +1,40 @@
+/* Bloc « En bref » des pages villes */
+.enBref {
+  width: 100%;
+  margin: 1.25rem 0 0.5rem;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+  color: var(--color-encre);
+  background: var(--color-surface);
+  border: 1px solid var(--color-bord);
+  border-radius: var(--rayon-s, 10px);
+}
+
+.titre {
+  caption-side: top;
+  text-align: left;
+  padding: 0 0 0.4rem;
+  font-family: var(--font-titre), sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.enBref th,
+.enBref td {
+  padding: 0.45rem 0.75rem;
+  text-align: left;
+  vertical-align: top;
+  border-top: 1px solid var(--color-bord);
+}
+
+.enBref tr:first-child th,
+.enBref tr:first-child td {
+  border-top: 0;
+}
+
+.enBref th {
+  width: 40%;
+  font-weight: 600;
+  color: var(--color-encre-2);
+}

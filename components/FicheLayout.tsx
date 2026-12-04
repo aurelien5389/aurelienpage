@@ -1,3 +1,4 @@
+import { Fragment } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
 import { isNoindex } from '@/lib/indexation'
@@ -10,7 +11,9 @@ import { availability } from '@/config/availability'
 import JsonLd from '@/components/JsonLd'
 import QuiRepond from '@/components/QuiRepond'
 import { renderInline } from '@/components/MarkdownRenderer'
-import { SITE_URL, personRef, breadcrumbSchema, pageGraph, faqNode, webPageNode, plainText, type Crumb } from '@/lib/schema'
+import { SITE_URL, personRef, breadcrumbSchema, pageGraph, lieuGraph, faqNode, webPageNode, plainText, type Crumb } from '@/lib/schema'
+import EnBref from '@/components/EnBref'
+import IlsEnParlent from '@/components/IlsEnParlent'
 import { formatMonthYear, type ContentDates } from '@/lib/content-dates'
 import { getCoconsDeFiche } from '@/lib/cocons'
 import CoconNav from '@/components/CoconNav'
@@ -479,6 +482,15 @@ export interface OffreData {
   renvoi?: string
   /** Liste du bandeau final, si elle change (page publicité) */
   listeFinale?: string[]
+  /** Page ville : bloc « En bref », bloc « Ils en parlent » sous « Qui répond ? » et JSON-LD sans adresse */
+  lieu?: {
+    /** Ville de la page (absente pour une région) */
+    ville?: string
+    /** Département ou région, pour areaServed */
+    departement: string
+    /** Ligne « Zone » du bloc En bref, si elle diffère du modèle */
+    zone?: string
+  }
   /** Nœud Service (sans @context, provider ni url : ajoutés ici) */
   schema: Record<string, unknown>
   noeuds?: Record<string, unknown>[]
@@ -708,7 +720,13 @@ export function OffreLayout({ data }: { data: OffreData }) {
   return (
     <>
       <Header />
-      <JsonLd schema={pageGraph(page, mainSchema, faqNode(data.faq), crumbs, ...(data.noeuds || []))} />
+      <JsonLd
+        schema={
+          data.lieu
+            ? lieuGraph({ path: data.path, ville: data.lieu.ville, departement: data.lieu.departement }, page, mainSchema, faqNode(data.faq), crumbs, ...(data.noeuds || []))
+            : pageGraph(page, mainSchema, faqNode(data.faq), crumbs, ...(data.noeuds || []))
+        }
+      />
       <main id="contenu" className={styles.ficheMain}>
         <div className={styles.offreFil}>
           <nav aria-label="Fil d'Ariane" className={styles.filNav}>
@@ -742,6 +760,7 @@ export function OffreLayout({ data }: { data: OffreData }) {
             </p>
             <p className={styles.ficheReassurance}>{REASSURANCE}</p>
             {data.presence && <p className={styles.offrePresence}>{data.presence}</p>}
+            {data.lieu && <EnBref ville={data.lieu.ville} zone={data.lieu.zone} />}
             <p className={styles.ficheMaj}>
               <Link href="/a-propos" className={styles.ficheLien}>Aurélien Page</Link> · <time dateTime={data.dates.modified}>Mis à jour en {formatMonthYear(data.dates.modified)}</time>
             </p>
@@ -777,7 +796,8 @@ export function OffreLayout({ data }: { data: OffreData }) {
                 )
               if (b.type === 'qui-repond')
                 return (
-                  <aside key={`qui-${i}`} aria-labelledby="qui-repond" className={styles.offreQui}>
+                  <Fragment key={`qui-${i}`}>
+                  <aside aria-labelledby="qui-repond" className={styles.offreQui}>
                     <h2 id="qui-repond" className={styles.offreQuiTitre}>{b.titre ?? 'Qui répond ?'}</h2>
                     <div className={b.photo ? styles.offreQuiCorps : undefined}>
                       {b.photo && (
@@ -792,6 +812,8 @@ export function OffreLayout({ data }: { data: OffreData }) {
                       Mon parcours <Icon name="arrow" size={18} />
                     </Link>
                   </aside>
+                  {data.lieu && <IlsEnParlent />}
+                  </Fragment>
                 )
               return (
                 <section key={b.id} aria-labelledby={b.id} className={styles.ficheBloc}>

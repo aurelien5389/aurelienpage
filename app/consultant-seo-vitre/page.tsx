@@ -155,6 +155,7 @@ const data: OffreData = {
     { href: '/consultant-seo-laval', label: 'Consultant SEO et GEO à Laval' },
   ],
   renvoi: RENVOI_ADS,
+  lieu: { ville: 'Vitré', departement: 'Ille-et-Vilaine' },
   schema: schemaLieu('Consultant SEO et GEO à Vitré', [ville('Vitré'), ville('Châteaubourg'), ville('La Guerche-de-Bretagne')]),
   dates: getContentDates([`app${PATH}/page.tsx`]),
 }
