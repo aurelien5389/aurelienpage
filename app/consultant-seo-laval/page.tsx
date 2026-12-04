@@ -21,26 +21,47 @@ const data: OffreData = {
   parent: LIEU_PARENT,
   nom: 'Laval',
   etiquette: 'Laval · Mayenne · mon siège, rendez-vous sans frais',
-  h1: 'Consultant SEO et GEO à Laval (Mayenne)',
+  h1: 'Consultant SEO à Laval (Mayenne)',
+  sousTitre: 'SEO et GEO : Google et réponses des IA',
   resume:
-    "Consultant SEO à Laval, je réalise l'audit SEO et GEO de votre site pour 790 €, puis un suivi à 390 € par mois pour un site vitrine local, ou 790 € par mois pour un site plus grand. Le but : sortir quand un client cherche votre métier à Laval, sur Google ou auprès d'une IA. Premier échange : un diagnostic offert de 30 minutes.",
+    "Vous dirigez une entreprise à Laval ou en Mayenne et votre site n'apporte pas assez de demandes ? Je suis consultant SEO à Laval. J'analyse votre site internet, vos concurrents et les mots-clés que tapent vos clients. Je bâtis ensuite une stratégie de référencement naturel : optimisation technique, contenu, netlinking. Vous gagnez un trafic qualifié sur Google et vous êtes cité par les IA. Audit SEO et GEO à 790 €, suivi mensuel dès 390 €. Premier échange de 30 minutes offert.",
   secondaire: LIEU_ECRIRE,
   presence:
-    'Mon siège est à Laval, et je travaille aussi depuis Rennes. Rendez-vous dans vos locaux à Laval et dans toute la Mayenne, sans frais de déplacement.',
-  carte: carteLieu('Mes prix à Laval'),
+    'Mon siège est à Laval, et je travaille aussi depuis Rennes. Rendez-vous dans vos locaux, ici et dans toute la Mayenne, sans frais de déplacement.',
+  carte: carteLieu('Mes prix en Mayenne'),
   blocs: [
+    {
+      type: 'section',
+      id: 'pourquoi',
+      titre: 'Pourquoi faire appel à un consultant SEO à Laval ?',
+      paragraphes: [
+        "À Laval, vos clients cherchent un artisan, un commerce ou un prestataire sur Google avant d'appeler. Si votre site n'apparaît pas, ils appellent un concurrent. Un consultant SEO améliore votre référencement naturel sur ces recherches locales. Je pars de vos objectifs : plus d'appels, plus de devis, plus de visites. J'analyse les requêtes tapées en Mayenne, la concurrence et l'état technique de votre site. Vous recevez un plan d'action classé par priorité. Vous travaillez avec une seule personne, joignable, qui se déplace dans vos locaux.",
+      ],
+    },
+    {
+      type: 'section',
+      id: 'prestations',
+      titre: 'Mes prestations SEO à Laval',
+      liste: [
+        "[Audit SEO et GEO](/prestations/consultant-seo-geo), 790 € : analyse technique, contenu, concurrence, plan d'action.",
+        '[Accompagnement SEO mensuel](/accompagnement-seo), dès 390 € par mois : optimisation des pages, suivi des positions et du trafic.',
+        '[Rédaction web](/redaction-web) : des contenus écrits pour vos mots-clés et pour vos clients.',
+        "[Netlinking](/netlinking-relations-presse) : je choisis les liens et les citations utiles à votre site. L'achat des liens reste à votre charge.",
+        '[Google Ads](/consultant-google-ads), dès 290 € par mois de suivi : des demandes qualifiées pendant que le référencement monte.',
+        '[Formation SEO et GEO](/formation-seo), 890 € la journée : votre équipe apprend à tenir le site elle-même.',
+      ],
+    },
     sectionPrix({
       titre: 'Combien coûte un consultant SEO à Laval ?',
       chapeau:
-        "À Laval, l'audit SEO et GEO coûte 790 € et le suivi 390 € ou 790 € par mois, comme à Rennes ou à distance. Mon siège est ici : venir dans vos locaux, à Changé ou à Saint-Berthevin, ne coûte rien de plus.",
+        "L'audit SEO et GEO coûte 790 €, le suivi 390 € ou 790 € par mois, comme à Rennes ou à distance. Mon siège est ici : aucun frais de déplacement en Mayenne.",
       scene: {
         illustration: {
           nom: 'atelier-seo-geo',
           alt: 'Dessin : Aurélien Page anime un atelier devant un tableau où est dessinée une page de résultats, face à cinq participants.',
         },
-        titre: 'Votre équipe veut tenir le site elle-même ? Une journée suffit pour démarrer.',
-        texte:
-          "Je viens dans vos locaux à Laval avec votre site comme support. Votre équipe apprend à tenir la fiche Google, à écrire une page de service et à vérifier ce que les IA disent de vous. 890 € la journée pour un groupe jusqu'à 6 personnes.",
+        titre: 'Votre équipe veut tenir le site elle-même ?',
+        texte: "Une journée dans vos locaux, avec votre site comme support : 890 € pour un groupe jusqu'à 6 personnes.",
         lien: { href: '/formation-seo', label: 'Voir la formation SEO et GEO' },
       },
     }),
@@ -48,7 +69,7 @@ const data: OffreData = {
       type: 'section',
       id: 'pour-qui',
       titre: 'Pour quelles entreprises de Laval ?',
-      chapeau: 'Le travail change selon ce que vous vendez, et à qui.',
+      chapeau: "Le travail change selon ce que vous vendez, et à qui. Le but reste le même : améliorer votre présence digitale là où vos clients cherchent.",
       liste: [
         '**Vous vendez autour de Laval** (commerce, artisan, cabinet, profession libérale) : la priorité est le référencement local. Fiche Google complète, avis, coordonnées identiques partout, une page par service.',
         "**Vous vendez loin de la Mayenne** (industrie, sous-traitance, agroalimentaire, numérique) : la priorité est le site. Une page par procédé, par produit ou par marché, avec ce qu'un acheteur vérifie avant d'appeler : capacités, normes, délais, zones livrées.",
@@ -101,7 +122,7 @@ const data: OffreData = {
         ],
       },
       suite: [
-        'Je travaille seul, et je le dis. Si vous avez déjà une agence web à Laval, je travaille avec elle : je lui remets des recommandations prêtes à appliquer, classées par priorité. La méthode pour comparer : [Consultant SEO ou agence : comment choisir ?](/pourquoi-consultant-seo)',
+        'Je travaille seul, et je le dis. Si vous avez déjà une agence web en Mayenne, je travaille avec elle : je lui remets des recommandations prêtes à appliquer, classées par priorité. La méthode pour comparer : [Consultant SEO ou agence : comment choisir ?](/pourquoi-consultant-seo)',
       ],
     },
     { type: 'bandeau', texte: 'Vous voulez savoir ce que Google et les IA disent de votre entreprise lavalloise ? 30 minutes suffisent pour le voir.' },
@@ -110,7 +131,7 @@ const data: OffreData = {
     ),
     derouleLieu('Déroulé de la mission à Laval', {
       diagnostic: {
-        texte: 'Dans vos locaux à Laval, en visio ou par téléphone. On ouvre votre site et la carte de Google sur vos recherches, puis je vous dis si un relevé ou un audit vous serait utile.',
+        texte: 'Dans vos locaux en Mayenne, en visio ou par téléphone. On ouvre votre site et la carte de Google sur vos recherches, puis je vous dis si un relevé ou un audit vous serait utile.',
         duree: '30 minutes',
         livrable: '2 ou 3 actions prioritaires',
       },
@@ -120,14 +141,14 @@ const data: OffreData = {
         livrable: 'rapport écrit et relevé des IA',
       },
       restitution: {
-        texte: "Une réunion dans vos locaux à Laval, ou en visio. Je présente les actions dans l'ordre où les faire ; vous les appliquez seul, avec votre prestataire web ou avec moi.",
+        texte: "Une réunion dans vos locaux en Mayenne, ou en visio. Je présente les actions dans l'ordre où les faire ; vous les appliquez seul, avec votre prestataire web ou avec moi.",
         duree: 'une réunion',
         livrable: "plan d'action classé par effet et par effort",
       },
       suivi: {
         texte: 'Fiche Google tenue à jour, une page de service par mois, contrôle technique, positions et citations dans les IA relevées chaque mois. Les deux niveaux : [accompagnement SEO mensuel](/accompagnement-seo).',
         duree: "chaque mois, préavis d'un mois",
-        livrable: 'compte rendu écrit, rendez-vous à Laval ou appel',
+        livrable: 'compte rendu écrit, rendez-vous sur place ou appel',
       },
     }),
     quiRepond(
@@ -161,6 +182,10 @@ const data: OffreData = {
       a: "Chez moi, l'audit SEO et GEO coûte 790 € et le suivi mensuel 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé. Le relevé de visibilité, à 190 €, permet de commencer plus petit. Mon siège est à Laval : aucun frais de déplacement en Mayenne. TVA non applicable, article 293 B du CGI. Ce sont des tarifs de lancement, valables pour mes 10 premiers clients ou jusqu'au 31 mars 2027.",
     },
     {
+      q: 'Quelle agence SEO choisir à Laval ?',
+      a: "Une agence SEO à Laval mobilise une équipe et facture souvent un forfait plus élevé. Un consultant indépendant travaille en direct avec vous, à prix affiché. Comparez trois points : qui fait réellement le travail, ce qui est livré chaque mois, et le prix total sur un an.",
+    },
+    {
       q: 'Vous déplacez-vous dans nos locaux à Laval ?',
       a: "Oui, sans frais, à Laval, dans son agglomération et dans le reste de la Mayenne. C'est ma ville : le diagnostic, la restitution de l'audit ou un point de suivi peuvent se tenir chez vous. Entre deux rendez-vous, je travaille dans vos outils, avec les accès que vous me donnez.",
     },
@@ -169,16 +194,16 @@ const data: OffreData = {
       a: "Par les pages qui décrivent ce que vous faites : un procédé, un produit, un marché par page, avec capacités, délais et zones livrées. C'est ce qu'un acheteur vérifie, et ce qu'une IA reprend quand on lui demande un fournisseur. L'audit SEO et GEO à 790 € dit quelles pages manquent et lesquelles Google ne trouve pas.",
     },
     {
-      q: 'Faites-vous aussi le GEO à Laval ?',
-      a: "Oui. Le GEO consiste à être cité dans les réponses de ChatGPT, Perplexity, Gemini ou des AI Overviews de Google. Je pose aux IA les questions de vos clients, je relève qui est cité et pourquoi, puis je vous dis quoi changer. Ce travail fait partie de l'audit SEO et GEO à 790 € et du relevé de visibilité à 190 €.",
-    },
-    {
       q: 'Travaillez-vous avec notre agence web à Laval ?',
       a: "Oui. Une agence web conçoit et fait évoluer votre site ; je regarde ce qu'il donne sur Google et dans les IA. Je remets à votre agence des recommandations écrites, classées par priorité, prêtes à appliquer. Avant une refonte, j'interviens en amont sur la structure des pages et les redirections, pour que le nouveau site garde ce que l'ancien avait gagné.",
     },
     {
       q: 'Combien de temps avant de voir des résultats ?',
       a: "Cela dépend de l'action. Google indique qu'une modification peut agir en quelques heures ou en plusieurs mois, et conseille d'attendre quelques semaines avant de juger un changement. La notoriété locale, faite d'avis et de mentions, se construit sur des mois. Je vous conseille 3 mois de suivi pour juger des premiers effets, sans vous y obliger.",
+    },
+    {
+      q: 'Faites-vous aussi le GEO à Laval ?',
+      a: "Oui. Le GEO consiste à être cité dans les réponses de ChatGPT, Perplexity, Gemini ou des AI Overviews de Google. Je pose aux IA les questions de vos clients, je relève qui est cité et pourquoi, puis je vous dis quoi changer. Ce travail fait partie de l'audit SEO et GEO à 790 € et du relevé de visibilité à 190 €.",
     },
   ],
   liens: [

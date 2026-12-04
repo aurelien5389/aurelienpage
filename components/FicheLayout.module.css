@@ -391,6 +391,15 @@
 }
 
 /* Étiquette de lieu ou de famille, au-dessus du H1 */
+.offreSousTitre {
+  margin: -0.5rem 0 1rem;
+  font-family: var(--font-space-grotesk), sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--color-encre);
+}
+
 .offreEtiquette {
   display: inline-block;
   margin: 0 0 1rem;

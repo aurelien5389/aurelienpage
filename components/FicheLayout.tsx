@@ -456,6 +456,8 @@ export interface OffreData {
   /** Bulle « Je veux… » au-dessus du H1, dans la voix du client */
   accroche?: string
   h1: string
+  /** Sous-titre sous le H1 (facultatif) */
+  sousTitre?: string
   /** Résumé de 40 à 60 mots, prix ferme dans la première phrase */
   resume: string
   sousBouton?: string
@@ -719,6 +721,7 @@ export function OffreLayout({ data }: { data: OffreData }) {
             {data.etiquette && <p className={styles.offreEtiquette}>{data.etiquette}</p>}
             {data.accroche && <p className={styles.offreBulle}>{data.accroche}</p>}
             <h1 className={styles.ficheH1}>{data.h1}</h1>
+            {data.sousTitre && <p className={styles.offreSousTitre}>{data.sousTitre}</p>}
             <p className={styles.ficheResume}>{md(data.resume, 'resume')}</p>
             <div className={styles.ficheActions} data-cta-principal>
               <BoutonDiagnostic />
