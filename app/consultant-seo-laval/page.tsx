@@ -44,7 +44,7 @@ const data: OffreData = {
       titre: 'Mes prestations SEO à Laval',
       liste: [
         "[Audit SEO et GEO](/prestations/consultant-seo-geo), 790 € : analyse technique, contenu, concurrence, plan d'action.",
-        '[Accompagnement SEO mensuel](/accompagnement-seo), dès 390 € par mois : optimisation des pages, suivi des positions et du trafic.',
+        '[Accompagnement SEO mensuel](/accompagnement-seo), dès 390 € par mois : optimisation des pages, mesure des positions et du trafic.',
         '[Rédaction web](/redaction-web) : des contenus écrits pour vos mots-clés et pour vos clients.',
         "[Netlinking](/netlinking-relations-presse) : je choisis les liens et les citations utiles à votre site. L'achat des liens reste à votre charge.",
         '[Google Ads](/consultant-google-ads), dès 290 € par mois de suivi : des demandes qualifiées pendant que le référencement monte.',
@@ -54,7 +54,7 @@ const data: OffreData = {
     sectionPrix({
       titre: 'Combien coûte un consultant SEO à Laval ?',
       chapeau:
-        "L'audit SEO et GEO coûte 790 €, le suivi 390 € ou 790 € par mois, comme à Rennes ou à distance. Mon siège est ici : aucun frais de déplacement en Mayenne.",
+        "L'audit SEO et GEO coûte 790 €, l'accompagnement 390 € ou 790 € par mois, comme à Rennes ou à distance. Mon siège est ici : aucun frais de déplacement en Mayenne.",
       scene: {
         illustration: {
           nom: 'atelier-seo-geo',
@@ -69,13 +69,13 @@ const data: OffreData = {
       type: 'section',
       id: 'pour-qui',
       titre: 'Pour quelles entreprises de Laval ?',
-      chapeau: "Le travail change selon ce que vous vendez, et à qui. Le but reste le même : améliorer votre présence digitale là où vos clients cherchent.",
+      chapeau: "La stratégie change selon ce que vous vendez, et à qui. Le but reste le même : améliorer votre présence digitale là où l'on vous cherche.",
       liste: [
-        '**Vous vendez autour de Laval** (commerce, artisan, cabinet, profession libérale) : la priorité est le référencement local. Fiche Google complète, avis, coordonnées identiques partout, une page par service.',
-        "**Vous vendez loin de la Mayenne** (industrie, sous-traitance, agroalimentaire, numérique) : la priorité est le site. Une page par procédé, par produit ou par marché, avec ce qu'un acheteur vérifie avant d'appeler : capacités, normes, délais, zones livrées.",
+        '**Vous vendez autour de Laval** (commerce, artisan, cabinet, profession libérale) : la stratégie part du référencement local. Fiche Google Business Profile complète, avis, coordonnées identiques partout, une page par service.',
+        "**Vous vendez loin de la Mayenne** (industrie, sous-traitance, agroalimentaire, numérique) : la priorité est le site. Une page par procédé, par produit ou par marché, avec ce qu'un acheteur vérifie avant d'appeler : capacités, normes qualité, délais, zones livrées.",
       ],
       suite: [
-        "Laval accueille aussi Laval Virtual, un salon consacré à la réalité virtuelle et aux technologies immersives ([Laval Virtual](https://www.laval-virtual.com/)). Les entreprises de ce secteur vendent à des clients qui ne les connaissent pas : ils commencent par chercher, sur Google puis auprès d'une IA.",
+        "Laval accueille aussi Laval Virtual, un salon consacré à la réalité virtuelle et aux technologies immersives ([Laval Virtual](https://www.laval-virtual.com/)). Les acteurs de ce secteur vendent à des acheteurs qui ne les connaissent pas : ils commencent par chercher, sur Google puis auprès d'une IA.",
       ],
     },
     {
@@ -83,14 +83,14 @@ const data: OffreData = {
       id: 'exemples',
       titre: 'Quelles recherches de vos clients lavallois ?',
       paragraphes: [
-        'Vos clients ne tapent pas « référencement ». Ils tapent un besoin et une ville, ou posent une question entière à une IA. Voici le type de recherches que je relève pour une entreprise lavalloise :',
+        'Vos clients ne tapent pas « référencement ». Leurs mots-clés associent un besoin et une ville, ou ils posent une question entière à une IA. Voici le type de recherches que je relève pour une entreprise lavalloise :',
       ],
       liste: [
         '« plombier Laval », « expert-comptable Changé », « menuisier près de Saint-Berthevin » sur Google ;',
         "« Quel sous-traitant en usinage dans l'Ouest de la France ? » posée à ChatGPT ;",
         '« Quel avocat à Laval pour un litige commercial ? » posée à Perplexity ou dans les AI Overviews de Google.',
       ],
-      suite: ['Ces questions servent d\'illustration ; elles ne viennent pas de clients. La liste de votre activité se construit avec vous pendant le diagnostic.'],
+      suite: ['Ces questions servent d\'illustration ; elles ne sont pas tirées d\'un projet réel. La liste des mots-clés de votre activité se construit avec vous pendant le diagnostic.'],
     },
     {
       type: 'section',
@@ -102,10 +102,10 @@ const data: OffreData = {
       liste: [
         `**Vérifier que les IA peuvent lire votre site.** OpenAI précise qu'un site qui bloque son robot OAI-SearchBot n'apparaît pas dans les réponses de recherche de ChatGPT ([OpenAI](${SRC.openai.href})). Un pare-feu ou un fichier robots.txt mal réglé suffit à vous rendre invisible.`,
         '**Rendre vos pages faciles à citer.** Une IA reprend un passage : une réponse claire, un prix, un délai, une zone desservie. Les pages qui répondent aux questions de vos clients, avec un auteur et des sources, sont plus faciles à reprendre.',
-        '**Mesurer.** Je pose chaque mois les questions de vos clients aux IA et je note qui est cité. C\'est la [part de voix dans les IA](/reponses/part-de-voix-dans-les-ia).',
+        '**Mesurer.** Chaque mois, je pose les mêmes questions aux IA et je note dans les résultats qui est cité. C\'est la [part de voix dans les IA](/reponses/part-de-voix-dans-les-ia).',
       ],
       suite: [
-        'Je ne vends pas de GEO à part : une IA cite des pages que les moteurs ont déjà trouvées. Le GEO fait partie de l\'audit SEO et GEO à 790 € et du relevé de visibilité à 190 €. TVA non applicable, article 293 B du CGI.',
+        'Je ne vends pas de GEO à part : il fait partie de la même stratégie, car une IA cite des pages que les moteurs ont déjà trouvées. Le GEO fait partie de l\'audit SEO et GEO à 790 € et du relevé de visibilité à 190 €. TVA non applicable, article 293 B du CGI.',
       ],
     },
     {
@@ -117,42 +117,42 @@ const data: OffreData = {
         colonnes: ['Vous cherchez', 'Ce que fait ce prestataire', 'Quand le choisir'],
         lignes: [
           ['Une agence web à Laval', 'Elle conçoit et développe le site', "Vous n'avez pas de site, ou il faut le refaire"],
-          ['Une agence SEO', 'Elle réunit référenceurs, rédacteurs et développeurs', 'Vous avez beaucoup de pages à produire'],
+          ['Une agence SEO', 'Elle réunit des experts : référenceurs, rédacteurs et développeurs', 'Votre projet demande beaucoup de pages à produire'],
           ['Un consultant SEO', 'Il audite, recommande, suit les résultats, et travaille avec votre agence web ou votre développeur', 'Vous avez un site, et il ne vous amène pas de demandes'],
         ],
       },
       suite: [
-        'Je travaille seul, et je le dis. Si vous avez déjà une agence web en Mayenne, je travaille avec elle : je lui remets des recommandations prêtes à appliquer, classées par priorité. La méthode pour comparer : [Consultant SEO ou agence : comment choisir ?](/pourquoi-consultant-seo)',
+        'Je travaille seul, et je le dis. Si vous avez déjà une agence web en Mayenne, je travaille avec elle : je lui remets une stratégie et des recommandations prêtes à appliquer, classées par priorité. La méthode pour comparer : [Consultant SEO ou agence : comment choisir ?](/pourquoi-consultant-seo)',
       ],
     },
     { type: 'bandeau', texte: 'Vous voulez savoir ce que Google et les IA disent de votre entreprise lavalloise ? 30 minutes suffisent pour le voir.' },
     sectionResultats(
-      `Sur une recherche locale, par exemple un métier suivi de « Laval », ${GBP_CRITERES}. Pour une entreprise qui vend en Mayenne, la fiche Google compte donc autant que le site. Pour une entreprise qui vend dans toute la France, c'est le site qui compte d'abord.`,
+      `Sur une recherche locale, par exemple un métier et le mot « Laval », ${GBP_CRITERES}. Pour une entreprise basée en Mayenne qui vend sur place, la fiche Google compte donc autant que le site. Si vous vendez dans toute la France, c'est le site qui apporte d'abord le trafic.`,
     ),
     derouleLieu('Déroulé de la mission à Laval', {
       diagnostic: {
-        texte: 'Dans vos locaux en Mayenne, en visio ou par téléphone. On ouvre votre site et la carte de Google sur vos recherches, puis je vous dis si un relevé ou un audit vous serait utile.',
+        texte: 'Dans vos locaux en Mayenne, en visio ou par téléphone. On fixe vos objectifs, puis on ouvre votre site et la carte de Google sur vos recherches, puis je vous dis si un relevé ou un audit vous serait utile.',
         duree: '30 minutes',
         livrable: '2 ou 3 actions prioritaires',
       },
       audit: {
-        texte: 'Je vérifie que Google et les robots des IA lisent votre site, je relève vos positions sur les recherches lavalloises de vos clients et ce que ChatGPT, Perplexity et Gemini répondent sur votre métier.',
+        texte: 'Je vérifie que Google et les robots des IA lisent votre site, je relève vos positions et votre trafic sur les recherches lavalloises de vos clients et ce que ChatGPT, Perplexity et Gemini répondent sur votre métier.',
         duree: 'délai annoncé au diagnostic, avant tout engagement',
         livrable: 'rapport écrit et relevé des IA',
       },
       restitution: {
-        texte: "Une réunion dans vos locaux en Mayenne, ou en visio. Je présente les actions dans l'ordre où les faire ; vous les appliquez seul, avec votre prestataire web ou avec moi.",
+        texte: "Une réunion dans vos locaux en Mayenne, ou en visio. Je présente la stratégie et les actions dans l'ordre où les faire ; vous les appliquez seul, avec votre prestataire web ou avec moi.",
         duree: 'une réunion',
         livrable: "plan d'action classé par effet et par effort",
       },
       suivi: {
-        texte: 'Fiche Google tenue à jour, une page de service par mois, contrôle technique, positions et citations dans les IA relevées chaque mois. Les deux niveaux : [accompagnement SEO mensuel](/accompagnement-seo).',
+        texte: 'Fiche Google tenue à jour, une page de service par mois, contrôle technique, positions, trafic et citations dans les IA relevés chaque mois. Les deux niveaux : [accompagnement SEO mensuel](/accompagnement-seo).',
         duree: "chaque mois, préavis d'un mois",
         livrable: 'compte rendu écrit, rendez-vous sur place ou appel',
       },
     }),
     quiRepond(
-      "Aurélien Page, consultant SEO depuis 2020, ancien journaliste web. Mon siège est à Laval, et je travaille aussi depuis Rennes. Pour mesurer les citations dans les IA, j'utilise Balise, un outil que j'ai construit.",
+      "Aurélien Page, consultant SEO depuis 2020, ancien journaliste web. Mon siège est à Laval, et je travaille aussi depuis Rennes. Pour mesurer les résultats dans les IA, j'utilise Balise, un outil que j'ai construit, et je croise ses relevés avec les données de votre Search Console.",
     ),
     // Bloc « Preuves » masqué tant qu'aucune preuve n'existe.
     // À fournir : avis Google de la fiche Google Business Profile, deux ou trois avis nommés.
