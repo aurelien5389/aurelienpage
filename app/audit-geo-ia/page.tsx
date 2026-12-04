@@ -18,7 +18,7 @@ import styles from './page.module.css'
 // /prestations/consultant-seo-geo, /prestations/audit-geo et /consultant-seo-a-distance.
 
 const PATH = '/audit-geo-ia'
-const TITLE = 'Audit GEO : les IA citent-elles votre entreprise ?'
+const TITLE = 'Consultant SEO et GEO : audit de visibilité dans les IA'
 const DESCRIPTION =
   'Consultant SEO et GEO : je pose les questions de vos clients à ChatGPT, Perplexity et Gemini et je relève qui est cité à votre place. Relevé 190 €, audit 790 €.'
 
