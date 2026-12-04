@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import Image from 'next/image'
 import { isNoindex } from '@/lib/indexation'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
@@ -430,6 +431,10 @@ export interface OffreQuiRepond {
   texte: string
   /** Titre de l'encart (par défaut « Qui répond ? ») */
   titre?: string
+  /** Affiche le portrait dessiné d'Aurélien à côté du texte */
+  photo?: boolean
+  /** Ligne de référence sous le texte (facultative) */
+  mention?: { texte: string }
 }
 
 export type OffreBloc = OffreSection | OffreDeroule | OffreBandeau | OffreQuiRepond
@@ -774,7 +779,15 @@ export function OffreLayout({ data }: { data: OffreData }) {
                 return (
                   <aside key={`qui-${i}`} aria-labelledby="qui-repond" className={styles.offreQui}>
                     <h2 id="qui-repond" className={styles.offreQuiTitre}>{b.titre ?? 'Qui répond ?'}</h2>
-                    <p className={styles.fichePara}>{md(b.texte, 'qui')}</p>
+                    <div className={b.photo ? styles.offreQuiCorps : undefined}>
+                      {b.photo && (
+                        <Image src="/aurelien-illustre.jpg" alt="Portrait dessiné d'Aurélien Page" width={72} height={72} className={styles.offreQuiPhoto} />
+                      )}
+                      <p className={styles.fichePara}>{md(b.texte, 'qui')}</p>
+                    </div>
+                    {b.mention && (
+                      <p className={styles.offreQuiMention}>{insecables(b.mention.texte)}</p>
+                    )}
                     <Link href="/a-propos" className="lien-fleche">
                       Mon parcours <Icon name="arrow" size={18} />
                     </Link>

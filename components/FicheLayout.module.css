@@ -849,6 +849,23 @@
   color: var(--color-encre);
 }
 
+.offreQuiCorps {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.offreQuiPhoto {
+  flex-shrink: 0;
+  border-radius: 50%;
+}
+
+.offreQuiMention {
+  margin: 1rem 0;
+  font-size: 0.9375rem;
+  color: var(--color-encre-2);
+}
+
 /* Bandeau final : fond encre */
 .final {
   padding: 3rem 1rem;
