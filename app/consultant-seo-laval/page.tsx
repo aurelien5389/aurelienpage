@@ -210,6 +210,7 @@ const data: OffreData = {
     { href: '/prestations/consultant-seo-geo', label: "Audit SEO et GEO : ce qu'il contient" },
     { href: '/formation-seo', label: 'Formation SEO et GEO dans vos locaux' },
     { href: '/consultant-seo-rennes', label: 'Consultant SEO à Rennes' },
+    { href: '/reponses/combien-coute-un-consultant-seo-a-laval', label: 'Combien coûte un consultant SEO à Laval ?' },
   ],
   renvoi: RENVOI_ADS,
   lieu: { ville: 'Laval', departement: 'Mayenne' },

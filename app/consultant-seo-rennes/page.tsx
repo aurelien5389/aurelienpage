@@ -285,6 +285,7 @@ const data: OffreData = {
     { href: '/accompagnement-seo', label: 'Accompagnement SEO mensuel : dès 390 € par mois' },
     { href: '/reponses/combien-coute-un-audit-seo', label: 'Combien coûte un audit SEO ?' },
     { href: '/consultant-geo-rennes', label: 'Consultant GEO à Rennes : être cité par ChatGPT et les IA' },
+    { href: '/reponses/comment-choisir-un-consultant-seo-a-rennes', label: 'Comment choisir un consultant SEO à Rennes ?' },
   ],
   renvoi: 'Besoin de demandes plus vite ? La publicité Google Ads a sa page : [consultant Google Ads](/consultant-google-ads).',
   lieu: { ville: 'Rennes', departement: 'Ille-et-Vilaine' },

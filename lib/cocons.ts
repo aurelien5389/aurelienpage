@@ -137,6 +137,8 @@ export const COCONS: Cocon[] = [
     pages: [
       { href: '/reponses/combien-coute-un-audit-seo', label: 'Combien coûte un audit SEO ?' },
       { href: '/reponses/combien-coute-un-suivi-seo', label: 'Combien coûte un suivi SEO mensuel ?' },
+      { href: '/reponses/combien-coute-un-consultant-seo-a-laval', label: 'Combien coûte un consultant SEO à Laval ?' },
+      { href: '/reponses/comment-choisir-un-consultant-seo-a-rennes', label: 'Comment choisir un consultant SEO à Rennes ?' },
       { href: '/pourquoi-consultant-seo', label: 'Consultant SEO ou agence : comment choisir ?' },
       { href: '/consultant-seo-freelance', label: 'Consultant SEO freelance : prix et déroulé' },
     ],

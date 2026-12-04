@@ -18,6 +18,8 @@ import aiTrafic from './ai-overviews-baisse-de-trafic'
 import budgetAds from './budget-minimum-google-ads'
 import nombreMots from './combien-de-mots-article-seo'
 import coutAudit from './combien-coute-un-audit-seo'
+import coutLaval from './combien-coute-un-consultant-seo-a-laval'
+import choisirRennes from './comment-choisir-un-consultant-seo-a-rennes'
 import etreCite from './comment-etre-cite-par-chatgpt-et-perplexity'
 import etreCiteClaude from './comment-etre-cite-par-claude'
 import traficIaGa4 from './trafic-ia-google-analytics-4'
@@ -33,8 +35,10 @@ export const REPONSES: Reponse[] = [
   quEstCeQueLeGeo,
   differenceSeoGeo,
   referencementLocal,
+  choisirRennes,
   differenceAuditSeoAuditGeo,
   coutAudit,
+  coutLaval,
   coutSuivi,
   coutAuditGeo,
   coutBacklink,
