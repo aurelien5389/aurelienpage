@@ -46,7 +46,7 @@ const data: OffreData = {
         "[Audit SEO et GEO](/prestations/consultant-seo-geo), 790 € : analyse technique, contenu, concurrence, plan d'action.",
         '[Accompagnement SEO mensuel](/accompagnement-seo), dès 390 € par mois : optimisation des pages, mesure des positions et du trafic.',
         '[Rédaction web](/redaction-web) : des contenus écrits pour vos mots-clés et pour vos clients.',
-        "[Netlinking](/netlinking-relations-presse) : je choisis les liens et les citations utiles à votre site. L'achat des liens reste à votre charge.",
+        "[Netlinking](/netlinking-relations-presse) : j'analyse votre profil de liens, puis je choisis les liens et les citations utiles à votre site. L'achat des liens reste à votre charge.",
         '[Google Ads](/consultant-google-ads), dès 290 € par mois de suivi : des demandes qualifiées pendant que le référencement monte.',
         '[Formation SEO et GEO](/formation-seo), 890 € la journée : votre équipe apprend à tenir le site elle-même.',
       ],
@@ -152,7 +152,7 @@ const data: OffreData = {
       },
     }),
     quiRepond(
-      "Aurélien Page, consultant SEO depuis 2020, ancien journaliste web. Mon siège est à Laval, et je travaille aussi depuis Rennes. Pour mesurer les résultats dans les IA, j'utilise Balise, un outil que j'ai construit, et je croise ses relevés avec les données de votre Search Console.",
+      "Aurélien Page, consultant expert en SEO depuis 2020, ancien journaliste web. Mon siège est à Laval, et je travaille aussi depuis Rennes. Pour mesurer les résultats dans les IA, j'utilise Balise, un outil que j'ai construit, et je croise ses relevés avec les données de votre Search Console.",
     ),
     // Bloc « Preuves » masqué tant qu'aucune preuve n'existe.
     // À fournir : avis Google de la fiche Google Business Profile, deux ou trois avis nommés.
