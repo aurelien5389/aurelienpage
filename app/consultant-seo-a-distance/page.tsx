@@ -80,7 +80,7 @@ const data: OffreData = {
           ],
           [
             'À distance',
-            'Paris, Lyon, Lille, Toulouse, [Consultant SEO à Bordeaux](/consultant-seo-bordeaux), Strasbourg, Marseille, Nice, Montpellier, Caen, et partout en France',
+            'Paris, Lyon, Lille, Toulouse, Bordeaux, Strasbourg, Marseille, Nice, Montpellier, Caen, et partout en France',
             'Visio, documents partagés, accès à vos outils ; déplacement ponctuel possible, frais en plus, au réel',
           ],
         ],
@@ -154,7 +154,6 @@ const data: OffreData = {
   ],
   liens: [
     { href: '/consultant-seo-freelance', label: 'Consultant SEO freelance' },
-    { href: '/consultant-seo-bordeaux', label: 'Consultant SEO à Bordeaux, à distance' },
     { href: '/accompagnement-seo', label: 'Accompagnement SEO mensuel' },
   ],
   renvoi: RENVOI_ADS,

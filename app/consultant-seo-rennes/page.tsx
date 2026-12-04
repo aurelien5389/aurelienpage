@@ -229,7 +229,7 @@ const data: OffreData = {
         "Je me déplace sans frais dans Rennes Métropole et dans toute l'Ille-et-Vilaine. Plus loin, à distance ou sur place avec frais de déplacement au réel, annoncés avant le rendez-vous.",
       liste: [
         '**Rennes Métropole** : Cesson-Sévigné, Saint-Grégoire, Bruz, Chantepie, Pacé, Saint-Jacques-de-la-Lande. Rendez-vous dans vos locaux, sans frais.',
-        '**Vitré** : sur la route entre Rennes et Laval, sans frais. Les entreprises vitréennes ont la même question que les rennaises : sortir sur « métier + Vitré » et dans les réponses des IA. Voir [consultant SEO à Vitré](/consultant-seo-vitre).',
+        '**Vitré** : sur la route entre Rennes et Laval, sans frais. Voyez la page [consultant SEO à Vitré](/consultant-seo-vitre).',
         "**Fougères** : dans le nord de l'Ille-et-Vilaine, sans frais. Restitution sur place, suivi à distance. Voir [consultant SEO à Fougères](/consultant-seo-fougeres).",
         '**Nantes** : à distance, ou sur place avec frais de déplacement. Même offre, mêmes prix.',
         '**Saint-Nazaire et La Baule** : à distance, avec un rendez-vous sur place quand il est utile, frais de déplacement en plus.',

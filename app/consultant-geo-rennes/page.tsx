@@ -1,4 +1,4 @@
-import { OffreLayout, type OffreData } from '@/components/FicheLayout'
+import { OffreLayout, type OffreData, type OffreSection } from '@/components/FicheLayout'
 import { getContentDates } from '@/lib/content-dates'
 import { SRC } from '@/lib/fiche-commun'
 import { rennesNode } from '@/lib/schema'
@@ -17,6 +17,24 @@ export const metadata = lieuMetadata(
   'Consultant GEO à Rennes, plutôt qu\'une agence GEO : je relève ce que ChatGPT, Perplexity et Gemini disent de vous, puis je vous dis quoi changer.',
 )
 
+// Exemple de relevé Balise anonymisé : à fournir par Aurélien. Tant qu'il manque (RELEVE_FOURNI à false),
+// la section ne s'affiche qu'en développement, avec son repère, jamais en production.
+const RELEVE_FOURNI = false
+const SECTION_RELEVE: OffreSection[] =
+  RELEVE_FOURNI || process.env.NODE_ENV !== 'production'
+    ? [
+        {
+          type: 'section',
+          id: 'exemple-releve',
+          titre: 'À quoi ressemble un relevé de visibilité dans les IA ?',
+          paragraphes: [
+            "Le relevé est fait avec Balise, l'outil que j'ai construit. Il tient en un tableau : 10 questions de vos clients, posées à 3 IA, et pour chaque réponse les entreprises et les sites cités. L'exemple ci-dessous est anonymisé.",
+            '[À COMPLÉTER : relevé anonymisé]',
+          ],
+        },
+      ]
+    : []
+
 const data: OffreData = {
   path: PATH,
   parent: LIEU_PARENT,
@@ -24,7 +42,7 @@ const data: OffreData = {
   etiquette: 'Rennes · Ille-et-Vilaine · être cité par les IA',
   h1: 'Consultant GEO à Rennes',
   resume:
-    "Consultant GEO à Rennes, je relève ce que ChatGPT, Perplexity, Gemini et Google répondent aux questions de vos clients pour 190 €, puis je vous dis quoi changer pour y être cité. L'audit SEO et GEO complet coûte 790 €. Rendez-vous à Rennes sans frais. Premier échange : un diagnostic offert de 30 minutes.",
+    "Vous cherchez une agence GEO à Rennes ? Je fais ce travail seul, en direct avec vous, à prix affiché. Consultant GEO à Rennes, je relève ce que ChatGPT, Perplexity, Gemini et Google répondent aux questions de vos clients pour 190 €, puis je vous dis quoi changer pour y être cité. L'audit SEO et GEO complet coûte 790 €. Rendez-vous à Rennes sans frais. Premier échange : un diagnostic offert de 30 minutes.",
   secondaire: LIEU_ECRIRE,
   presence:
     'Présent à Rennes, siège à Laval (Mayenne). Rendez-vous dans vos locaux à Rennes et en Ille-et-Vilaine, sans frais de déplacement.',
@@ -96,12 +114,13 @@ const data: OffreData = {
         'Le détail du volet mesure : [audit GEO](/prestations/audit-geo). La liste de contrôle : [checklist GEO en 25 points](/ressources/checklist-geo).',
       ],
     },
+    ...SECTION_RELEVE,
     {
       type: 'section',
       id: 'consultant-ou-agence',
       titre: 'Consultant GEO ou agence GEO à Rennes ?',
       chapeau:
-        'Vous cherchez une agence GEO à Rennes ? Je travaille seul, et je le dis. Des agences ajoutent le GEO à leur offre ; le choix se fait sur les mêmes critères que pour le SEO.',
+        'Une agence GEO à Rennes ou un consultant : je travaille seul, et je le dis. Des agences ajoutent le GEO à leur offre ; le choix se fait sur les mêmes critères que pour le SEO.',
       tableau: {
         colonnes: ['', 'Consultant GEO', 'Agence GEO'],
         lignes: [

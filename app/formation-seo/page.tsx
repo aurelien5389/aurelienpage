@@ -98,6 +98,21 @@ const ateliers: OffreSection[] = [
   },
 ]
 
+// Prochaines dates : à remplir par Aurélien (format libre, ex. « Jeudi 14 janvier 2027, à Rennes »).
+// Tant que la liste est vide, le bloc ne s'affiche qu'en développement, avec un repère, jamais en production.
+const PROCHAINES_DATES: string[] = []
+const BLOC_DATES: OffreSection[] =
+  PROCHAINES_DATES.length > 0 || process.env.NODE_ENV !== 'production'
+    ? [
+        {
+          type: 'section',
+          id: 'prochaines-dates',
+          titre: 'Prochaines dates',
+          liste: PROCHAINES_DATES.length > 0 ? PROCHAINES_DATES : ['[À COMPLÉTER : deux ou trois dates]'],
+        },
+      ]
+    : []
+
 const data: OffreData = {
   path: PATH,
   parent: { name: 'Offres', path: '/prestations' },
@@ -119,6 +134,7 @@ const data: OffreData = {
     releve: false,
   },
   blocs: [
+    ...BLOC_DATES,
     {
       type: 'section',
       id: 'prix',

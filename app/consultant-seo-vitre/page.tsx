@@ -24,7 +24,7 @@ const data: OffreData = {
   etiquette: 'Vitré · Ille-et-Vilaine · entre mes deux bases, sans frais',
   h1: 'Consultant SEO et GEO à Vitré',
   resume:
-    "Consultant SEO à Vitré, je réalise l'audit SEO et GEO de votre site pour 790 €, puis un suivi à 390 € ou 790 € par mois si vous le souhaitez. Le but : qu'un acheteur ou un candidat vous trouve sur Google et dans les réponses des IA. Premier échange : un diagnostic offert de 30 minutes.",
+    "Le bassin de Vitré, en Ille-et-Vilaine, fait partie des cinq zones d'emploi bretonnes spécialisées dans l'industrie, selon l'[INSEE](https://www.insee.fr/fr/statistiques/4656783). Consultant SEO à Vitré, je réalise l'audit SEO et GEO de votre site pour 790 €, puis un suivi à 390 € ou 790 € par mois si vous le souhaitez. Le but : qu'un acheteur trouve vos savoir-faire et qu'un candidat trouve vos postes, sur Google et dans les réponses des IA. Premier échange : un diagnostic offert de 30 minutes.",
   secondaire: LIEU_ECRIRE,
   presence:
     'Vitré est entre Rennes et Laval, mes deux bases. Rendez-vous dans vos locaux à Vitré et dans Vitré Communauté, sans frais de déplacement.',
@@ -44,12 +44,12 @@ const data: OffreData = {
       id: 'pour-qui',
       titre: 'Pour quelles entreprises de Vitré ?',
       chapeau:
-        "L'INSEE classe la zone d'emploi de Vitré parmi les cinq zones bretonnes spécialisées dans l'industrie, où l'agroalimentaire tient une grande place ([INSEE](https://www.insee.fr/fr/statistiques/4656783)).",
+        "Entre Rennes et Laval, Vitré réunit des sites industriels, des sous-traitants et des commerces. Leurs clients ne cherchent pas de la même façon. Dans la zone d'emploi, l'agroalimentaire tient une grande place dans l'industrie ([INSEE](https://www.insee.fr/fr/statistiques/4656783)).",
       liste: [
-        "**PME industrielles et sous-traitants**, qu'un acheteur cherche par procédé ou par capacité.",
-        '**Entreprises agroalimentaires**, qui vendent à des marques ou à la grande distribution loin de Vitré.',
-        '**Entreprises qui recrutent**, et dont le site doit aussi convaincre un candidat.',
-        "**Commerces et artisans de Vitré**, que l'on cherche sur la carte de Google.",
+        "**PME industrielles et sous-traitants** : un acheteur, souvent loin de Vitré, vous cherche par procédé, par matière ou par capacité. Il lui faut une page par savoir-faire.",
+        '**Entreprises agroalimentaires** : vos clients sont des marques ou la grande distribution. Ils vérifient vos certifications et vos capacités avant d\'appeler.',
+        '**Employeurs du bassin de Vitré** : votre site doit aussi convaincre un candidat qui compare plusieurs entreprises de la zone.',
+        "**Commerces et artisans de Vitré et de Vitré Communauté** : on vous cherche sur la carte de Google, avec le nom de la ville.",
       ],
     },
     {
@@ -81,7 +81,7 @@ const data: OffreData = {
       id: 'consultant-ou-agence',
       titre: 'Consultant SEO ou agence pour une PME de Vitré ?',
       paragraphes: [
-        'Une agence de communication ou une agence web peut refaire votre site et vos supports. Un consultant SEO vérifie ce que ce site donne sur Google et dans les IA, et dit quelles pages manquent. Je travaille seul, avec votre direction, votre service commercial ou RH et la personne qui tient le site. Si une agence gère déjà votre site, je lui remets des recommandations prêtes à appliquer. Pour aller plus loin : [Consultant SEO ou agence : comment choisir ?](/pourquoi-consultant-seo)',
+        'Une PME industrielle a parfois déjà une agence de communication pour ses plaquettes, ses salons et son site vitrine. Ce travail reste utile. Mon rôle est différent : je vérifie ce que votre site donne sur Google et dans les IA, page par page, et je dis lesquelles manquent pour vos acheteurs et pour vos candidats. Je travaille seul, avec votre direction, votre service commercial ou RH et la personne qui tient le site. Si une agence gère déjà votre site, je lui remets des recommandations prêtes à appliquer. Pour aller plus loin : [Consultant SEO ou agence : comment choisir ?](/pourquoi-consultant-seo)',
       ],
     },
     { type: 'bandeau', texte: 'Que répond une IA quand on lui demande une entreprise de votre secteur près de Vitré ? 30 minutes pour le vérifier.' },
