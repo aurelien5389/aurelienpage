@@ -124,6 +124,14 @@
   color: var(--color-encre);
 }
 
+.accroche {
+  margin: -0.5rem 0 1rem;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--color-encre);
+}
+
 .resume {
   margin: 0 0 1.75rem;
   max-width: 38rem;
@@ -420,6 +428,27 @@
 }
 
 /* ---------- Grands écrans ---------- */
+/* Mobile : héro plus compact pour garder le bouton principal visible sans défiler malgré l'accroche */
+@media (max-width: 899px) {
+  .hero {
+    padding-top: 1.5rem;
+  }
+  .surtitre {
+    margin-bottom: 0.5rem;
+  }
+  .h1 {
+    font-size: 1.75rem;
+    margin-bottom: 1rem;
+  }
+  .accroche {
+    font-size: 17px;
+  }
+  .resume {
+    font-size: 17px;
+    margin-bottom: 1.25rem;
+  }
+}
+
 @media (min-width: 900px) {
   .hero {
     padding: 4rem 2rem 5rem;

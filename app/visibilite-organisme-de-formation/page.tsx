@@ -166,7 +166,7 @@ export default function Page() {
         </div>
       </header>
 
-      <main id="contenu" className={styles.main}>
+      <main id="contenu" className={styles.main} data-bandeau-bas>
         {/* 1. Promesse */}
         <section className={styles.hero} aria-labelledby="titre">
           <div className={styles.heroInner}>

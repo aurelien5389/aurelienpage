@@ -20,7 +20,7 @@ import styles from './page.module.css'
 const PATH = '/audit-geo-ia'
 const TITLE = 'Audit GEO : les IA citent-elles votre entreprise ?'
 const DESCRIPTION =
-  'Je pose les questions de vos clients à ChatGPT, Perplexity et Gemini, je relève qui est cité à votre place et ce qu’il faut corriger. Relevé 190 €, audit 790 €.'
+  'Consultant SEO et GEO : je pose les questions de vos clients à ChatGPT, Perplexity et Gemini et je relève qui est cité à votre place. Relevé 190 €, audit 790 €.'
 
 export const metadata: Metadata = {
   title: seoTitle(TITLE),
@@ -135,7 +135,7 @@ export default function Page() {
         </div>
       </header>
 
-      <main id="contenu" className={styles.main}>
+      <main id="contenu" className={styles.main} data-bandeau-bas>
         {/* 1. Promesse */}
         <section className={styles.hero} aria-labelledby="titre">
           <div className={styles.heroInner}>
@@ -144,6 +144,7 @@ export default function Page() {
               <h1 id="titre" className={styles.h1}>
                 Audit GEO : ChatGPT, Perplexity et Gemini citent-ils votre entreprise ?
               </h1>
+              <p className={styles.accroche}>Consultant SEO et GEO indépendant, basé entre Rennes et Laval</p>
               <p className={styles.resume}>
                 Je pose les questions de vos clients aux IA. Je relève qui elles citent à votre place. Puis je
                 vous dis quoi corriger d’abord. <strong>Relevé à 190 €, audit SEO et GEO à 790 €</strong>, prix
