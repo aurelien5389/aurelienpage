@@ -37,7 +37,7 @@ Pensez aux questions qui précèdent un achat chez vous : « quel prestataire po
 
 ### Ce que cela demande
 
-Peu de chose de plus que le SEO, si les fondations sont en place. Google indique qu'il n'y a pas d'exigence supplémentaire pour ses fonctionnalités IA ([Google Search Central](${S.googleIa.href})). Le travail propre au GEO tient en trois points : ouvrir le site aux robots des IA, écrire des réponses directes et sourcées, mesurer les citations. Ce que j'observe sur les sites que je gère : quand un robot d'IA est bloqué, c'est plus souvent par le pare-feu de l'hébergeur que par le robots.txt.
+Peu de chose de plus que le SEO, si les fondations sont en place. Google indique qu'il n'y a pas d'exigence supplémentaire pour ses fonctionnalités IA ([Google Search Central](${S.googleIa.href})). Le travail propre au GEO tient en trois points : ouvrir le site aux robots des IA, écrire des réponses directes et sourcées, mesurer les citations.
 
 ### Les trois premières vérifications
 

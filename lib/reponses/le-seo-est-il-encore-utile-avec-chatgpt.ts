@@ -15,7 +15,7 @@ const r: Reponse = {
       h2: "Sur quoi ChatGPT s'appuie-t-il pour répondre ?",
       corps: `Sur une **recherche web**, quand la question le demande. OpenAI explique que ChatGPT peut chercher sur le web pour répondre, réécrire la question en plusieurs requêtes et faire appel à des fournisseurs de recherche tiers ([Aide OpenAI](${S.openaiSearch.href})). La réponse affiche alors ses sources.
 
-Pour figurer parmi ces sources, votre site doit d'abord être lisible par le robot de recherche d'OpenAI. Un site qui bloque **OAI-SearchBot** n'apparaît pas dans les réponses de recherche de ChatGPT ([OpenAI](${S.openai.href})). Claude fonctionne de la même façon avec **Claude-SearchBot** ([Anthropic](${S.anthropic.href})).
+Pour figurer parmi ces sources, votre site doit d'abord être lisible par le robot de recherche d'OpenAI. OpenAI indique qu'un site qui bloque **OAI-SearchBot** n'apparaît pas dans les réponses de recherche de ChatGPT, mais peut encore y figurer sous forme de simple lien de navigation ([OpenAI](${S.openai.href})). Claude fonctionne de la même façon avec **Claude-SearchBot** ([Anthropic](${S.anthropic.href})).
 
 OpenAI ne publie pas la liste complète de ses fournisseurs de recherche. Le point commun reste le même : une page doit être trouvée par un moteur avant d'être citée. C'est le travail du SEO.`,
     },
@@ -37,7 +37,7 @@ L'IA reprend un passage, pas une page entière. Placez la réponse à la questio
 
 ### Des sources, un auteur, des données à jour
 
-Une équipe de chercheurs a testé l'effet de modifications de contenu sur la visibilité dans les réponses de moteurs génératifs. Sur leur banc d'essai, la visibilité a augmenté jusqu'à 40 %, avec des écarts selon les domaines ([Aggarwal et al., KDD 2024](${S.arxivGeoKdd.href})). C'est un résultat de laboratoire, pas une garantie. Ce que j'observe sur les sites que je gère : les pages citées sourcent leurs chiffres, montrent qui les a écrites et indiquent leur date de mise à jour.
+Une équipe de chercheurs a testé l'effet de modifications de contenu sur la visibilité dans les réponses de moteurs génératifs. Les modifications les plus efficaces ont augmenté cette visibilité jusqu'à 40 %, avec des écarts selon les domaines ([Aggarwal et al., KDD 2024](${S.arxivGeoKdd.href})). C'est un résultat de laboratoire, pas une garantie.
 
 ### Une mesure en plus : les citations dans les IA
 
