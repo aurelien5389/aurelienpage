@@ -1,12 +1,12 @@
 ---
 slug: "/blog/entreprise-locale-recommandee-par-ia"
-title: "Être trouvé sur Google Maps et cité par les IA"
+title: "AI Overviews et Google Maps : être cité en local"
 meta-description: "Fiche Google Business Profile, pages par ville, avis, annuaires et presse locale : ce qui fait qu'une entreprise est recommandée par ChatGPT, Perplexity et les AI Overviews dans sa ville."
 ---
 
-# Comment être trouvé sur Google Maps et cité par les IA ?
+# Comment être cité dans les AI Overviews de Google pour une recherche locale ?
 
-> **En bref :** pour être recommandée par les IA dans sa ville, une entreprise doit être trouvable là où elles cherchent. Concrètement : une fiche Google Business Profile complète et exacte, avec des avis ; un site qui dit clairement où et pour qui elle travaille ; une présence cohérente dans les annuaires et la presse locale ; et des robots d'IA autorisés sur le site. On vérifie ensuite, question par question, ce que les IA répondent.
+> **En bref :** pour être cité dans les AI Overviews sur une recherche locale, votre page doit être indexée par Google et éligible à un extrait. C'est la condition, sans garantie d'affichage ([Google Search Central](https://developers.google.com/search/docs/appearance/ai-features)). Ce qui aide ensuite : une fiche Google Business Profile complète, un site qui dit où vous travaillez, des mentions dans les annuaires et la presse locale.
 
 Un client potentiel demande à ChatGPT : « Quel expert-comptable choisir à Vannes pour une petite entreprise ? ». La réponse cite trois cabinets, un annuaire professionnel et un article de presse locale. Votre cabinet, installé depuis dix ans, n'apparaît pas. Ce n'est pas une question d'ancienneté : c'est une question de traces sur le web.
 
