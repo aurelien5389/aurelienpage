@@ -35,7 +35,7 @@ const DESCRIPTION =
   "Combien coûte un consultant SEO ? Mes prix fermes, ce que contient chaque offre, et les repères du marché, freelance ou agence, sourcés et datés."
 const NOM_PAGE = 'Combien coûte une prestation SEO ?'
 const RESUME =
-  'Chez moi, une prestation SEO coûte 190 € pour un relevé de visibilité, 790 € pour un audit SEO et GEO, puis 390 € ou 790 € par mois pour un suivi sans engagement. Ce sont des prix fermes, sans TVA à ajouter. Sur le marché, un audit SEO va de 350 € à 6 000 € hors taxes.'
+  'Chez moi, une prestation SEO coûte 190 € pour un relevé de visibilité, 790 € pour un audit SEO et GEO, puis 390 € ou 790 € par mois pour un suivi sans engagement. Ce sont des prix fermes, sans TVA à ajouter. Sur le marché, un audit SEO en agence va de 600 € à 6 000 € hors taxes, selon les tarifs publiés par SeoMix.'
 
 export const metadata: Metadata = {
   title: seoTitle(TITLE),

@@ -39,8 +39,7 @@ Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 
 Voici les tarifs publiés par des consultants et des agences, tels qu'ils les affichent. La plupart facturent la TVA : leurs prix s'entendent hors taxes. Une entreprise qui ne récupère pas la TVA paie 20 % de plus que le prix affiché.
 
 - **Journée de consultant SEO** : 498 € en moyenne pour 8 à 15 ans d'expérience, de 281 € (0 à 2 ans) à 581 € (15 ans et plus), selon le [baromètre des tarifs 2026 de Malt](https://www.malt.fr/t/barometre-tarifs/marketing/consultant-seo), consulté le 9 décembre 2026. Je ne vends pas la journée de conseil ; ma formation coûte 890 € la journée, pour le groupe.
-- **Audit SEO, consultants freelances de Rennes** : de 350 € à 2 500 €, d'après les pages de prix de huit consultants rennais (relevé du 6 novembre 2026). Mon audit : 790 €, audit GEO compris.
-- **Audit SEO, agences** : de 600 € à 6 000 € hors taxes, autour de 2 000 € en moyenne ([SeoMix](https://www.seomix.fr/combien-coute-un-audit-seo/), [SEO Monkey](https://www.seo-monkey.fr/tarif-audit-seo/), relevés le 6 novembre 2026). Mon audit : 790 €.
+- **Audit SEO, agences** : de 600 € à 6 000 € hors taxes chez [SeoMix](https://www.seomix.fr/combien-coute-un-audit-seo/) ; de 800 € à 5 000 € pour une agence, autour de 2 000 € en moyenne en 2026, selon [SEO Monkey](https://www.seo-monkey.fr/tarif-audit-seo/) (pages consultées en décembre 2026). Mon audit : 790 €, audit GEO compris.
 - **Suivi SEO mensuel** : les prix publiés varient selon le volume de travail et la durée d'engagement. Mon suivi : 390 € ou 790 € par mois, sans engagement.
 
 Mon audit à 790 € se place dans le bas des fourchettes, et mon suivi local à 390 € par mois sous les prix relevés à Rennes pour un suivi sans durée minimale. Ces chiffres sont des bornes, pas un prix juste : comparez ce qui est fait, écrit avant de commencer (pages travaillées, recherches suivies, rendez-vous).
@@ -73,10 +72,10 @@ Je travaille au forfait pour le relevé et l'audit, au mois pour le suivi, à la
 ## Questions fréquentes
 
 **Combien coûte un consultant SEO ?**
-Chez moi, un relevé de visibilité coûte 190 €, un audit SEO et GEO 790 €, et le suivi mensuel 390 € ou 790 € par mois, sans engagement. TVA non applicable, article 293 B du CGI. Sur le marché, un consultant SEO facture en moyenne 498 € la journée sur Malt (baromètre des tarifs 2026), et un audit va de 350 € à 6 000 € hors taxes.
+Chez moi, un relevé de visibilité coûte 190 €, un audit SEO et GEO 790 €, et le suivi mensuel 390 € ou 790 € par mois, sans engagement. TVA non applicable, article 293 B du CGI. Sur le marché, un consultant SEO facture en moyenne 498 € la journée sur Malt (baromètre des tarifs 2026), et un audit d'agence va de 600 € à 6 000 € hors taxes chez [SeoMix](https://www.seomix.fr/combien-coute-un-audit-seo/).
 
 **Combien coûte un audit SEO ?**
-Mon audit SEO et GEO coûte 790 €, prix ferme. Il couvre la technique, les contenus, les recherches, la fiche Google et les citations dans les IA, avec un plan d'action classé et une restitution en réunion. Sur le marché, les freelances rennais affichent de 350 € à 2 500 €, et les agences de 600 € à 6 000 € hors taxes.
+Mon audit SEO et GEO coûte 790 €, prix ferme. Il couvre la technique, les contenus, les recherches, la fiche Google et les citations dans les IA, avec un plan d'action classé et une restitution en réunion. Sur le marché, une agence comme [SeoMix](https://www.seomix.fr/combien-coute-un-audit-seo/) affiche de 600 € à 6 000 € hors taxes.
 
 **Combien coûte un accompagnement SEO mensuel ?**
 Mon suivi coûte 390 € par mois pour un site vitrine local, et 790 € par mois pour un site plus grand ou un marché plus disputé. Les deux sont sans engagement, avec un préavis d'un mois.
