@@ -40,3 +40,6 @@ prospection/
 
 # refonte 2027 : livrables de travail hors dépôt public
 refonte/
+
+# IndexNow : URL déjà envoyées (local)
+.indexnow-etat.json

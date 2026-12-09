@@ -10,7 +10,7 @@ import styles from './Contact.module.css'
 
 // Formulaire court de /contact (refonte 2027, 04-ux partie 6.1).
 // Validation côté client sans bibliothèque ; le serveur revalide (app/api/contact/route.ts, mêmes règles).
-// Obligatoires : besoin, nom, e-mail. Facultatifs : site, téléphone, message, « comment m'avez-vous connu ? ».
+// Obligatoires : besoin, nom, e-mail, « comment m'avez-vous connu ? ». Facultatifs : site, téléphone, message.
 
 export const BESOINS = [
   { value: 'seo-geo', label: 'Être mieux trouvé sur Google et les IA' },
@@ -23,9 +23,9 @@ export const BESOINS = [
 // « Comment m'avez-vous connu ? » : sert à compter les demandes venues des IA
 export const SOURCES = [
   { value: 'google', label: 'Google' },
-  { value: 'ia', label: 'Une IA (ChatGPT, Perplexity, Gemini, Claude…)' },
-  { value: 'linkedin', label: 'LinkedIn' },
+  { value: 'ia', label: 'Une IA (ChatGPT, Perplexity, Claude, Gemini)' },
   { value: 'recommandation', label: 'Recommandation' },
+  { value: 'linkedin', label: 'LinkedIn' },
   { value: 'autre', label: 'Autre' },
 ] as const
 
@@ -74,6 +74,7 @@ function valider(v: Valeurs): Erreurs {
     if (!TEL_CARACTERES.test(tel) || chiffres < 9 || chiffres > 15)
       e.telephone = 'Ce numéro semble incomplet. Exemple : 06 12 34 56 78'
   }
+  if (!SOURCES.some((s) => s.value === v.source)) e.source = 'Choisissez une réponse.'
   if (v.message.length > 5000)
     e.message = 'Votre message dépasse 5 000 caractères. Raccourcissez-le, ou réservez plutôt un appel.'
   return e
@@ -142,7 +143,7 @@ export default function Contact({ besoinInitial }: { besoinInitial?: string } = 
           site: facultatif(valeurs.site),
           telephone: facultatif(valeurs.telephone),
           message: facultatif(valeurs.message),
-          source: valeurs.source || undefined,
+          source: valeurs.source,
           referrer: technique.referrer || undefined,
           utmSource: technique.utmSource || undefined,
           landing: technique.landing || undefined,
@@ -201,7 +202,7 @@ export default function Contact({ besoinInitial }: { besoinInitial?: string } = 
     <div id="formulaire" className={styles.ancre}>
     <section id="ecrire" className={styles.ancre} aria-labelledby="ecrire-titre">
       <h2 id="ecrire-titre" className={styles.titre}>Vous préférez écrire ?</h2>
-      <p className={styles.chapeau}>Trois champs suffisent. Le reste est facultatif.</p>
+      <p className={styles.chapeau}>Quatre champs suffisent. Le reste est facultatif.</p>
 
       <form
         onSubmit={onSubmit}
@@ -368,11 +369,14 @@ export default function Contact({ besoinInitial }: { besoinInitial?: string } = 
 
         <div>
           <label htmlFor="source" className={styles.champLabel}>
-            Comment m&apos;avez-vous connu ? <span className={styles.champOptionnel}>(facultatif)</span>
+            Comment m&apos;avez-vous connu ?
           </label>
           <select
             id="source"
             name="source"
+            aria-required="true"
+            aria-invalid={erreurs.source ? true : undefined}
+            aria-describedby={decrit('source')}
             value={valeurs.source}
             onChange={changer('source')}
             className={champClass('source')}
@@ -382,6 +386,7 @@ export default function Contact({ besoinInitial }: { besoinInitial?: string } = 
               <option key={s.value} value={s.value}>{s.label}</option>
             ))}
           </select>
+          {erreurChamp('source')}
         </div>
 
         {/* Champ piège : invisible pour un humain, rempli par les robots */}

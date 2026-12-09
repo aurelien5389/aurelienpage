@@ -25,8 +25,8 @@ const contactSchema = z.object({
     { message: 'Numéro invalide' }
   ),
   message: facultatif(5000),
-  // « Comment m'avez-vous connu ? » (facultatif) : sert à compter les demandes venues des IA
-  source: z.enum(['google', 'ia', 'linkedin', 'recommandation', 'autre']).optional(),
+  // « Comment m'avez-vous connu ? » (obligatoire) : sert à compter les demandes venues des IA
+  source: z.enum(['google', 'ia', 'recommandation', 'linkedin', 'autre']),
   // Source technique relevée par SourceTracker (après consentement, sinon en mémoire de navigation)
   referrer: z.string().max(2000).optional(),
   utmSource: z.string().max(200).optional(),
@@ -44,9 +44,9 @@ const BESOIN_LABELS: Record<string, string> = {
 
 const SOURCE_LABELS: Record<string, string> = {
   google: 'Google',
-  ia: 'Une IA (ChatGPT, Perplexity, Gemini, Claude…)',
-  linkedin: 'LinkedIn',
+  ia: 'Une IA (ChatGPT, Perplexity, Claude, Gemini)',
   recommandation: 'Recommandation',
+  linkedin: 'LinkedIn',
   autre: 'Autre',
 }
 
@@ -139,7 +139,7 @@ export async function POST(request: NextRequest) {
                   ${ligne('E-mail', `<a href="mailto:${esc(email)}" style="font-size:15px;color:#00B4D8;text-decoration:none;">${esc(email)}</a>`)}
                   ${site ? ligne('Site', `<a href="${esc(lienSite)}" style="font-size:15px;color:#00B4D8;text-decoration:none;">${esc(site)}</a>`) : ''}
                   ${telephone ? ligne('Téléphone', `<a href="tel:${esc(telHref)}" style="font-size:15px;color:#00B4D8;text-decoration:none;">${esc(telephone)}</a>`) : ''}
-                  ${ligne("Comment m'a-t-il connu", `<span style="font-size:15px;color:#333;">${esc(source ? SOURCE_LABELS[source] ?? source : 'Non indiqué')}</span>`)}
+                  ${ligne("Comment m'a-t-il connu", `<span style="font-size:15px;color:#333;">${esc(SOURCE_LABELS[source] ?? source)}</span>`)}
                   ${ligne('Source technique', `<span style="font-size:13px;color:#666;">${esc(technique)}</span>`)}
                   <tr>
                     <td style="padding:16px 0;">
