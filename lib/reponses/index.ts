@@ -3,6 +3,7 @@ import type { Lien, Reponse } from './types'
 import { getContentDates } from '@/lib/content-dates'
 import quEstCeQueLeGeo from './qu-est-ce-que-le-geo'
 import differenceSeoGeo from './difference-seo-geo'
+import seoUtileChatgpt from './le-seo-est-il-encore-utile-avec-chatgpt'
 import differenceAuditSeoAuditGeo from './difference-audit-seo-audit-geo'
 import robotsIa from './robots-ia-faut-il-les-bloquer'
 import llmsTxt from './faut-il-creer-un-fichier-llms-txt'
@@ -34,6 +35,7 @@ import attributsLiens from './lien-dofollow-nofollow-sponsored'
 export const REPONSES: Reponse[] = [
   quEstCeQueLeGeo,
   differenceSeoGeo,
+  seoUtileChatgpt,
   referencementLocal,
   choisirRennes,
   differenceAuditSeoAuditGeo,

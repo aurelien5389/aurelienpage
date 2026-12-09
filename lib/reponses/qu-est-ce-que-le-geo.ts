@@ -3,17 +3,17 @@ import { S } from './sources'
 
 const r: Reponse = {
   slug: 'qu-est-ce-que-le-geo',
-  question: "Qu'est-ce que le GEO (Generative Engine Optimization) ?",
+  question: "Qu'est-ce que le GEO, et faut-il s'en occuper quand on est une PME ?",
   theme: 'Comprendre le GEO',
-  titre: "Qu'est-ce que le GEO (Generative Engine Optimization) ?",
+  titre: "Le GEO, c'est quoi ? Faut-il s'en occuper en PME ?",
   metaDescription:
-    "Le GEO aide un site à être cité comme source par ChatGPT, Perplexity, Gemini, Claude et les AI Overviews. Définition, fonctionnement, différences avec le SEO.",
+    "Le GEO aide un site à être cité par ChatGPT, Perplexity, Gemini, Claude et les AI Overviews. Définition, et ce qu'une PME doit vérifier en premier.",
   reponse:
-    "Le **GEO (Generative Engine Optimization)** regroupe les pratiques qui aident un site à être **cité comme source** dans les réponses des IA : ChatGPT, Perplexity, Gemini, Claude et les AI Overviews de Google. Il prolonge le SEO, car ces IA s'appuient sur des pages qu'elles peuvent explorer, comprendre et juger fiables.",
+    "Le **GEO** aide un site à être **cité comme source** par ChatGPT, Perplexity, Gemini, Claude et les AI Overviews de Google. Pour une **PME**, ce n'est pas un chantier à part : il prolonge le SEO. Commencez par vérifier que les robots des IA accèdent au site, puis posez à ces IA les questions de vos clients.",
   sections: [
     {
       h2: "D'où vient le terme GEO ?",
-      corps: `Le terme vient d'un article de recherche publié fin 2023 par Pranjal Aggarwal et ses coauteurs, intitulé « GEO: Generative Engine Optimization » ([arXiv](${S.arxivGeo.href})). Les auteurs y décrivent une nouvelle génération de moteurs de recherche qui utilisent des modèles génératifs pour rassembler et résumer l'information afin de répondre aux questions des internautes. Ils les appellent des **moteurs génératifs**.
+      corps: `Le terme vient d'un article de recherche de Pranjal Aggarwal et ses coauteurs, intitulé « GEO: Generative Engine Optimization », mis en ligne fin 2023 et publié à la conférence KDD 2024 ([Aggarwal et al., KDD 2024](${S.arxivGeoKdd.href})). Les auteurs y décrivent une nouvelle génération de moteurs de recherche qui utilisent des modèles génératifs pour rassembler et résumer l'information afin de répondre aux questions des internautes. Ils les appellent des **moteurs génératifs**.
 
 Le métier a repris le mot pour désigner une démarche simple : faire en sorte que votre site fasse partie des sources que ces moteurs consultent et citent. Vous croiserez aussi les sigles AEO (Answer Engine Optimization) ou LLMO (Large Language Model Optimization). Ils décrivent le même objectif sous un autre nom.`,
     },
@@ -28,6 +28,26 @@ Les autres IA ont leurs propres robots de recherche. OpenAI précise qu'un site 
 Une fois la page trouvée, l'IA en extrait des passages. Ce que j'observe sur les sites que je gère : les pages citées donnent une réponse directe dès le début, sourcent leurs affirmations et montrent qui les a écrites.`,
     },
     {
+      h2: "Faut-il s'en occuper quand on est une PME ?",
+      corps: `Oui, si vos clients posent leurs questions à une IA avant de vous contacter. Et pour une PME, le **GEO** demande peu de travail en plus quand le SEO est sain.
+
+### Quand c'est utile
+
+Pensez aux questions qui précèdent un achat chez vous : « quel prestataire pour… à Laval », « combien coûte… », « quelle différence entre… ». Si ces questions reçoivent aujourd'hui une réponse rédigée par une IA, votre site a intérêt à en être une source. Le meilleur indice reste vos demandes entrantes : demandez à vos nouveaux clients comment ils vous ont trouvé.
+
+### Ce que cela demande
+
+Peu de chose de plus que le SEO, si les fondations sont en place. Google indique qu'il n'y a pas d'exigence supplémentaire pour ses fonctionnalités IA ([Google Search Central](${S.googleIa.href})). Le travail propre au GEO tient en trois points : ouvrir le site aux robots des IA, écrire des réponses directes et sourcées, mesurer les citations. Ce que j'observe sur les sites que je gère : quand un robot d'IA est bloqué, c'est plus souvent par le pare-feu de l'hébergeur que par le robots.txt.
+
+### Les trois premières vérifications
+
+1. **Les robots.** Le robots.txt et le pare-feu laissent-ils passer OAI-SearchBot, Claude-SearchBot et PerplexityBot ([OpenAI](${S.openai.href}), [Anthropic](${S.anthropic.href}), [Perplexity](${S.perplexity.href})) ?
+2. **L'indexation.** Vos pages clés sont-elles indexées dans Google et dans Bing ?
+3. **Les questions.** Posez une dizaine de questions de vos clients à ChatGPT, Perplexity et Gemini, et notez qui est cité. La méthode est dans [comment savoir si mon site est cité par les IA](/blog/mesurer-visibilite-geo).
+
+Si vous préférez déléguer ce diagnostic, c'est l'objet de mon [audit SEO et GEO](/prestations/audit-geo).`,
+    },
+    {
       h2: "Qu'est-ce qui change par rapport au SEO ?",
       corps: `Le but change, pas les fondations. En SEO, vous visez une position et un clic. En GEO, vous visez une citation dans une réponse, parfois sans clic.
 
@@ -37,11 +57,9 @@ La mesure, elle, change vraiment. Google compte le trafic issu des AI Overviews 
     },
     {
       h2: 'Par où commencer une démarche GEO ?',
-      corps: `Par trois vérifications, dans cet ordre.
+      corps: `Par les trois vérifications ci-dessus : robots, indexation, questions. Le détail des robots est dans [quels robots d'IA explorent mon site](/reponses/robots-ia-faut-il-les-bloquer).
 
-1. **Les robots des IA accèdent-ils à votre site ?** Vérifiez le robots.txt et le pare-feu de votre hébergeur. Détails dans [quels robots d'IA explorent mon site](/reponses/robots-ia-faut-il-les-bloquer).
-2. **Vos pages répondent-elles aux questions de vos clients ?** Une question par page, une réponse claire en tête, des sources, un auteur identifié.
-3. **Êtes-vous cité aujourd'hui ?** Dressez la liste des questions que vos clients posent, soumettez-les aux IA et notez qui est cité. C'est votre point de départ.`,
+Ensuite, reprenez les pages qui devraient être citées : une question par page, une réponse claire en tête, des sources, un auteur identifié. Si vous voulez un regard extérieur, je réalise des [audits SEO et GEO](/prestations/audit-geo) et j'accompagne les PME comme [consultant SEO et GEO](/prestations/consultant-seo-geo). Le premier échange est un diagnostic offert de 30 minutes.`,
     },
   ],
   tableau: {
@@ -56,7 +74,7 @@ La mesure, elle, change vraiment. Google compte le trafic issu des AI Overviews 
       ['Fichier ou balisage spécial', 'Aucun requis selon Google pour ses fonctionnalités IA'],
     ],
   },
-  sources: [S.arxivGeo, S.googleIa, S.openai, S.anthropic, S.perplexity, S.bingChat],
+  sources: [S.arxivGeoKdd, S.googleIa, S.openai, S.anthropic, S.perplexity, S.bingChat],
   fiche: {
     href: '/prestations/consultant-seo-geo',
     label: 'Consultant SEO et GEO',
@@ -71,6 +89,10 @@ La mesure, elle, change vraiment. Google compte le trafic issu des AI Overviews 
     {
       q: 'GEO, AEO, LLMO : quelle différence ?',
       a: "Aucune sur le fond. Ce sont trois noms pour la même démarche : être repris par les moteurs qui répondent avec une IA. GEO est le terme issu de la recherche universitaire ; AEO et LLMO sont des variantes du métier.",
+    },
+    {
+      q: 'Le GEO coûte-t-il plus cher que le SEO ?',
+      a: "Pas chez moi : le volet GEO est compris dans mon audit SEO et GEO, à 790 €, restitution comprise. Le détail des prix est sur la page [combien coûte une prestation SEO](/cout-prestation-seo).",
     },
     {
       q: 'Faut-il un fichier llms.txt pour faire du GEO ?',

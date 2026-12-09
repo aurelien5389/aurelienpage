@@ -3,6 +3,7 @@ import type { Lien } from './types'
 
 export const S: Record<string, Lien> = {
   arxivGeo: { href: 'https://arxiv.org/abs/2311.09735', label: 'Aggarwal et al., « GEO: Generative Engine Optimization », arXiv' },
+  arxivGeoKdd: { href: 'https://arxiv.org/abs/2311.09735', label: 'Aggarwal et al., « GEO: Generative Engine Optimization », KDD 2024 (texte sur arXiv)' },
   googleIa: { href: 'https://developers.google.com/search/docs/appearance/ai-features', label: 'Google Search Central : fonctionnalités IA et votre site web' },
   googleCrawlers: { href: 'https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers', label: 'Google : robots d’exploration courants (dont Google-Extended)' },
   googleGenAi: { href: 'https://developers.google.com/search/docs/fundamentals/using-gen-ai-content', label: 'Google Search Central : utiliser du contenu généré par IA' },
