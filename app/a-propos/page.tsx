@@ -233,6 +233,15 @@ export default function AProposPage() {
               consacrée à la formation à Claude et aux agents Claude. Ce site porte le SEO, le GEO et Google Ads.
             </p>
           </section>
+
+          <section className={styles.apSection}>
+            <h2 className={styles.apH2}>Et Gardons le lien ?</h2>
+            <p className={styles.apPara}>
+              Gardons le lien (<a href="https://www.gardonslelien.fr" className={styles.apLien}>gardonslelien.fr</a>) est
+              mon activité auprès des particuliers : une aide numérique et administrative à domicile, à Rennes et à
+              Laval, et de la médiation numérique pour les mairies et les associations.
+            </p>
+          </section>
         </div>
       </main>
       <DiagnosticCTA variant="section" />
