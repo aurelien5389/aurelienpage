@@ -118,7 +118,7 @@ const data: OffreData = {
   parent: { name: 'Offres', path: '/prestations' },
   nom: 'Formation SEO et GEO',
   etiquette: 'Formation · dans vos locaux, sur votre site',
-  h1: 'Formation SEO et GEO à Rennes et Laval (Mayenne)',
+  h1: 'Formation SEO et GEO à Rennes et Laval : quelle formation pour une équipe en entreprise ?',
   resume:
     "Ma formation SEO et GEO coûte 890 € la journée, pour un groupe jusqu'à 6 personnes. Je viens dans vos locaux et nous travaillons sur votre propre site : comment Google le trouve, comment les IA choisissent leurs sources, quoi corriger d'abord. Vous repartez avec une liste d'actions classées. La formation se paie sur le budget de l'entreprise.",
   secondaire: { href: '/contact?besoin=formation#ecrire', label: 'Écrire en deux lignes' },

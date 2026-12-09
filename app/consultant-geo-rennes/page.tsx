@@ -40,7 +40,7 @@ const data: OffreData = {
   parent: LIEU_PARENT,
   nom: 'GEO à Rennes',
   etiquette: 'Rennes · Ille-et-Vilaine · être cité par les IA',
-  h1: 'Consultant GEO à Rennes',
+  h1: 'Consultant GEO à Rennes : quel consultant choisir pour être cité par ChatGPT ?',
   resume:
     "Vous cherchez une agence GEO à Rennes ? Je fais ce travail seul, en direct avec vous, à prix affiché. Consultant GEO à Rennes, je relève ce que ChatGPT, Perplexity, Gemini et Google répondent aux questions de vos clients pour 190 €, puis je vous dis quoi changer pour y être cité. L'audit SEO et GEO complet coûte 790 €. Rendez-vous à Rennes sans frais. Premier échange : un diagnostic offert de 30 minutes.",
   secondaire: LIEU_ECRIRE,
