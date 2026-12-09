@@ -4,22 +4,26 @@ import { LANCEMENT, TVA } from '@/lib/fiche-commun'
 
 // Refonte 2027, refonte/cocons-2027.md partie 4, page n° 6 (dossier « Publicité Google Ads »).
 // Règles : aucune promesse de résultat, budget publicitaire distinct des honoraires.
-// Repères du marché : refonte/02-acquisition-payante.md (relevé du 02/12/2026) et Codeur.com.
-const CODEUR_ADS = 'https://www.codeur.com/consultant/google-ads/tarif'
+// Relevé Balise du 08/12/2026 : H1 aligné sur la question posée aux IA. Prix : grille de /cout-prestation-seo.
+// Aucun chiffre de marché sans source primaire (fourchettes Codeur.com et relevé rennais retirés le 09/12/2026).
 const ADS_TIERS: Lien = {
   href: 'https://support.google.com/adspolicy/answer/6086450?hl=fr',
   label: 'Règles Google Ads : règlement relatif aux partenaires tiers',
 }
+const ADS_CONVERSIONS: Lien = {
+  href: 'https://support.google.com/google-ads/answer/1722022?hl=fr',
+  label: 'Aide Google Ads : à propos de la mesure des conversions',
+}
 
 const r: Reponse = {
   slug: 'tarif-consultant-google-ads',
-  question: 'Combien coûte un consultant Google Ads ?',
+  question: 'Combien coûte la gestion de Google Ads pour une PME ?',
   theme: 'Google Ads',
   titre: "Tarif d'un consultant Google Ads : ce que vous payez",
   metaDescription:
     "Mise en place offerte avec 3 mois de suivi, sinon 290 €, puis 290 € ou 450 € par mois. Le budget publicitaire est à part, payé directement à Google.",
   reponse:
-    "Chez moi, la **mise en place d'un compte Google Ads est offerte** avec au moins 3 mois de suivi (sinon 290 €), puis le **suivi coûte 290 € par mois** jusqu'à 1 500 € de budget publicitaire, 450 € par mois de 1 500 à 4 000 €. Le **budget publicitaire n'est pas compris** : vous le payez directement à Google, sur votre propre compte.",
+    "Pour une PME, ma **gestion Google Ads coûte 290 € par mois** jusqu'à 1 500 € de budget publicitaire, **450 € par mois** de 1 500 à 4 000 €. La **mise en place est offerte** avec au moins 3 mois de suivi, sinon 290 €. Le **budget publicitaire se paie à Google**, sur votre compte. TVA non applicable, article 293 B du CGI.",
   sections: [
     {
       h2: 'Que payez-vous exactement, et à qui ?',
@@ -33,17 +37,22 @@ Sans durée minimale, préavis d'un mois. ${TVA} ${LANCEMENT}`,
     },
     {
       h2: 'Forfait ou pourcentage du budget : quelle différence ?',
-      corps: `Un forfait ne bouge pas quand votre budget monte ; un pourcentage, si. Sur le marché, on trouve les deux : des forfaits mensuels fixes et des honoraires calculés en pourcentage de la dépense publicitaire.
+      corps: `Un forfait ne bouge pas quand votre budget monte ; un pourcentage, si. Ce que j'observe dans les offres publiées : des forfaits mensuels fixes, et des honoraires calculés en pourcentage de la dépense publicitaire.
 
 Je travaille au forfait. Un pourcentage pousse à dépenser plus, puisque le prestataire gagne davantage quand votre budget augmente. Avec un forfait, si une campagne doit baisser parce qu'elle ne rapporte pas assez de demandes, je vous le dis sans y perdre.
 
 Dans tous les cas, Google demande aux partenaires tiers qui gèrent des comptes de dire à leurs clients s'ils facturent des frais de gestion distincts des frais Google Ads, d'en indiquer le montant sur leurs factures et de fournir des rapports avec les coûts, les clics et les impressions ([Règles Google Ads](${ADS_TIERS.href})). Exigez cette séparation, quel que soit le prestataire.`,
     },
     {
-      h2: 'Combien coûte un consultant Google Ads sur le marché ?',
-      corps: `À Rennes, les consultants indépendants qui affichent un prix proposent un forfait mensuel entre 349 € et 400 € par mois, le plus souvent hors taxes, sans pourcentage du budget (4 offres relevées en décembre 2026). La mise en place est souvent comprise dans le mensuel, ou facturée à part. En France, la journée d'un consultant Google Ads est facturée 190 € en moyenne sur Codeur.com, de 175 € pour un débutant à 315 € pour un senior ([Codeur.com](${CODEUR_ADS}), chiffre d'août 2026 consulté en décembre 2026).
+      h2: 'Que fait la gestion mensuelle, concrètement ?',
+      corps: `Je règle le compte chaque semaine et je vous rends des comptes chaque mois. Le suivi comprend :
 
-Ces repères ne disent rien de ce qui est fait chaque mois. Comparez le contenu : nombre de comptes, fréquence des optimisations, suivi des conversions vérifié, propriété du compte.`,
+1. **Les mots-clés** : ajout des recherches qui amènent des demandes, exclusion de celles qui dépensent sans résultat.
+2. **Les annonces** : textes testés et remplacés quand ils attirent moins de clics.
+3. **Le suivi des conversions** : appels, formulaires et demandes de devis comptés et vérifiés. Google indique que cette mesure sert à repérer les mots-clés, les annonces et les campagnes qui incitent le plus vos clients à agir ([Aide Google Ads](${ADS_CONVERSIONS.href})).
+4. **Le compte rendu** : un rapport mensuel et un appel de 30 minutes, avec les coûts, les clics et les demandes reçues.
+
+Comparez ce contenu d'une offre à l'autre : nombre de comptes suivis, fréquence des réglages, conversions vérifiées, compte à votre nom. Le détail de la prestation est sur la page [consultant Google Ads](/consultant-google-ads). Pour être trouvé sans payer chaque clic, voyez aussi le [référencement naturel et GEO](/prestations/consultant-seo-geo).`,
     },
     {
       h2: 'Quel budget publicitaire prévoir en plus ?',
@@ -64,7 +73,7 @@ Je ne promets ni nombre de contacts ni coût par contact : personne ne peut le f
       ['Budget publicitaire', 'Fixé par vous, au moins 500 € par mois conseillé', 'Google, sur votre compte'],
     ],
   },
-  sources: [S.googleAdsBudget, ADS_TIERS],
+  sources: [S.googleAdsBudget, ADS_TIERS, ADS_CONVERSIONS],
   fiche: {
     href: '/consultant-google-ads',
     label: 'Consultant Google Ads',

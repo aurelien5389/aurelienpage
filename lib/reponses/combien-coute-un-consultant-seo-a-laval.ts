@@ -5,16 +5,30 @@ import { LANCEMENT, TVA, SUIVI_LOCAL_DESCRIPTION } from '@/lib/fiche-commun'
 // Mission 5 (04/12/2026). Prix et faits repris du site : cartes de prix et FAQ de /consultant-seo-laval,
 // /accompagnement-seo et /reponses/combien-coute-un-suivi-seo. Aucun chiffre de marché ici : ils sont sur /cout-prestation-seo.
 
+// Relevé Balise du 08/12/2026 : H1 aligné sur la question posée aux IA, ville gardée (décision du 09/12/2026).
+// La même question sans ville est traitée par /reponses/combien-coute-un-suivi-seo.
 const r: Reponse = {
   slug: 'combien-coute-un-consultant-seo-a-laval',
-  question: 'Combien coûte un consultant SEO à Laval ?',
+  question: 'Combien coûte un consultant SEO par mois à Laval ?',
   theme: 'Tarifs',
   titre: "Prix d'un consultant SEO à Laval : audit et suivi",
   metaDescription:
     'À Laval, mon audit SEO et GEO coûte 790 €, le suivi 390 € ou 790 € par mois, le relevé 190 €. Ce que comprend chaque prix et ce qui fait varier le budget.',
   reponse:
-    "À Laval, mon **audit SEO et GEO coûte 790 €**. Le **suivi mensuel coûte 390 € par mois** pour un site vitrine local, **790 € par mois** pour un site plus grand. Le **relevé de visibilité coûte 190 €**. Le premier échange, 30 minutes, est offert.",
+    "À Laval, mon **suivi SEO coûte 390 € par mois** pour un site vitrine local, ou **790 € par mois** pour un site plus grand, sans engagement. Il commence par un **audit SEO et GEO à 790 €**. Le premier échange de 30 minutes est offert. TVA non applicable, article 293 B du CGI.",
   sections: [
+    {
+      h2: 'Que fait un consultant SEO chaque mois ?',
+      corps: `Il applique le plan de l'audit, puis il mesure. Chaque mois, dans mon suivi :
+
+1. **La fiche Google Business Profile** : publications, photos, réponses aux avis.
+2. **Les pages du site** : une page de service ou de ville créée ou réécrite, pour Laval et la Mayenne.
+3. **La technique** : contrôle du site et corrections simples, pour que Google et Bing explorent et indexent vos pages ([Bing Webmaster Guidelines](${S.bingGuidelines.href})).
+4. **Les réponses des IA** : ce que ChatGPT, Perplexity et Gemini répondent aux questions de vos clients.
+5. **Le compte rendu** : ce qui a été fait, ce qui a bougé, ce qui vient ensuite.
+
+Le prix mensuel sans ville et le détail des deux niveaux : [combien coûte un consultant SEO par mois ?](/reponses/combien-coute-un-suivi-seo) Le travail complet est décrit sur la page [consultant SEO et GEO](/prestations/consultant-seo-geo).`,
+    },
     {
       h2: 'Que comprend chaque prix ?',
       corps: `Chaque prix correspond à un livrable précis, annoncé avant le premier appel.
@@ -57,7 +71,7 @@ Pour comparer deux propositions, regardez qui fait réellement le travail, ce qu
       ['Suivi complet', 'Site plus grand ou marché plus disputé : plus de contenus, de technique et de suivi', '790 € par mois'],
     ],
   },
-  sources: [S.googleSeo, S.googleStarter],
+  sources: [S.googleSeo, S.googleStarter, S.bingGuidelines],
   fiche: {
     href: '/consultant-seo-laval',
     label: 'Consultant SEO à Laval',

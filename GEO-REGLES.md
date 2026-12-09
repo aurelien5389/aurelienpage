@@ -52,7 +52,7 @@ Retirés de la grille tant qu'Aurélien ne les a pas validés : demi-journée, f
 ## 3. Gabarits
 
 ### Fiche prestation ou formation (10 blocs)
-1. H1 = intitulé exact de l'offre.
+1. H1 au format « Nom de l'offre : question ? » (règle du 09/12/2026, relevé Balise), par exemple « Consultant GEO à Rennes : quel consultant choisir pour être cité par ChatGPT ? ».
 2. Résumé factuel de 40 à 60 mots sous le H1, lisible seul : quoi, pour qui, où, combien, en combien de temps.
 3. Carte d'identité en tableau HTML : public, prérequis, durée, format (Rennes, distance), tarif, financement (dire clairement si ce n'est pas finançable), livrables.
 4. « Pourquoi cette prestation ou formation » : le problème concret du client, avec 1 ou 2 faits sourcés si pertinent.

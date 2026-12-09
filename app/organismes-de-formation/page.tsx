@@ -559,7 +559,6 @@ export default function Page() {
               <header className={styles.ficheTete}>
                 <span className={styles.ficheType}>Fiche programme</span>
                 <span className={styles.ficheNom}>Session Complète</span>
-                <span className={styles.ficheMaj}>Mise à jour : {formatMonthYear(dates.modified)}</span>
               </header>
 
               <dl className={styles.rubriques}>

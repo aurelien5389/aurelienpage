@@ -8,13 +8,14 @@ const MALT = 'https://www.malt.fr/t/barometre-tarifs/marketing/consultant-seo'
 
 const r: Reponse = {
   slug: 'combien-coute-un-suivi-seo',
-  question: 'Combien coûte un suivi SEO mensuel ?',
+  // Relevé Balise du 08/12/2026 : H1 aligné sur la question posée aux IA (sans ville)
+  question: 'Combien coûte un consultant SEO par mois ?',
   theme: 'Tarifs',
   titre: 'Combien coûte un suivi SEO mensuel ?',
   metaDescription:
     "Mon suivi SEO coûte 390 € ou 790 € par mois, sans engagement. Ce que contient chaque niveau, ce qui fait varier le prix, et les repères du marché à Rennes.",
   reponse:
-    "Chez moi, un **suivi SEO mensuel coûte 390 € par mois** pour un site vitrine local et **790 € par mois** pour un site plus grand ou un marché plus disputé, sans engagement. Les deux comprennent le travail sur votre site, le relevé de ce que les IA disent de vous et un compte rendu chaque mois.",
+    "Chez moi, un **consultant SEO coûte 390 € par mois** pour un site vitrine local, ou **790 € par mois** pour un site plus grand ou un marché plus disputé, sans engagement. Chaque mois : travail sur votre site, relevé de ce que les IA disent de vous, compte rendu. TVA non applicable, article 293 B du CGI.",
   sections: [
     {
       h2: 'Que contient un suivi SEO à 390 € ou à 790 € par mois ?',
@@ -41,13 +42,13 @@ Ce qui n'est compris dans aucun de mes deux suivis : la refonte du site, la publ
     },
     {
       h2: 'Combien coûte un suivi SEO sur le marché ?',
-      corps: `Les prix affichés vont de 290 € à 2 500 € par mois selon le volume et la durée d'engagement, souvent hors taxes. À Rennes, les suivis sans durée minimale commencent à 490 € par mois (13 offres de consultants et d'agences relevées en décembre 2026). Pour la journée de travail, un consultant SEO facture en moyenne 498 € sur Malt pour 8 à 15 ans d'expérience ([baromètre Malt](${MALT}), relevé en novembre 2026).
+      corps: `Les prix mensuels publiés varient selon le volume de travail et la durée d'engagement. Le repère public le plus solide est le prix de la journée : un consultant SEO facture en moyenne 498 € par jour sur Malt pour 8 à 15 ans d'expérience ([baromètre des tarifs 2026 de Malt](${MALT}), consulté en décembre 2026).
 
 Ces chiffres sont des bornes, pas un prix juste. Avant de comparer deux offres, demandez ce qui sera fait chaque mois, et par qui : un consultant seul ou une équipe ne travaillent pas de la même façon ([consultant SEO ou agence : comment choisir ?](/pourquoi-consultant-seo)). Les autres repères, audit et journée compris, sont réunis sur la page [tarif d'un consultant SEO](/cout-prestation-seo).`,
     },
     {
       h2: 'Faut-il un audit avant de commencer le suivi ?',
-      corps: `Oui, ou au moins un relevé. Le suivi applique un plan : il faut d'abord savoir ce qui bloque et dans quel ordre agir. Le point de départ est l'**audit SEO et GEO à 790 €**, ou le **relevé de visibilité à 190 €** pour un site vitrine local. Le détail : [combien coûte un audit SEO ?](/reponses/combien-coute-un-audit-seo)
+      corps: `Oui, ou au moins un relevé. Le suivi applique un plan : il faut d'abord savoir ce qui bloque et dans quel ordre agir. Le point de départ est l'**audit SEO et GEO à 790 €**, ou le **relevé de visibilité à 190 €** pour un site vitrine local. Le détail : [combien coûte un audit SEO ?](/reponses/combien-coute-un-audit-seo) La méthode complète est sur la page [consultant SEO et GEO](/prestations/consultant-seo-geo).
 
 Google conseille de demander à tout prestataire ce qu'il fera, quels résultats il attend et dans quel délai, et met en garde contre ceux qui garantissent un classement ([Google Search Central](${S.googleSeo.href})). Je ne promets ni position ni délai. Je vous conseille 3 mois de suivi pour juger des premiers effets, sans vous y obliger.`,
     },
@@ -81,7 +82,7 @@ Google conseille de demander à tout prestataire ce qu'il fera, quels résultats
       a: "Non. Le suivi complet comprend des démarches pour obtenir des liens locaux (annuaires, partenaires, presse locale), sans rien acheter. L'achat d'articles sponsorisés est une offre à part, la [campagne liens et citations](/netlinking-relations-presse), et le prix des articles se paie directement à la plateforme ou au site.",
     },
     {
-      q: 'Pourquoi un suivi à 390 € coûte-t-il moins cher que les prix relevés à Rennes ?',
+      q: 'Pourquoi le suivi local ne coûte-t-il que 390 € par mois ?',
       a: "Parce que je démarre à temps plein en 2027 : ce sont des tarifs de lancement, pour mes 10 premiers clients ou jusqu'au 31 mars 2027. Le contenu est écrit à l'avance (une page par mois, 15 recherches, 5 questions aux IA, compte rendu et appel). Comparez ce volume, pas seulement le prix.",
     },
     {

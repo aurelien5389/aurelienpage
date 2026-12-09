@@ -67,6 +67,18 @@ C'est pourquoi je réalise l'audit GEO dans le cadre d'un audit SEO et GEO : la 
       q: 'Qui peut réaliser un audit GEO ?',
       a: 'Un consultant qui maîtrise le SEO technique et qui sait relever les réponses des IA de façon reproductible : mêmes questions, mêmes IA, même méthode à chaque mesure.',
     },
+    {
+      q: 'Combien coûtent un audit SEO et un audit GEO ?',
+      a: "Chez moi, les deux forment un seul audit SEO et GEO, à 790 €. L'audit GEO n'est pas vendu seul. Pour un premier regard, le relevé de visibilité coûte 190 €, déduit de l'audit commandé dans les 30 jours. TVA non applicable, article 293 B du CGI. Tous les prix : [combien coûte une prestation SEO](/cout-prestation-seo).",
+    },
+    {
+      q: 'Quelles IA un audit GEO interroge-t-il ?',
+      a: "Celles que vos clients utilisent : ChatGPT, Perplexity, Gemini, Claude et les AI Overviews de Google. Je pose à chacune les mêmes questions, celles de vos clients, et je relève les sites cités. Le détail de la méthode est sur la page [consultant SEO et GEO](/prestations/consultant-seo-geo).",
+    },
+    {
+      q: "Un audit GEO garantit-il d'être cité par les IA ?",
+      a: "Non. Personne ne contrôle les réponses des IA. Google indique qu'une page doit être indexée et pouvoir s'afficher avec un extrait pour figurer dans ses fonctionnalités d'IA, et que respecter ces exigences ne garantit pas l'affichage ([Google Search Central](https://developers.google.com/search/docs/appearance/ai-features)). L'audit dit ce qui vous en empêche et ce qu'il faut corriger.",
+    },
   ],
   voirAussi: ['combien-coute-un-audit-seo', 'difference-seo-geo', 'robots-ia-faut-il-les-bloquer'],
   publie: '2026-10-04',

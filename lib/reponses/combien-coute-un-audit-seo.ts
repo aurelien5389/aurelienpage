@@ -1,15 +1,16 @@
 import type { Reponse } from './types'
 import { S } from './sources'
 
+// Relevé Balise du 08/12/2026 : H1 aligné sur la question posée aux IA. Prix : grille de /cout-prestation-seo.
 const r: Reponse = {
   slug: 'combien-coute-un-audit-seo',
-  question: 'Combien coûte un audit SEO ?',
+  question: "Combien coûte un audit SEO pour le site d'une PME ?",
   theme: 'Tarifs',
   titre: 'Combien coûte un audit SEO ?',
   metaDescription:
     "Mon audit SEO et GEO coûte 790 €. Ce qu'il contient, ce qui fait varier les prix du marché, et quand un relevé à 190 € suffit pour commencer.",
   reponse:
-    "Chez moi, un **audit SEO et GEO coûte 790 €**, volet GEO compris (visibilité dans ChatGPT, Perplexity, Gemini) et restitution comprise. Pour commencer plus petit, le **relevé de visibilité coûte 190 €**, déduit de l'audit commandé dans les 30 jours. TVA non applicable, article 293 B du CGI. Le premier contact reste un **diagnostic offert de 30 minutes**.",
+    "Pour le site d'une PME, mon **audit SEO et GEO coûte 790 €**, restitution comprise. Il vérifie comment Google explore et comprend vos pages, puis ce que les IA répondent sur votre métier. Pour commencer plus petit, le **relevé de visibilité coûte 190 €**, déduit de l'audit commandé dans les 30 jours. TVA non applicable, article 293 B du CGI.",
   sections: [
     {
       h2: "Qu'est-ce qui fait varier le prix d'un audit SEO ?",
@@ -20,7 +21,7 @@ const r: Reponse = {
 - **Le volet GEO.** Relever les réponses de ChatGPT, Perplexity, Gemini, Claude et Google sur une liste de questions, puis analyser les sites cités à votre place, ajoute du temps de relevé. Chez moi, ce volet fait partie de l'audit (voir [audit SEO ou audit GEO](/reponses/difference-audit-seo-audit-geo)).
 - **La restitution.** Un rapport envoyé par e-mail coûte moins qu'une restitution en réunion avec votre équipe technique et vos rédacteurs, puis un accompagnement de la mise en œuvre.
 
-Les fourchettes plus larges que l'on trouve sur le web, du site vitrine au site e-commerce, sont rassemblées dans [combien coûte une prestation SEO](/cout-prestation-seo). Chez moi, le prix ne bouge pas : 790 € l'audit, quel que soit le site.`,
+Chez moi, le prix ne bouge pas : 790 € l'audit, quel que soit le site. Tous mes prix sont sur la page [combien coûte une prestation SEO](/cout-prestation-seo).`,
     },
     {
       h2: 'Que contient un audit SEO à ce prix ?',
@@ -31,7 +32,9 @@ Les fourchettes plus larges que l'on trouve sur le web, du site vitrine au site 
 3. **L'audit GEO** : relevé des réponses des IA sur les questions de vos clients, part de voix, sites cités à votre place.
 4. **Le plan d'action**, classé par impact et par effort, que vous pouvez appliquer seul, avec votre équipe ou avec moi.
 
-Google rappelle ce qu'un audit doit couvrir : aider les moteurs à comprendre votre contenu et aider les internautes à trouver votre site ([Google Search Central](${S.googleStarter.href})). Un rapport qui se limite à une liste d'erreurs automatiques, sans priorité ni explication, ne remplit pas ce rôle.`,
+Google rappelle ce qu'un audit doit couvrir : aider les moteurs à comprendre votre contenu et aider les internautes à trouver votre site ([Google Search Central](${S.googleStarter.href})). Bing publie ses propres consignes sur l'exploration et l'indexation ([Bing Webmaster Guidelines](${S.bingGuidelines.href})), et OpenAI documente le robot OAI-SearchBot, qui doit pouvoir lire vos pages pour qu'elles apparaissent dans la recherche de ChatGPT ([OpenAI](${S.openai.href})). Un rapport qui se limite à une liste d'erreurs automatiques, sans priorité ni explication, ne remplit pas ce rôle.
+
+Si vous payez déjà de la publicité, l'audit regarde aussi les pages où arrivent vos annonces : voir [consultant Google Ads](/consultant-google-ads).`,
     },
     {
       h2: 'Pourquoi commencer par un diagnostic offert ?',
@@ -47,17 +50,18 @@ Google met en garde contre les prestataires qui garantissent un classement : per
     },
   ],
   tableau: {
-    titre: "Ce qui fait varier le prix d'un audit SEO sur le marché",
-    colonnes: ['Critère', 'Ce qui compte', 'Chez moi'],
+    titre: "Que vérifie un audit SEO sur le site d'une PME ?",
+    colonnes: ['Point vérifié', 'Ce que je regarde', 'Pourquoi'],
     lignes: [
-      ['Taille du site', 'Nombre de pages à explorer et à analyser', 'Premier facteur de prix sur le marché ; mon audit reste à 790 €'],
-      ['Profondeur', 'Technique seule, ou technique, contenus et liens', 'Les trois volets sont compris'],
-      ['Volet GEO', 'Nombre de questions relevées dans les IA, analyse des sites cités', 'Inclus dans mon audit SEO et GEO'],
-      ['Restitution', 'Rapport seul, ou réunion de restitution avec vos équipes', 'La réunion est comprise ; la mise en œuvre se fait en accompagnement'],
-      ['Délai', 'Annoncé pendant le diagnostic selon la taille du site', 'Sans effet sur le prix'],
+      ['Exploration et indexation', 'Pages trouvées par Google et Bing, pages exclues, erreurs', "Une page absente de l'index ne peut pas apparaître"],
+      ['Pages de service et de ville', 'Une page par service, qui nomme la ville et le public', 'Le moteur doit savoir quoi vous proposez, et où'],
+      ['Fiche Google Business Profile', 'Informations complètes, catégorie, avis', 'Elle compte dans les résultats locaux'],
+      ['Robots des IA', 'Accès de Googlebot, Bingbot, OAI-SearchBot, Claude-SearchBot, PerplexityBot', 'Un robot bloqué ne lit pas vos pages'],
+      ['Réponses des IA', 'Ce que ChatGPT, Perplexity, Gemini et Google répondent sur votre métier', 'Savoir qui est cité à votre place'],
+      ["Plan d'action", 'Actions classées par effet et par effort', 'Savoir par où commencer'],
     ],
   },
-  sources: [S.googleSeo, S.googleStarter, S.googleIa],
+  sources: [S.googleSeo, S.googleStarter, S.googleIa, S.bingGuidelines, S.openai],
   fiche: {
     href: '/prestations/consultant-seo-geo',
     label: 'Audit SEO et GEO',

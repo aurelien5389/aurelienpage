@@ -6,9 +6,9 @@ meta-description: "Fiche Google Business Profile, pages par ville, avis, annuair
 
 # Comment être trouvé sur Google Maps et cité par les IA ?
 
-Un client potentiel demande à ChatGPT : « Quel expert-comptable choisir à Vannes pour une petite entreprise ? ». La réponse cite trois cabinets, un annuaire professionnel et un article de presse locale. Votre cabinet, installé depuis dix ans, n'apparaît pas. Ce n'est pas une question d'ancienneté : c'est une question de traces sur le web.
+> **En bref :** pour être recommandée par les IA dans sa ville, une entreprise doit être trouvable là où elles cherchent. Concrètement : une fiche Google Business Profile complète et exacte, avec des avis ; un site qui dit clairement où et pour qui elle travaille ; une présence cohérente dans les annuaires et la presse locale ; et des robots d'IA autorisés sur le site. On vérifie ensuite, question par question, ce que les IA répondent.
 
-**En bref :** pour être recommandée par les IA dans sa ville, une entreprise doit être trouvable là où elles cherchent. Concrètement : une fiche Google Business Profile complète et exacte, avec des avis ; un site qui dit clairement où et pour qui elle travaille ; une présence cohérente dans les annuaires et la presse locale ; et des robots d'IA autorisés sur le site. On vérifie ensuite, question par question, ce que les IA répondent.
+Un client potentiel demande à ChatGPT : « Quel expert-comptable choisir à Vannes pour une petite entreprise ? ». La réponse cite trois cabinets, un annuaire professionnel et un article de presse locale. Votre cabinet, installé depuis dix ans, n'apparaît pas. Ce n'est pas une question d'ancienneté : c'est une question de traces sur le web.
 
 ## Comment les IA choisissent-elles une entreprise locale ?
 
