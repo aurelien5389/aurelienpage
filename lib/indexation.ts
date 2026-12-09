@@ -5,7 +5,15 @@
 import type { Metadata } from 'next'
 
 // Pages d'atterrissage des annonces Google Ads (campagne GEO France) : hors index et hors sitemap
-export const NOINDEX_PATHS = new Set<string>(['/audit-geo-ia', '/visibilite-organisme-de-formation'])
+export const NOINDEX_PATHS = new Set<string>([
+  '/audit-geo-ia',
+  '/visibilite-organisme-de-formation',
+  // Campagne « SEO Local Laval Rennes St-Malo »
+  '/seo-laval',
+  '/seo-rennes',
+  '/seo-saint-malo-dinard',
+  '/seo-local',
+])
 
 export function isNoindex(path: string): boolean {
   return NOINDEX_PATHS.has(path)
