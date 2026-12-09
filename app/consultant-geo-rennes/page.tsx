@@ -1,4 +1,4 @@
-import { OffreLayout, type OffreData, type OffreSection } from '@/components/FicheLayout'
+import { OffreLayout, type OffreData } from '@/components/FicheLayout'
 import { getContentDates } from '@/lib/content-dates'
 import { SRC } from '@/lib/fiche-commun'
 import { rennesNode } from '@/lib/schema'
@@ -16,24 +16,6 @@ export const metadata = lieuMetadata(
   'Consultant GEO à Rennes : être cité par ChatGPT et les IA',
   'Consultant GEO à Rennes, plutôt qu\'une agence GEO : je relève ce que ChatGPT, Perplexity et Gemini disent de vous, puis je vous dis quoi changer.',
 )
-
-// Exemple de relevé Balise anonymisé : à fournir par Aurélien. Tant qu'il manque (RELEVE_FOURNI à false),
-// la section ne s'affiche qu'en développement, avec son repère, jamais en production.
-const RELEVE_FOURNI = false
-const SECTION_RELEVE: OffreSection[] =
-  RELEVE_FOURNI || process.env.NODE_ENV !== 'production'
-    ? [
-        {
-          type: 'section',
-          id: 'exemple-releve',
-          titre: 'À quoi ressemble un relevé de visibilité dans les IA ?',
-          paragraphes: [
-            "Le relevé est fait avec Balise, l'outil que j'ai construit. Il tient en un tableau : 10 questions de vos clients, posées à 3 IA, et pour chaque réponse les entreprises et les sites cités. L'exemple ci-dessous est anonymisé.",
-            '[À COMPLÉTER : relevé anonymisé]',
-          ],
-        },
-      ]
-    : []
 
 const data: OffreData = {
   path: PATH,
@@ -75,7 +57,7 @@ const data: OffreData = {
         "**Mesurer qui est cité.** Il n'existe pas de Search Console pour ChatGPT. Je pose aux IA une liste de questions de vos clients, je relève qui est cité et j'en tire une part de voix, IA par IA, avec Balise, un outil que j'ai construit.",
       ],
       suite: [
-        `Les fondations restent celles du SEO. Google écrit qu'aucune optimisation spéciale n'est nécessaire pour apparaître dans ses fonctionnalités d'IA : une page indexée et éligible à un extrait suffit ([Google Search Central](${SRC.googleIa.href})).`,
+        `Les fondations restent celles du SEO. Google écrit qu'aucune optimisation spéciale n'est nécessaire pour ses fonctionnalités d'IA. Une page doit être indexée et éligible à un extrait : c'est la condition pour apparaître, sans garantie d'affichage ([Google Search Central](${SRC.googleIa.href})).`,
       ],
     },
     {
@@ -114,7 +96,6 @@ const data: OffreData = {
         'Le détail du volet mesure : [audit GEO](/prestations/audit-geo). La liste de contrôle : [checklist GEO en 25 points](/ressources/checklist-geo).',
       ],
     },
-    ...SECTION_RELEVE,
     {
       type: 'section',
       id: 'consultant-ou-agence',
@@ -194,7 +175,7 @@ const data: OffreData = {
     },
     {
       q: 'Le GEO remplace-t-il le SEO ?',
-      a: "Non. Une IA cite des pages qu'elle trouve, et une page mal indexée n'est citée ni par Google ni par les IA. Google écrit qu'aucune optimisation spéciale n'est nécessaire pour ses fonctionnalités d'IA : une page indexée et éligible à un extrait suffit. Le GEO s'ajoute au SEO : accès des robots des IA, passages faciles à citer, mesure des citations.",
+      a: "Non. Une IA cite des pages qu'elle trouve, et une page mal indexée n'est citée ni par Google ni par les IA. Google écrit qu'aucune optimisation spéciale n'est nécessaire pour ses fonctionnalités d'IA. Une page doit être indexée et éligible à un extrait : c'est la condition pour apparaître, sans garantie d'affichage ([Google Search Central](https://developers.google.com/search/docs/appearance/ai-features)). Le GEO s'ajoute au SEO : accès des robots des IA, passages faciles à citer, mesure des citations.",
     },
     {
       q: "Peut-on garantir d'être cité par ChatGPT ?",
