@@ -49,14 +49,27 @@ export const personNode = {
   ],
 }
 
+// Aligné sur le nœud Audiaa d'audiaa.fr (même @id, type, zone et sameAs) :
+// zone « Laval (Mayenne), Rennes (Ille-et-Vilaine), à distance ailleurs ». Aucune adresse.
 export const audiaaNode = {
-  '@type': 'Organization',
+  '@type': 'ProfessionalService',
   '@id': AUDIAA_ORG_ID,
   name: 'Audiaa',
   url: 'https://www.audiaa.fr',
   description: 'Conseil et formation à Claude pour les entreprises, à Laval et Rennes.',
+  areaServed: [
+    { '@type': 'City', name: 'Laval', containedInPlace: { '@type': 'AdministrativeArea', name: 'Mayenne' } },
+    { '@type': 'City', name: 'Rennes', containedInPlace: { '@type': 'AdministrativeArea', name: 'Ille-et-Vilaine' } },
+    { '@type': 'AdministrativeArea', name: 'Mayenne' },
+    { '@type': 'AdministrativeArea', name: 'Ille-et-Vilaine' },
+    { '@type': 'Country', name: 'France' },
+  ],
   founder: { '@id': PERSON_ID },
-  sameAs: ['https://www.linkedin.com/company/audiaa/'],
+  sameAs: [
+    'https://www.linkedin.com/company/audiaa/',
+    'https://www.facebook.com/profile.php?id=100078960312999',
+    'https://blog.audiaa.fr',
+  ],
 }
 
 export const businessNode = {
