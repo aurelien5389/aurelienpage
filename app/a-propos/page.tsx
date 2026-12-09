@@ -230,8 +230,7 @@ export default function AProposPage() {
             <h2 className={styles.apH2}>Quel lien avec Audiaa ?</h2>
             <p className={styles.apPara}>
               Audiaa (<a href="https://www.audiaa.fr" className={styles.apLien}>audiaa.fr</a>) est mon autre activité,
-              consacrée au conseil et à la formation sur Claude. Ce site porte le référencement (SEO et GEO) et la
-              publicité Google Ads ; Audiaa porte l&apos;usage de l&apos;IA au travail.
+              consacrée à la formation à Claude et aux agents Claude. Ce site porte le SEO, le GEO et Google Ads.
             </p>
           </section>
         </div>

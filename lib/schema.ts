@@ -10,6 +10,8 @@ export const BUSINESS_ID = `${SITE_URL}/#business`
 export const WEBSITE_ID = `${SITE_URL}/#website`
 // @id utilisés par audiaa.fr : on les réutilise pour relier les deux sites
 export const AUDIAA_ORG_ID = 'https://www.audiaa.fr/#organisation'
+// Profil Malt d'Aurélien (vérifié le 09/12/2026), dans sameAs de Person sur toutes les pages
+export const MALT_URL = 'https://www.malt.fr/profile/aurelienpage'
 
 // Aucune adresse postale publique n'est affichée sur le site : ville et région seulement
 const address = {
@@ -27,9 +29,9 @@ export const personNode = {
   alternateName: 'Aurélien PAGE',
   url: SITE_URL,
   image: `${SITE_URL}/illustrations/a-propos-1280.webp`,
-  jobTitle: 'Consultant SEO, GEO et Google Ads, formateur SEO et GEO',
+  // Même nœud Person (même @id, jobTitle et sameAs) sur audiaa.fr. Pas d'e-mail : chaque activité porte le sien.
+  jobTitle: 'Consultant SEO, GEO et Google Ads, formateur Claude',
   telephone: '+33781981114',
-  email: 'contact@aurelienpage.fr',
   address,
   knowsAbout: [
     'SEO',
@@ -37,8 +39,8 @@ export const personNode = {
     'Google Ads',
     'Formation SEO',
   ],
-  // Profils présents sur le site : LinkedIn (contact, bio auteur) et audiaa.fr (à propos)
-  sameAs: ['https://www.linkedin.com/in/aurelienpage', 'https://www.audiaa.fr/apropos.html'],
+  sameAs: ['https://www.linkedin.com/in/aurelienpage', MALT_URL, 'https://www.audiaa.fr'],
+  worksFor: [{ '@id': BUSINESS_ID }, { '@id': AUDIAA_ORG_ID }],
   mainEntityOfPage: `${SITE_URL}/a-propos`,
   alumniOf: [
     { '@type': 'CollegeOrUniversity', name: 'IEP de Rennes' },
@@ -54,6 +56,7 @@ export const audiaaNode = {
   url: 'https://www.audiaa.fr',
   description: 'Conseil et formation à Claude pour les entreprises, à Laval et Rennes.',
   founder: { '@id': PERSON_ID },
+  sameAs: ['https://www.linkedin.com/company/audiaa/'],
 }
 
 export const businessNode = {
@@ -128,8 +131,6 @@ export function pageGraph(...nodes: (Node | null | undefined | false)[]) {
   return { '@context': 'https://schema.org', '@graph': [...SITE_NODES, ...own] }
 }
 
-// Profil Malt d'Aurélien : À COMPLÉTER. Ajouté à sameAs sur les pages villes dès qu'il est renseigné.
-export const MALT_URL = ''
 
 /** Zone d'une page ville : la ville (absente pour une région) et son département ou sa région */
 export interface LieuSchema {
@@ -143,10 +144,10 @@ export interface LieuSchema {
  * Graphe JSON-LD d'une page ville : mêmes nœuds que pageGraph (adresses, jobTitle et ProfessionalService du site
  * inchangés), avec la ville et son département (la région pour Bretagne) en tête de l'areaServed du nœud Service.
  * Sur les pages Rennes, le ProfessionalService Rennes porte déjà cette zone : rien n'est modifié.
- * Le profil Malt est ajouté à sameAs de Person dès que MALT_URL est renseigné. Aucune note ni aucun avis.
+ * Le profil Malt est dans sameAs de Person (personNode). Aucune note ni aucun avis.
  */
 export function lieuGraph(lieu: LieuSchema, ...nodes: (Node | null | undefined | false)[]) {
-  const person = MALT_URL ? { ...personNode, sameAs: [...personNode.sameAs, MALT_URL] } : personNode
+  const person = personNode
   const own = nodes.filter((n): n is Node => Boolean(n)).map(({ '@context': _c, ...rest }) => rest)
   const zone = [
     ...(lieu.ville ? [{ '@type': 'City', name: lieu.ville }] : []),

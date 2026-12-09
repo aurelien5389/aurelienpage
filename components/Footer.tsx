@@ -100,8 +100,8 @@ export default function Footer() {
             <p className={styles.piedCopy}>© {new Date().getFullYear()} Aurélien Page · Basé entre Rennes et Laval, siège à Laval (Mayenne) · TVA non applicable, article 293 B du CGI</p>
             <p className={styles.piedCopy}>Aurélien Page, entrepreneur individuel · SIRET 823&nbsp;524&nbsp;731&nbsp;00036</p>
             <p className={styles.piedCopy}>
-              Conseil et formation à Claude :{' '}
-              <a href="https://www.audiaa.fr" className={styles.piedLienBas}>Audiaa</a>
+              Formation à Claude et agents IA :{' '}
+              <a href="https://www.audiaa.fr" className={styles.piedLienBas}>Audiaa</a>, mon autre activité
             </p>
             <AvailabilityBadge />
           </div>
