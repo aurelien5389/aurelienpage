@@ -101,7 +101,7 @@
  },
  "_drafts/mesurer-visibilite-geo.md": {
   "created": "2026-07-29",
-  "modified": "2026-12-02"
+  "modified": "2026-12-09"
  },
  "_drafts/optimiser-fiche-google-business-profile.md": {
   "created": "2026-12-02",
@@ -481,7 +481,11 @@
  },
  "lib/reponses/index.ts": {
   "created": "2026-10-04",
-  "modified": "2026-12-04"
+  "modified": "2026-12-09"
+ },
+ "lib/reponses/le-seo-est-il-encore-utile-avec-chatgpt.ts": {
+  "created": "2026-12-09",
+  "modified": "2026-12-09"
  },
  "lib/reponses/lien-dofollow-nofollow-sponsored.ts": {
   "created": "2026-12-02",
@@ -493,7 +497,7 @@
  },
  "lib/reponses/qu-est-ce-que-le-geo.ts": {
   "created": "2026-10-04",
-  "modified": "2026-12-02"
+  "modified": "2026-12-09"
  },
  "lib/reponses/qu-est-ce-que-le-netlinking.ts": {
   "created": "2026-12-02",
@@ -509,7 +513,7 @@
  },
  "lib/reponses/sources.ts": {
   "created": "2026-10-04",
-  "modified": "2026-10-28"
+  "modified": "2026-12-09"
  },
  "lib/reponses/tarif-consultant-google-ads.ts": {
   "created": "2026-12-02",
