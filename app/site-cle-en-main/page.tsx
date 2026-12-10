@@ -19,7 +19,7 @@ import styles from '@/app/audit-geo-ia/page.module.css'
 const PATH = '/site-cle-en-main'
 const TITLE = 'Site internet clé en main, optimisé SEO et GEO'
 const DESCRIPTION =
-  'Site internet clé en main pour TPE, artisans et indépendants : un site qui fonctionne, un design qui fait le job, optimisé pour Google et les IA. Rennes, Laval, Saint-Malo. Diagnostic offert.'
+  'Site internet clé en main pour artisans, thérapeutes, indépendants et associations : un site qui fonctionne, un design qui fait le job, optimisé pour Google et les IA. Partout en France en visio. Diagnostic offert.'
 
 export const metadata: Metadata = {
   title: seoTitle(TITLE),
@@ -51,6 +51,25 @@ const SITUATIONS = [
   {
     titre: 'Vous n’avez ni le temps ni l’envie de le faire',
     texte: 'Les outils à faire soi-même promettent la simplicité. En pratique, il faut des soirées entières, et le site reste invisible sur Google.',
+  },
+]
+
+const PROFILS = [
+  {
+    titre: 'Artisans du bâtiment',
+    texte: 'Plombier, électricien, menuisier, couvreur : vos réalisations en photos, vos services, votre zone, et un numéro qu’on appelle depuis son téléphone.',
+  },
+  {
+    titre: 'Bien-être et thérapeutes',
+    texte: 'Psychologue, sophrologue, naturopathe, ostéopathe, kinésithérapeute : un site rassurant, qui présente votre approche et tient compte des règles de communication de votre profession.',
+  },
+  {
+    titre: 'Professions libérales et indépendants',
+    texte: 'Consultants, formateurs, coachs, prestataires de services : un site qui explique clairement ce que vous faites, pour qui, et comment vous contacter.',
+  },
+  {
+    titre: 'Associations',
+    texte: 'Vos activités, vos actualités, vos horaires, et un moyen simple de vous rejoindre ou de vous soutenir. Sans mobiliser un bénévole pendant des mois.',
   },
 ]
 
@@ -148,7 +167,7 @@ export default function Page() {
         <section className={styles.hero} aria-labelledby="titre">
           <div className={styles.heroInner}>
             <div className={styles.heroTexte}>
-              <p className={styles.surtitre}>Rennes, Laval, Saint-Malo · dans vos locaux ou en visio</p>
+              <p className={styles.surtitre}>Partout en France en visio · sur place à Rennes, Laval et Saint-Malo</p>
               <h1 id="titre" className={styles.h1}>
                 Votre site internet clé en main, optimisé pour Google et les IA
               </h1>
@@ -195,8 +214,26 @@ export default function Page() {
           </div>
         </section>
 
+        {/* 2 bis. Pour qui */}
+        <section className={`${styles.bloc} ${styles.blocPale}`} aria-labelledby="pour-qui">
+          <div className={styles.inner}>
+            <h2 id="pour-qui" className={styles.h2}>{`Pour qui${NBSP}?`}</h2>
+            <p className={styles.para}>
+              Pour les professionnels qui manquent de temps, et de budget pour un site à plusieurs milliers d’euros.
+            </p>
+            <ul className={styles.cartes}>
+              {PROFILS.map((s) => (
+                <li key={s.titre} className={styles.carte}>
+                  <p className={styles.carteTitre}>{s.titre}</p>
+                  <p className={styles.para}>{s.texte}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
         {/* 3. Ce que vous obtenez */}
-        <section className={`${styles.bloc} ${styles.blocPale}`} aria-labelledby="offres">
+        <section className={styles.bloc} aria-labelledby="offres">
           <div className={styles.inner}>
             <h2 id="offres" className={styles.h2}>Ce que vous obtenez</h2>
             <div className={styles.offres}>
@@ -229,22 +266,22 @@ export default function Page() {
         </section>
 
         {/* 4. Zone */}
-        <section className={styles.bloc} aria-labelledby="zone">
+        <section className={`${styles.bloc} ${styles.blocPale}`} aria-labelledby="zone">
           <div className={`${styles.inner} ${styles.etroit}`}>
             <h2 id="zone" className={styles.h2}>Où j’interviens</h2>
             <p className={styles.para}>
-              Rennes et l’Ille-et-Vilaine, dont Vitré et Fougères. Laval et la Mayenne. Saint-Malo, Dinard et la Côte
-              d’Émeraude. Je viens dans vos locaux, sans frais de déplacement, ou nous travaillons en visio.
+              Partout en France, en visio : un site se construit très bien à distance. Vous validez chaque étape
+              depuis votre ordinateur ou votre téléphone.
             </p>
             <p className={styles.para}>
-              Artisans, commerçants, indépendants, petites entreprises : vous avez un métier à faire tourner. Le site,
-              c’est mon travail.
+              À Rennes et en Ille-et-Vilaine, dont Vitré et Fougères, à Laval et en Mayenne, à Saint-Malo, Dinard et
+              sur la Côte d’Émeraude, je peux aussi venir dans vos locaux, sans frais de déplacement.
             </p>
           </div>
         </section>
 
         {/* 5. Déroulé */}
-        <section className={`${styles.bloc} ${styles.blocPale}`} aria-labelledby="deroule">
+        <section className={styles.bloc} aria-labelledby="deroule">
           <div className={styles.inner}>
             <h2 id="deroule" className={styles.h2}>{`Comment ça se passe${NBSP}?`}</h2>
             <ol className={styles.etapes}>
@@ -261,7 +298,7 @@ export default function Page() {
         </section>
 
         {/* 6. Qui répond */}
-        <section className={styles.bloc} aria-labelledby="qui">
+        <section className={`${styles.bloc} ${styles.blocPale}`} aria-labelledby="qui">
           <div className={`${styles.inner} ${styles.etroit}`}>
             <h2 id="qui" className={styles.h2}>{`Qui construit votre site${NBSP}?`}</h2>
             <div className={styles.auteur}>
@@ -281,7 +318,7 @@ export default function Page() {
         </section>
 
         {/* 7. Questions */}
-        <section className={`${styles.bloc} ${styles.blocPale}`} aria-labelledby="faq">
+        <section className={styles.bloc} aria-labelledby="faq">
           <div className={`${styles.inner} ${styles.etroit}`}>
             <h2 id="faq" className={styles.h2}>Vos questions</h2>
             <div className={styles.faq}>
