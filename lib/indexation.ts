@@ -13,6 +13,8 @@ export const NOINDEX_PATHS = new Set<string>([
   '/seo-rennes',
   '/seo-saint-malo-dinard',
   '/seo-local',
+  // Campagne « Site clé en main »
+  '/site-cle-en-main',
 ])
 
 export function isNoindex(path: string): boolean {

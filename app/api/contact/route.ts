@@ -14,7 +14,7 @@ const facultatif = (max: number) =>
 
 const contactSchema = z.object({
   // Besoin (pastilles, obligatoire) : sert aussi de paramètre à l'événement generate_lead
-  besoin: z.enum(['seo-geo', 'google-ads', 'releve', 'formation', 'autre']),
+  besoin: z.enum(['seo-geo', 'google-ads', 'site', 'releve', 'formation', 'autre']),
   name: z.string().trim().min(2, 'Indiquez votre prénom et votre nom.').max(100),
   email: z.string().trim().max(200).email('Adresse e-mail invalide'),
   site: facultatif(200).refine((v) => !v || /^(https?:\/\/)?[^\s/.]+(\.[^\s/.]+)+(\/\S*)?$/i.test(v), {
@@ -37,6 +37,7 @@ const contactSchema = z.object({
 const BESOIN_LABELS: Record<string, string> = {
   'seo-geo': 'Être mieux trouvé sur Google et les IA',
   'google-ads': 'Publicité Google Ads',
+  site: 'Un site clé en main',
   releve: 'Le relevé de visibilité à 190 €',
   formation: 'Former mon équipe',
   autre: 'Autre chose',
