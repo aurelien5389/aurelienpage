@@ -49,6 +49,7 @@ const DOSSIERS: Dossier[] = [
       { href: '/blog/entreprise-absente-google-chatgpt', label: "Pourquoi mon entreprise n'apparaît pas sur Google ni dans ChatGPT ?" },
       { href: '/reponses/combien-de-temps-resultats-seo', label: 'Combien de temps pour voir les résultats du SEO ?' },
       { href: '/pourquoi-consultant-seo', label: 'Consultant SEO ou agence : comment choisir ?' },
+      { href: '/blog/liens-locaux-pme', label: 'Comment obtenir des liens locaux quand on est une PME ?' },
     ],
     encart: {
       texte: 'Vous voulez savoir où vous sortez dans votre ville, sur Google et dans les IA ? Le relevé de visibilité coûte 190 €, livré sous 5 jours ouvrés.',
@@ -63,6 +64,10 @@ const DOSSIERS: Dossier[] = [
       { href: '/blog/ia-search-moteurs-reponses', label: 'Comment adapter sa stratégie SEO à la recherche par IA ?' },
       { href: '/blog/structurer-contenu-geo', label: 'Comment rédiger un contenu que les IA reprennent ?' },
       { href: '/blog/lexique-geo', label: 'Lexique GEO : les termes de la recherche par IA expliqués' },
+      { href: '/blog/ia-cite-ou-recommande', label: 'ChatGPT cite votre entreprise : vous recommande-t-il ?' },
+      { href: '/blog/information-originale', label: "Comment apporter une information que Google et les IA n'ont pas ailleurs ?" },
+      { href: '/blog/longue-traine-ia', label: 'Pourquoi la longue traîne vaut encore la peine pour une TPE ?' },
+      { href: '/blog/wikidata-entreprise', label: 'Wikidata : faut-il créer une fiche pour son entreprise ?' },
       { href: '/reponses/qu-est-ce-que-le-geo', label: "Qu'est-ce que le GEO ?" },
       { href: '/reponses/comment-etre-cite-par-chatgpt-et-perplexity', label: 'Comment être cité par ChatGPT, Perplexity et Claude ?' },
     ],
@@ -78,6 +83,9 @@ const DOSSIERS: Dossier[] = [
     articles: [
       { href: '/blog/audit-seo', label: 'Audit SEO : la méthode complète' },
       { href: '/blog/mesurer-visibilite-geo', label: 'Comment savoir si ChatGPT cite votre entreprise ?' },
+      { href: '/blog/questions-suivre-ia', label: 'Quelles questions suivre dans ChatGPT et les IA ?' },
+      { href: '/blog/etudes-geo-fiables', label: 'Comment repérer une étude GEO qui ne tient pas ?' },
+      { href: '/blog/changer-nom-site-seo', label: 'Changer de nom ou de site sans disparaître de Google et des IA' },
       { href: '/reponses/combien-coute-un-audit-seo', label: 'Combien coûte un audit SEO ?' },
       { href: '/reponses/difference-audit-seo-audit-geo', label: 'Quelle différence entre un audit SEO et un audit GEO ?' },
     ],

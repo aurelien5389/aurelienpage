@@ -12,6 +12,39 @@ export interface InternalLink {
 // Les liens du même dossier sont déjà dans CoconNav ; BlogPostLayout les retire de cette liste.
 // Clé = slug de l'article (/blog/[slug]). Les questions finissent par « ? ».
 const BLOG_RELATED: Record<string, InternalLink[]> = {
+  // Articles du 16/12/2026 : liens latéraux vers les autres dossiers
+  'ia-cite-ou-recommande': [
+    { href: '/blog/entreprise-locale-recommandee-par-ia', label: 'Comment être trouvé sur Google Maps et cité par les IA ?' },
+    { href: '/blog/mentions-marque-citations-ia', label: 'Comment être cité dans les médias que reprennent les IA ?' },
+  ],
+  'questions-suivre-ia': [
+    { href: '/reponses/difference-seo-geo', label: 'Quelle différence entre SEO et GEO ?' },
+    { href: '/blog/audit-seo', label: 'Audit SEO : la méthode complète, étape par étape' },
+  ],
+  'information-originale': [
+    { href: '/redaction-web', label: 'Rédaction web SEO : pages de service et articles' },
+    { href: '/blog/mentions-marque-citations-ia', label: 'Comment être cité dans les médias que reprennent les IA ?' },
+  ],
+  'wikidata-entreprise': [
+    { href: '/blog/optimiser-fiche-google-business-profile', label: 'Comment optimiser sa fiche Google Business Profile ?' },
+    { href: '/blog/mentions-marque-citations-ia', label: 'Comment être cité dans les médias que reprennent les IA ?' },
+  ],
+  'etudes-geo-fiables': [
+    { href: '/blog/mesurer-visibilite-geo', label: 'Comment mesurer la visibilité de sa marque dans les IA ?' },
+    { href: '/reponses/comment-etre-cite-par-chatgpt-et-perplexity', label: 'Comment être cité par ChatGPT, Perplexity et Claude ?' },
+  ],
+  'longue-traine-ia': [
+    { href: '/blog/structurer-contenu-geo', label: 'Comment rédiger un contenu que les IA reprennent ?' },
+    { href: '/accompagnement-seo', label: 'Accompagnement SEO mensuel : suivi local ou complet' },
+  ],
+  'changer-nom-site-seo': [
+    { href: '/blog/optimiser-fiche-google-business-profile', label: 'Comment optimiser sa fiche Google Business Profile ?' },
+    { href: '/blog/mesurer-visibilite-geo', label: 'Comment mesurer la visibilité de sa marque dans les IA ?' },
+  ],
+  'liens-locaux-pme': [
+    { href: '/reponses/qu-est-ce-que-le-referencement-local', label: "Qu'est-ce que le référencement local ?" },
+    { href: '/blog/optimiser-fiche-google-business-profile', label: 'Comment optimiser sa fiche Google Business Profile ?' },
+  ],
   // Dossier « Netlinking et citations » : vers l'audit, le GEO et les tarifs
   'choisir-plateforme-netlinking': [
     { href: '/blog/audit-seo', label: 'Audit SEO : la méthode complète, étape par étape' },
