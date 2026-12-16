@@ -12,9 +12,9 @@ import { SITE_URL, breadcrumbSchema, pageGraph } from '@/lib/schema'
 import styles from './page.module.css'
 
 const PATH = '/ressources'
-const TITLE = 'Ressources GEO et SEO gratuites : guides et modèles · Aurélien PAGE'
+const TITLE = 'Outils et ressources GEO gratuits : checklist, plan, modèles · Aurélien PAGE'
 const DESCRIPTION =
-  "Comprendre et démarrer le GEO : positions officielles de Google, OpenAI et Anthropic, plan en 30 jours, checklist, gabarit de page, robots d'IA, modèles de relevé. Gratuit et sourcé."
+  "Les outils GEO gratuits pour savoir si les IA vous citent : rapport IA de la Search Console, modèle de relevé, checklist en 25 points, plan en 30 jours. Gratuit et sourcé."
 
 export const metadata: Metadata = {
   title: seoTitle(TITLE),
@@ -124,7 +124,7 @@ export default function RessourcesPage() {
             <span className={styles.filActuel}>Ressources</span>
           </nav>
 
-          <h1 className={styles.resH1}>Ressources SEO et GEO</h1>
+          <h1 className={styles.resH1}>Outils et ressources SEO et GEO gratuits</h1>
           <p className={styles.resChapo}>
             Des ressources gratuites pour comprendre le GEO, passer à l&apos;action et mesurer votre visibilité dans
             ChatGPT, Perplexity, Claude, Gemini et Google : positions officielles des éditeurs, plan en 30 jours,
@@ -137,6 +137,21 @@ export default function RessourcesPage() {
             <Link href="/reponses" className={styles.resLien}>les réponses courtes</Link>, une question par page, et{' '}
             <Link href="/blog" className={styles.resLien}>le blog</Link>, pour les guides complets.
           </p>
+
+          <section aria-labelledby="outils-geo" className={styles.resSection}>
+            <h2 id="outils-geo" className={styles.resH2}>Quels outils GEO utiliser pour commencer ?</h2>
+            <p className={styles.resChapo}>
+              Trois outils gratuits suffisent pour démarrer. Le{' '}
+              <a href="https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports" className={styles.resLien} target="_blank" rel="noopener">
+                rapport IA générative de la Search Console
+              </a>{' '}
+              montre les pages de votre site affichées dans les AI Overviews et le mode IA de Google.{' '}
+              <Link href="/blog/mesurer-visibilite-geo" className={styles.resLien}>Le modèle de relevé à télécharger</Link>{' '}
+              sert à noter chaque mois si ChatGPT, Perplexity, Claude ou Gemini vous citent sur vos questions clients.{' '}
+              <Link href="/ressources/checklist-geo" className={styles.resLien}>La checklist en 25 points</Link>{' '}
+              vérifie que vos pages sont lisibles et citables par les robots d&apos;IA.
+            </p>
+          </section>
 
           {OUTILS_GROUPES.map((g) => (
             <section key={g.id} aria-labelledby={g.id} className={styles.resSection}>
