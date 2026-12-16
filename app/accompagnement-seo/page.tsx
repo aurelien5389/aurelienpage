@@ -10,7 +10,7 @@ import { S } from '@/lib/reponses/sources'
 
 const PATH = '/accompagnement-seo'
 const URL = `https://aurelienpage.fr${PATH}`
-const TITLE = 'Accompagnement SEO mensuel : dès 390 € par mois'
+const TITLE = 'Accompagnement SEO mensuel : dès 149 € par mois'
 const DESCRIPTION =
   'Suivi SEO et GEO au mois, sans engagement : fiche Google, pages, technique, positions et citations dans les IA, compte rendu mensuel. Laval, Rennes ou à distance.'
 
@@ -27,7 +27,7 @@ const data: OffreData = {
   nom: 'Accompagnement SEO mensuel',
   h1: 'Accompagnement SEO mensuel',
   resume:
-    'Mon accompagnement SEO mensuel coûte 390 € par mois pour un site vitrine local (suivi local), 790 € par mois pour un site plus grand ou un marché plus disputé (suivi complet), sans engagement. Chaque mois, je travaille sur votre site, vos contenus et votre fiche Google, je relève ce que les IA disent de vous, puis je vous rends compte. Un seul interlocuteur, depuis Rennes et Laval ou à distance.',
+    'Mon accompagnement SEO mensuel coûte 149 € par mois pour un site vitrine local (suivi local), 290 € par mois pour un site plus grand ou un marché plus disputé (suivi complet), sans engagement. Chaque mois, je travaille sur votre site, vos contenus et votre fiche Google, je relève ce que les IA disent de vous, puis je vous rends compte. Un seul interlocuteur, depuis Rennes et Laval ou à distance.',
   etiquette: 'Référencement · Google et IA',
   secondaire: { href: '/contact?besoin=seo-geo#ecrire', label: 'Écrire en deux lignes' },
   carte: {
@@ -35,8 +35,8 @@ const data: OffreData = {
     groupes: [
       {
         lignes: [
-          { label: 'Site vitrine local', prix: '390 €', detail: 'par mois' },
-          { label: 'Site plus grand ou marché plus disputé', prix: '790 €', detail: 'par mois' },
+          { label: 'Site vitrine local', prix: '149 €', detail: 'par mois' },
+          { label: 'Site plus grand ou marché plus disputé', prix: '290 €', detail: 'par mois' },
         ],
       },
     ],
@@ -52,7 +52,7 @@ const data: OffreData = {
       tableau: {
         colonnes: ['', 'Suivi local', 'Suivi complet'],
         lignes: [
-          ['Prix', '**390 € par mois**', '**790 € par mois**'],
+          ['Prix', '**149 € par mois**', '**290 € par mois**'],
           [
             'Pour qui',
             'Site vitrine local (une ville, un département)',
@@ -95,7 +95,7 @@ const data: OffreData = {
         "**Ce qui n'est compris dans aucun des deux** : la refonte du site, la publicité, les outils payants à votre nom.",
         "**Achat de liens** : aucun des deux suivis n'inclut d'achat de liens ou d'articles. Pour acheter des liens et des citations pour les IA sur les plateformes de netlinking, voir [netlinking : achat de liens et de citations](/netlinking-relations-presse).",
         "**Rédaction** : j'écris les pages et contenus du mois à partir de vos informations, et vous les validez avant publication. La méthode : [rédaction web SEO](/redaction-web).",
-        '**Point de départ** : un audit SEO et GEO à 790 €, ou au moins le relevé de visibilité à 190 € pour un site vitrine local. Le premier mois sert à fixer le plan avec vous.',
+        '**Point de départ** : un audit SEO et GEO à 290 €, ou au moins le relevé de visibilité à 49 € pour un site vitrine local. Le premier mois sert à fixer le plan avec vous.',
         "**Engagement** : sans engagement, préavis d'un mois. Je vous conseille 3 mois de suivi pour juger des premiers effets, sans vous y obliger.",
       ],
       tva: true,
@@ -115,7 +115,7 @@ const data: OffreData = {
       titre: 'Abonnement SEO, forfait ou accompagnement : quelle différence ?',
       paragraphes: [
         "Les trois mots désignent une mensualité fixe pour un travail de référencement continu. Ce qui change, c'est le contenu. Un abonnement SEO peut se limiter à un outil et à un rapport automatique. Un accompagnement comprend le travail lui-même : corrections, contenus, mentions, pilotage. Avant de comparer deux prix, demandez ce qui est fait chaque mois, et par qui.",
-        "Mon accompagnement fonctionne comme un abonnement SEO mensuel sans engagement : 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé, préavis d'un mois.",
+        "Mon accompagnement fonctionne comme un abonnement SEO mensuel sans engagement : 149 € par mois pour un site vitrine local, 290 € par mois pour un site plus grand ou un marché plus disputé, préavis d'un mois.",
       ],
     },
     {
@@ -161,7 +161,7 @@ const data: OffreData = {
         {
           titre: 'Point de départ',
           duree: "selon l'offre choisie",
-          livrable: 'audit (790 €) ou relevé (190 €)',
+          livrable: 'audit (290 €) ou relevé (49 €)',
           texte: "Ce qui bloque, ce qui compte, dans quel ordre. Voir l'[audit SEO et GEO](/prestations/consultant-seo-geo) et la réponse à [Combien coûte un audit SEO ?](/reponses/combien-coute-un-audit-seo)",
         },
         {
@@ -196,11 +196,11 @@ const data: OffreData = {
   faq: [
     {
       q: 'Combien coûte un accompagnement SEO mensuel ?',
-      a: 'Mon accompagnement SEO mensuel coûte 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé. Il n\'y a pas d\'engagement : préavis d\'un mois. TVA non applicable, article 293 B du CGI.',
+      a: 'Mon accompagnement SEO mensuel coûte 149 € par mois pour un site vitrine local, 290 € par mois pour un site plus grand ou un marché plus disputé. Il n\'y a pas d\'engagement : préavis d\'un mois. TVA non applicable, article 293 B du CGI.',
     },
     {
       q: 'Quelle différence entre les deux niveaux de suivi ?',
-      a: 'Le suivi local, à 390 € par mois, convient à un site vitrine local : fiche Google tenue à jour (2 publications par mois, photos, réponses aux avis), une page de service ou de ville créée ou réécrite chaque mois, contrôle technique mensuel et corrections simples, suivi de 15 recherches Google et de 5 questions posées aux IA, compte rendu écrit et appel de 30 minutes. Le suivi complet, à 790 € par mois, convient à un site plus grand ou à un marché plus disputé. Il reprend tout le suivi local et ajoute 2 contenus nouveaux et 2 pages existantes améliorées par mois, 3 heures de travail technique, le suivi de 40 recherches Google et de 15 questions aux IA avec la part de voix, des démarches pour obtenir des liens locaux (annuaires, partenaires, presse locale), un point sur 3 concurrents chaque trimestre, un rendez-vous mensuel de 45 minutes et un tableau de bord.',
+      a: 'Le suivi local, à 149 € par mois, convient à un site vitrine local : fiche Google tenue à jour (2 publications par mois, photos, réponses aux avis), une page de service ou de ville créée ou réécrite chaque mois, contrôle technique mensuel et corrections simples, suivi de 15 recherches Google et de 5 questions posées aux IA, compte rendu écrit et appel de 30 minutes. Le suivi complet, à 290 € par mois, convient à un site plus grand ou à un marché plus disputé. Il reprend tout le suivi local et ajoute 2 contenus nouveaux et 2 pages existantes améliorées par mois, 3 heures de travail technique, le suivi de 40 recherches Google et de 15 questions aux IA avec la part de voix, des démarches pour obtenir des liens locaux (annuaires, partenaires, presse locale), un point sur 3 concurrents chaque trimestre, un rendez-vous mensuel de 45 minutes et un tableau de bord.',
     },
     {
       q: 'Y a-t-il un engagement de durée ?',
@@ -208,7 +208,7 @@ const data: OffreData = {
     },
     {
       q: 'Quelle différence entre un audit SEO et un accompagnement SEO ?',
-      a: "L'audit est ponctuel : il mesure le site et classe les actions à mener, pour 790 €. L'accompagnement est mensuel : il applique ces actions, mesure leurs effets et ajuste le plan, pour 390 € par mois (suivi local, site vitrine local) ou 790 € par mois (suivi complet, site plus grand ou marché plus disputé). Le premier précède le second. Pour un petit site local, le relevé de visibilité à 190 € peut suffire comme point de départ.",
+      a: "L'audit est ponctuel : il mesure le site et classe les actions à mener, pour 290 €. L'accompagnement est mensuel : il applique ces actions, mesure leurs effets et ajuste le plan, pour 149 € par mois (suivi local, site vitrine local) ou 290 € par mois (suivi complet, site plus grand ou marché plus disputé). Le premier précède le second. Pour un petit site local, le relevé de visibilité à 49 € peut suffire comme point de départ.",
     },
     {
       q: 'Que contient le rapport SEO mensuel ?',
@@ -234,15 +234,15 @@ const data: OffreData = {
     { href: '/redaction-web', label: 'Rédaction web SEO : pages de service et articles' },
   ],
   renvoi:
-    'Vous voulez aussi des demandes rapides ? Le suivi Google Ads, dès 290 € par mois, s\'ajoute au prix affiché, sans remise (par exemple 390 € + 290 € = 680 € par mois, ou 790 € + 290 € = 1 080 € par mois) : [consultant Google Ads](/consultant-google-ads).',
+    'Vous voulez aussi des demandes rapides ? Le suivi Google Ads, dès 149 € par mois, s\'ajoute au prix affiché, sans remise (par exemple 149 € + 149 € = 298 € par mois, ou 290 € + 149 € = 439 € par mois) : [consultant Google Ads](/consultant-google-ads).',
   schema: {
     '@type': 'Service',
     name: 'Accompagnement SEO mensuel',
     serviceType: 'Accompagnement SEO et GEO mensuel',
     areaServed: PROVIDER_AREA,
     offers: [
-      offreMensuelle('Suivi SEO local, site vitrine local', 390, SUIVI_LOCAL_DESCRIPTION),
-      offreMensuelle('Suivi SEO complet, site plus grand ou marché plus disputé', 790, SUIVI_COMPLET_DESCRIPTION),
+      offreMensuelle('Suivi SEO local, site vitrine local', 149, SUIVI_LOCAL_DESCRIPTION),
+      offreMensuelle('Suivi SEO complet, site plus grand ou marché plus disputé', 290, SUIVI_COMPLET_DESCRIPTION),
     ],
   },
   dates: getContentDates([`app${PATH}/page.tsx`]),

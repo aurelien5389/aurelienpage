@@ -81,7 +81,7 @@ Une fois les corrections faites, ne jugez pas sur une seule recherche faite une 
 
 [[diagnostic]] Vous ne trouvez pas la cause ? En 30 minutes, nous regardons ensemble votre site, votre fiche Google et les réponses des IA.
 
-Pour une mesure écrite : le [relevé de visibilité à 190 €](/prestations/consultant-seo-geo#releve). Pour le détail du volet IA : l'[audit GEO](/prestations/audit-geo), le volet GEO de l'audit SEO et GEO à 790 €. TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027.
+Pour une mesure écrite : le [relevé de visibilité à 49 €](/prestations/consultant-seo-geo#releve). Pour le détail du volet IA : l'[audit GEO](/prestations/audit-geo), le volet GEO de l'audit SEO et GEO à 290 €. TVA non applicable, article 293 B du CGI. Je travaille seul, sans locaux ni commercial : ce sont des prix bas, assumés, sans date limite.
 
 ## Questions fréquentes
 
@@ -98,7 +98,7 @@ Pas dans les résultats eux-mêmes. Google indique qu'il est impossible de payer
 Rarement en premier. La plupart des causes se corrigent sans refonte : une balise `noindex` oubliée, un robot bloqué, une fiche Google incomplète, une page qui n'écrit pas le métier et la ville. Une refonte mal préparée peut même faire perdre la visibilité acquise. Testez d'abord les causes de cette page, puis décidez.
 
 **Comment savoir précisément ce qui bloque mon entreprise ?**
-En faisant les tests de cette page, ou en me les confiant. Le diagnostic offert de 30 minutes permet de repérer les premières causes avec vous. Pour une mesure écrite, le relevé de visibilité coûte 190 € : vos positions sur 20 recherches locales, votre fiche Google, ce que 3 IA répondent sur 10 questions de vos clients, une comparaison avec 3 concurrents et 5 actions classées. TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027.
+En faisant les tests de cette page, ou en me les confiant. Le diagnostic offert de 30 minutes permet de repérer les premières causes avec vous. Pour une mesure écrite, le relevé de visibilité coûte 49 € : vos positions sur 20 recherches locales, votre fiche Google, ce que 3 IA répondent sur 10 questions de vos clients, une comparaison avec 3 concurrents et 5 actions classées. TVA non applicable, article 293 B du CGI. Je travaille seul, sans locaux ni commercial : ce sont des prix bas, assumés, sans date limite.
 
 ## Sources
 

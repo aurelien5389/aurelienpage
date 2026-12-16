@@ -23,7 +23,7 @@ const data: OffreData = {
   etiquette: 'Bordeaux · à distance · visio et documents partagés',
   h1: 'Consultant SEO à Bordeaux, à distance',
   resume:
-    "Consultant SEO et GEO, je réalise à distance l'audit SEO et GEO de votre site bordelais pour 790 €, puis un suivi à 390 € ou 790 € par mois si vous le souhaitez. Je ne suis pas installé à Bordeaux, et je le dis d'emblée : tout se fait en visio, avec les mêmes livrables que sur place. Premier échange : un diagnostic offert de 30 minutes.",
+    "Consultant SEO et GEO, je réalise à distance l'audit SEO et GEO de votre site bordelais pour 290 €, puis un suivi à 149 € ou 290 € par mois si vous le souhaitez. Je ne suis pas installé à Bordeaux, et je le dis d'emblée : tout se fait en visio, avec les mêmes livrables que sur place. Premier échange : un diagnostic offert de 30 minutes.",
   secondaire: LIEU_ECRIRE,
   presence:
     'Basé entre Rennes et Laval (siège à Laval, Mayenne). Pour Bordeaux, je travaille à distance. Un déplacement reste possible : frais facturés en plus, au réel, annoncés avant.',
@@ -32,10 +32,10 @@ const data: OffreData = {
     sectionPrix({
       titre: 'Combien coûte un consultant SEO pour une entreprise bordelaise ?',
       chapeau:
-        "Pour une entreprise de Bordeaux Métropole, l'audit coûte 790 € et le suivi 390 € ou 790 € par mois, comme pour un client rennais. Tout se fait en visio : aucun frais de déplacement à ajouter.",
+        "Pour une entreprise de Bordeaux Métropole, l'audit coûte 290 € et le suivi 149 € ou 290 € par mois, comme pour un client rennais. Tout se fait en visio : aucun frais de déplacement à ajouter.",
       encart: encartReleve(
         'Bordeaux est un marché disputé : mesurez avant de dépenser.',
-        "Le relevé à 190 € suit 20 recherches bordelaises, de Mérignac à Pessac, votre fiche Google et les réponses de 3 IA à 10 questions, face à 3 concurrents de la métropole. Vous recevez 5 actions classées dans un PDF sous 5 jours ouvrés, puis un appel de 30 minutes en visio. Déduit de l'audit commandé dans les 30 jours.",
+        "Le relevé à 49 € suit 20 recherches bordelaises, de Mérignac à Pessac, votre fiche Google et les réponses de 3 IA à 10 questions, face à 3 concurrents de la métropole. Vous recevez 5 actions classées dans un PDF sous 5 jours ouvrés, puis un appel de 30 minutes en visio. Déduit de l'audit commandé dans les 30 jours.",
       ),
     }),
     {
@@ -130,7 +130,7 @@ const data: OffreData = {
   faq: [
     {
       q: 'Combien coûte un consultant SEO à Bordeaux ?',
-      a: "Chez moi, l'audit SEO et GEO coûte 790 € et le relevé de visibilité 190 €. Sur un marché aussi disputé que Bordeaux, le suivi complet, à 790 € par mois, conviendra sans doute mieux que le suivi local à 390 € par mois. Tout se fait à distance : aucun frais de déplacement à ajouter. TVA non applicable, article 293 B du CGI. Ce sont des tarifs de lancement, valables pour mes 10 premiers clients ou jusqu'au 31 mars 2027.",
+      a: "Chez moi, l'audit SEO et GEO coûte 290 € et le relevé de visibilité 49 €. Sur un marché aussi disputé que Bordeaux, le suivi complet, à 290 € par mois, conviendra sans doute mieux que le suivi local à 149 € par mois. Tout se fait à distance : aucun frais de déplacement à ajouter. TVA non applicable, article 293 B du CGI. Ce sont des prix bas, assumés, sans date limite.",
     },
     {
       q: "Pourquoi choisir un consultant SEO qui n'est pas à Bordeaux ?",

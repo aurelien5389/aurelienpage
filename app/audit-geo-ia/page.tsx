@@ -20,7 +20,7 @@ import styles from './page.module.css'
 const PATH = '/audit-geo-ia'
 const TITLE = 'Consultant SEO et GEO : audit de visibilité dans les IA'
 const DESCRIPTION =
-  'Consultant SEO et GEO : je pose les questions de vos clients à ChatGPT, Perplexity et Gemini et je relève qui est cité à votre place. Relevé 190 €, audit 790 €.'
+  'Consultant SEO et GEO : je pose les questions de vos clients à ChatGPT, Perplexity et Gemini et je relève qui est cité à votre place. Relevé 49 €, audit 290 €.'
 
 export const metadata: Metadata = {
   title: seoTitle(TITLE),
@@ -85,7 +85,7 @@ const ETAPES = [
 const FAQ = [
   {
     q: 'Combien coûte un audit GEO ?',
-    a: 'Le relevé de visibilité coûte 190 €. L’audit SEO et GEO complet coûte 790 €, prix ferme. Si vous commandez l’audit dans les 30 jours après le relevé, les 190 € sont déduits. Le premier échange de 30 minutes est offert.',
+    a: 'Le relevé de visibilité coûte 49 €. L’audit SEO et GEO complet coûte 290 €, prix ferme. Si vous commandez l’audit dans les 30 jours après le relevé, les 49 € sont déduits. Le premier échange de 30 minutes est offert.',
   },
   {
     q: 'Travaillez-vous à distance ?',
@@ -147,7 +147,7 @@ export default function Page() {
               <p className={styles.accroche}>Consultant SEO et GEO indépendant, basé entre Rennes et Laval</p>
               <p className={styles.resume}>
                 Je pose les questions de vos clients aux IA. Je relève qui elles citent à votre place. Puis je
-                vous dis quoi corriger d’abord. <strong>Relevé à 190 €, audit SEO et GEO à 790 €</strong>, prix
+                vous dis quoi corriger d’abord. <strong>Relevé à 49 €, audit SEO et GEO à 290 €</strong>, prix
                 fermes.
               </p>
               <div className={styles.actions}>
@@ -196,7 +196,7 @@ export default function Page() {
             <div className={styles.offres}>
               <div className={styles.offre}>
                 <p className={styles.offreNom}>Relevé de visibilité</p>
-                <p className={styles.offrePrix}>190 €</p>
+                <p className={styles.offrePrix}>49 €</p>
                 <p className={styles.offreFor}>Pour savoir où vous en êtes, avant de vous engager.</p>
                 <ul className={styles.liste}>
                   {RELEVE.map((l) => (
@@ -207,7 +207,7 @@ export default function Page() {
               </div>
               <div className={`${styles.offre} ${styles.offreForte}`}>
                 <p className={styles.offreNom}>Audit SEO et GEO</p>
-                <p className={styles.offrePrix}>790 €</p>
+                <p className={styles.offrePrix}>290 €</p>
                 <p className={styles.offreFor}>Pour savoir ce qui bloque, sur Google et dans les IA, et quoi faire d’abord.</p>
                 <ul className={styles.liste}>
                   {AUDIT.map((l) => (
@@ -218,8 +218,8 @@ export default function Page() {
               </div>
             </div>
             <p className={styles.mention}>
-              Si vous commandez l’audit dans les 30 jours après le relevé, les 190 € sont déduits : l’audit vous
-              coûte alors 600 € de plus. {LANCEMENT} {TVA}
+              Si vous commandez l’audit dans les 30 jours après le relevé, les 49 € sont déduits : l’audit vous
+              coûte alors 241 € de plus. {LANCEMENT} {TVA}
             </p>
             <div className={styles.centre}>
               <BoutonDiagnostic />

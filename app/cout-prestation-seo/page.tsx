@@ -30,12 +30,12 @@ const URL = `https://aurelienpage.fr${PATH}`
 const SLUG = 'cout-prestation-seo'
 const draft = parseDraft(`${SLUG}.md`)
 const TITLE = "Tarif d'un consultant SEO : mes prix et ceux du marché"
-// Title et meta sans prix : les tarifs de lancement expirent le 31/03/2027 (règle de lib/lieu-commun.ts).
+// Title et meta sans prix (prix susceptibles d'évoluer).
 const DESCRIPTION =
   "Combien coûte un consultant SEO ? Mes prix fermes, ce que contient chaque offre, et les repères du marché, freelance ou agence, sourcés et datés."
 const NOM_PAGE = 'Combien coûte une prestation SEO ?'
 const RESUME =
-  'Chez moi, une prestation SEO coûte 190 € pour un relevé de visibilité, 790 € pour un audit SEO et GEO, puis 390 € ou 790 € par mois pour un suivi sans engagement. Ce sont des prix fermes, sans TVA à ajouter. Sur le marché, un audit SEO en agence va de 600 € à 6 000 € hors taxes, selon les tarifs publiés par SeoMix.'
+  'Chez moi, une prestation SEO coûte 49 € pour un relevé de visibilité, 290 € pour un audit SEO et GEO, puis 149 € ou 290 € par mois pour un suivi sans engagement. Ce sont des prix fermes, sans TVA à ajouter. Sur le marché, un audit SEO en agence va de 600 € à 6 000 € hors taxes, selon les tarifs publiés par SeoMix.'
 
 export const metadata: Metadata = {
   title: seoTitle(TITLE),
@@ -54,11 +54,11 @@ const schemaService = {
   provider: personRef,
   areaServed: PROVIDER_AREA,
   offers: [
-    offrePrix('Relevé de visibilité', 190),
-    offrePrix('Audit SEO et GEO', 790),
-    offreMensuelle('Suivi SEO local, site vitrine local', 390, SUIVI_LOCAL_DESCRIPTION),
-    offreMensuelle('Suivi SEO complet, site plus grand ou marché plus disputé', 790, SUIVI_COMPLET_DESCRIPTION),
-    offrePrix("Formation SEO et GEO, la journée, groupe jusqu'à 6 personnes", 890),
+    offrePrix('Relevé de visibilité', 49),
+    offrePrix('Audit SEO et GEO', 290),
+    offreMensuelle('Suivi SEO local, site vitrine local', 149, SUIVI_LOCAL_DESCRIPTION),
+    offreMensuelle('Suivi SEO complet, site plus grand ou marché plus disputé', 290, SUIVI_COMPLET_DESCRIPTION),
+    offrePrix("Formation SEO et GEO, la journée, groupe jusqu'à 6 personnes", 490),
   ],
 }
 
@@ -83,29 +83,29 @@ const ECHELLE: Marche[] = [
   },
   {
     nom: 'Relevé de visibilité',
-    prix: '190 €',
+    prix: '49 €',
     recevez: '20 recherches locales, fiche Google, 10 questions posées à 3 IA, 3 concurrents, 5 actions classées. PDF et appel de 30 minutes',
     delai: '5 jours ouvrés',
     lien: { href: '/prestations/consultant-seo-geo#releve', label: 'Relevé de visibilité' },
   },
   {
     nom: 'Audit SEO et GEO',
-    prix: '790 €',
+    prix: '290 €',
     recevez: "Technique, contenus, recherches, fiche Google, citations dans les IA, plan d'action classé, restitution en réunion",
     delai: 'annoncé pendant le diagnostic',
     lien: { href: '/prestations/consultant-seo-geo', label: 'Audit SEO et GEO' },
   },
   {
     nom: 'Suivi mensuel',
-    prix: '390 €',
-    unite: 'par mois (site vitrine local), ou 790 € par mois (site plus grand, marché plus disputé)',
+    prix: '149 €',
+    unite: 'par mois (site vitrine local), ou 290 € par mois (site plus grand, marché plus disputé)',
     recevez:
       'Fiche Google, une page créée ou réécrite par mois, contrôle technique, compte rendu et appel. Suivi complet : en plus, 2 contenus nouveaux et 2 pages améliorées par mois',
     delai: "sans engagement, préavis d'un mois",
     lien: { href: '/accompagnement-seo', label: 'Accompagnement SEO mensuel' },
   },
 ]
-const DEDUCTION = "190 € déduits de l'audit commandé sous 30 jours"
+const DEDUCTION = "49 € déduits de l'audit commandé sous 30 jours"
 
 function Echelle() {
   return (

@@ -53,7 +53,7 @@ const data: OffreData = {
       titre: 'Combien coûte la rédaction ?',
       paragraphes: [
         "Je ne vends pas d'article à l'unité. La rédaction est comprise dans l'[accompagnement SEO mensuel](/accompagnement-seo) : une page de service ou de ville créée ou réécrite chaque mois dans le suivi local ; dans le suivi complet, cette page plus 2 contenus nouveaux et 2 pages améliorées par mois.",
-        "**Suivi local : 390 € par mois. Suivi complet : 790 € par mois.** Sans engagement, préavis d'un mois.",
+        "**Suivi local : 149 € par mois. Suivi complet : 290 € par mois.** Sans engagement, préavis d'un mois.",
         LANCEMENT,
       ],
       tva: true,
@@ -138,7 +138,7 @@ const data: OffreData = {
   faq: [
     {
       q: 'Quel est votre tarif pour un article de blog ?',
-      a: "Je ne vends pas d'article à l'unité. La rédaction est comprise dans l'accompagnement SEO mensuel : une page par mois dans le suivi local, à 390 € par mois ; dans le suivi complet, à 790 € par mois, cette page plus 2 contenus nouveaux et 2 pages améliorées par mois. Sans engagement, préavis d'un mois. TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027.",
+      a: "Je ne vends pas d'article à l'unité. La rédaction est comprise dans l'accompagnement SEO mensuel : une page par mois dans le suivi local, à 149 € par mois ; dans le suivi complet, à 290 € par mois, cette page plus 2 contenus nouveaux et 2 pages améliorées par mois. Sans engagement, préavis d'un mois. TVA non applicable, article 293 B du CGI. Je travaille seul, sans locaux ni commercial : ce sont des prix bas, assumés, sans date limite.",
     },
     {
       q: 'Combien de mots doit faire un article SEO ?',

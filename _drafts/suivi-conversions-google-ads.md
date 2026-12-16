@@ -85,7 +85,7 @@ Une fois ce suivi fiable, le budget se pilote sur des demandes, et plus sur des 
 
 [[diagnostic]] Vous voulez savoir si votre compte compte les bonnes demandes ? En 30 minutes, nous ouvrons ensemble votre synthèse des conversions.
 
-Ce contrôle fait partie de la mise en place que je propose comme [consultant Google Ads](/consultant-google-ads) : le suivi des conversions est vérifié avant la première diffusion, puis consigné dans le document remis. La mise en place est offerte avec au moins 3 mois de suivi, sinon 290 €. Le suivi coûte 290 € par mois jusqu'à 1 500 € de budget publicitaire par mois. Le budget publicitaire est à part : vous le payez directement à Google. TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027.
+Ce contrôle fait partie de la mise en place que je propose comme [consultant Google Ads](/consultant-google-ads) : le suivi des conversions est vérifié avant la première diffusion, puis consigné dans le document remis. La mise en place est offerte avec au moins 3 mois de suivi, sinon 149 €. Le suivi coûte 149 € par mois jusqu'à 1 500 € de budget publicitaire par mois. Le budget publicitaire est à part : vous le payez directement à Google. TVA non applicable, article 293 B du CGI. Je travaille seul, sans locaux ni commercial : ce sont des prix bas, assumés, sans date limite.
 
 ## Questions fréquentes
 

@@ -7,7 +7,7 @@ const NBSP = ' '
 const q = (s: string) => s.replace(/ \?$/, `${NBSP}?`)
 
 const PRIX =
-  'Le diagnostic de 30 minutes est offert. Le relevé de visibilité coûte 190 €, l’audit SEO et GEO 790 €, prix fermes. Le suivi mensuel coûte 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI.'
+  'Le diagnostic de 30 minutes est offert. Le relevé de visibilité coûte 49 €, l’audit SEO et GEO 290 €, prix fermes. Le suivi mensuel coûte 149 € par mois pour un site vitrine local, 290 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI.'
 
 const GARANTIE =
   'Non. Personne ne peut garantir une position sur Google ni une citation dans une IA. Je vous dis ce qui vous freine, quoi corriger d’abord, et je mesure chaque mois si les actions ont porté. Méfiez-vous d’une offre qui promet la première place.'

@@ -11,12 +11,12 @@ const r: Reponse = {
   theme: 'Tarifs',
   titre: 'Combien coûte un audit GEO ?',
   metaDescription:
-    "Relevé de visibilité dans les IA à 190 €, audit SEO et GEO complet à 790 €. Questions posées, IA interrogées, concurrents comparés : ce que contient chacun.",
+    "Relevé de visibilité dans les IA à 49 €, audit SEO et GEO complet à 290 €. Questions posées, IA interrogées, concurrents comparés : ce que contient chacun.",
   reponse:
-    "Chez moi, un premier **relevé de visibilité dans les IA coûte 190 €** : 10 questions de vos clients posées à 3 IA, 20 recherches locales et 3 concurrents. L'**audit GEO complet est compris dans l'audit SEO et GEO à 790 €**, et le relevé est déduit si vous commandez l'audit dans les 30 jours.",
+    "Chez moi, un premier **relevé de visibilité dans les IA coûte 49 €** : 10 questions de vos clients posées à 3 IA, 20 recherches locales et 3 concurrents. L'**audit GEO complet est compris dans l'audit SEO et GEO à 290 €**, et le relevé est déduit si vous commandez l'audit dans les 30 jours.",
   sections: [
     {
-      h2: 'Que contient le relevé de visibilité à 190 € ?',
+      h2: 'Que contient le relevé de visibilité à 49 € ?',
       corps: `Une mesure écrite de votre présence sur Google et dans les IA, avant de vous engager.
 
 - **Côté IA** : 10 questions que vos clients posent, soumises à 3 IA ; je note les entreprises et les sites cités.
@@ -24,10 +24,10 @@ const r: Reponse = {
 - **Concurrents** : 3 concurrents comparés sur les mêmes questions et les mêmes recherches.
 - **Livrable** : un PDF, 5 actions classées par priorité et un appel de 30 minutes, sous 5 jours ouvrés après paiement et validation des recherches.
 
-Si vous commandez l'audit dans les 30 jours, les 190 € sont déduits : l'audit vous coûte alors 600 € de plus.`,
+Si vous commandez l'audit dans les 30 jours, les 49 € sont déduits : l'audit vous coûte alors 241 € de plus.`,
     },
     {
-      h2: "Que contient l'audit SEO et GEO à 790 € ?",
+      h2: "Que contient l'audit SEO et GEO à 290 € ?",
       corps: `Tout ce qui empêche Google de classer vos pages et les IA de vous citer, avec un plan d'action. Le volet GEO comprend :
 
 1. **La liste de questions**, construite avec vous à partir de vos offres : choix d'un prestataire, prix, comparaisons, définitions.
@@ -58,7 +58,7 @@ Le relevé payant apporte la même liste de questions posée de la même façon,
     titre: 'Relevé ou audit complet : que payez-vous ?',
     colonnes: ['', 'Relevé de visibilité', 'Audit SEO et GEO'],
     lignes: [
-      ['Prix', '190 €', '790 €, audit GEO compris'],
+      ['Prix', '49 €', '290 €, audit GEO compris'],
       ['IA interrogées', '3 IA, 10 questions', 'ChatGPT, Perplexity, Gemini, Claude et Google'],
       ['Google', '20 recherches locales, fiche Google', 'Exploration, indexation, contenus, maillage, fiche Google'],
       ['Concurrents', '3 concurrents', 'Vos concurrents sur les mêmes questions'],
@@ -71,16 +71,16 @@ Le relevé payant apporte la même liste de questions posée de la même façon,
     href: '/prestations/audit-geo',
     label: 'Audit GEO',
     texte:
-      "Relevé de visibilité à 190 €, audit SEO et GEO à 790 €. Pour savoir lequel vous convient, réservez le **diagnostic offert de 30 minutes**.",
+      "Relevé de visibilité à 49 €, audit SEO et GEO à 290 €. Pour savoir lequel vous convient, réservez le **diagnostic offert de 30 minutes**.",
   },
   faq: [
     {
       q: 'Existe-t-il un audit GEO gratuit ?',
-      a: "Le premier échange est gratuit : un diagnostic de 30 minutes où je vous donne 2 ou 3 actions prioritaires. Ce n'est pas un audit. Le relevé écrit, avec 10 questions posées à 3 IA et 3 concurrents comparés, coûte 190 €.",
+      a: "Le premier échange est gratuit : un diagnostic de 30 minutes où je vous donne 2 ou 3 actions prioritaires. Ce n'est pas un audit. Le relevé écrit, avec 10 questions posées à 3 IA et 3 concurrents comparés, coûte 49 €.",
     },
     {
       q: "Pourquoi l'audit GEO n'est-il pas vendu seul ?",
-      a: "Parce que les IA s'appuient sur des pages déjà explorées et indexées par les moteurs. Un audit GEO sans le volet SEO laisserait de côté les causes les plus fréquentes : page non indexée, robot bloqué, contenu qui ne répond pas. Les deux volets sont donc réunis dans un seul audit, à 790 €.",
+      a: "Parce que les IA s'appuient sur des pages déjà explorées et indexées par les moteurs. Un audit GEO sans le volet SEO laisserait de côté les causes les plus fréquentes : page non indexée, robot bloqué, contenu qui ne répond pas. Les deux volets sont donc réunis dans un seul audit, à 290 €.",
     },
     {
       q: "Combien de temps dure un audit GEO ?",

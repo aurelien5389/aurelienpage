@@ -23,7 +23,7 @@ const data: OffreData = {
   etiquette: 'Château-Gontier-sur-Mayenne · sud Mayenne · rendez-vous sans frais',
   h1: 'Consultant SEO et GEO à Château-Gontier-sur-Mayenne',
   resume:
-    "Consultant SEO pour les entreprises du Pays de Château-Gontier, je réalise l'audit SEO et GEO de votre site pour 790 €, ou le relevé de visibilité pour 190 € si vous voulez commencer petit. PME qui vend loin ou commerce du centre : deux publics, deux façons de chercher, un seul plan d'action. Premier échange : un diagnostic offert de 30 minutes.",
+    "Consultant SEO pour les entreprises du Pays de Château-Gontier, je réalise l'audit SEO et GEO de votre site pour 290 €, ou le relevé de visibilité pour 49 € si vous voulez commencer petit. PME qui vend loin ou commerce du centre : deux publics, deux façons de chercher, un seul plan d'action. Premier échange : un diagnostic offert de 30 minutes.",
   secondaire: LIEU_ECRIRE,
   presence:
     'Siège à Laval, présent à Rennes. Rendez-vous dans vos locaux à Château-Gontier-sur-Mayenne et dans le sud de la Mayenne, sans frais de déplacement.',
@@ -32,10 +32,10 @@ const data: OffreData = {
     sectionPrix({
       titre: 'Combien coûte un consultant SEO à Château-Gontier ?',
       chapeau:
-        "Pour un commerce du centre, le relevé à 190 € est souvent un bon départ. Pour une PME des zones d'activités qui vend à des acheteurs éloignés, l'audit à 790 €, parce qu'il faut revoir les pages métiers. On le décide pendant le diagnostic.",
+        "Pour un commerce du centre, le relevé à 49 € est souvent un bon départ. Pour une PME des zones d'activités qui vend à des acheteurs éloignés, l'audit à 290 €, parce qu'il faut revoir les pages métiers. On le décide pendant le diagnostic.",
       encart: encartReleve(
         'Vous tenez un commerce du centre ? Commencez par le relevé.',
-        "Pour 190 €, sous 5 jours ouvrés : 20 recherches de vos clients du sud de la Mayenne, votre fiche Google, horaires de marché compris, les réponses de 3 IA à 10 questions, 3 concurrents et 5 actions classées. PDF et appel de 30 minutes. Montant déduit de l'audit commandé dans les 30 jours.",
+        "Pour 49 €, sous 5 jours ouvrés : 20 recherches de vos clients du sud de la Mayenne, votre fiche Google, horaires de marché compris, les réponses de 3 IA à 10 questions, 3 concurrents et 5 actions classées. PDF et appel de 30 minutes. Montant déduit de l'audit commandé dans les 30 jours.",
       ),
     }),
     {
@@ -129,7 +129,7 @@ const data: OffreData = {
   faq: [
     {
       q: 'Combien coûte un consultant SEO à Château-Gontier ?',
-      a: "Chez moi, un commerce peut commencer par le relevé de visibilité à 190 € ; une PME industrielle, par l'audit SEO et GEO à 790 €. Le suivi mensuel coûte ensuite 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé. Aucun frais de déplacement dans le sud du département. TVA non applicable, article 293 B du CGI. Ce sont des tarifs de lancement, valables pour mes 10 premiers clients ou jusqu'au 31 mars 2027.",
+      a: "Chez moi, un commerce peut commencer par le relevé de visibilité à 49 € ; une PME industrielle, par l'audit SEO et GEO à 290 €. Le suivi mensuel coûte ensuite 149 € par mois pour un site vitrine local, 290 € par mois pour un site plus grand ou un marché plus disputé. Aucun frais de déplacement dans le sud du département. TVA non applicable, article 293 B du CGI. Ce sont des prix bas, assumés, sans date limite.",
     },
     {
       q: 'Mon marché est national : une page locale sert-elle à quelque chose ?',

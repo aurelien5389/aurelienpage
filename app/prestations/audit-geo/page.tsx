@@ -9,7 +9,7 @@ import { SRC, LANCEMENT, PROVIDER_AREA, offrePrix } from '@/lib/fiche-commun'
 
 const PATH = '/prestations/audit-geo'
 const URL = `https://aurelienpage.fr${PATH}`
-// Title et meta sans prix : les tarifs de lancement expirent le 31/03/2027 (règle de lib/lieu-commun.ts).
+// Title et meta sans prix (prix susceptibles d'évoluer).
 const TITLE = 'Audit GEO : votre entreprise est-elle citée par les IA ?'
 const DESCRIPTION =
   'ChatGPT, Perplexity et Gemini citent-ils votre entreprise ? Relevé de visibilité ou audit complet : 10 questions aux IA, recherches locales, concurrents, actions classées.'
@@ -28,7 +28,7 @@ const data: OffreData = {
   etiquette: 'Référencement · Google et IA',
   h1: 'Audit GEO : votre entreprise est-elle citée par les IA ?',
   resume:
-    "Le relevé de visibilité coûte 190 €. Je pose 10 questions de vos clients à 3 IA, je vérifie vos positions sur 20 recherches locales et votre fiche Google, puis je vous compare à 3 concurrents. Vous recevez un PDF, 5 actions classées et un appel de 30 minutes. L'audit GEO complet est compris dans l'audit SEO et GEO à 790 €.",
+    "Le relevé de visibilité coûte 49 €. Je pose 10 questions de vos clients à 3 IA, je vérifie vos positions sur 20 recherches locales et votre fiche Google, puis je vous compare à 3 concurrents. Vous recevez un PDF, 5 actions classées et un appel de 30 minutes. L'audit GEO complet est compris dans l'audit SEO et GEO à 290 €.",
   // La page vend l'audit : le formulaire s'ouvre sur « seo-geo » (le relevé garde son propre lien plus bas)
   secondaire: { href: '/contact?besoin=seo-geo#ecrire', label: 'Écrire en deux lignes' },
   carte: {
@@ -36,8 +36,8 @@ const data: OffreData = {
     groupes: [
       {
         lignes: [
-          { label: 'Relevé de visibilité', prix: '190 €', detail: "déduit de l'audit commandé dans les 30 jours" },
-          { label: 'Audit SEO et GEO', prix: '790 €', detail: 'audit GEO compris' },
+          { label: 'Relevé de visibilité', prix: '49 €', detail: "déduit de l'audit commandé dans les 30 jours" },
+          { label: 'Audit SEO et GEO', prix: '290 €', detail: 'audit GEO compris' },
         ],
       },
     ],
@@ -51,7 +51,7 @@ const data: OffreData = {
       tableau: {
         colonnes: ['', 'Relevé de visibilité', 'Audit SEO et GEO'],
         lignes: [
-          ['Prix', '**190 €**', '**790 €**, audit GEO compris'],
+          ['Prix', '**49 €**', '**290 €**, audit GEO compris'],
           [
             'Pour qui',
             'Vous voulez savoir où vous en êtes avant de vous engager',
@@ -81,10 +81,10 @@ const data: OffreData = {
         ],
       },
       suite: [
-        "**Déduction** : si vous commandez l'audit dans les 30 jours, les 190 € du relevé sont déduits. L'audit vous coûte alors 600 € de plus.",
+        "**Déduction** : si vous commandez l'audit dans les 30 jours, les 49 € du relevé sont déduits. L'audit vous coûte alors 241 € de plus.",
         LANCEMENT,
       ],
-      lien: { href: '/contact?besoin=releve#ecrire', label: 'Commander le relevé à 190 €' },
+      lien: { href: '/contact?besoin=releve#ecrire', label: 'Commander le relevé à 49 €' },
       tva: true,
       scene: {
         illustration: {
@@ -183,15 +183,15 @@ const data: OffreData = {
   faq: [
     {
       q: 'Combien coûte un audit GEO ?',
-      a: "Chez moi, l'audit GEO est compris dans l'audit SEO et GEO, à 790 €, prix ferme. Pour un premier regard, le relevé de visibilité coûte 190 € : 10 questions posées à 3 IA, 20 recherches locales, votre fiche Google, 3 concurrents et 5 actions classées. Il est déduit de l'audit commandé dans les 30 jours. TVA non applicable, article 293 B du CGI.",
+      a: "Chez moi, l'audit GEO est compris dans l'audit SEO et GEO, à 290 €, prix ferme. Pour un premier regard, le relevé de visibilité coûte 49 € : 10 questions posées à 3 IA, 20 recherches locales, votre fiche Google, 3 concurrents et 5 actions classées. Il est déduit de l'audit commandé dans les 30 jours. TVA non applicable, article 293 B du CGI.",
     },
     {
       q: 'Existe-t-il un audit GEO gratuit ?',
-      a: "Le premier échange est gratuit : un diagnostic de 30 minutes, en visio ou par téléphone, où je vous donne 2 ou 3 actions prioritaires. Ce n'est pas un audit. Vous pouvez aussi faire un test vous-même : posez à une IA la question que poserait votre client, et regardez qui elle cite. Le relevé écrit coûte 190 €.",
+      a: "Le premier échange est gratuit : un diagnostic de 30 minutes, en visio ou par téléphone, où je vous donne 2 ou 3 actions prioritaires. Ce n'est pas un audit. Vous pouvez aussi faire un test vous-même : posez à une IA la question que poserait votre client, et regardez qui elle cite. Le relevé écrit coûte 49 €.",
     },
     {
       q: 'Quelle différence entre un audit SEO et un audit GEO ?',
-      a: "L'audit SEO regarde comment Google explore, comprend et classe vos pages. L'audit GEO regarde si les IA vous citent sur les questions de vos clients, et quels sites elles citent à votre place. Les deux se complètent : une page doit d'abord être indexée par Google ou Bing pour être reprise. Je les réunis dans un seul audit, à 790 €.",
+      a: "L'audit SEO regarde comment Google explore, comprend et classe vos pages. L'audit GEO regarde si les IA vous citent sur les questions de vos clients, et quels sites elles citent à votre place. Les deux se complètent : une page doit d'abord être indexée par Google ou Bing pour être reprise. Je les réunis dans un seul audit, à 290 €.",
     },
     {
       q: 'Comment être visible sur ChatGPT ?',
@@ -218,7 +218,7 @@ const data: OffreData = {
     serviceType: 'Audit de visibilité dans les moteurs de réponse IA',
     areaServed: PROVIDER_AREA,
     isRelatedTo: { '@type': 'Service', '@id': 'https://aurelienpage.fr/prestations/consultant-seo-geo#offre' },
-    offers: [offrePrix('Relevé de visibilité', 190), offrePrix('Audit SEO et GEO (audit GEO compris)', 790)],
+    offers: [offrePrix('Relevé de visibilité', 49), offrePrix('Audit SEO et GEO (audit GEO compris)', 290)],
   },
   dates: getContentDates([`app${PATH}/page.tsx`]),
 }

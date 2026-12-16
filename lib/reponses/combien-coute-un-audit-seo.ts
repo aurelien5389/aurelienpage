@@ -8,9 +8,9 @@ const r: Reponse = {
   theme: 'Tarifs',
   titre: 'Combien coûte un audit SEO ?',
   metaDescription:
-    "Mon audit SEO et GEO coûte 790 €. Ce qu'il contient, ce qui fait varier les prix du marché, et quand un relevé à 190 € suffit pour commencer.",
+    "Mon audit SEO et GEO coûte 290 €. Ce qu'il contient, ce qui fait varier les prix du marché, et quand un relevé à 49 € suffit pour commencer.",
   reponse:
-    "Pour le site d'une PME, mon **audit SEO et GEO coûte 790 €**, restitution comprise. Il vérifie comment Google explore et comprend vos pages, puis ce que les IA répondent sur votre métier. Pour commencer plus petit, le **relevé de visibilité coûte 190 €**, déduit de l'audit commandé dans les 30 jours. TVA non applicable, article 293 B du CGI.",
+    "Pour le site d'une PME, mon **audit SEO et GEO coûte 290 €**, restitution comprise. Il vérifie comment Google explore et comprend vos pages, puis ce que les IA répondent sur votre métier. Pour commencer plus petit, le **relevé de visibilité coûte 49 €**, déduit de l'audit commandé dans les 30 jours. TVA non applicable, article 293 B du CGI.",
   sections: [
     {
       h2: "Qu'est-ce qui fait varier le prix d'un audit SEO ?",
@@ -21,7 +21,7 @@ const r: Reponse = {
 - **Le volet GEO.** Relever les réponses de ChatGPT, Perplexity, Gemini, Claude et Google sur une liste de questions, puis analyser les sites cités à votre place, ajoute du temps de relevé. Chez moi, ce volet fait partie de l'audit (voir [audit SEO ou audit GEO](/reponses/difference-audit-seo-audit-geo)).
 - **La restitution.** Un rapport envoyé par e-mail coûte moins qu'une restitution en réunion avec votre équipe technique et vos rédacteurs, puis un accompagnement de la mise en œuvre.
 
-Chez moi, le prix ne bouge pas : 790 € l'audit, quel que soit le site. Tous mes prix sont sur la page [combien coûte une prestation SEO](/cout-prestation-seo).`,
+Chez moi, le prix ne bouge pas : 290 € l'audit, quel que soit le site. Tous mes prix sont sur la page [combien coûte une prestation SEO](/cout-prestation-seo).`,
     },
     {
       h2: 'Que contient un audit SEO à ce prix ?',
@@ -38,7 +38,7 @@ Si vous payez déjà de la publicité, l'audit regarde aussi les pages où arriv
     },
     {
       h2: 'Pourquoi commencer par un diagnostic offert ?',
-      corps: `Parce qu'un audit n'est pas toujours la bonne première étape. Le diagnostic offert de 30 minutes sert à regarder ensemble votre site, vos objectifs et vos concurrents. À la fin, je vous dis si un audit est utile, si le relevé à 190 € suffit, et ce que chacun couvrira. Vous ne payez rien avant d'avoir accepté la proposition écrite.
+      corps: `Parce qu'un audit n'est pas toujours la bonne première étape. Le diagnostic offert de 30 minutes sert à regarder ensemble votre site, vos objectifs et vos concurrents. À la fin, je vous dis si un audit est utile, si le relevé à 49 € suffit, et ce que chacun couvrira. Vous ne payez rien avant d'avoir accepté la proposition écrite.
 
 Avant de choisir un prestataire, Google conseille de lui demander des exemples de travaux, s'il respecte les Google Search Essentials, et quels résultats il attend, dans quel délai ([Google Search Central](${S.googleSeo.href})). Le diagnostic est le moment pour poser ces questions.`,
     },
@@ -66,12 +66,12 @@ Google met en garde contre les prestataires qui garantissent un classement : per
     href: '/prestations/consultant-seo-geo',
     label: 'Audit SEO et GEO',
     texte:
-      "Audit SEO et GEO à 790 €, relevé de visibilité à 190 €. Pour savoir par où commencer, réservez le **diagnostic offert de 30 minutes**.",
+      "Audit SEO et GEO à 290 €, relevé de visibilité à 49 €. Pour savoir par où commencer, réservez le **diagnostic offert de 30 minutes**.",
   },
   faq: [
     {
       q: 'Combien coûte un audit GEO ?',
-      a: "Chez moi, il est inclus dans l'audit SEO et GEO, à 790 €. Pour un premier regard sur ce que disent les IA, le relevé de visibilité coûte 190 € : 10 questions posées à 3 IA, 20 recherches locales, 3 concurrents, 5 actions. Le détail est sur la page [audit GEO](/prestations/audit-geo).",
+      a: "Chez moi, il est inclus dans l'audit SEO et GEO, à 290 €. Pour un premier regard sur ce que disent les IA, le relevé de visibilité coûte 49 € : 10 questions posées à 3 IA, 20 recherches locales, 3 concurrents, 5 actions. Le détail est sur la page [audit GEO](/prestations/audit-geo).",
     },
     {
       q: 'Un audit SEO est-il finançable par le CPF ou un OPCO ?',
@@ -83,7 +83,7 @@ Google met en garde contre les prestataires qui garantissent un classement : per
     },
     {
       q: "Que se passe-t-il après l'audit ?",
-      a: "Vous appliquez le plan d'action seul, avec votre équipe, ou avec moi dans un [accompagnement SEO mensuel](/accompagnement-seo), à 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé, sans contrat annuel imposé. L'audit reste utilisable tel quel : les actions sont expliquées et classées par priorité.",
+      a: "Vous appliquez le plan d'action seul, avec votre équipe, ou avec moi dans un [accompagnement SEO mensuel](/accompagnement-seo), à 149 € par mois pour un site vitrine local, 290 € par mois pour un site plus grand ou un marché plus disputé, sans contrat annuel imposé. L'audit reste utilisable tel quel : les actions sont expliquées et classées par priorité.",
     },
   ],
   voirAussi: ['difference-audit-seo-audit-geo', 'combien-de-temps-resultats-seo', 'comment-etre-cite-par-chatgpt-et-perplexity'],

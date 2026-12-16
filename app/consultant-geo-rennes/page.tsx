@@ -24,7 +24,7 @@ const data: OffreData = {
   etiquette: 'Rennes · Ille-et-Vilaine · être cité par les IA',
   h1: 'Consultant GEO à Rennes : quel consultant choisir pour être cité par ChatGPT ?',
   resume:
-    "Vous cherchez une agence GEO à Rennes ? Je fais ce travail seul, en direct avec vous, à prix affiché. Consultant GEO à Rennes, je relève ce que ChatGPT, Perplexity, Gemini et Google répondent aux questions de vos clients pour 190 €, puis je vous dis quoi changer pour y être cité. L'audit SEO et GEO complet coûte 790 €. Rendez-vous à Rennes sans frais. Premier échange : un diagnostic offert de 30 minutes.",
+    "Vous cherchez une agence GEO à Rennes ? Je fais ce travail seul, en direct avec vous, à prix affiché. Consultant GEO à Rennes, je relève ce que ChatGPT, Perplexity, Gemini et Google répondent aux questions de vos clients pour 49 €, puis je vous dis quoi changer pour y être cité. L'audit SEO et GEO complet coûte 290 €. Rendez-vous à Rennes sans frais. Premier échange : un diagnostic offert de 30 minutes.",
   secondaire: LIEU_ECRIRE,
   presence:
     'Présent à Rennes, siège à Laval (Mayenne). Rendez-vous dans vos locaux à Rennes et en Ille-et-Vilaine, sans frais de déplacement.',
@@ -33,16 +33,16 @@ const data: OffreData = {
     sectionPrix({
       titre: 'Combien coûte un consultant GEO à Rennes ?',
       chapeau:
-        "Je ne vends pas de GEO séparé du SEO : une IA cite des pages que les moteurs ont déjà trouvées. Le GEO est compris dans chaque offre, du relevé à 190 € à l'audit à 790 €.",
+        "Je ne vends pas de GEO séparé du SEO : une IA cite des pages que les moteurs ont déjà trouvées. Le GEO est compris dans chaque offre, du relevé à 49 € à l'audit à 290 €.",
       scene: {
         illustration: {
           nom: 'releve-visibilite',
           alt: "Dessin : Aurélien Page surligne un rapport, entouré de feuilles imprimées : une carte de recherche locale, un classement et des réponses d'IA. Par la fenêtre, des maisons à colombages de Rennes.",
         },
-        titre: 'Savoir si les IA vous citent : le relevé à 190 €.',
+        titre: 'Savoir si les IA vous citent : le relevé à 49 €.',
         texte:
           "En 5 jours ouvrés, je pose 10 questions de vos clients rennais à 3 IA, je note qui est cité, et je compare avec 3 concurrents. Vous recevez 5 actions classées par priorité. Déduit de l'audit commandé sous 30 jours.",
-        lien: { href: '/contact?besoin=releve#ecrire', label: 'Commander le relevé à 190 €' },
+        lien: { href: '/contact?besoin=releve#ecrire', label: 'Commander le relevé à 49 €' },
       },
     }),
     {
@@ -167,7 +167,7 @@ const data: OffreData = {
   faq: [
     {
       q: 'Combien coûte un consultant GEO à Rennes ?',
-      a: "Le GEO est compris dans mes offres de référencement. Le relevé de visibilité coûte 190 € : 10 questions posées à 3 IA, 20 recherches locales, 5 actions. L'audit SEO et GEO coûte 790 €. Le suivi mensuel, qui mesure vos citations chaque mois, coûte 390 € ou 790 € par mois. TVA non applicable, article 293 B du CGI. Ce sont des tarifs de lancement, valables pour mes 10 premiers clients ou jusqu'au 31 mars 2027. Rendez-vous à Rennes sans frais.",
+      a: "Le GEO est compris dans mes offres de référencement. Le relevé de visibilité coûte 49 € : 10 questions posées à 3 IA, 20 recherches locales, 5 actions. L'audit SEO et GEO coûte 290 €. Le suivi mensuel, qui mesure vos citations chaque mois, coûte 149 € ou 290 € par mois. TVA non applicable, article 293 B du CGI. Ce sont des prix bas, assumés, sans date limite. Rendez-vous à Rennes sans frais.",
     },
     {
       q: 'Quelle différence entre un consultant GEO et une agence GEO ?',
@@ -191,7 +191,7 @@ const data: OffreData = {
     },
     {
       q: 'Proposez-vous une formation GEO à Rennes ?',
-      a: "Oui, dans la formation SEO et GEO : une journée dans vos locaux, sur votre propre site, pour un groupe jusqu'à 6 personnes. Au programme : les robots des IA, l'écriture de pages faciles à citer et la mesure de vos citations. Elle coûte 890 € la journée pour le groupe. TVA non applicable, article 293 B du CGI. Tarif de lancement, valable pour mes 10 premiers clients ou jusqu'au 31 mars 2027.",
+      a: "Oui, dans la formation SEO et GEO : une journée dans vos locaux, sur votre propre site, pour un groupe jusqu'à 6 personnes. Au programme : les robots des IA, l'écriture de pages faciles à citer et la mesure de vos citations. Elle coûte 490 € la journée pour le groupe. TVA non applicable, article 293 B du CGI. Prix bas, assumés, sans date limite.",
     },
   ],
   liens: [

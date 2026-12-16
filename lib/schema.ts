@@ -87,7 +87,7 @@ export const businessNode = {
     { '@type': 'AdministrativeArea', name: 'Bretagne' },
     { '@type': 'Country', name: 'France' },
   ],
-  priceRange: '190 € à 790 €',
+  priceRange: '49 € à 290 €',
   founder: { '@id': PERSON_ID },
   employee: { '@id': PERSON_ID },
   knowsAbout: personNode.knowsAbout,

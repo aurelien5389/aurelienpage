@@ -3,7 +3,7 @@
 // Ce fichier ne garde que la structure commune (carte, section prix, déroulé, résultats) ; chaque page
 // écrit ses textes, y compris ceux du déroulé, de l'encart relevé et du bloc « Qui répond ? »
 // (revue du lot 2 : moins de phrases partagées entre pages de lieu).
-// Prix : tarifs de lancement 2027, jamais dans les titles ni les metas (ils expirent le 31/03/2027).
+// Prix : grille low cost du 16/12/2026 (sans date limite).
 import type { Metadata } from 'next'
 import type { OffreCarte, OffreDeroule, OffreLien, OffreQuiRepond, OffreScene, OffreSection } from '@/components/FicheLayout'
 import { seoTitle } from '@/lib/titles'
@@ -28,11 +28,11 @@ export function lieuMetadata(path: string, title: string, description: string): 
 
 // A.2 : carte de prix (le composant ajoute la mention TVA et la phrase de lancement).
 // Un seul prix en grand (vedette), les autres en liste compacte ; ni diagnostic (le bouton le dit) ni formation.
-const AUDIT = { label: 'Audit SEO et GEO', prix: '790 €' }
-const RELEVE = { label: 'Relevé de visibilité', prix: '190 €', detail: "déduit de l'audit sous 30 jours" }
+const AUDIT = { label: 'Audit SEO et GEO', prix: '290 €' }
+const RELEVE = { label: 'Relevé de visibilité', prix: '49 €', detail: "déduit de l'audit sous 30 jours" }
 const SUIVIS = [
-  { label: 'Suivi local', prix: '390 €', detail: 'par mois, site vitrine local' },
-  { label: 'Suivi complet', prix: '790 €', detail: 'par mois, site plus grand, marché disputé' },
+  { label: 'Suivi local', prix: '149 €', detail: 'par mois, site vitrine local' },
+  { label: 'Suivi complet', prix: '290 €', detail: 'par mois, site plus grand, marché disputé' },
 ]
 
 export function carteLieu(titre: string, vedette: 'audit' | 'releve' = 'audit'): OffreCarte {
@@ -56,7 +56,7 @@ export function encartReleve(titre: string, texte: string): NonNullable<OffreSec
   return {
     titre,
     paragraphes: [texte],
-    lien: { href: '/contact?besoin=releve#ecrire', label: 'Commander le relevé à 190 €' },
+    lien: { href: '/contact?besoin=releve#ecrire', label: 'Commander le relevé à 49 €' },
   }
 }
 
@@ -145,7 +145,7 @@ export function quiRepond(texte: string): OffreQuiRepond {
 // A.8 : ligne de renvoi vers la publicité
 export const RENVOI_ADS = 'Besoin de demandes plus vite ? La publicité Google Ads a sa page : [consultant Google Ads](/consultant-google-ads).'
 
-/** Données structurées : Service + Offer (prix de lancement, priceValidUntil 2027-03-31), areaServed propre au lieu */
+/** Données structurées : Service + Offer (prix bas permanents, priceValidUntil 2027-12-31), areaServed propre au lieu */
 export function schemaLieu(name: string, areaServed: Record<string, unknown>[], formation = false) {
   return {
     '@type': 'Service',
@@ -153,11 +153,11 @@ export function schemaLieu(name: string, areaServed: Record<string, unknown>[], 
     serviceType: 'Audit et accompagnement SEO et GEO',
     areaServed,
     offers: [
-      offrePrix('Relevé de visibilité', 190),
-      offrePrix('Audit SEO et GEO', 790),
-      offreMensuelle('Suivi SEO local, site vitrine local', 390, SUIVI_LOCAL_DESCRIPTION),
-      offreMensuelle('Suivi SEO complet, site plus grand ou marché plus disputé', 790, SUIVI_COMPLET_DESCRIPTION),
-      ...(formation ? [offrePrix('Formation SEO et GEO, la journée', 890)] : []),
+      offrePrix('Relevé de visibilité', 49),
+      offrePrix('Audit SEO et GEO', 290),
+      offreMensuelle('Suivi SEO local, site vitrine local', 149, SUIVI_LOCAL_DESCRIPTION),
+      offreMensuelle('Suivi SEO complet, site plus grand ou marché plus disputé', 290, SUIVI_COMPLET_DESCRIPTION),
+      ...(formation ? [offrePrix('Formation SEO et GEO, la journée', 490)] : []),
     ],
   }
 }

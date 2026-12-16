@@ -127,7 +127,7 @@ const MODULES: { nom: string; besoin: string; contenu: string; prix: string; det
     besoin: 'Savoir où vous en êtes',
     contenu:
       'Positions sur 20 recherches liées à vos formations et à votre ville, fiche Google, réponses de 3 IA à 10 questions de vos clients, comparaison avec 3 concurrents, 5 actions classées. PDF et appel de 30 minutes, sous 5 jours ouvrés.',
-    prix: '190 €',
+    prix: '49 €',
     detail: "déduit de l'audit commandé sous 30 jours",
   },
   {
@@ -135,7 +135,7 @@ const MODULES: { nom: string; besoin: string; contenu: string; prix: string; det
     besoin: 'Savoir ce qui bloque et par quoi commencer',
     contenu:
       "Technique du site, catalogue jusqu'à 30 fiches formation, dont les 10 qui comptent le plus relues en détail, recherches par formation, fiche Google, citations dans les IA, suivi des demandes, règles de communication repérées. Plan d'action classé, restitution en visio ou sur place.",
-    prix: '790 €',
+    prix: '290 €',
     detail: 'prix ferme',
     vedette: true,
   },
@@ -144,7 +144,7 @@ const MODULES: { nom: string; besoin: string; contenu: string; prix: string; det
     besoin: 'Être trouvé sur vos formations, mois après mois',
     contenu:
       'Local : fiche Google, une fiche ou une page réécrite par mois, contrôle technique, recherches et questions aux IA suivies, compte rendu. Complet : en plus, 2 contenus nouveaux et 2 fiches améliorées par mois, 3 heures de technique, rendez-vous de 45 minutes.',
-    prix: '390 € ou 790 €',
+    prix: '149 € ou 290 €',
     detail: 'par mois, sans engagement',
   },
   {
@@ -152,15 +152,15 @@ const MODULES: { nom: string; besoin: string; contenu: string; prix: string; det
     besoin: 'Des demandes dès le mois prochain',
     contenu:
       'Structure du compte par formation, mots-clés et exclusions, annonces relues au regard des règles de Mon Compte Formation, suivi des conversions vérifié (devis, information, inscription, appel), optimisations chaque semaine, rapport mensuel par formation.',
-    prix: '290 € par mois',
+    prix: '149 € par mois',
     detail:
-      "mise en place offerte avec au moins 3 mois de suivi, sinon 290 €. Budget publicitaire jusqu'à 1 500 € par mois ; 450 € par mois de 1 500 à 4 000 €",
+      "mise en place offerte avec au moins 3 mois de suivi, sinon 149 €. Budget publicitaire jusqu'à 1 500 € par mois ; 249 € par mois de 1 500 à 4 000 €",
   },
   {
     nom: 'Formation SEO et GEO',
     besoin: 'Rendre votre équipe autonome',
     contenu: "Une journée sur votre propre site, pour un groupe jusqu'à 6 personnes. Sur place autour de Laval et Rennes, en visio ailleurs.",
-    prix: '890 €',
+    prix: '490 €',
     detail: 'la journée, pour le groupe',
   },
 ]
@@ -211,7 +211,7 @@ const LEVIERS = [
     lignes: [
       ['Visible', 'dès la mise en ligne de la campagne'],
       ['Tant que', 'vous payez les clics'],
-      ['Coût', 'budget payé à Google, plus le suivi dès 290 € par mois'],
+      ['Coût', 'budget payé à Google, plus le suivi dès 149 € par mois'],
     ],
   },
   {
@@ -220,7 +220,7 @@ const LEVIERS = [
     lignes: [
       ['Visible', 'après plusieurs mois de travail'],
       ['Tant que', 'les pages restent à jour : le travail dure'],
-      ['Coût', 'suivi à 390 € ou 790 € par mois, sans engagement'],
+      ['Coût', 'suivi à 149 € ou 290 € par mois, sans engagement'],
     ],
   },
 ]
@@ -284,7 +284,7 @@ const LIMITES = [
 const FAQ = [
   {
     q: "Combien coûte le référencement d'un organisme de formation ?",
-    a: "Chez moi, les prix sont les mêmes que pour toute entreprise, et ils sont tous affichés. Le relevé de visibilité coûte 190 €, l'audit SEO et GEO 790 € pour un catalogue jusqu'à 30 fiches, et le suivi 390 € ou 790 € par mois, sans engagement. Pour Google Ads, la mise en place est offerte avec au moins 3 mois de suivi, puis le suivi coûte 290 € par mois jusqu'à 1 500 € de budget. TVA non applicable, article 293 B du CGI.",
+    a: "Chez moi, les prix sont les mêmes que pour toute entreprise, et ils sont tous affichés. Le relevé de visibilité coûte 49 €, l'audit SEO et GEO 290 € pour un catalogue jusqu'à 30 fiches, et le suivi 149 € ou 290 € par mois, sans engagement. Pour Google Ads, la mise en place est offerte avec au moins 3 mois de suivi, puis le suivi coûte 149 € par mois jusqu'à 1 500 € de budget. TVA non applicable, article 293 B du CGI.",
   },
   {
     q: 'Pourquoi un prix sans TVA compte pour un organisme de formation ?',
@@ -320,12 +320,12 @@ const FAQ = [
   },
   {
     q: 'Pouvez-vous former notre équipe au référencement ?',
-    a: `Oui. La formation SEO et GEO dure une journée, sur votre propre site, pour un groupe jusqu'à 6 personnes : sur place autour de Laval et Rennes, en visio ailleurs. Elle coûte 890 € pour le groupe, préparation comprise. Je n'ai pas la certification Qualiopi : elle n'est donc pas prise en charge par un OPCO ([article L. 6316-1 du Code du travail](${SRC_L6316_1})) et se règle sur le budget de votre organisme.`,
+    a: `Oui. La formation SEO et GEO dure une journée, sur votre propre site, pour un groupe jusqu'à 6 personnes : sur place autour de Laval et Rennes, en visio ailleurs. Elle coûte 490 € pour le groupe, préparation comprise. Je n'ai pas la certification Qualiopi : elle n'est donc pas prise en charge par un OPCO ([article L. 6316-1 du Code du travail](${SRC_L6316_1})) et se règle sur le budget de votre organisme.`,
   },
 ]
 
 const LIENS = [
-  { href: '/prestations/consultant-seo-geo#releve', label: 'Relevé de visibilité à 190 € : où vous en êtes' },
+  { href: '/prestations/consultant-seo-geo#releve', label: 'Relevé de visibilité à 49 € : où vous en êtes' },
   { href: '/prestations/consultant-seo-geo', label: "Audit SEO et GEO : ce qu'il contient, ce qu'il coûte" },
   { href: '/accompagnement-seo', label: 'Accompagnement SEO mensuel : suivi local ou complet' },
   { href: '/consultant-google-ads', label: 'Consultant Google Ads : mise en place et suivi' },
@@ -353,17 +353,17 @@ const SCHEMA = {
   areaServed: PROVIDER_AREA,
   audience: { '@type': 'BusinessAudience', audienceType: 'Organismes de formation' },
   offers: [
-    offrePrix('Relevé de visibilité', 190),
+    offrePrix('Relevé de visibilité', 49),
     {
-      ...offrePrix('Audit SEO et GEO', 790),
+      ...offrePrix('Audit SEO et GEO', 290),
       description: "Catalogue jusqu'à 30 fiches formation, dont 10 relues en détail ; au-delà, 30 formations choisies avec le client.",
     },
-    offreMensuelle('Suivi SEO local', 390, SUIVI_LOCAL_DESCRIPTION),
-    offreMensuelle('Suivi SEO complet', 790, SUIVI_COMPLET_DESCRIPTION),
-    offrePrix('Mise en place Google Ads sans 3 mois de suivi (offerte avec au moins 3 mois de suivi)', 290),
-    offreMensuelle("Suivi Google Ads, budget publicitaire jusqu'à 1 500 € par mois", 290),
-    offreMensuelle('Suivi Google Ads, budget publicitaire de 1 500 à 4 000 € par mois', 450),
-    offrePrix("Formation SEO et GEO, la journée, groupe jusqu'à 6 personnes", 890),
+    offreMensuelle('Suivi SEO local', 149, SUIVI_LOCAL_DESCRIPTION),
+    offreMensuelle('Suivi SEO complet', 290, SUIVI_COMPLET_DESCRIPTION),
+    offrePrix('Mise en place Google Ads sans 3 mois de suivi (offerte avec au moins 3 mois de suivi)', 149),
+    offreMensuelle("Suivi Google Ads, budget publicitaire jusqu'à 1 500 € par mois", 149),
+    offreMensuelle('Suivi Google Ads, budget publicitaire de 1 500 à 4 000 € par mois', 249),
+    offrePrix("Formation SEO et GEO, la journée, groupe jusqu'à 6 personnes", 490),
   ],
 }
 
@@ -621,7 +621,7 @@ export default function Page() {
                 <div className={styles.ficheActions}>
                   <Reserver variante="secondaire" court />
                   <Link href={RELEVE_HREF} className="lien-fleche">
-                    {insecables('Commencer par le relevé à 190 €')} <Icon name="arrow" size={18} />
+                    {insecables('Commencer par le relevé à 49 €')} <Icon name="arrow" size={18} />
                   </Link>
                 </div>
               </footer>

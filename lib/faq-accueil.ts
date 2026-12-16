@@ -5,11 +5,11 @@ import { SRC } from '@/lib/fiche-commun'
 export const FAQ_ACCUEIL = [
   {
     q: 'Combien coûte un audit SEO ?',
-    a: "Mon audit SEO et GEO coûte 790 €, prix ferme, TVA non applicable (article 293 B du CGI). Il couvre la technique, les contenus, les mots-clés, la présence locale et ce que les IA disent de votre entreprise, avec un plan d'action classé par priorité. Pour commencer plus petit, le relevé de visibilité coûte 190 €, déduit de l'audit commandé dans les 30 jours.",
+    a: "Mon audit SEO et GEO coûte 290 €, prix ferme, TVA non applicable (article 293 B du CGI). Il couvre la technique, les contenus, les mots-clés, la présence locale et ce que les IA disent de votre entreprise, avec un plan d'action classé par priorité. Pour commencer plus petit, le relevé de visibilité coûte 49 €, déduit de l'audit commandé dans les 30 jours.",
   },
   {
     q: "Quelle différence entre le diagnostic offert, le relevé et l'audit ?",
-    a: "Le diagnostic offert est un échange de 30 minutes, en visio ou par téléphone, qui donne 2 ou 3 actions prioritaires. Le relevé de visibilité, à 190 €, mesure votre présence sur 20 recherches locales et dans 3 IA, avec 5 actions classées. L'audit SEO et GEO, à 790 €, examine tout le site et livre un plan d'action complet.",
+    a: "Le diagnostic offert est un échange de 30 minutes, en visio ou par téléphone, qui donne 2 ou 3 actions prioritaires. Le relevé de visibilité, à 49 €, mesure votre présence sur 20 recherches locales et dans 3 IA, avec 5 actions classées. L'audit SEO et GEO, à 290 €, examine tout le site et livre un plan d'action complet.",
   },
   {
     q: "Qu'est-ce que le GEO ?",

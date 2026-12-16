@@ -21,7 +21,7 @@ const r: Reponse = {
 
 Une proposition sérieuse détaille le livrable, le délai et ce qui reste hors du prix : la refonte du site, l'achat de liens ou la publicité, par exemple. Elle dit aussi s'il y a un engagement de durée et quel est le préavis.
 
-Mes prix sont affichés avant le premier appel : relevé de visibilité à 190 €, audit SEO et GEO à 790 €, suivi à 390 € par mois pour un site vitrine local ou 790 € par mois pour un site plus grand, sans engagement, avec un préavis d'un mois. Le détail est sur la page [consultant SEO à Rennes](/consultant-seo-rennes).`,
+Mes prix sont affichés avant le premier appel : relevé de visibilité à 49 €, audit SEO et GEO à 290 €, suivi à 149 € par mois pour un site vitrine local ou 290 € par mois pour un site plus grand, sans engagement, avec un préavis d'un mois. Le détail est sur la page [consultant SEO à Rennes](/consultant-seo-rennes).`,
     },
     {
       h2: 'À quoi reconnaît-on une méthode claire ?',
@@ -62,12 +62,12 @@ Pour la visibilité dans ChatGPT, Perplexity et les autres IA, voir [consultant 
     href: '/consultant-seo-rennes',
     label: 'Consultant SEO à Rennes',
     texte:
-      'Prix écrits, méthode détaillée, un seul interlocuteur. Relevé à 190 €, audit à 790 €, suivi à partir de 390 € par mois. Premier pas : le **diagnostic offert de 30 minutes**.',
+      'Prix écrits, méthode détaillée, un seul interlocuteur. Relevé à 49 €, audit à 290 €, suivi à partir de 149 € par mois. Premier pas : le **diagnostic offert de 30 minutes**.',
   },
   faq: [
     {
       q: 'Quel budget prévoir pour un consultant SEO à Rennes ?',
-      a: "Mes tarifs : relevé de visibilité à 190 €, audit SEO et GEO à 790 €, puis suivi à 390 € par mois (site vitrine local) ou 790 € par mois (site plus grand ou marché disputé). Pas de TVA (article 293 B du CGI).",
+      a: "Mes tarifs : relevé de visibilité à 49 €, audit SEO et GEO à 290 €, puis suivi à 149 € par mois (site vitrine local) ou 290 € par mois (site plus grand ou marché disputé). Pas de TVA (article 293 B du CGI).",
     },
     {
       q: 'Faut-il un consultant installé à Rennes ?',

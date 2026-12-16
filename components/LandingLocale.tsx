@@ -137,7 +137,7 @@ export default function LandingLocale({ data }: { data: LandingLocaleData }) {
             <div className={styles.offres}>
               <div className={styles.offre}>
                 <p className={styles.offreNom}>Relevé de visibilité</p>
-                <p className={styles.offrePrix}>190 €</p>
+                <p className={styles.offrePrix}>49 €</p>
                 <p className={styles.offreFor}>Pour savoir où vous en êtes, avant de vous engager.</p>
                 <ul className={styles.liste}>
                   {RELEVE.map((l) => (
@@ -148,7 +148,7 @@ export default function LandingLocale({ data }: { data: LandingLocaleData }) {
               </div>
               <div className={`${styles.offre} ${styles.offreForte}`}>
                 <p className={styles.offreNom}>Audit SEO et GEO</p>
-                <p className={styles.offrePrix}>790 €</p>
+                <p className={styles.offrePrix}>290 €</p>
                 <p className={styles.offreFor}>Pour savoir ce qui vous freine sur Google et dans les IA, et quoi faire d’abord.</p>
                 <ul className={styles.liste}>
                   {AUDIT.map((l) => (
@@ -159,7 +159,7 @@ export default function LandingLocale({ data }: { data: LandingLocaleData }) {
               </div>
             </div>
             <p className={styles.mention}>
-              Ensuite, si vous le souhaitez : suivi mensuel à 390 € par mois pour un site vitrine local, 790 € par
+              Ensuite, si vous le souhaitez : suivi mensuel à 149 € par mois pour un site vitrine local, 290 € par
               mois pour un site plus grand ou un marché plus disputé. Le relevé est déduit de l’audit commandé sous
               30 jours. {LANCEMENT} {TVA}
             </p>

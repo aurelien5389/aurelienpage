@@ -21,16 +21,16 @@ const r: Reponse = {
   theme: 'Google Ads',
   titre: "Tarif d'un consultant Google Ads : ce que vous payez",
   metaDescription:
-    "Mise en place offerte avec 3 mois de suivi, sinon 290 €, puis 290 € ou 450 € par mois. Le budget publicitaire est à part, payé directement à Google.",
+    "Mise en place offerte avec 3 mois de suivi, sinon 149 €, puis 149 € ou 249 € par mois. Le budget publicitaire est à part, payé directement à Google.",
   reponse:
-    "Pour une PME, ma **gestion Google Ads coûte 290 € par mois** jusqu'à 1 500 € de budget publicitaire, **450 € par mois** de 1 500 à 4 000 €. La **mise en place est offerte** avec au moins 3 mois de suivi, sinon 290 €. Le **budget publicitaire se paie à Google**, sur votre compte. TVA non applicable, article 293 B du CGI.",
+    "Pour une PME, ma **gestion Google Ads coûte 149 € par mois** jusqu'à 1 500 € de budget publicitaire, **249 € par mois** de 1 500 à 4 000 €. La **mise en place est offerte** avec au moins 3 mois de suivi, sinon 149 €. Le **budget publicitaire se paie à Google**, sur votre compte. TVA non applicable, article 293 B du CGI.",
   sections: [
     {
       h2: 'Que payez-vous exactement, et à qui ?',
       corps: `Deux choses distinctes : mes honoraires, payés à moi, et votre budget publicitaire, payé à Google.
 
-- **Mise en place** : offerte si vous gardez le suivi au moins 3 mois, sinon **290 €**, une fois. Structure du compte, mots-clés et exclusions, annonces, suivi des conversions vérifié avant la diffusion, tableau de bord Looker Studio et document écrit qui reste à vous.
-- **Suivi** : **290 € par mois** pour un budget publicitaire jusqu'à 1 500 € par mois, **450 € par mois** de 1 500 à 4 000 €. Optimisations chaque semaine, rapport mensuel et appel de 30 minutes.
+- **Mise en place** : offerte si vous gardez le suivi au moins 3 mois, sinon **149 €**, une fois. Structure du compte, mots-clés et exclusions, annonces, suivi des conversions vérifié avant la diffusion, tableau de bord Looker Studio et document écrit qui reste à vous.
+- **Suivi** : **149 € par mois** pour un budget publicitaire jusqu'à 1 500 € par mois, **249 € par mois** de 1 500 à 4 000 €. Optimisations chaque semaine, rapport mensuel et appel de 30 minutes.
 - **Budget publicitaire** : à part. Vous le payez directement à Google, sur un compte à votre nom. Il ne transite jamais par moi.
 
 Sans durée minimale, préavis d'un mois. ${TVA} ${LANCEMENT}`,
@@ -58,7 +58,7 @@ Comparez ce contenu d'une offre à l'autre : nombre de comptes suivis, fréquenc
       h2: 'Quel budget publicitaire prévoir en plus ?',
       corps: `Google n'impose pas de minimum : vous fixez un budget quotidien moyen par campagne, qui peut être dépassé jusqu'à deux fois un jour donné, dans la limite de 30,4 fois sur le mois ([Aide Google Ads](${S.googleAdsBudget.href})).
 
-Pour une activité locale, je conseille au moins 500 € par mois de budget publicitaire. En dessous, il y a souvent trop peu de clics pour savoir ce qui marche, et mes 290 € d'honoraires pèsent trop lourd face à la dépense. C'est un repère de terrain, pas une règle de Google. Le calcul pas à pas : [quel budget minimum pour une campagne Google Ads ?](/reponses/budget-minimum-google-ads)
+Pour une activité locale, je conseille au moins 500 € par mois de budget publicitaire. En dessous, il y a souvent trop peu de clics pour savoir ce qui marche, et mes 149 € d'honoraires pèsent trop lourd face à la dépense. C'est un repère de terrain, pas une règle de Google. Le calcul pas à pas : [quel budget minimum pour une campagne Google Ads ?](/reponses/budget-minimum-google-ads)
 
 Je ne promets ni nombre de contacts ni coût par contact : personne ne peut le faire honnêtement avant d'avoir vu votre marché.`,
     },
@@ -67,9 +67,9 @@ Je ne promets ni nombre de contacts ni coût par contact : personne ne peut le f
     titre: 'Honoraires et budget publicitaire : qui paie quoi ?',
     colonnes: ['Poste', 'Prix', 'Payé à'],
     lignes: [
-      ['Mise en place', 'Offerte avec au moins 3 mois de suivi, sinon 290 € une fois', 'Aurélien Page'],
-      ["Suivi, budget jusqu'à 1 500 € par mois", '290 € par mois', 'Aurélien Page'],
-      ['Suivi, budget de 1 500 à 4 000 € par mois', '450 € par mois', 'Aurélien Page'],
+      ['Mise en place', 'Offerte avec au moins 3 mois de suivi, sinon 149 € une fois', 'Aurélien Page'],
+      ["Suivi, budget jusqu'à 1 500 € par mois", '149 € par mois', 'Aurélien Page'],
+      ['Suivi, budget de 1 500 à 4 000 € par mois', '249 € par mois', 'Aurélien Page'],
       ['Budget publicitaire', 'Fixé par vous, au moins 500 € par mois conseillé', 'Google, sur votre compte'],
     ],
   },
@@ -78,20 +78,20 @@ Je ne promets ni nombre de contacts ni coût par contact : personne ne peut le f
     href: '/consultant-google-ads',
     label: 'Consultant Google Ads',
     texte:
-      "Mise en place offerte avec 3 mois de suivi, suivi dès 290 € par mois, budget publicitaire payé à Google. Pour savoir si Google Ads vous convient, réservez le **diagnostic offert de 30 minutes**.",
+      "Mise en place offerte avec 3 mois de suivi, suivi dès 149 € par mois, budget publicitaire payé à Google. Pour savoir si Google Ads vous convient, réservez le **diagnostic offert de 30 minutes**.",
   },
   faq: [
     {
       q: 'Le budget publicitaire est-il compris dans les honoraires ?',
-      a: "Non. Le budget publicitaire est payé directement à Google par votre entreprise, sur votre propre compte. Mes honoraires sont à part : mise en place offerte avec au moins 3 mois de suivi (sinon 290 €), puis 290 € ou 450 € par mois selon le budget. Je ne prends aucun pourcentage sur vos dépenses.",
+      a: "Non. Le budget publicitaire est payé directement à Google par votre entreprise, sur votre propre compte. Mes honoraires sont à part : mise en place offerte avec au moins 3 mois de suivi (sinon 149 €), puis 149 € ou 249 € par mois selon le budget. Je ne prends aucun pourcentage sur vos dépenses.",
     },
     {
       q: "Que se passe-t-il si j'arrête avant 3 mois ?",
-      a: "La mise en place vous est alors facturée 290 €, une fois. Le compte Google Ads, le compte Google Analytics et le tableau de bord restent à votre nom, avec leur historique. Je retire mon accès de gestionnaire et vous gardez le document de mise en place.",
+      a: "La mise en place vous est alors facturée 149 €, une fois. Le compte Google Ads, le compte Google Analytics et le tableau de bord restent à votre nom, avec leur historique. Je retire mon accès de gestionnaire et vous gardez le document de mise en place.",
     },
     {
       q: 'Combien coûtent ensemble le SEO et Google Ads ?',
-      a: "Les deux suivis s'additionnent au prix affiché, sans remise : par exemple 390 € pour le suivi SEO d'un site vitrine local et 290 € pour Google Ads, soit 680 € par mois d'honoraires, budget publicitaire en plus. Les autres prix sont sur la page [tarif d'un consultant SEO](/cout-prestation-seo).",
+      a: "Les deux suivis s'additionnent au prix affiché, sans remise : par exemple 149 € pour le suivi SEO d'un site vitrine local et 149 € pour Google Ads, soit 298 € par mois d'honoraires, budget publicitaire en plus. Les autres prix sont sur la page [tarif d'un consultant SEO](/cout-prestation-seo).",
     },
     {
       q: 'Un consultant Google Ads peut-il garantir des résultats ?',

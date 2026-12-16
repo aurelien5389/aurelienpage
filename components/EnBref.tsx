@@ -2,8 +2,8 @@ import styles from './EnBref.module.css'
 
 // Bloc « En bref » des pages villes : tableau HTML simple, rendu côté serveur, lisible sans JavaScript.
 // Valeurs vérifiées le 04/12/2026 dans le contenu du site :
-// - audit 790 € et suivi dès 390 € par mois : cartes de prix et FAQ des pages villes ;
-// - relevé 190 €, 5 jours ouvrés : tableau des prix de /consultant-seo-rennes et encarts « relevé » ;
+// - audit 290 € et suivi dès 149 € par mois : cartes de prix et FAQ des pages villes ;
+// - relevé 49 €, 5 jours ouvrés : tableau des prix de /consultant-seo-rennes et encarts « relevé » ;
 // - premier échange de 30 minutes offert, réponse sous 48 h ouvrées : ligne de réassurance du gabarit.
 
 const NBSP = ' '

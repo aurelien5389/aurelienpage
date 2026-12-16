@@ -23,7 +23,7 @@ const data: OffreData = {
   etiquette: 'Mayenne · nord du département · rendez-vous sans frais',
   h1: 'Consultant SEO et GEO à Mayenne',
   resume:
-    "Consultant SEO pour les entreprises de Mayenne et du nord du département, je vous propose de commencer par le relevé de visibilité à 190 €, puis l'audit SEO et GEO à 790 € si votre site le demande. Le but : sortir quand un habitant cherche votre métier près de chez lui, sur Google ou auprès d'une IA. Premier échange : un diagnostic offert de 30 minutes.",
+    "Consultant SEO pour les entreprises de Mayenne et du nord du département, je vous propose de commencer par le relevé de visibilité à 49 €, puis l'audit SEO et GEO à 290 € si votre site le demande. Le but : sortir quand un habitant cherche votre métier près de chez lui, sur Google ou auprès d'une IA. Premier échange : un diagnostic offert de 30 minutes.",
   secondaire: LIEU_ECRIRE,
   presence:
     'Siège à Laval, présent à Rennes. Rendez-vous dans vos locaux à Mayenne et dans tout le nord du département, sans frais de déplacement.',
@@ -32,10 +32,10 @@ const data: OffreData = {
     sectionPrix({
       titre: 'Combien coûte un consultant SEO à Mayenne ?',
       chapeau:
-        "Pour un commerce ou un artisan de Mayenne, le relevé à 190 € peut suffire pour savoir quoi corriger ; l'audit à 790 € sert quand le site lui-même pose question. On le décide pendant le diagnostic.",
+        "Pour un commerce ou un artisan de Mayenne, le relevé à 49 € peut suffire pour savoir quoi corriger ; l'audit à 290 € sert quand le site lui-même pose question. On le décide pendant le diagnostic.",
       encart: encartReleve(
-        'Une boutique, un atelier, un cabinet ? Le relevé à 190 € peut suffire.',
-        "Il dit ce que voit un habitant d'Ernée ou de Lassay-les-Châteaux qui cherche votre métier : 20 recherches locales, votre fiche Google, les réponses de 3 IA sur 10 questions, 3 concurrents. Livré en PDF sous 5 jours ouvrés, avec un appel de 30 minutes et 5 actions classées. Si vous commandez l'audit dans les 30 jours, ces 190 € en sont déduits.",
+        'Une boutique, un atelier, un cabinet ? Le relevé à 49 € peut suffire.',
+        "Il dit ce que voit un habitant d'Ernée ou de Lassay-les-Châteaux qui cherche votre métier : 20 recherches locales, votre fiche Google, les réponses de 3 IA sur 10 questions, 3 concurrents. Livré en PDF sous 5 jours ouvrés, avec un appel de 30 minutes et 5 actions classées. Si vous commandez l'audit dans les 30 jours, ces 49 € en sont déduits.",
       ),
     }),
     {
@@ -130,7 +130,7 @@ const data: OffreData = {
   faq: [
     {
       q: 'Combien coûte un consultant SEO à Mayenne ?',
-      a: "Chez moi, le relevé de visibilité coûte 190 € et l'audit SEO et GEO 790 €. Si vous voulez de l'aide chaque mois, le suivi coûte 390 € par mois pour un site vitrine local, 790 € pour un site plus grand. Pour un commerce ou un artisan, le relevé peut suffire pour commencer. Aucun frais de déplacement à Mayenne. TVA non applicable, article 293 B du CGI. Ce sont des tarifs de lancement, valables pour mes 10 premiers clients ou jusqu'au 31 mars 2027.",
+      a: "Chez moi, le relevé de visibilité coûte 49 € et l'audit SEO et GEO 290 €. Si vous voulez de l'aide chaque mois, le suivi coûte 149 € par mois pour un site vitrine local, 290 € pour un site plus grand. Pour un commerce ou un artisan, le relevé peut suffire pour commencer. Aucun frais de déplacement à Mayenne. TVA non applicable, article 293 B du CGI. Ce sont des prix bas, assumés, sans date limite.",
     },
     {
       q: 'Je suis à Ernée, Ambrières-les-Vallées ou Villaines-la-Juhel : vous déplacez-vous ?',

@@ -24,7 +24,7 @@ const data: OffreData = {
   h1: 'Consultant SEO à Laval (Mayenne)',
   sousTitre: 'SEO et GEO : Google et réponses des IA',
   resume:
-    "Vous dirigez une entreprise à Laval ou en Mayenne et votre site n'apporte pas assez de demandes ? Je suis consultant SEO à Laval. J'analyse votre site internet, vos concurrents et les mots-clés que tapent vos clients. Je bâtis ensuite une stratégie de référencement naturel : optimisation technique, contenu, netlinking. Vous gagnez un trafic qualifié sur Google et vous êtes cité par les IA. Audit SEO et GEO à 790 €, suivi mensuel dès 390 €. Premier échange de 30 minutes offert.",
+    "Vous dirigez une entreprise à Laval ou en Mayenne et votre site n'apporte pas assez de demandes ? Je suis consultant SEO à Laval. J'analyse votre site internet, vos concurrents et les mots-clés que tapent vos clients. Je bâtis ensuite une stratégie de référencement naturel : optimisation technique, contenu, netlinking. Vous gagnez un trafic qualifié sur Google et vous êtes cité par les IA. Audit SEO et GEO à 290 €, suivi mensuel dès 390 €. Premier échange de 30 minutes offert.",
   secondaire: LIEU_ECRIRE,
   presence:
     'Mon siège est à Laval, et je travaille aussi depuis Rennes. Rendez-vous dans vos locaux, ici et dans toute la Mayenne, sans frais de déplacement.',
@@ -43,25 +43,25 @@ const data: OffreData = {
       id: 'prestations',
       titre: 'Mes prestations SEO à Laval',
       liste: [
-        "[Audit SEO et GEO](/prestations/consultant-seo-geo), 790 € : analyse technique, contenu, concurrence, plan d'action.",
-        '[Accompagnement SEO mensuel](/accompagnement-seo), dès 390 € par mois : optimisation des pages, mesure des positions et du trafic.',
+        "[Audit SEO et GEO](/prestations/consultant-seo-geo), 290 € : analyse technique, contenu, concurrence, plan d'action.",
+        '[Accompagnement SEO mensuel](/accompagnement-seo), dès 149 € par mois : optimisation des pages, mesure des positions et du trafic.',
         '[Rédaction web](/redaction-web) : des contenus écrits pour vos mots-clés et pour vos clients.',
         "[Netlinking](/netlinking-relations-presse) : j'analyse votre profil de liens, puis je choisis les liens et les citations utiles à votre site. L'achat des liens reste à votre charge.",
-        '[Google Ads](/consultant-google-ads), dès 290 € par mois de suivi : des demandes qualifiées pendant que le référencement monte.',
-        '[Formation SEO et GEO](/formation-seo), 890 € la journée : votre équipe apprend à tenir le site elle-même.',
+        '[Google Ads](/consultant-google-ads), dès 149 € par mois de suivi : des demandes qualifiées pendant que le référencement monte.',
+        '[Formation SEO et GEO](/formation-seo), 490 € la journée : votre équipe apprend à tenir le site elle-même.',
       ],
     },
     sectionPrix({
       titre: 'Combien coûte un consultant SEO à Laval ?',
       chapeau:
-        "L'audit SEO et GEO coûte 790 €, l'accompagnement 390 € ou 790 € par mois, comme à Rennes ou à distance. Mon siège est ici : aucun frais de déplacement en Mayenne.",
+        "L'audit SEO et GEO coûte 290 €, l'accompagnement 149 € ou 290 € par mois, comme à Rennes ou à distance. Mon siège est ici : aucun frais de déplacement en Mayenne.",
       scene: {
         illustration: {
           nom: 'atelier-seo-geo',
           alt: 'Dessin : Aurélien Page anime un atelier devant un tableau où est dessinée une page de résultats, face à cinq participants.',
         },
         titre: 'Votre équipe veut tenir le site elle-même ?',
-        texte: "Une journée dans vos locaux, avec votre site comme support : 890 € pour un groupe jusqu'à 6 personnes.",
+        texte: "Une journée dans vos locaux, avec votre site comme support : 490 € pour un groupe jusqu'à 6 personnes.",
         lien: { href: '/formation-seo', label: 'Voir la formation SEO et GEO' },
       },
     }),
@@ -105,7 +105,7 @@ const data: OffreData = {
         '**Mesurer.** Chaque mois, je pose les mêmes questions aux IA et je note dans les résultats qui est cité. C\'est la [part de voix dans les IA](/reponses/part-de-voix-dans-les-ia).',
       ],
       suite: [
-        'Je ne vends pas de GEO à part : il fait partie de la même stratégie, car une IA cite des pages que les moteurs ont déjà trouvées. Le GEO fait partie de l\'audit SEO et GEO à 790 € et du relevé de visibilité à 190 €. TVA non applicable, article 293 B du CGI.',
+        'Je ne vends pas de GEO à part : il fait partie de la même stratégie, car une IA cite des pages que les moteurs ont déjà trouvées. Le GEO fait partie de l\'audit SEO et GEO à 290 € et du relevé de visibilité à 49 €. TVA non applicable, article 293 B du CGI.',
       ],
     },
     {
@@ -179,7 +179,7 @@ const data: OffreData = {
   faq: [
     {
       q: 'Combien coûte un consultant SEO à Laval ?',
-      a: "Chez moi, l'audit SEO et GEO coûte 790 € et le suivi mensuel 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé. Le relevé de visibilité, à 190 €, permet de commencer plus petit. Mon siège est à Laval : aucun frais de déplacement en Mayenne. TVA non applicable, article 293 B du CGI. Ce sont des tarifs de lancement, valables pour mes 10 premiers clients ou jusqu'au 31 mars 2027.",
+      a: "Chez moi, l'audit SEO et GEO coûte 290 € et le suivi mensuel 149 € par mois pour un site vitrine local, 290 € par mois pour un site plus grand ou un marché plus disputé. Le relevé de visibilité, à 49 €, permet de commencer plus petit. Mon siège est à Laval : aucun frais de déplacement en Mayenne. TVA non applicable, article 293 B du CGI. Ce sont des prix bas, assumés, sans date limite.",
     },
     {
       q: 'Quelle agence SEO choisir à Laval ?',
@@ -191,7 +191,7 @@ const data: OffreData = {
     },
     {
       q: 'Pour une PME lavalloise qui vend dans toute la France, par quoi commencer ?',
-      a: "Par les pages qui décrivent ce que vous faites : un procédé, un produit, un marché par page, avec capacités, délais et zones livrées. C'est ce qu'un acheteur vérifie, et ce qu'une IA reprend quand on lui demande un fournisseur. L'audit SEO et GEO à 790 € dit quelles pages manquent et lesquelles Google ne trouve pas.",
+      a: "Par les pages qui décrivent ce que vous faites : un procédé, un produit, un marché par page, avec capacités, délais et zones livrées. C'est ce qu'un acheteur vérifie, et ce qu'une IA reprend quand on lui demande un fournisseur. L'audit SEO et GEO à 290 € dit quelles pages manquent et lesquelles Google ne trouve pas.",
     },
     {
       q: 'Travaillez-vous avec notre agence web à Laval ?',
@@ -203,7 +203,7 @@ const data: OffreData = {
     },
     {
       q: 'Faites-vous aussi le GEO à Laval ?',
-      a: "Oui. Le GEO consiste à être cité dans les réponses de ChatGPT, Perplexity, Gemini ou des AI Overviews de Google. Je pose aux IA les questions de vos clients, je relève qui est cité et pourquoi, puis je vous dis quoi changer. Ce travail fait partie de l'audit SEO et GEO à 790 € et du relevé de visibilité à 190 €.",
+      a: "Oui. Le GEO consiste à être cité dans les réponses de ChatGPT, Perplexity, Gemini ou des AI Overviews de Google. Je pose aux IA les questions de vos clients, je relève qui est cité et pourquoi, puis je vous dis quoi changer. Ce travail fait partie de l'audit SEO et GEO à 290 € et du relevé de visibilité à 49 €.",
     },
   ],
   liens: [

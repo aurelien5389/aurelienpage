@@ -5,7 +5,7 @@ import { getContentDates } from '@/lib/content-dates'
 import { LANCEMENT, offrePrix } from '@/lib/fiche-commun'
 
 // Page protégée (liens achetés) : même adresse, même sujet (formation SEO).
-// Textes : refonte/textes-lot-2a.md, partie 2, raccourcis après la revue du lot 2 (cible 8 000 px à 375 px). Trois ateliers pour une même journée à 890 € (décision d'Aurélien du 02/12).
+// Textes : refonte/textes-lot-2a.md, partie 2, raccourcis après la revue du lot 2 (cible 8 000 px à 375 px). Trois ateliers pour une même journée à 490 € (décision d'Aurélien du 02/12).
 // À confirmer : durée pendant laquelle les questions par e-mail restent ouvertes après la journée ; délai d'envoi du support.
 // Bloc de preuves masqué tant que rien n'est fourni.
 // À fournir : avis d'un participant ou d'un dirigeant, avec accord écrit de publication.
@@ -13,7 +13,7 @@ import { LANCEMENT, offrePrix } from '@/lib/fiche-commun'
 
 const PATH = '/formation-seo'
 const URL = `https://aurelienpage.fr${PATH}`
-// Title et meta sans prix : les tarifs de lancement expirent le 31/03/2027 (règle de lib/lieu-commun.ts).
+// Title et meta sans prix (prix susceptibles d'évoluer).
 const TITLE = 'Formation SEO et GEO à Rennes et Laval, dans vos locaux'
 const DESCRIPTION =
   "Formation SEO et GEO d'une journée dans vos locaux, sur votre propre site, pour un groupe jusqu'à 6 personnes. Trois ateliers au choix, à Rennes, Laval ou plus loin."
@@ -105,14 +105,14 @@ const data: OffreData = {
   etiquette: 'Formation · dans vos locaux, sur votre site',
   h1: 'Formation SEO et GEO à Rennes et Laval : quelle formation pour une équipe en entreprise ?',
   resume:
-    "Ma formation SEO et GEO coûte 890 € la journée, pour un groupe jusqu'à 6 personnes. Je viens dans vos locaux et nous travaillons sur votre propre site : comment Google le trouve, comment les IA choisissent leurs sources, quoi corriger d'abord. Vous repartez avec une liste d'actions classées. La formation se paie sur le budget de l'entreprise.",
+    "Ma formation SEO et GEO coûte 490 € la journée, pour un groupe jusqu'à 6 personnes. Je viens dans vos locaux et nous travaillons sur votre propre site : comment Google le trouve, comment les IA choisissent leurs sources, quoi corriger d'abord. Vous repartez avec une liste d'actions classées. La formation se paie sur le budget de l'entreprise.",
   secondaire: { href: '/contact?besoin=formation#ecrire', label: 'Écrire en deux lignes' },
   carte: {
     titre: 'Formation SEO et GEO',
     groupes: [
       {
         lignes: [
-          { label: "La journée, groupe jusqu'à 6 personnes", prix: '890 €', detail: 'préparation comprise' },
+          { label: "La journée, groupe jusqu'à 6 personnes", prix: '490 €', detail: 'préparation comprise' },
         ],
       },
     ],
@@ -122,10 +122,10 @@ const data: OffreData = {
     {
       type: 'section',
       id: 'prix',
-      titre: 'La journée de formation : 890 €, ce qu\'elle comprend',
+      titre: 'La journée de formation : 490 €, ce qu\'elle comprend',
       tableau: {
         lignes: [
-          ['Prix', "890 € la journée de 7 heures, pour le groupe jusqu'à 6 personnes, préparation comprise"],
+          ['Prix', "490 € la journée de 7 heures, pour le groupe jusqu'à 6 personnes, préparation comprise"],
           [
             'Lieu',
             'Dans vos locaux. Sans frais de déplacement en Ille-et-Vilaine et en Mayenne ; plus loin, frais au réel annoncés avant la date',
@@ -205,7 +205,7 @@ const data: OffreData = {
   faq: [
     {
       q: 'Combien coûte une formation SEO ?',
-      a: "Ma formation SEO et GEO coûte 890 € la journée de 7 heures, pour un groupe jusqu'à 6 personnes. Le prix est le même quel que soit le nombre de participants, et la préparation sur votre site est comprise. Les déplacements sont sans frais en Ille-et-Vilaine et en Mayenne. TVA non applicable, article 293 B du CGI.",
+      a: "Ma formation SEO et GEO coûte 490 € la journée de 7 heures, pour un groupe jusqu'à 6 personnes. Le prix est le même quel que soit le nombre de participants, et la préparation sur votre site est comprise. Les déplacements sont sans frais en Ille-et-Vilaine et en Mayenne. TVA non applicable, article 293 B du CGI.",
     },
     {
       q: 'Une formation SEO ou GEO est-elle finançable par le CPF ou un OPCO ?',
@@ -217,11 +217,11 @@ const data: OffreData = {
     },
     {
       q: 'Quelle formation SEO suivre à Rennes ou à Laval ?',
-      a: "Une formation qui travaille sur votre propre site, avec un formateur qui pratique le SEO. Je viens dans vos locaux à Rennes, à Laval ou ailleurs en Ille-et-Vilaine et en Mayenne, sans frais de déplacement. La journée coûte 890 € pour un groupe jusqu'à 6 personnes, et vous repartez avec une liste d'actions classées pour votre site.",
+      a: "Une formation qui travaille sur votre propre site, avec un formateur qui pratique le SEO. Je viens dans vos locaux à Rennes, à Laval ou ailleurs en Ille-et-Vilaine et en Mayenne, sans frais de déplacement. La journée coûte 490 € pour un groupe jusqu'à 6 personnes, et vous repartez avec une liste d'actions classées pour votre site.",
     },
     {
       q: 'Quel atelier choisir ?',
-      a: "L'atelier SEO et GEO convient à une équipe qui débute. L'atelier GEO convient à une équipe dont le site sort déjà sur Google, mais que les IA ne citent pas. L'atelier SEO, GEO et moteurs d'IA convient à l'équipe qui écrit les contenus. Les trois durent une journée et coûtent 890 €. Nous choisissons pendant le diagnostic offert.",
+      a: "L'atelier SEO et GEO convient à une équipe qui débute. L'atelier GEO convient à une équipe dont le site sort déjà sur Google, mais que les IA ne citent pas. L'atelier SEO, GEO et moteurs d'IA convient à l'équipe qui écrit les contenus. Les trois durent une journée et coûtent 490 €. Nous choisissons pendant le diagnostic offert.",
     },
     {
       q: 'Faut-il un niveau pour suivre la formation ?',
@@ -247,7 +247,7 @@ const data: OffreData = {
       courseWorkload: 'PT7H',
       location: 'Dans les locaux du client',
     })),
-    offers: { ...offrePrix("Formation SEO et GEO, la journée, groupe jusqu'à 6 personnes", 890), category: 'Paid' },
+    offers: { ...offrePrix("Formation SEO et GEO, la journée, groupe jusqu'à 6 personnes", 490), category: 'Paid' },
   },
   dates: getContentDates([`app${PATH}/page.tsx`]),
 }

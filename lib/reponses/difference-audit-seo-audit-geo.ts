@@ -69,7 +69,7 @@ C'est pourquoi je réalise l'audit GEO dans le cadre d'un audit SEO et GEO : la 
     },
     {
       q: 'Combien coûtent un audit SEO et un audit GEO ?',
-      a: "Chez moi, les deux forment un seul audit SEO et GEO, à 790 €. L'audit GEO n'est pas vendu seul. Pour un premier regard, le relevé de visibilité coûte 190 €, déduit de l'audit commandé dans les 30 jours. TVA non applicable, article 293 B du CGI. Tous les prix : [combien coûte une prestation SEO](/cout-prestation-seo).",
+      a: "Chez moi, les deux forment un seul audit SEO et GEO, à 290 €. L'audit GEO n'est pas vendu seul. Pour un premier regard, le relevé de visibilité coûte 49 €, déduit de l'audit commandé dans les 30 jours. TVA non applicable, article 293 B du CGI. Tous les prix : [combien coûte une prestation SEO](/cout-prestation-seo).",
     },
     {
       q: 'Quelles IA un audit GEO interroge-t-il ?',

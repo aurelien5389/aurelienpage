@@ -450,7 +450,7 @@ export interface OffreCarte {
    * Les autres lignes passent en liste compacte (libellé à gauche, montant à droite).
    */
   groupes: { titre?: string; tva?: boolean; lignes: { label: string; prix: string; detail?: string; vedette?: boolean }[] }[]
-  /** Lien secondaire vers le relevé à 190 € en pied de carte (offres SEO). Par défaut : oui. */
+  /** Lien secondaire vers le relevé à 49 € en pied de carte (offres SEO). Par défaut : oui. */
   releve?: boolean
 }
 
@@ -641,7 +641,7 @@ function OffreSectionBloc({ sec }: { sec: OffreSection }) {
 }
 
 // Mentions de la carte, en une ligne courte (la phrase LANCEMENT complète figure dans la section prix)
-const LANCEMENT_CARTE = "Tarifs de lancement : mes 10 premiers clients ou jusqu'au 31 mars 2027."
+const LANCEMENT_CARTE = "Prix bas, assumés, sans date limite."
 
 function CartePrix({ carte }: { carte: OffreCarte }) {
   const tvaParGroupe = carte.groupes.some((g) => g.tva)
@@ -681,7 +681,7 @@ function CartePrix({ carte }: { carte: OffreCarte }) {
         <BoutonDiagnostic variante="secondaire" court className={styles.carteBouton} />
         {carte.releve !== false && (
           <Link href={RELEVE_HREF} className={styles.carteLien}>
-            {insecables('Commencer par le relevé à 190 €')}
+            {insecables('Commencer par le relevé à 49 €')}
           </Link>
         )}
       </div>

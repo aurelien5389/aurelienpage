@@ -38,7 +38,7 @@ const BESOIN_LABELS: Record<string, string> = {
   'seo-geo': 'Être mieux trouvé sur Google et les IA',
   'google-ads': 'Publicité Google Ads',
   site: 'Un site clé en main',
-  releve: 'Le relevé de visibilité à 190 €',
+  releve: 'Le relevé de visibilité à 49 €',
   formation: 'Former mon équipe',
   autre: 'Autre chose',
 }

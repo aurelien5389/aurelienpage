@@ -26,7 +26,7 @@ const data: OffreData = {
   etiquette: 'Bretagne · de Rennes à Brest · sur place ou à distance',
   h1: 'Consultant SEO en Bretagne',
   resume:
-    "Consultant SEO et GEO présent à Rennes, je réalise l'audit SEO et GEO de votre site pour 790 €, partout en Bretagne, puis un suivi à 390 € ou 790 € par mois si vous le souhaitez. Le prix est le même à Brest qu'à Rennes. Premier échange : un diagnostic offert de 30 minutes, en visio ou par téléphone.",
+    "Consultant SEO et GEO présent à Rennes, je réalise l'audit SEO et GEO de votre site pour 290 €, partout en Bretagne, puis un suivi à 149 € ou 290 € par mois si vous le souhaitez. Le prix est le même à Brest qu'à Rennes. Premier échange : un diagnostic offert de 30 minutes, en visio ou par téléphone.",
   secondaire: LIEU_ECRIRE,
   presence:
     "Présent à Rennes, siège à Laval. Sans frais de déplacement en Ille-et-Vilaine, à Dinard et à Dinan. À Saint-Brieuc, Lannion, Vannes, Lorient, Quimper et Brest : frais de déplacement facturés en plus, au réel, annoncés avant.",
@@ -35,7 +35,7 @@ const data: OffreData = {
     sectionPrix({
       titre: 'Combien coûte un consultant SEO en Bretagne ?',
       chapeau:
-        "L'audit coûte 790 € à Brest comme à Saint-Brieuc, et le suivi 390 € ou 790 € par mois. Seuls les frais de déplacement changent, et seulement si vous voulez me voir sur place hors de la zone sans frais.",
+        "L'audit coûte 290 € à Brest comme à Saint-Brieuc, et le suivi 149 € ou 290 € par mois. Seuls les frais de déplacement changent, et seulement si vous voulez me voir sur place hors de la zone sans frais.",
       scene: {
         illustration: {
           nom: 'a-propos',
@@ -144,7 +144,7 @@ const data: OffreData = {
   faq: [
     {
       q: 'Combien coûte un consultant SEO en Bretagne ?',
-      a: "Chez moi, le prix est le même partout en Bretagne : audit SEO et GEO à 790 €, suivi mensuel à 390 € ou 790 € par mois, relevé de visibilité à 190 €. TVA non applicable, article 293 B du CGI. Ce sont des tarifs de lancement, valables pour mes 10 premiers clients ou jusqu'au 31 mars 2027. Seuls les frais de déplacement s'ajoutent, au réel, si vous voulez me voir sur place à Brest, Quimper, Lorient, Vannes, Saint-Brieuc ou Lannion.",
+      a: "Chez moi, le prix est le même partout en Bretagne : audit SEO et GEO à 290 €, suivi mensuel à 149 € ou 290 € par mois, relevé de visibilité à 49 €. TVA non applicable, article 293 B du CGI. Ce sont des prix bas, assumés, sans date limite. Seuls les frais de déplacement s'ajoutent, au réel, si vous voulez me voir sur place à Brest, Quimper, Lorient, Vannes, Saint-Brieuc ou Lannion.",
     },
     {
       q: 'Vous déplacez-vous à Brest ou à Quimper ?',

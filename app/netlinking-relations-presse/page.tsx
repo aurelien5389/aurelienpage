@@ -8,7 +8,7 @@ import { S } from '@/lib/reponses/sources'
 // Offre netlinking (refonte 2027). Textes : refonte/textes-netlinking.md.
 // Réorientation demandée par Aurélien le 02/12/2026 : « vendre ici l'achat de liens et de citations pour les IA
 // sur les meilleures plateformes de netlinking en fonction de votre thématique ».
-// Prix inchangés (390 € une fois, 390 € par mois). Articles payés directement par le client, sans marge.
+// Prix inchangés (149 € une fois, 149 € par mois). Articles payés directement par le client, sans marge.
 // Risque Google expliqué avant toute commande, choix écrit du client. Aucune promesse de position ni de citation.
 // Aurélien n'est présenté comme partenaire d'aucune plateforme.
 // Absorbe l'ancien article /blog/netlinking-backlinks-pagerank (301 vers cette page).
@@ -74,7 +74,7 @@ const data: OffreData = {
       tableau: {
         colonnes: ['', 'Plan liens et citations', 'Campagne liens et citations'],
         lignes: [
-          ['Prix', '**390 €, une fois**', '**390 € par mois**'],
+          ['Prix', '**149 €, une fois**', '**149 € par mois**'],
           ['Pour qui', 'Vous voulez savoir quoi acheter, et où', 'Vous voulez que quelqu\'un choisisse, commande et contrôle'],
           [
             'Contenu',
@@ -254,7 +254,7 @@ const data: OffreData = {
   faq: [
     {
       q: 'Combien coûte un lien ?',
-      a: "Chaque site fixe son prix. Sur Linkavista, de 1 € à plusieurs centaines d'euros pour les sites les plus suivis. Un comparatif de mai 2026 estime un lien de qualité entre 150 et 400 €, et un média de presse nationale à 1 000 € ou plus. Vous payez l'article directement, sans marge de ma part. Mon travail coûte 390 € pour le plan, une fois, et 390 € par mois pour la campagne, sans engagement. TVA non applicable, article 293 B du CGI. Tarifs de lancement : 10 premiers clients ou jusqu'au 31 mars 2027.",
+      a: "Chaque site fixe son prix. Sur Linkavista, de 1 € à plusieurs centaines d'euros pour les sites les plus suivis. Un comparatif de mai 2026 estime un lien de qualité entre 150 et 400 €, et un média de presse nationale à 1 000 € ou plus. Vous payez l'article directement, sans marge de ma part. Mon travail coûte 149 € pour le plan, une fois, et 149 € par mois pour la campagne, sans engagement. TVA non applicable, article 293 B du CGI. Prix bas, assumés, sans date limite.",
     },
     {
       q: 'Sur quelles plateformes achetez-vous les articles ?',
@@ -278,7 +278,7 @@ const data: OffreData = {
     },
     {
       q: "La campagne est-elle comprise dans l'accompagnement SEO ?",
-      a: "Non. Le suivi local à 390 € par mois ne comprend pas de travail sur les liens. Le suivi complet à 790 € par mois comprend des démarches pour obtenir des liens locaux, sans achat de liens. La campagne ajoute l'achat d'articles et de mentions. Les prix s'additionnent, sans remise.",
+      a: "Non. Le suivi local à 149 € par mois ne comprend pas de travail sur les liens. Le suivi complet à 290 € par mois comprend des démarches pour obtenir des liens locaux, sans achat de liens. La campagne ajoute l'achat d'articles et de mentions. Les prix s'additionnent, sans remise.",
     },
   ],
   liens: [
@@ -288,7 +288,7 @@ const data: OffreData = {
     { href: '/pourquoi-consultant-seo', label: 'Consultant SEO ou agence : comment choisir ?' },
   ],
   renvoi:
-    "Vous voulez d'abord savoir où en est tout votre site ? L'[audit SEO et GEO à 790 €](/prestations/consultant-seo-geo) comprend l'analyse de vos liens entrants.",
+    "Vous voulez d'abord savoir où en est tout votre site ? L'[audit SEO et GEO à 290 €](/prestations/consultant-seo-geo) comprend l'analyse de vos liens entrants.",
   schema: {
     '@type': 'Service',
     name: 'Netlinking : achat de liens et de citations pour les IA',

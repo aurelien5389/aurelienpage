@@ -1,14 +1,14 @@
 ---
 slug: "/consultant-seo-laval"
 title: "Consultant SEO à Laval (Mayenne) : référencement et GEO"
-meta-description: "Consultant SEO à Laval, où est mon siège : être trouvé sur Google et cité par les IA en Mayenne. Audit 790 €, suivi dès 390 € par mois, sans frais de déplacement."
+meta-description: "Consultant SEO à Laval, où est mon siège : être trouvé sur Google et cité par les IA en Mayenne. Audit 290 €, suivi dès 149 € par mois, sans frais de déplacement."
 ---
 
 # Consultant SEO et GEO à Laval (Mayenne)
 
 Mon siège est à Laval. Quand une entreprise lavalloise me demande pourquoi un concurrent apparaît sur Google ou dans ChatGPT et pas elle, je peux venir dans ses locaux, sans frais de déplacement, pour regarder le problème avec elle. Cette page s'adresse aux entreprises de Laval et de son agglomération : Changé, Saint-Berthevin, Bonchamp-lès-Laval et les communes voisines.
 
-**En bref :** je suis **consultant SEO et GEO**. J'aide les entreprises de Laval et des environs à être trouvées sur Google, sur Google Maps et dans les réponses de ChatGPT, Perplexity, Gemini et des AI Overviews. **Relevé de visibilité à 190 €, audit SEO et GEO à 790 €**, suivi mensuel à 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI. Mon siège est à Laval : **aucun frais de déplacement** dans l'agglomération et en Mayenne.
+**En bref :** je suis **consultant SEO et GEO**. J'aide les entreprises de Laval et des environs à être trouvées sur Google, sur Google Maps et dans les réponses de ChatGPT, Perplexity, Gemini et des AI Overviews. **Relevé de visibilité à 49 €, audit SEO et GEO à 290 €**, suivi mensuel à 149 € par mois pour un site vitrine local, 290 € par mois pour un site plus grand ou un marché plus disputé. TVA non applicable, article 293 B du CGI. Mon siège est à Laval : **aucun frais de déplacement** dans l'agglomération et en Mayenne.
 
 ## Que vendent les entreprises lavalloises, et à qui ?
 
@@ -61,13 +61,13 @@ Si vous avez déjà une agence web à Laval, je travaille avec elle : je lui rem
 
 | Prestation | Prix |
 |---|---|
-| Relevé de visibilité | 190 € |
-| Audit SEO et GEO | 790 € |
-| Suivi mensuel | 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé |
-| Google Ads | mise en place offerte avec au moins 3 mois de suivi (sinon 290 €), puis dès 290 € par mois, budget publicitaire en plus, payé directement à Google |
-| Formation SEO et GEO | 890 € la journée, groupe jusqu'à 6 personnes, dans vos locaux |
+| Relevé de visibilité | 49 € |
+| Audit SEO et GEO | 290 € |
+| Suivi mensuel | 149 € par mois pour un site vitrine local, 290 € par mois pour un site plus grand ou un marché plus disputé |
+| Google Ads | mise en place offerte avec au moins 3 mois de suivi (sinon 149 €), puis dès 149 € par mois, budget publicitaire en plus, payé directement à Google |
+| Formation SEO et GEO | 490 € la journée, groupe jusqu'à 6 personnes, dans vos locaux |
 
-TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027. Pas de frais de déplacement à Laval. Les prix du marché sont comparés dans [combien coûte un audit SEO](/reponses/combien-coute-un-audit-seo).
+TVA non applicable, article 293 B du CGI. Je travaille seul, sans locaux ni commercial : ce sont des prix bas, assumés, sans date limite. Pas de frais de déplacement à Laval. Les prix du marché sont comparés dans [combien coûte un audit SEO](/reponses/combien-coute-un-audit-seo).
 
 ## Questions fréquentes
 

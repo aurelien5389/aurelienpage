@@ -16,7 +16,7 @@ export const BESOINS = [
   { value: 'seo-geo', label: 'Être mieux trouvé sur Google et les IA' },
   { value: 'google-ads', label: 'Publicité Google Ads' },
   { value: 'site', label: 'Un site clé en main' },
-  { value: 'releve', label: 'Le relevé de visibilité à 190 €' },
+  { value: 'releve', label: 'Le relevé de visibilité à 49 €' },
   { value: 'formation', label: 'Former mon équipe' },
   { value: 'autre', label: 'Autre chose' },
 ] as const

@@ -24,7 +24,7 @@ const data: OffreData = {
   etiquette: 'Freelance · Rennes, Laval et à distance',
   h1: 'Consultant SEO freelance',
   resume:
-    "Consultant SEO freelance, je réalise l'audit SEO et GEO de votre site pour 790 €, puis un suivi à 390 € ou 790 € par mois, sans engagement annuel. Vous parlez à la personne qui fait le travail, du premier appel au compte rendu mensuel. Premier échange : un diagnostic offert de 30 minutes.",
+    "Consultant SEO freelance, je réalise l'audit SEO et GEO de votre site pour 290 €, puis un suivi à 149 € ou 290 € par mois, sans engagement annuel. Vous parlez à la personne qui fait le travail, du premier appel au compte rendu mensuel. Premier échange : un diagnostic offert de 30 minutes.",
   secondaire: LIEU_ECRIRE,
   presence:
     'Basé entre Rennes et Laval (siège à Laval, Mayenne). Sur place sans frais autour de ces deux villes, à distance partout ailleurs.',
@@ -135,11 +135,11 @@ const data: OffreData = {
   faq: [
     {
       q: 'Combien coûte un consultant SEO freelance ?',
-      a: "Chez moi, l'audit SEO et GEO coûte 790 € et le suivi mensuel 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé. Le relevé de visibilité coûte 190 €. TVA non applicable, article 293 B du CGI. Ce sont des tarifs de lancement, valables pour mes 10 premiers clients ou jusqu'au 31 mars 2027. Ce sont mes prix, pas une moyenne du marché : les repères sont sur la page des tarifs.",
+      a: "Chez moi, l'audit SEO et GEO coûte 290 € et le suivi mensuel 149 € par mois pour un site vitrine local, 290 € par mois pour un site plus grand ou un marché plus disputé. Le relevé de visibilité coûte 49 €. TVA non applicable, article 293 B du CGI. Ce sont des prix bas, assumés, sans date limite. Ce sont mes prix, pas une moyenne du marché : les repères sont sur la page des tarifs.",
     },
     {
       q: 'Facturez-vous à la journée ou au projet ?',
-      a: "Au projet pour le relevé et l'audit, au mois pour le suivi, à la journée pour la seule formation : 890 € la journée pour un groupe jusqu'à 6 personnes. Chaque offre a un prix ferme, affiché sur le site avant le premier appel. Vous savez ce que vous payez avant de commencer, sans nombre de jours à deviner.",
+      a: "Au projet pour le relevé et l'audit, au mois pour le suivi, à la journée pour la seule formation : 490 € la journée pour un groupe jusqu'à 6 personnes. Chaque offre a un prix ferme, affiché sur le site avant le premier appel. Vous savez ce que vous payez avant de commencer, sans nombre de jours à deviner.",
     },
     {
       q: "Y a-t-il une durée minimale d'engagement ?",
@@ -155,7 +155,7 @@ const data: OffreData = {
     },
     {
       q: 'Proposez-vous aussi Google Ads ?',
-      a: "Oui, sur une page à part : [consultant Google Ads](/consultant-google-ads). La mise en place est offerte si vous prenez au moins 3 mois de suivi, sinon elle coûte 290 €. Le suivi coûte 290 € par mois jusqu'à 1 500 € de budget publicitaire, 450 € par mois de 1 500 à 4 000 €. Le budget publicitaire est en plus, payé directement à Google. TVA non applicable, article 293 B du CGI. Tarifs de lancement, valables pour mes 10 premiers clients ou jusqu'au 31 mars 2027.",
+      a: "Oui, sur une page à part : [consultant Google Ads](/consultant-google-ads). La mise en place est offerte si vous prenez au moins 3 mois de suivi, sinon elle coûte 149 €. Le suivi coûte 149 € par mois jusqu'à 1 500 € de budget publicitaire, 249 € par mois de 1 500 à 4 000 €. Le budget publicitaire est en plus, payé directement à Google. TVA non applicable, article 293 B du CGI. Prix bas, assumés, sans date limite.",
     },
   ],
   liens: [

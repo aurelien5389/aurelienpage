@@ -42,7 +42,7 @@ const OFFRES: { demande: string; offre: string; prix: string; detail?: string; l
   {
     demande: 'Je veux savoir pourquoi je ne sors pas sur Google ni dans les IA.',
     offre: 'Audit SEO et GEO : ce qui bloque, et quoi faire d’abord',
-    prix: '790 €',
+    prix: '290 €',
     lien: 'Voir l’audit SEO et GEO',
     href: '/prestations/consultant-seo-geo',
     dessin: 'releve-visibilite',
@@ -51,8 +51,8 @@ const OFFRES: { demande: string; offre: string; prix: string; detail?: string; l
   {
     demande: 'Je veux quelqu’un qui suive mon site chaque mois.',
     offre: 'Accompagnement SEO mensuel : fiche Google, une page par mois, sans engagement',
-    prix: 'dès 390 €',
-    detail: 'par mois pour un site vitrine local, 790 € pour un site plus grand ou un marché plus disputé',
+    prix: 'dès 149 €',
+    detail: 'par mois pour un site vitrine local, 290 € pour un site plus grand ou un marché plus disputé',
     lien: 'Voir l’accompagnement',
     href: '/accompagnement-seo',
     dessin: 'suivi-mensuel',
@@ -61,8 +61,8 @@ const OFFRES: { demande: string; offre: string; prix: string; detail?: string; l
   {
     demande: 'Je veux des demandes dès le mois prochain.',
     offre: 'Publicité Google Ads, mise en place puis suivi',
-    prix: 'dès 290 €',
-    detail: 'par mois de suivi, mise en place offerte avec au moins 3 mois de suivi (sinon 290 €). Budget publicitaire en plus, payé à Google.',
+    prix: 'dès 149 €',
+    detail: 'par mois de suivi, mise en place offerte avec au moins 3 mois de suivi (sinon 149 €). Budget publicitaire en plus, payé à Google.',
     lien: 'Voir l’offre Google Ads',
     href: '/consultant-google-ads',
     dessin: 'google-ads',
@@ -71,7 +71,7 @@ const OFFRES: { demande: string; offre: string; prix: string; detail?: string; l
   {
     demande: 'Je veux que mon équipe sache le faire elle-même.',
     offre: 'Formation SEO et GEO dans vos locaux, sur votre site',
-    prix: '890 €',
+    prix: '490 €',
     detail: 'la journée, jusqu’à 6 personnes',
     lien: 'Voir la formation SEO et GEO',
     href: '/formation-seo',
@@ -91,19 +91,19 @@ const ETAPES: { titre: string; duree?: string; livrable: string; texte: string }
     titre: 'Relevé de visibilité (si vous voulez commencer petit)',
     duree: 'livré sous 5 jours ouvrés',
     livrable: 'PDF et appel de 30 minutes',
-    texte: '20 recherches locales, votre fiche Google, 10 questions posées à 3 IA, 3 concurrents comparés, 5 actions classées. 190 €.',
+    texte: '20 recherches locales, votre fiche Google, 10 questions posées à 3 IA, 3 concurrents comparés, 5 actions classées. 49 €.',
   },
   {
     titre: 'Audit SEO et GEO',
     duree: 'délai annoncé pendant le diagnostic offert',
     livrable: 'rapport et plan d’action classé',
-    texte: 'Technique, contenus, mots-clés, présence locale, citations dans les IA. Restitution en réunion. 790 €.',
+    texte: 'Technique, contenus, mots-clés, présence locale, citations dans les IA. Restitution en réunion. 290 €.',
   },
   {
     titre: 'Mise en œuvre ou suivi mensuel',
     duree: 'chaque mois, préavis d’un mois',
     livrable: 'rapport mensuel et appel',
-    texte: 'Vous appliquez seul, avec votre équipe, ou avec moi en suivi : 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé.',
+    texte: 'Vous appliquez seul, avec votre équipe, ou avec moi en suivi : 149 € par mois pour un site vitrine local, 290 € par mois pour un site plus grand ou un marché plus disputé.',
   },
 ]
 
@@ -225,10 +225,10 @@ export default function HomePage() {
                     </p>
                     {i === 0 && (
                       <p className={styles.releve}>
-                        Pour commencer plus petit : le relevé de visibilité à 190 €, déduit de l&apos;audit si vous le
+                        Pour commencer plus petit : le relevé de visibilité à 49 €, déduit de l&apos;audit si vous le
                         commandez dans les 30 jours.{' '}
                         <Link href="/prestations/consultant-seo-geo#releve" className={styles.lienTexte}>
-                          Voir le relevé à 190 €
+                          Voir le relevé à 49 €
                         </Link>
                       </p>
                     )}

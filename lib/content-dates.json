@@ -9,7 +9,11 @@
  },
  "_drafts/audit-seo.md": {
   "created": "2026-07-29",
-  "modified": "2026-12-02"
+  "modified": "2026-12-16"
+ },
+ "_drafts/changer-nom-site-seo.md": {
+  "created": "2026-12-16",
+  "modified": "2026-12-16"
  },
  "_drafts/checklist-geo.md": {
   "created": "2026-10-28",
@@ -21,51 +25,55 @@
  },
  "_drafts/consultant-geo-rennes.md": {
   "created": "2026-07-29",
-  "modified": "2026-12-02"
+  "modified": "2026-12-16"
  },
  "_drafts/consultant-seo-bordeaux.md": {
   "created": "2026-07-29",
-  "modified": "2026-12-02"
+  "modified": "2026-12-16"
  },
  "_drafts/consultant-seo-chateau-gontier.md": {
   "created": "2026-10-28",
-  "modified": "2026-12-02"
+  "modified": "2026-12-16"
  },
  "_drafts/consultant-seo-dinard.md": {
   "created": "2026-07-29",
-  "modified": "2026-12-02"
+  "modified": "2026-12-16"
  },
  "_drafts/consultant-seo-fougeres.md": {
   "created": "2026-10-28",
-  "modified": "2026-12-02"
+  "modified": "2026-12-16"
  },
  "_drafts/consultant-seo-laval.md": {
   "created": "2026-07-29",
-  "modified": "2026-12-02"
+  "modified": "2026-12-16"
  },
  "_drafts/consultant-seo-mayenne.md": {
   "created": "2026-10-28",
-  "modified": "2026-12-02"
+  "modified": "2026-12-16"
  },
  "_drafts/consultant-seo-saint-malo.md": {
   "created": "2026-07-29",
-  "modified": "2026-12-02"
+  "modified": "2026-12-16"
  },
  "_drafts/consultant-seo-vitre.md": {
   "created": "2026-10-28",
-  "modified": "2026-12-02"
+  "modified": "2026-12-16"
  },
  "_drafts/cout-prestation-seo.md": {
   "created": "2026-07-29",
-  "modified": "2026-12-09"
+  "modified": "2026-12-16"
  },
  "_drafts/entreprise-absente-google-chatgpt.md": {
   "created": "2026-12-02",
-  "modified": "2026-12-02"
+  "modified": "2026-12-16"
  },
  "_drafts/entreprise-locale-recommandee-par-ia.md": {
   "created": "2026-10-28",
   "modified": "2026-12-09"
+ },
+ "_drafts/etudes-geo-fiables.md": {
+  "created": "2026-12-16",
+  "modified": "2026-12-16"
  },
  "_drafts/fiche-formation-seo.md": {
   "created": "2026-12-02",
@@ -77,19 +85,35 @@
  },
  "_drafts/google-ads-artisans.md": {
   "created": "2026-12-02",
-  "modified": "2026-12-02"
+  "modified": "2026-12-16"
  },
  "_drafts/google-ads-ou-seo.md": {
   "created": "2026-12-02",
-  "modified": "2026-12-02"
+  "modified": "2026-12-16"
+ },
+ "_drafts/ia-cite-ou-recommande.md": {
+  "created": "2026-12-16",
+  "modified": "2026-12-16"
  },
  "_drafts/ia-search-moteurs-reponses.md": {
   "created": "2026-07-29",
   "modified": "2026-12-02"
  },
+ "_drafts/information-originale.md": {
+  "created": "2026-12-16",
+  "modified": "2026-12-16"
+ },
  "_drafts/lexique-geo.md": {
   "created": "2026-10-28",
   "modified": "2026-10-28"
+ },
+ "_drafts/liens-locaux-pme.md": {
+  "created": "2026-12-16",
+  "modified": "2026-12-16"
+ },
+ "_drafts/longue-traine-ia.md": {
+  "created": "2026-12-16",
+  "modified": "2026-12-16"
  },
  "_drafts/mentions-marque-citations-ia.md": {
   "created": "2026-12-02",
@@ -125,7 +149,7 @@
  },
  "_drafts/pourquoi-consultant-seo.md": {
   "created": "2026-07-29",
-  "modified": "2026-12-02"
+  "modified": "2026-12-16"
  },
  "_drafts/publicite-organisme-formation-cpf.md": {
   "created": "2026-12-02",
@@ -135,9 +159,13 @@
   "created": "2026-10-28",
   "modified": "2026-12-02"
  },
+ "_drafts/questions-suivre-ia.md": {
+  "created": "2026-12-16",
+  "modified": "2026-12-16"
+ },
  "_drafts/redaction-web.md": {
   "created": "2026-07-29",
-  "modified": "2026-12-02"
+  "modified": "2026-12-16"
  },
  "_drafts/remplir-session-formation.md": {
   "created": "2026-12-02",
@@ -149,7 +177,11 @@
  },
  "_drafts/suivi-conversions-google-ads.md": {
   "created": "2026-12-02",
-  "modified": "2026-12-02"
+  "modified": "2026-12-16"
+ },
+ "_drafts/wikidata-entreprise.md": {
+  "created": "2026-12-16",
+  "modified": "2026-12-16"
  },
  "app/a-propos/page.tsx": {
   "created": "2026-10-04",
@@ -157,15 +189,15 @@
  },
  "app/accompagnement-seo/page.tsx": {
   "created": "2026-07-29",
-  "modified": "2026-12-02"
+  "modified": "2026-12-16"
  },
  "app/audit-geo-ia/page.tsx": {
   "created": "2026-12-02",
-  "modified": "2026-12-04"
+  "modified": "2026-12-16"
  },
  "app/blog/page.tsx": {
   "created": "2026-07-29",
-  "modified": "2026-12-02"
+  "modified": "2026-12-16"
  },
  "app/blog/[slug]/page.tsx": {
   "created": "2026-07-29",
@@ -173,59 +205,59 @@
  },
  "app/consultant-geo-rennes/page.tsx": {
   "created": "2026-07-29",
-  "modified": "2026-12-09"
+  "modified": "2026-12-16"
  },
  "app/consultant-google-ads/page.tsx": {
   "created": "2026-12-02",
-  "modified": "2026-12-02"
+  "modified": "2026-12-16"
  },
  "app/consultant-seo-a-distance/page.tsx": {
   "created": "2026-10-28",
-  "modified": "2026-12-04"
+  "modified": "2026-12-16"
  },
  "app/consultant-seo-bordeaux/page.tsx": {
   "created": "2026-07-29",
-  "modified": "2026-12-02"
+  "modified": "2026-12-16"
  },
  "app/consultant-seo-bretagne/page.tsx": {
   "created": "2026-10-28",
-  "modified": "2026-12-04"
+  "modified": "2026-12-16"
  },
  "app/consultant-seo-chateau-gontier/page.tsx": {
   "created": "2026-07-29",
-  "modified": "2026-12-04"
+  "modified": "2026-12-16"
  },
  "app/consultant-seo-dinard/page.tsx": {
   "created": "2026-07-29",
-  "modified": "2026-12-04"
+  "modified": "2026-12-16"
  },
  "app/consultant-seo-fougeres/page.tsx": {
   "created": "2026-07-29",
-  "modified": "2026-12-04"
+  "modified": "2026-12-16"
  },
  "app/consultant-seo-freelance/page.tsx": {
   "created": "2026-07-29",
-  "modified": "2026-12-02"
+  "modified": "2026-12-16"
  },
  "app/consultant-seo-laval/page.tsx": {
   "created": "2026-07-29",
-  "modified": "2026-12-04"
+  "modified": "2026-12-16"
  },
  "app/consultant-seo-mayenne/page.tsx": {
   "created": "2026-07-29",
-  "modified": "2026-12-04"
+  "modified": "2026-12-16"
  },
  "app/consultant-seo-rennes/page.tsx": {
   "created": "2026-07-29",
-  "modified": "2026-12-04"
+  "modified": "2026-12-16"
  },
  "app/consultant-seo-saint-malo/page.tsx": {
   "created": "2026-07-29",
-  "modified": "2026-12-04"
+  "modified": "2026-12-16"
  },
  "app/consultant-seo-vitre/page.tsx": {
   "created": "2026-07-29",
-  "modified": "2026-12-04"
+  "modified": "2026-12-16"
  },
  "app/contact/page.tsx": {
   "created": "2026-07-29",
@@ -233,11 +265,11 @@
  },
  "app/cout-prestation-seo/page.tsx": {
   "created": "2026-07-29",
-  "modified": "2026-12-09"
+  "modified": "2026-12-16"
  },
  "app/formation-seo/page.tsx": {
   "created": "2026-07-29",
-  "modified": "2026-12-09"
+  "modified": "2026-12-16"
  },
  "app/mentions-legales/page.tsx": {
   "created": "2026-04-06",
@@ -249,15 +281,15 @@
  },
  "app/netlinking-relations-presse/page.tsx": {
   "created": "2026-12-02",
-  "modified": "2026-12-02"
+  "modified": "2026-12-16"
  },
  "app/organismes-de-formation/page.tsx": {
   "created": "2026-12-02",
-  "modified": "2026-12-09"
+  "modified": "2026-12-16"
  },
  "app/page.tsx": {
   "created": "2026-03-29",
-  "modified": "2026-12-02"
+  "modified": "2026-12-16"
  },
  "app/pourquoi-consultant-seo/page.tsx": {
   "created": "2026-07-29",
@@ -265,19 +297,19 @@
  },
  "app/prestations/audit-geo/page.tsx": {
   "created": "2026-10-04",
-  "modified": "2026-12-02"
+  "modified": "2026-12-16"
  },
  "app/prestations/consultant-seo-geo/page.tsx": {
   "created": "2026-04-06",
-  "modified": "2026-12-02"
+  "modified": "2026-12-16"
  },
  "app/prestations/page.tsx": {
   "created": "2026-04-03",
-  "modified": "2026-12-02"
+  "modified": "2026-12-16"
  },
  "app/redaction-web/page.tsx": {
   "created": "2026-07-29",
-  "modified": "2026-12-02"
+  "modified": "2026-12-16"
  },
  "app/reponses/page.tsx": {
   "created": "2026-10-04",
@@ -295,9 +327,29 @@
   "created": "2026-10-28",
   "modified": "2026-11-06"
  },
+ "app/seo-laval/page.tsx": {
+  "created": "2026-12-09",
+  "modified": "2026-12-09"
+ },
+ "app/seo-local/page.tsx": {
+  "created": "2026-12-09",
+  "modified": "2026-12-09"
+ },
+ "app/seo-rennes/page.tsx": {
+  "created": "2026-12-09",
+  "modified": "2026-12-09"
+ },
+ "app/seo-saint-malo-dinard/page.tsx": {
+  "created": "2026-12-09",
+  "modified": "2026-12-09"
+ },
+ "app/site-cle-en-main/page.tsx": {
+  "created": "2026-12-10",
+  "modified": "2026-12-10"
+ },
  "app/visibilite-organisme-de-formation/page.tsx": {
   "created": "2026-12-03",
-  "modified": "2026-12-04"
+  "modified": "2026-12-16"
  },
  "components/AuthorBio.tsx": {
   "created": "2026-07-29",
@@ -321,7 +373,7 @@
  },
  "components/Contact.tsx": {
   "created": "2026-03-29",
-  "modified": "2026-12-09"
+  "modified": "2026-12-16"
  },
  "components/DiagnosticCTA.tsx": {
   "created": "2026-04-06",
@@ -329,15 +381,15 @@
  },
  "components/EnBref.tsx": {
   "created": "2026-12-04",
-  "modified": "2026-12-04"
+  "modified": "2026-12-16"
  },
  "components/FicheLayout.tsx": {
   "created": "2026-10-04",
-  "modified": "2026-12-04"
+  "modified": "2026-12-16"
  },
  "components/Footer.tsx": {
   "created": "2026-03-29",
-  "modified": "2026-12-09"
+  "modified": "2026-12-16"
  },
  "components/Header.tsx": {
   "created": "2026-03-29",
@@ -358,6 +410,10 @@
  "components/JsonLd.tsx": {
   "created": "2026-04-06",
   "modified": "2026-04-06"
+ },
+ "components/LandingLocale.tsx": {
+  "created": "2026-12-09",
+  "modified": "2026-12-16"
  },
  "components/LienEvitement.tsx": {
   "created": "2026-12-02",
@@ -409,11 +465,11 @@
  },
  "lib/reponses/combien-coute-un-audit-geo.ts": {
   "created": "2026-12-02",
-  "modified": "2026-12-02"
+  "modified": "2026-12-16"
  },
  "lib/reponses/combien-coute-un-audit-seo.ts": {
   "created": "2026-10-28",
-  "modified": "2026-12-09"
+  "modified": "2026-12-16"
  },
  "lib/reponses/combien-coute-un-backlink.ts": {
   "created": "2026-12-02",
@@ -421,11 +477,11 @@
  },
  "lib/reponses/combien-coute-un-consultant-seo-a-laval.ts": {
   "created": "2026-12-04",
-  "modified": "2026-12-09"
+  "modified": "2026-12-16"
  },
  "lib/reponses/combien-coute-un-suivi-seo.ts": {
   "created": "2026-12-02",
-  "modified": "2026-12-09"
+  "modified": "2026-12-16"
  },
  "lib/reponses/combien-de-mots-article-seo.ts": {
   "created": "2026-10-04",
@@ -441,7 +497,7 @@
  },
  "lib/reponses/comment-choisir-un-consultant-seo-a-rennes.ts": {
   "created": "2026-12-04",
-  "modified": "2026-12-04"
+  "modified": "2026-12-16"
  },
  "lib/reponses/comment-etre-cite-par-chatgpt-et-perplexity.ts": {
   "created": "2026-10-28",
@@ -461,7 +517,7 @@
  },
  "lib/reponses/difference-audit-seo-audit-geo.ts": {
   "created": "2026-10-04",
-  "modified": "2026-12-09"
+  "modified": "2026-12-16"
  },
  "lib/reponses/difference-seo-geo.ts": {
   "created": "2026-10-04",
@@ -477,7 +533,7 @@
  },
  "lib/reponses/formation-seo-cpf-opco.ts": {
   "created": "2026-10-04",
-  "modified": "2026-12-02"
+  "modified": "2026-12-16"
  },
  "lib/reponses/index.ts": {
   "created": "2026-10-04",
@@ -497,7 +553,7 @@
  },
  "lib/reponses/qu-est-ce-que-le-geo.ts": {
   "created": "2026-10-04",
-  "modified": "2026-12-09"
+  "modified": "2026-12-16"
  },
  "lib/reponses/qu-est-ce-que-le-netlinking.ts": {
   "created": "2026-12-02",
@@ -517,7 +573,7 @@
  },
  "lib/reponses/tarif-consultant-google-ads.ts": {
   "created": "2026-12-02",
-  "modified": "2026-12-09"
+  "modified": "2026-12-16"
  },
  "lib/reponses/trafic-ia-google-analytics-4.ts": {
   "created": "2026-10-28",

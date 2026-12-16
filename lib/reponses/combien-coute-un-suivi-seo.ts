@@ -13,16 +13,16 @@ const r: Reponse = {
   theme: 'Tarifs',
   titre: 'Combien coûte un suivi SEO mensuel ?',
   metaDescription:
-    "Mon suivi SEO coûte 390 € ou 790 € par mois, sans engagement. Ce que contient chaque niveau, ce qui fait varier le prix, et les repères du marché à Rennes.",
+    "Mon suivi SEO coûte 149 € ou 290 € par mois, sans engagement. Ce que contient chaque niveau, ce qui fait varier le prix, et les repères du marché à Rennes.",
   reponse:
-    "Chez moi, un **consultant SEO coûte 390 € par mois** pour un site vitrine local, ou **790 € par mois** pour un site plus grand ou un marché plus disputé, sans engagement. Chaque mois : travail sur votre site, relevé de ce que les IA disent de vous, compte rendu. TVA non applicable, article 293 B du CGI.",
+    "Chez moi, un **consultant SEO coûte 149 € par mois** pour un site vitrine local, ou **290 € par mois** pour un site plus grand ou un marché plus disputé, sans engagement. Chaque mois : travail sur votre site, relevé de ce que les IA disent de vous, compte rendu. TVA non applicable, article 293 B du CGI.",
   sections: [
     {
-      h2: 'Que contient un suivi SEO à 390 € ou à 790 € par mois ?',
+      h2: 'Que contient un suivi SEO à 149 € ou à 290 € par mois ?',
       corps: `Le suivi local couvre un site vitrine qui vise sa ville. Le suivi complet ajoute du volume, des liens locaux et un regard sur vos concurrents.
 
-- **Suivi local, 390 € par mois** : fiche Google tenue à jour (2 publications par mois, photos, réponses aux avis), une page de service ou de ville créée ou réécrite chaque mois, contrôle technique mensuel et corrections simples, suivi de 15 recherches Google et de 5 questions posées aux IA, compte rendu écrit et appel de 30 minutes.
-- **Suivi complet, 790 € par mois** : tout le suivi local, plus 2 contenus nouveaux et 2 pages améliorées par mois, 3 heures de travail technique, 40 recherches Google et 15 questions aux IA avec la part de voix, démarches pour obtenir des liens locaux, un point sur 3 concurrents chaque trimestre, un rendez-vous mensuel de 45 minutes et un tableau de bord.
+- **Suivi local, 149 € par mois** : fiche Google tenue à jour (2 publications par mois, photos, réponses aux avis), une page de service ou de ville créée ou réécrite chaque mois, contrôle technique mensuel et corrections simples, suivi de 15 recherches Google et de 5 questions posées aux IA, compte rendu écrit et appel de 30 minutes.
+- **Suivi complet, 290 € par mois** : tout le suivi local, plus 2 contenus nouveaux et 2 pages améliorées par mois, 3 heures de travail technique, 40 recherches Google et 15 questions aux IA avec la part de voix, démarches pour obtenir des liens locaux, un point sur 3 concurrents chaque trimestre, un rendez-vous mensuel de 45 minutes et un tableau de bord.
 
 Sans engagement, préavis d'un mois. Vous pouvez changer de niveau d'un mois sur l'autre. ${TVA} ${LANCEMENT}
 
@@ -48,7 +48,7 @@ Ces chiffres sont des bornes, pas un prix juste. Avant de comparer deux offres, 
     },
     {
       h2: 'Faut-il un audit avant de commencer le suivi ?',
-      corps: `Oui, ou au moins un relevé. Le suivi applique un plan : il faut d'abord savoir ce qui bloque et dans quel ordre agir. Le point de départ est l'**audit SEO et GEO à 790 €**, ou le **relevé de visibilité à 190 €** pour un site vitrine local. Le détail : [combien coûte un audit SEO ?](/reponses/combien-coute-un-audit-seo) La méthode complète est sur la page [consultant SEO et GEO](/prestations/consultant-seo-geo).
+      corps: `Oui, ou au moins un relevé. Le suivi applique un plan : il faut d'abord savoir ce qui bloque et dans quel ordre agir. Le point de départ est l'**audit SEO et GEO à 290 €**, ou le **relevé de visibilité à 49 €** pour un site vitrine local. Le détail : [combien coûte un audit SEO ?](/reponses/combien-coute-un-audit-seo) La méthode complète est sur la page [consultant SEO et GEO](/prestations/consultant-seo-geo).
 
 Google conseille de demander à tout prestataire ce qu'il fera, quels résultats il attend et dans quel délai, et met en garde contre ceux qui garantissent un classement ([Google Search Central](${S.googleSeo.href})). Je ne promets ni position ni délai. Je vous conseille 3 mois de suivi pour juger des premiers effets, sans vous y obliger.`,
     },
@@ -57,7 +57,7 @@ Google conseille de demander à tout prestataire ce qu'il fera, quels résultats
     titre: "Mon suivi SEO mensuel en un coup d'œil",
     colonnes: ['', 'Suivi local', 'Suivi complet'],
     lignes: [
-      ['Prix', '390 € par mois', '790 € par mois'],
+      ['Prix', '149 € par mois', '290 € par mois'],
       ['Pour qui', 'Site vitrine local', 'Site plus grand ou marché plus disputé'],
       ['Contenus', 'Une page créée ou réécrite par mois', 'La même page, plus 2 contenus nouveaux et 2 pages améliorées'],
       ['Suivi', '15 recherches Google, 5 questions aux IA', '40 recherches Google, 15 questions aux IA, part de voix'],
@@ -70,7 +70,7 @@ Google conseille de demander à tout prestataire ce qu'il fera, quels résultats
     href: '/accompagnement-seo',
     label: 'Accompagnement SEO mensuel',
     texte:
-      'Suivi local à 390 € par mois, suivi complet à 790 € par mois, sans engagement. Pour choisir le niveau, réservez le **diagnostic offert de 30 minutes**.',
+      'Suivi local à 149 € par mois, suivi complet à 290 € par mois, sans engagement. Pour choisir le niveau, réservez le **diagnostic offert de 30 minutes**.',
   },
   faq: [
     {
@@ -82,12 +82,12 @@ Google conseille de demander à tout prestataire ce qu'il fera, quels résultats
       a: "Non. Le suivi complet comprend des démarches pour obtenir des liens locaux (annuaires, partenaires, presse locale), sans rien acheter. L'achat d'articles sponsorisés est une offre à part, la [campagne liens et citations](/netlinking-relations-presse), et le prix des articles se paie directement à la plateforme ou au site.",
     },
     {
-      q: 'Pourquoi le suivi local ne coûte-t-il que 390 € par mois ?',
-      a: "Parce que je démarre à temps plein en 2027 : ce sont des tarifs de lancement, pour mes 10 premiers clients ou jusqu'au 31 mars 2027. Le contenu est écrit à l'avance (une page par mois, 15 recherches, 5 questions aux IA, compte rendu et appel). Comparez ce volume, pas seulement le prix.",
+      q: 'Pourquoi le suivi local ne coûte-t-il que 149 € par mois ?',
+      a: "Parce que je travaille seul, sans locaux ni commercial, et que je fais le choix de prix bas, sans date limite. Le contenu est écrit à l'avance (une page par mois, 15 recherches, 5 questions aux IA, compte rendu et appel). Comparez ce volume, pas seulement le prix.",
     },
     {
       q: 'Peut-on ajouter Google Ads au suivi SEO ?',
-      a: "Oui. Les deux suivis s'additionnent au prix affiché, sans remise : par exemple 390 € pour le suivi SEO local et 290 € pour le suivi Google Ads, soit 680 € par mois d'honoraires. Le budget publicitaire est en plus, payé directement à Google.",
+      a: "Oui. Les deux suivis s'additionnent au prix affiché, sans remise : par exemple 149 € pour le suivi SEO local et 149 € pour le suivi Google Ads, soit 298 € par mois d'honoraires. Le budget publicitaire est en plus, payé directement à Google.",
     },
   ],
   voirAussi: ['combien-coute-un-audit-seo', 'combien-de-temps-resultats-seo', 'combien-coute-un-audit-geo'],

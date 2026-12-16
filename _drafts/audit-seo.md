@@ -26,11 +26,11 @@ L'audit n'est pas une fin en soi : il débouche sur un **plan d'actions prioris�
 - Avant un rachat ou une migration de domaine (due diligence SEO)
 - En routine annuelle pour les sites matures (monitoring de la santé SEO)
 
-> Vous préférez que je le fasse pour vous ? Mon audit SEO et GEO coûte 790 €, prix ferme, plan d'action et restitution compris. Pour commencer plus petit : le relevé de visibilité à 190 €. TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027.
+> Vous préférez que je le fasse pour vous ? Mon audit SEO et GEO coûte 290 €, prix ferme, plan d'action et restitution compris. Pour commencer plus petit : le relevé de visibilité à 49 €. TVA non applicable, article 293 B du CGI. Je travaille seul, sans locaux ni commercial : ce sont des prix bas, assumés, sans date limite.
 >
 > [Réserver mon diagnostic offert](https://calendly.com/aurelienpage89/diagnostic-offert-30-min) · [Voir l'audit SEO et GEO](/prestations/consultant-seo-geo)
 >
-> TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027.
+> TVA non applicable, article 293 B du CGI. Je travaille seul, sans locaux ni commercial : ce sont des prix bas, assumés, sans date limite.
 
 ## Les piliers d'un audit SEO complet
 
@@ -214,7 +214,7 @@ Il ajoute deux contrôles. L'accès des robots propres aux IA (OAI-SearchBot, Cl
 ## Questions fréquentes
 
 **Combien coûte un audit SEO ?**
-Sur le marché, un audit SEO va de 350 € à 2 500 € chez les consultants freelances de Rennes, et de 600 € à 6 000 € hors taxes dans les agences ([SeoMix](https://www.seomix.fr/combien-coute-un-audit-seo/), [SEO Monkey](https://www.seo-monkey.fr/tarif-audit-seo/), relevés du 6 novembre 2026 ; détail : [combien coûte une prestation SEO ?](/cout-prestation-seo)). Mon audit SEO et GEO coûte 790 €, prix ferme, avec un plan d'action classé et une restitution en réunion. TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027.
+Sur le marché, un audit SEO va de 350 € à 2 500 € chez les consultants freelances de Rennes, et de 600 € à 6 000 € hors taxes dans les agences ([SeoMix](https://www.seomix.fr/combien-coute-un-audit-seo/), [SEO Monkey](https://www.seo-monkey.fr/tarif-audit-seo/), relevés du 6 novembre 2026 ; détail : [combien coûte une prestation SEO ?](/cout-prestation-seo)). Mon audit SEO et GEO coûte 290 €, prix ferme, avec un plan d'action classé et une restitution en réunion. TVA non applicable, article 293 B du CGI. Je travaille seul, sans locaux ni commercial : ce sont des prix bas, assumés, sans date limite.
 
 **Peut-on faire un audit SEO soi-même ?**
 Oui, en partie. La Search Console, gratuite, montre les pages non indexées, les recherches qui vous affichent et les liens que Google connaît. Un outil d'exploration du site repère les erreurs, les redirections et les pages orphelines. Le plus difficile reste de classer les actions par effet et par effort : c'est là qu'un regard extérieur est le plus utile.
@@ -235,4 +235,4 @@ Il n'existe pas de nombre fixe. Chaque lien doit aider le lecteur à aller plus 
 Non. Les liens internes répartissent l'importance que votre site a déjà entre vos pages, et aident Google à les trouver. Ils ne disent pas que d'autres sites vous recommandent. Le maillage et les liens entrants se complètent : le premier se corrige vite et gratuitement, le second se construit dans la durée.
 
 **Quelle différence entre un audit SEO et un audit GEO ?**
-L'audit SEO part de votre site : exploration, indexation, contenus, liens. L'audit GEO part des réponses des IA : quelles questions de vos clients, qui est cité, pourquoi pas vous. Les deux se complètent, parce qu'une page doit d'abord être indexée pour être reprise par une IA. Dans mon offre, ils sont réunis dans un seul audit à 790 €. TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027.
+L'audit SEO part de votre site : exploration, indexation, contenus, liens. L'audit GEO part des réponses des IA : quelles questions de vos clients, qui est cité, pourquoi pas vous. Les deux se complètent, parce qu'une page doit d'abord être indexée pour être reprise par une IA. Dans mon offre, ils sont réunis dans un seul audit à 290 €. TVA non applicable, article 293 B du CGI. Je travaille seul, sans locaux ni commercial : ce sont des prix bas, assumés, sans date limite.

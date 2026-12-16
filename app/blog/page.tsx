@@ -52,8 +52,8 @@ const DOSSIERS: Dossier[] = [
       { href: '/blog/liens-locaux-pme', label: 'Comment obtenir des liens locaux quand on est une PME ?' },
     ],
     encart: {
-      texte: 'Vous voulez savoir où vous sortez dans votre ville, sur Google et dans les IA ? Le relevé de visibilité coûte 190 €, livré sous 5 jours ouvrés.',
-      lien: { href: '/prestations/consultant-seo-geo#releve', label: 'Voir le relevé à 190 €' },
+      texte: 'Vous voulez savoir où vous sortez dans votre ville, sur Google et dans les IA ? Le relevé de visibilité coûte 49 €, livré sous 5 jours ouvrés.',
+      lien: { href: '/prestations/consultant-seo-geo#releve', label: 'Voir le relevé à 49 €' },
       prix: true,
     },
   },
@@ -72,7 +72,7 @@ const DOSSIERS: Dossier[] = [
       { href: '/reponses/comment-etre-cite-par-chatgpt-et-perplexity', label: 'Comment être cité par ChatGPT, Perplexity et Claude ?' },
     ],
     encart: {
-      texte: "Les IA citent vos concurrents plutôt que vous ? L'audit SEO et GEO, à 790 €, dit pourquoi et quoi faire d'abord.",
+      texte: "Les IA citent vos concurrents plutôt que vous ? L'audit SEO et GEO, à 290 €, dit pourquoi et quoi faire d'abord.",
       lien: { href: '/prestations/consultant-seo-geo', label: "Voir l'audit SEO et GEO" },
       prix: true,
     },
@@ -90,7 +90,7 @@ const DOSSIERS: Dossier[] = [
       { href: '/reponses/difference-audit-seo-audit-geo', label: 'Quelle différence entre un audit SEO et un audit GEO ?' },
     ],
     encart: {
-      texte: 'Vous préférez que je fasse l’audit pour vous ? Audit SEO et GEO, 790 €, prix ferme.',
+      texte: 'Vous préférez que je fasse l’audit pour vous ? Audit SEO et GEO, 290 €, prix ferme.',
       lien: { href: '/prestations/audit-geo', label: "Voir l'audit GEO" },
       prix: true,
     },
@@ -114,7 +114,7 @@ const DOSSIERS: Dossier[] = [
 
 // Publicité : une ligne de renvoi sous les dossiers, pas un dossier (01-positionnement.md, partie 7)
 const PUBLICITE =
-  'Besoin de demandes dès le mois prochain ? La publicité Google Ads est l’autre porte : mise en place offerte avec au moins 3 mois de suivi (sinon 290 €), puis 290 € par mois jusqu’à 1 500 € de budget publicitaire par mois. Le budget publicitaire est en plus, payé directement à Google.'
+  'Besoin de demandes dès le mois prochain ? La publicité Google Ads est l’autre porte : mise en place offerte avec au moins 3 mois de suivi (sinon 149 €), puis 149 € par mois jusqu’à 1 500 € de budget publicitaire par mois. Le budget publicitaire est en plus, payé directement à Google.'
 
 // Un lien n'est affiché que si sa page existe, est indexable et n'est pas redirigée
 // (les articles prévus au lot 3 apparaissent d'eux-mêmes une fois publiés).

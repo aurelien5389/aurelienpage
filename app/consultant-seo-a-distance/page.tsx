@@ -22,7 +22,7 @@ const data: OffreData = {
   etiquette: 'Partout en France · visio · sur place autour de Rennes et de Laval',
   h1: 'Consultant SEO à distance, partout en France',
   resume:
-    "Consultant SEO et GEO, je réalise à distance l'audit SEO et GEO de votre site pour 790 €, puis un suivi à 390 € ou 790 € par mois, où que soit votre entreprise. Les livrables sont les mêmes que sur place. Premier échange : un diagnostic offert de 30 minutes, en visio ou par téléphone.",
+    "Consultant SEO et GEO, je réalise à distance l'audit SEO et GEO de votre site pour 290 €, puis un suivi à 149 € ou 290 € par mois, où que soit votre entreprise. Les livrables sont les mêmes que sur place. Premier échange : un diagnostic offert de 30 minutes, en visio ou par téléphone.",
   secondaire: LIEU_ECRIRE,
   presence:
     'Siège à Laval, présent à Rennes. Sur place sans frais autour de ces deux villes ; ailleurs, à distance, avec un déplacement possible, frais facturés en plus, au réel.',
@@ -31,7 +31,7 @@ const data: OffreData = {
     sectionPrix({
       titre: 'Combien coûte un consultant SEO à distance ?',
       chapeau:
-        "Le même prix que sur place : 790 € l'audit, 390 € ou 790 € par mois le suivi, que votre entreprise soit à Lille ou à Toulouse. À distance, rien ne s'ajoute.",
+        "Le même prix que sur place : 290 € l'audit, 149 € ou 290 € par mois le suivi, que votre entreprise soit à Lille ou à Toulouse. À distance, rien ne s'ajoute.",
       scene: {
         illustration: {
           nom: 'diagnostic-offert',
@@ -137,7 +137,7 @@ const data: OffreData = {
     },
     {
       q: 'Combien coûte un consultant SEO à distance ?',
-      a: "Le même prix que sur place : audit SEO et GEO à 790 €, suivi mensuel à 390 € par mois pour un site vitrine local ou 790 € par mois pour un site plus grand, relevé de visibilité à 190 €. TVA non applicable, article 293 B du CGI. Ce sont des tarifs de lancement, valables pour mes 10 premiers clients ou jusqu'au 31 mars 2027. À distance, il n'y a aucun frais de déplacement à ajouter.",
+      a: "Le même prix que sur place : audit SEO et GEO à 290 €, suivi mensuel à 149 € par mois pour un site vitrine local ou 290 € par mois pour un site plus grand, relevé de visibilité à 49 €. TVA non applicable, article 293 B du CGI. Ce sont des prix bas, assumés, sans date limite. À distance, il n'y a aucun frais de déplacement à ajouter.",
     },
     {
       q: 'Vous déplacez-vous à Paris ou à Lyon ?',

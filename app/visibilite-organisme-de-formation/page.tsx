@@ -64,7 +64,7 @@ const LEVIERS = [
       'Devis, demandes d’information et appels suivis',
       'Un rapport chaque mois, formation par formation',
     ],
-    prix: 'Suivi dès 290 € par mois. Mise en place offerte avec au moins 3 mois de suivi. Le budget publicitaire est payé directement à Google, sans marge de ma part.',
+    prix: 'Suivi dès 149 € par mois. Mise en place offerte avec au moins 3 mois de suivi. Le budget publicitaire est payé directement à Google, sans marge de ma part.',
   },
   {
     nom: 'Référencement Google et IA',
@@ -76,7 +76,7 @@ const LEVIERS = [
       'Les questions de vos clients posées aux IA, et qui elles citent',
       'Un plan d’action classé, puis le travail fait chaque mois',
     ],
-    prix: 'Relevé de visibilité 190 €, audit SEO et GEO 790 €, suivi 390 € ou 790 € par mois, sans engagement.',
+    prix: 'Relevé de visibilité 49 €, audit SEO et GEO 290 €, suivi 149 € ou 290 € par mois, sans engagement.',
   },
 ]
 
@@ -124,7 +124,7 @@ const FAQ = [
   },
   {
     q: 'Combien ça coûte ?',
-    a: 'Le relevé de visibilité coûte 190 €, l’audit SEO et GEO 790 € pour un catalogue jusqu’à 30 fiches, le suivi 390 € ou 790 € par mois. Pour Google Ads, le suivi coûte 290 € par mois jusqu’à 1 500 € de budget, mise en place offerte avec au moins 3 mois. Mes prix ne comportent pas de TVA : pour un organisme exonéré, ils coûtent ce qui est écrit.',
+    a: 'Le relevé de visibilité coûte 49 €, l’audit SEO et GEO 290 € pour un catalogue jusqu’à 30 fiches, le suivi 149 € ou 290 € par mois. Pour Google Ads, le suivi coûte 149 € par mois jusqu’à 1 500 € de budget, mise en place offerte avec au moins 3 mois. Mes prix ne comportent pas de TVA : pour un organisme exonéré, ils coûtent ce qui est écrit.',
   },
   {
     q: 'Combien de temps avant de recevoir des demandes ?',

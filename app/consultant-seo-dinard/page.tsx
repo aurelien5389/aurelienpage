@@ -22,7 +22,7 @@ const data: OffreData = {
   etiquette: "Dinard · Côte d'Émeraude · rendez-vous sans frais, hors saison de préférence",
   h1: 'Consultant SEO à Dinard',
   resume:
-    "Consultant SEO à Dinard, je réalise l'audit SEO et GEO de votre site et de votre fiche Google pour 790 €, puis un suivi à 390 € ou 790 € par mois, calé sur votre saison. Le but : que le client qui prépare son séjour de loin vous trouve, sur Google ou auprès d'une IA. Premier échange : un diagnostic offert de 30 minutes.",
+    "Consultant SEO à Dinard, je réalise l'audit SEO et GEO de votre site et de votre fiche Google pour 290 €, puis un suivi à 149 € ou 290 € par mois, calé sur votre saison. Le but : que le client qui prépare son séjour de loin vous trouve, sur Google ou auprès d'une IA. Premier échange : un diagnostic offert de 30 minutes.",
   secondaire: LIEU_ECRIRE,
   presence: 'Siège à Laval, présent à Rennes. Rendez-vous à Dinard, Saint-Lunaire et Saint-Briac-sur-Mer sans frais de déplacement.',
   carte: carteLieu('Mes prix à Dinard'),
@@ -30,9 +30,9 @@ const data: OffreData = {
     sectionPrix({
       titre: 'Combien coûte un consultant SEO à Dinard ?',
       chapeau:
-        "Audit à 790 €, suivi à 390 € ou 790 € par mois. Le suivi s'arrête avec un préavis d'un mois : un hôtel ou un restaurant de Dinard peut le limiter aux mois qui précèdent la saison.",
+        "Audit à 290 €, suivi à 149 € ou 290 € par mois. Le suivi s'arrête avec un préavis d'un mois : un hôtel ou un restaurant de Dinard peut le limiter aux mois qui précèdent la saison.",
       encart: encartReleve(
-        'Avant la saison, un relevé à 190 €.',
+        'Avant la saison, un relevé à 49 €.',
         "Ce qu'un visiteur voit quand il prépare son séjour : 20 recherches sur Dinard et la côte, votre fiche Google, les réponses de 3 IA à 10 questions, et 3 établissements comparables. 5 actions classées, un PDF sous 5 jours ouvrés et un appel de 30 minutes. Déduit de l'audit commandé dans les 30 jours.",
       ),
     }),
@@ -133,7 +133,7 @@ const data: OffreData = {
   faq: [
     {
       q: 'Combien coûte un consultant SEO à Dinard ?',
-      a: "Chez moi, le relevé de visibilité coûte 190 € et l'audit SEO et GEO 790 €. Le suivi coûte 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé, et peut se limiter aux mois qui précèdent la saison. Pas de frais de déplacement à Dinard, Saint-Lunaire et Saint-Briac-sur-Mer. TVA non applicable, article 293 B du CGI. Ce sont des tarifs de lancement, valables pour mes 10 premiers clients ou jusqu'au 31 mars 2027.",
+      a: "Chez moi, le relevé de visibilité coûte 49 € et l'audit SEO et GEO 290 €. Le suivi coûte 149 € par mois pour un site vitrine local, 290 € par mois pour un site plus grand ou un marché plus disputé, et peut se limiter aux mois qui précèdent la saison. Pas de frais de déplacement à Dinard, Saint-Lunaire et Saint-Briac-sur-Mer. TVA non applicable, article 293 B du CGI. Ce sont des prix bas, assumés, sans date limite.",
     },
     {
       q: 'Une clientèle internationale change-t-elle quelque chose ?',

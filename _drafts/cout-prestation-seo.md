@@ -20,9 +20,9 @@ Les mêmes prix pour tous, sur chaque page d'offre. Google conseille de demander
 
 <!-- echelle -->
 
-**Formation SEO et GEO** : 890 € la journée, dans vos locaux et sur votre site, pour un groupe jusqu'à 6 personnes. [Voir la formation](/formation-seo)
+**Formation SEO et GEO** : 490 € la journée, dans vos locaux et sur votre site, pour un groupe jusqu'à 6 personnes. [Voir la formation](/formation-seo)
 
-**Publicité Google Ads**, si vous en ajoutez : mise en place offerte si vous gardez le suivi au moins 3 mois (sinon 290 €), puis 290 € par mois jusqu'à 1 500 € de budget publicitaire par mois, 450 € par mois de 1 500 à 4 000 €. Le budget publicitaire n'est pas compris : vous le payez directement à Google. Détail sur la page [consultant Google Ads](/consultant-google-ads) ; pour fixer ce budget : [quel budget minimum pour Google Ads ?](/reponses/budget-minimum-google-ads)
+**Publicité Google Ads**, si vous en ajoutez : mise en place offerte si vous gardez le suivi au moins 3 mois (sinon 149 €), puis 149 € par mois jusqu'à 1 500 € de budget publicitaire par mois, 249 € par mois de 1 500 à 4 000 €. Le budget publicitaire n'est pas compris : vous le payez directement à Google. Détail sur la page [consultant Google Ads](/consultant-google-ads) ; pour fixer ce budget : [quel budget minimum pour Google Ads ?](/reponses/budget-minimum-google-ads)
 
 **Liens et citations pour les IA** (achat d'articles sponsorisés et de mentions sur les plateformes de netlinking) : plan à 390 €, puis campagne à 390 € par mois, sans engagement. Le prix des articles s'ajoute et vous le payez directement à la plateforme ou au site, sans marge. Détail sur la page [netlinking : achat de liens et de citations pour les IA](/netlinking-relations-presse).
 
@@ -30,7 +30,7 @@ Les mêmes prix pour tous, sur chaque page d'offre. Google conseille de demander
 
 TVA non applicable, article 293 B du CGI. Le prix affiché est celui que vous payez.
 
-Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027.
+Je travaille seul, sans locaux ni commercial : ce sont des prix bas, assumés, sans date limite.
 
 [Toutes les offres et ce qu'elles contiennent](/prestations)
 
@@ -38,11 +38,11 @@ Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 
 
 Voici les tarifs publiés par des consultants et des agences, tels qu'ils les affichent. La plupart facturent la TVA : leurs prix s'entendent hors taxes. Une entreprise qui ne récupère pas la TVA paie 20 % de plus que le prix affiché.
 
-- **Journée de consultant SEO** : 498 € en moyenne pour 8 à 15 ans d'expérience, de 281 € (0 à 2 ans) à 581 € (15 ans et plus), selon le [baromètre des tarifs 2026 de Malt](https://www.malt.fr/t/barometre-tarifs/marketing/consultant-seo), consulté le 9 décembre 2026. Je ne vends pas la journée de conseil ; ma formation coûte 890 € la journée, pour le groupe.
-- **Audit SEO, agences** : de 600 € à 6 000 € hors taxes chez [SeoMix](https://www.seomix.fr/combien-coute-un-audit-seo/) ; de 800 € à 5 000 € pour une agence, autour de 2 000 € en moyenne en 2026, selon [SEO Monkey](https://www.seo-monkey.fr/tarif-audit-seo/) (pages consultées en décembre 2026). Mon audit : 790 €, audit GEO compris.
-- **Suivi SEO mensuel** : les prix publiés varient selon le volume de travail et la durée d'engagement. Mon suivi : 390 € ou 790 € par mois, sans engagement.
+- **Journée de consultant SEO** : 498 € en moyenne pour 8 à 15 ans d'expérience, de 281 € (0 à 2 ans) à 581 € (15 ans et plus), selon le [baromètre des tarifs 2026 de Malt](https://www.malt.fr/t/barometre-tarifs/marketing/consultant-seo), consulté le 9 décembre 2026. Je ne vends pas la journée de conseil ; ma formation coûte 490 € la journée, pour le groupe.
+- **Audit SEO, agences** : de 600 € à 6 000 € hors taxes chez [SeoMix](https://www.seomix.fr/combien-coute-un-audit-seo/) ; de 800 € à 5 000 € pour une agence, autour de 2 000 € en moyenne en 2026, selon [SEO Monkey](https://www.seo-monkey.fr/tarif-audit-seo/) (pages consultées en décembre 2026). Mon audit : 290 €, audit GEO compris.
+- **Suivi SEO mensuel** : les prix publiés varient selon le volume de travail et la durée d'engagement. Mon suivi : 149 € ou 290 € par mois, sans engagement.
 
-Mon audit à 790 € se place dans le bas des fourchettes, et mon suivi local à 390 € par mois sous les prix relevés à Rennes pour un suivi sans durée minimale. Ces chiffres sont des bornes, pas un prix juste : comparez ce qui est fait, écrit avant de commencer (pages travaillées, recherches suivies, rendez-vous).
+Mon audit à 290 € se place sous les fourchettes relevées, et mon suivi local à 149 € par mois sous les prix relevés à Rennes pour un suivi sans durée minimale. Ces chiffres sont des bornes, pas un prix juste : comparez ce qui est fait, écrit avant de commencer (pages travaillées, recherches suivies, rendez-vous).
 
 ## Consultant SEO ou agence : ce qui change dans le prix ?
 
@@ -61,8 +61,8 @@ Je travaille au forfait pour le relevé et l'audit, au mois pour le suivi, à la
 
 ## Qu'est-ce qui fait varier le prix d'une prestation SEO ?
 
-- **La taille du site**, premier facteur sur le marché : plus de pages à explorer et à reprendre. Chez moi, l'audit reste à 790 €.
-- **Le volume de travail mensuel** : pages produites, heures de technique, recherches suivies. Il fixe le niveau de mon suivi, 390 € ou 790 € par mois.
+- **La taille du site**, premier facteur sur le marché : plus de pages à explorer et à reprendre. Chez moi, l'audit reste à 290 €.
+- **Le volume de travail mensuel** : pages produites, heures de technique, recherches suivies. Il fixe le niveau de mon suivi, 149 € ou 290 € par mois.
 - **Le volet GEO**, souvent vendu à part. Il est compris dans mon relevé et dans mon audit.
 - **Le lieu** : je me déplace sans frais en Ille-et-Vilaine et en Mayenne ; plus loin, frais au réel annoncés avant.
 - **Le financement** : une formation n'est finançable que par un organisme qui a la certification Qualiopi. Mes prestations se paient sur le budget de l'entreprise.
@@ -72,18 +72,18 @@ Je travaille au forfait pour le relevé et l'audit, au mois pour le suivi, à la
 ## Questions fréquentes
 
 **Combien coûte un consultant SEO ?**
-Chez moi, un relevé de visibilité coûte 190 €, un audit SEO et GEO 790 €, et le suivi mensuel 390 € ou 790 € par mois, sans engagement. TVA non applicable, article 293 B du CGI. Sur le marché, un consultant SEO facture en moyenne 498 € la journée sur Malt (baromètre des tarifs 2026), et un audit d'agence va de 600 € à 6 000 € hors taxes chez [SeoMix](https://www.seomix.fr/combien-coute-un-audit-seo/).
+Chez moi, un relevé de visibilité coûte 49 €, un audit SEO et GEO 290 €, et le suivi mensuel 149 € ou 290 € par mois, sans engagement. TVA non applicable, article 293 B du CGI. Sur le marché, un consultant SEO facture en moyenne 498 € la journée sur Malt (baromètre des tarifs 2026), et un audit d'agence va de 600 € à 6 000 € hors taxes chez [SeoMix](https://www.seomix.fr/combien-coute-un-audit-seo/).
 
 **Combien coûte un audit SEO ?**
-Mon audit SEO et GEO coûte 790 €, prix ferme. Il couvre la technique, les contenus, les recherches, la fiche Google et les citations dans les IA, avec un plan d'action classé et une restitution en réunion. Sur le marché, une agence comme [SeoMix](https://www.seomix.fr/combien-coute-un-audit-seo/) affiche de 600 € à 6 000 € hors taxes.
+Mon audit SEO et GEO coûte 290 €, prix ferme. Il couvre la technique, les contenus, les recherches, la fiche Google et les citations dans les IA, avec un plan d'action classé et une restitution en réunion. Sur le marché, une agence comme [SeoMix](https://www.seomix.fr/combien-coute-un-audit-seo/) affiche de 600 € à 6 000 € hors taxes.
 
 **Combien coûte un accompagnement SEO mensuel ?**
-Mon suivi coûte 390 € par mois pour un site vitrine local, et 790 € par mois pour un site plus grand ou un marché plus disputé. Les deux sont sans engagement, avec un préavis d'un mois.
+Mon suivi coûte 149 € par mois pour un site vitrine local, et 290 € par mois pour un site plus grand ou un marché plus disputé. Les deux sont sans engagement, avec un préavis d'un mois.
 
 **Pourquoi vos prix sont-ils plus bas que la moyenne ?**
-Pour trois raisons. Je travaille seul, sans commercial ni locaux à payer. Je suis en franchise de TVA : si votre entreprise ne récupère pas la TVA, vous ne payez pas 20 % de plus. Et je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027. Le contenu de chaque offre, lui, est écrit et ne change pas.
+Pour trois raisons. Je travaille seul, sans commercial ni locaux à payer. Je suis en franchise de TVA : si votre entreprise ne récupère pas la TVA, vous ne payez pas 20 % de plus. Et je fais le choix de prix bas, sans formule cachée. Le contenu de chaque offre, lui, est écrit et ne change pas.
 
 **Le budget Google Ads est-il compris dans vos prix ?**
-Non. Si vous ajoutez de la publicité Google Ads, le budget publicitaire est payé directement à Google, sur votre propre compte. Mes honoraires sont à part : mise en place offerte si vous gardez le suivi au moins 3 mois (sinon 290 €), puis 290 € par mois jusqu'à 1 500 € de budget publicitaire par mois, 450 € par mois de 1 500 à 4 000 €. Avec le suivi SEO local et un budget jusqu'à 1 500 €, cela fait 680 € par mois d'honoraires.
+Non. Si vous ajoutez de la publicité Google Ads, le budget publicitaire est payé directement à Google, sur votre propre compte. Mes honoraires sont à part : mise en place offerte si vous gardez le suivi au moins 3 mois (sinon 149 €), puis 149 € par mois jusqu'à 1 500 € de budget publicitaire par mois, 249 € par mois de 1 500 à 4 000 €. Avec le suivi SEO local et un budget jusqu'à 1 500 €, cela fait 298 € par mois d'honoraires.
 
 <!-- liens -->

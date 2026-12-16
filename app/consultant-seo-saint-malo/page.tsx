@@ -22,7 +22,7 @@ const data: OffreData = {
   etiquette: 'Saint-Malo · Ille-et-Vilaine · rendez-vous sans frais',
   h1: 'Consultant SEO et GEO à Saint-Malo',
   resume:
-    "Consultant SEO à Saint-Malo, je réalise l'audit SEO et GEO de votre site et de votre fiche Google pour 790 €, puis un suivi à 390 € ou 790 € par mois si vous le souhaitez. Le but : sortir quand un client cherche votre métier à Saint-Malo, sur Google ou auprès d'une IA. Premier échange : un diagnostic offert de 30 minutes.",
+    "Consultant SEO à Saint-Malo, je réalise l'audit SEO et GEO de votre site et de votre fiche Google pour 290 €, puis un suivi à 149 € ou 290 € par mois si vous le souhaitez. Le but : sortir quand un client cherche votre métier à Saint-Malo, sur Google ou auprès d'une IA. Premier échange : un diagnostic offert de 30 minutes.",
   secondaire: LIEU_ECRIRE,
   presence: 'Siège à Laval, présent à Rennes. Rendez-vous à Saint-Malo, Cancale et Dinan sans frais de déplacement.',
   carte: carteLieu('Mes prix à Saint-Malo'),
@@ -30,7 +30,7 @@ const data: OffreData = {
     sectionPrix({
       titre: 'Combien coûte un consultant SEO à Saint-Malo ?',
       chapeau:
-        "Un hôtel de l'intra-muros et un chantier naval du port paient le même prix : 790 € pour l'audit, 390 € ou 790 € par mois pour le suivi. Venir vous voir à Saint-Malo, à Cancale ou à Dinan ne coûte rien de plus.",
+        "Un hôtel de l'intra-muros et un chantier naval du port paient le même prix : 290 € pour l'audit, 149 € ou 290 € par mois pour le suivi. Venir vous voir à Saint-Malo, à Cancale ou à Dinan ne coûte rien de plus.",
       scene: {
         illustration: {
           nom: 'suivi-mensuel',
@@ -38,7 +38,7 @@ const data: OffreData = {
         },
         titre: 'Un suivi qui tient votre fiche et vos pages à jour.',
         texte:
-          'Le suivi local à 390 € par mois tient votre fiche Google à jour, crée ou réécrit une page par mois et suit 15 recherches Google et 5 questions aux IA. Compte rendu écrit et appel de 30 minutes chaque mois.',
+          'Le suivi local à 149 € par mois tient votre fiche Google à jour, crée ou réécrit une page par mois et suit 15 recherches Google et 5 questions aux IA. Compte rendu écrit et appel de 30 minutes chaque mois.',
         lien: { href: '/accompagnement-seo', label: "Voir l'accompagnement" },
       },
     }),
@@ -137,7 +137,7 @@ const data: OffreData = {
   faq: [
     {
       q: 'Combien coûte un consultant SEO à Saint-Malo ?',
-      a: "Chez moi, un restaurant ou une chambre d'hôtes peut commencer par le relevé de visibilité à 190 €. L'audit SEO et GEO coûte 790 €, le suivi mensuel 390 € par mois pour un site vitrine local et 790 € par mois pour un site plus grand ou un marché plus disputé. Pas de frais de déplacement à Saint-Malo, Cancale et Dinan. TVA non applicable, article 293 B du CGI. Ce sont des tarifs de lancement, valables pour mes 10 premiers clients ou jusqu'au 31 mars 2027.",
+      a: "Chez moi, un restaurant ou une chambre d'hôtes peut commencer par le relevé de visibilité à 49 €. L'audit SEO et GEO coûte 290 €, le suivi mensuel 149 € par mois pour un site vitrine local et 290 € par mois pour un site plus grand ou un marché plus disputé. Pas de frais de déplacement à Saint-Malo, Cancale et Dinan. TVA non applicable, article 293 B du CGI. Ce sont des prix bas, assumés, sans date limite.",
     },
     {
       q: 'Vous déplacez-vous à Saint-Malo ?',

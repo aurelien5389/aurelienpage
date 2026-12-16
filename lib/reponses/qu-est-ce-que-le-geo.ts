@@ -92,7 +92,7 @@ Ensuite, reprenez les pages qui devraient être citées : une question par page,
     },
     {
       q: 'Le GEO coûte-t-il plus cher que le SEO ?',
-      a: "Pas chez moi : le volet GEO est compris dans mon audit SEO et GEO, à 790 €, restitution comprise. Le détail des prix est sur la page [combien coûte une prestation SEO](/cout-prestation-seo).",
+      a: "Pas chez moi : le volet GEO est compris dans mon audit SEO et GEO, à 290 €, restitution comprise. Le détail des prix est sur la page [combien coûte une prestation SEO](/cout-prestation-seo).",
     },
     {
       q: 'Faut-il un fichier llms.txt pour faire du GEO ?',

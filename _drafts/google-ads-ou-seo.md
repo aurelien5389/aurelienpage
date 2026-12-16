@@ -62,7 +62,7 @@ Autre lien concret : une page de service reprise pour le référencement sert au
 
 [[diagnostic]] Vous hésitez entre les deux ? En 30 minutes, nous regardons votre site, votre marché et votre budget, et je vous dis par quoi je commencerais.
 
-Pour la publicité : je suis [consultant Google Ads](/consultant-google-ads) pour les PME de Rennes et de Laval. La mise en place du compte est offerte avec au moins 3 mois de suivi, sinon 290 €. Le suivi coûte 290 € par mois jusqu'à 1 500 € de budget publicitaire par mois. Le budget publicitaire est à part : vous le payez directement à Google. Pour le référencement : l'[accompagnement SEO mensuel](/accompagnement-seo), à 390 € ou 790 € par mois. TVA non applicable, article 293 B du CGI. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027.
+Pour la publicité : je suis [consultant Google Ads](/consultant-google-ads) pour les PME de Rennes et de Laval. La mise en place du compte est offerte avec au moins 3 mois de suivi, sinon 149 €. Le suivi coûte 149 € par mois jusqu'à 1 500 € de budget publicitaire par mois. Le budget publicitaire est à part : vous le payez directement à Google. Pour le référencement : l'[accompagnement SEO mensuel](/accompagnement-seo), à 149 € ou 290 € par mois. TVA non applicable, article 293 B du CGI. Je travaille seul, sans locaux ni commercial : ce sont des prix bas, assumés, sans date limite.
 
 ## Questions fréquentes
 

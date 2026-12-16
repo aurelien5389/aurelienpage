@@ -23,7 +23,7 @@ const data: OffreData = {
   etiquette: 'Fougères · pays de Fougères · rendez-vous sans frais',
   h1: 'Consultant SEO et GEO à Fougères',
   resume:
-    "Consultant SEO à Fougères, je réalise l'audit SEO et GEO de votre site pour 790 €, puis un suivi à 390 € ou 790 € par mois si vous le souhaitez. Le but : qu'un acheteur qui ne vous connaît pas trouve votre savoir-faire sur Google et dans les réponses des IA. Premier échange : un diagnostic offert de 30 minutes.",
+    "Consultant SEO à Fougères, je réalise l'audit SEO et GEO de votre site pour 290 €, puis un suivi à 149 € ou 290 € par mois si vous le souhaitez. Le but : qu'un acheteur qui ne vous connaît pas trouve votre savoir-faire sur Google et dans les réponses des IA. Premier échange : un diagnostic offert de 30 minutes.",
   secondaire: LIEU_ECRIRE,
   presence:
     'Siège à Laval, présent à Rennes. Rendez-vous dans vos locaux à Fougères et dans Fougères Agglomération, sans frais de déplacement.',
@@ -32,10 +32,10 @@ const data: OffreData = {
     sectionPrix({
       titre: 'Combien coûte un consultant SEO à Fougères ?',
       chapeau:
-        "Pour une entreprise à fort savoir-faire, l'écriture des pages métiers pèse souvent plus que la technique. L'audit à 790 € dit lesquelles écrire d'abord ; le suivi complet à 790 € par mois comprend leur rédaction.",
+        "Pour une entreprise à fort savoir-faire, l'écriture des pages métiers pèse souvent plus que la technique. L'audit à 290 € dit lesquelles écrire d'abord ; le suivi complet à 290 € par mois comprend leur rédaction.",
       encart: encartReleve(
         'Vous voulez d\'abord savoir si votre spécialité est visible ?',
-        "Le relevé à 190 € pose 10 questions d'acheteurs à 3 IA et suit 20 recherches autour du pays de Fougères. Il compare votre fiche Google et vos pages à celles de 3 concurrents, puis classe 5 actions. PDF sous 5 jours ouvrés, appel de 30 minutes, et 190 € déduits de l'audit commandé dans les 30 jours.",
+        "Le relevé à 49 € pose 10 questions d'acheteurs à 3 IA et suit 20 recherches autour du pays de Fougères. Il compare votre fiche Google et vos pages à celles de 3 concurrents, puis classe 5 actions. PDF sous 5 jours ouvrés, appel de 30 minutes, et 49 € déduits de l'audit commandé dans les 30 jours.",
       ),
     }),
     {
@@ -130,7 +130,7 @@ const data: OffreData = {
   faq: [
     {
       q: 'Combien coûte un consultant SEO à Fougères ?',
-      a: "Chez moi, l'audit SEO et GEO coûte 790 €. Pour écrire et suivre vos pages métiers chaque mois, le suivi complet coûte 790 € par mois ; pour un site vitrine local, le suivi coûte 390 € par mois. Le relevé de visibilité, à 190 €, permet de commencer plus petit. Aucun frais de déplacement à Fougères. TVA non applicable, article 293 B du CGI. Ce sont des tarifs de lancement, valables pour mes 10 premiers clients ou jusqu'au 31 mars 2027.",
+      a: "Chez moi, l'audit SEO et GEO coûte 290 €. Pour écrire et suivre vos pages métiers chaque mois, le suivi complet coûte 290 € par mois ; pour un site vitrine local, le suivi coûte 149 € par mois. Le relevé de visibilité, à 49 €, permet de commencer plus petit. Aucun frais de déplacement à Fougères. TVA non applicable, article 293 B du CGI. Ce sont des prix bas, assumés, sans date limite.",
     },
     {
       q: "Comment présenter un savoir-faire technique pour qu'une IA le cite ?",

@@ -44,16 +44,16 @@ export const DEROULE_ZONE = [
   },
 ]
 
-// Tarifs de lancement 2027 (grille du 02/12/2026) : prix fermes, sans fourchette
+// Grille low cost du 16/12/2026 : prix fermes, sans fourchette, sans date limite
 export const TVA = 'TVA non applicable, article 293 B du CGI.'
 
-// Tarifs de lancement 2027 : 10 premiers clients ou jusqu'au 31 mars 2027, au premier des deux termes
+// Prix bas permanents (décision d'Aurélien du 16/12/2026), plus de tarifs de lancement
 export const LANCEMENT =
-  "Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027."
-export const PRIX_VALIDE_JUSQUA = '2027-03-31'
+  "Je travaille seul, sans locaux ni commercial : ce sont des prix bas, assumés, sans date limite."
+export const PRIX_VALIDE_JUSQUA = '2027-12-31'
 
 export const TARIF_ZONE =
-  "**Relevé de visibilité : 190 €. Audit SEO et GEO : 790 €. Suivi mensuel : 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé.** Formation SEO et GEO : 890 € la journée. Google Ads : mise en place offerte avec au moins 3 mois de suivi (sinon 290 €), puis dès 290 € par mois, budget publicitaire en plus, payé directement à Google. Je démarre à temps plein en 2027 : ces tarifs de lancement valent pour mes 10 premiers clients ou jusqu'au 31 mars 2027. Le lieu ne change pas le prix ; seuls les éventuels frais de déplacement s'ajoutent. TVA non applicable, article 293 B du CGI"
+  "**Relevé de visibilité : 49 €. Audit SEO et GEO : 290 €. Suivi mensuel : 149 € par mois pour un site vitrine local, 290 € par mois pour un site plus grand ou un marché plus disputé.** Formation SEO et GEO : 490 € la journée. Google Ads : mise en place offerte avec au moins 3 mois de suivi (sinon 149 €), puis dès 149 € par mois, budget publicitaire en plus, payé directement à Google. Je travaille seul, sans locaux ni commercial : ce sont des prix bas, assumés, sans date limite. Le lieu ne change pas le prix ; seuls les éventuels frais de déplacement s'ajoutent. TVA non applicable, article 293 B du CGI"
 
 export const OUTILS_ZONE = ['Google Search Console', 'Google Analytics 4', 'Screaming Frog', 'Semrush', 'Ahrefs', 'Looker Studio', 'Balise']
 

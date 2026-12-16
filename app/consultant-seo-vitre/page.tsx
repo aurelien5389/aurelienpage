@@ -24,7 +24,7 @@ const data: OffreData = {
   etiquette: 'Vitré · Ille-et-Vilaine · entre mes deux bases, sans frais',
   h1: 'Consultant SEO et GEO à Vitré',
   resume:
-    "Le bassin de Vitré, en Ille-et-Vilaine, fait partie des cinq zones d'emploi bretonnes spécialisées dans l'industrie, selon l'[INSEE](https://www.insee.fr/fr/statistiques/4656783). Consultant SEO à Vitré, je réalise l'audit SEO et GEO de votre site pour 790 €, puis un suivi à 390 € ou 790 € par mois si vous le souhaitez. Le but : qu'un acheteur trouve vos savoir-faire et qu'un candidat trouve vos postes, sur Google et dans les réponses des IA. Premier échange : un diagnostic offert de 30 minutes.",
+    "Le bassin de Vitré, en Ille-et-Vilaine, fait partie des cinq zones d'emploi bretonnes spécialisées dans l'industrie, selon l'[INSEE](https://www.insee.fr/fr/statistiques/4656783). Consultant SEO à Vitré, je réalise l'audit SEO et GEO de votre site pour 290 €, puis un suivi à 149 € ou 290 € par mois si vous le souhaitez. Le but : qu'un acheteur trouve vos savoir-faire et qu'un candidat trouve vos postes, sur Google et dans les réponses des IA. Premier échange : un diagnostic offert de 30 minutes.",
   secondaire: LIEU_ECRIRE,
   presence:
     'Vitré est entre Rennes et Laval, mes deux bases. Rendez-vous dans vos locaux à Vitré et dans Vitré Communauté, sans frais de déplacement.',
@@ -33,10 +33,10 @@ const data: OffreData = {
     sectionPrix({
       titre: 'Combien coûte un consultant SEO à Vitré ?',
       chapeau:
-        "Pour une PME industrielle de Vitré, l'audit complet à 790 € est en général le bon départ : il traite les pages métiers et les pages recrutement dans le même plan. Un commerce de la ville peut commencer par le relevé à 190 €.",
+        "Pour une PME industrielle de Vitré, l'audit complet à 290 € est en général le bon départ : il traite les pages métiers et les pages recrutement dans le même plan. Un commerce de la ville peut commencer par le relevé à 49 €.",
       encart: encartReleve(
         'Un commerce ou un artisan à Vitré ? Le relevé suffit pour commencer.',
-        "Vous voyez en 5 jours ouvrés où vous sortez sur 20 recherches autour de Vitré, l'état de votre fiche Google, ce que 3 IA répondent à 10 questions de vos clients et où en sont 3 concurrents. Vous recevez un PDF, un appel de 30 minutes et 5 actions classées, pour 190 €, déduits de l'audit commandé sous 30 jours.",
+        "Vous voyez en 5 jours ouvrés où vous sortez sur 20 recherches autour de Vitré, l'état de votre fiche Google, ce que 3 IA répondent à 10 questions de vos clients et où en sont 3 concurrents. Vous recevez un PDF, un appel de 30 minutes et 5 actions classées, pour 49 €, déduits de l'audit commandé sous 30 jours.",
       ),
     }),
     {
@@ -130,7 +130,7 @@ const data: OffreData = {
   faq: [
     {
       q: 'Combien coûte un consultant SEO à Vitré ?',
-      a: "Chez moi, l'audit SEO et GEO coûte 790 €, pages métiers et page carrières comprises. Le suivi mensuel coûte 390 € par mois pour un site vitrine local, 790 € par mois pour un site plus grand ou un marché plus disputé, et le relevé de visibilité 190 €. Vitré est entre mes deux bases : aucun frais de déplacement. TVA non applicable, article 293 B du CGI. Ce sont des tarifs de lancement, valables pour mes 10 premiers clients ou jusqu'au 31 mars 2027.",
+      a: "Chez moi, l'audit SEO et GEO coûte 290 €, pages métiers et page carrières comprises. Le suivi mensuel coûte 149 € par mois pour un site vitrine local, 290 € par mois pour un site plus grand ou un marché plus disputé, et le relevé de visibilité 49 €. Vitré est entre mes deux bases : aucun frais de déplacement. TVA non applicable, article 293 B du CGI. Ce sont des prix bas, assumés, sans date limite.",
     },
     {
       q: 'Une PME industrielle a-t-elle besoin du GEO ?',
