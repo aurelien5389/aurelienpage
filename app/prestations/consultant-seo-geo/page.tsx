@@ -206,8 +206,27 @@ const data: OffreData = {
         "Je suis consultant SEO freelance, installé entre Rennes et Laval. Je travaille seul, sans commercial ni chef de projet : la personne qui fait l'audit est celle qui vous présente les résultats. Une agence SEO reste un bon choix pour les gros volumes de contenu ; pour une PME, un expert indépendant apporte la même méthode à un prix plus bas, affiché sur cette page."
       ]
     },
+    {
+      "type": "section",
+      "id": "pourquoi-consultant-seo-geo-freelance",
+      "titre": "Pourquoi choisir un consultant SEO et GEO freelance ?",
+      "paragraphes": [
+        "Un consultant SEO freelance suit votre référencement de bout en bout : l'analyse des mots-clés, la stratégie de contenu, l'optimisation technique et le netlinking. Un consultant SEO et GEO ajoute la visibilité dans les moteurs génératifs, devenue une partie du marketing digital des PME.",
+        "Les consultants SEO n'ont pas tous la même méthode. Demandez toujours trois choses avant de choisir : ce que le consultant fera, ce qu'il mesurera, et ce que vous paierez. Sur cette page, les trois réponses sont écrites."
+      ],
+      "liste": [
+        "**Mots-clés et sémantique** : les requêtes de vos clients, regroupées par intention, et le vocabulaire à employer dans chaque contenu.",
+        "**Stratégie SEO** : les pages à reprendre, à créer ou à fusionner, classées par effet attendu.",
+        "**Référencement et GEO** : les mêmes pages, écrites pour être bien classées sur Google et citées par ChatGPT, Gemini ou Perplexity.",
+        "**Un expert, un interlocuteur** : le consultant freelance qui fait l'audit présente les résultats et répond à vos questions."
+      ]
+    },
   ],
   faq: [
+    {
+      "q": "Combien coûte un consultant SEO freelance ?",
+      "a": "Chez moi, l'audit SEO et GEO coûte 290 € et le suivi mensuel 149 € ou 290 € par mois, sans engagement. TVA non applicable, article 293 B du CGI. Ces prix sont affichés sur chaque page d'offre."
+    },
     {
       "q": "Qu'est-ce qu'un consultant SEO et GEO ?",
       "a": "C'est un spécialiste du référencement naturel qui travaille aussi la visibilité dans les IA génératives. Il optimise votre site pour Google et vérifie ce que ChatGPT, Perplexity ou Gemini disent de votre marque, puis adapte votre contenu pour être cité."

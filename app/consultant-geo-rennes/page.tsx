@@ -182,8 +182,21 @@ const data: OffreData = {
         "En freelance, je mène cet accompagnement GEO seul, de l'analyse à la stratégie de contenu. Avant de signer avec un consultant GEO, demandez toujours comment la visibilité dans les IA est mesurée."
       ]
     },
+    {
+      "type": "section",
+      "id": "consultant-geo-ou-seo",
+      "titre": "Consultant GEO ou consultant SEO : faut-il choisir ?",
+      "paragraphes": [
+        "Un consultant GEO et un consultant SEO travaillent sur la même matière : vos pages, votre marque et la façon dont les moteurs les comprennent. Le consultant SEO vise le classement dans Google ; le consultant GEO vise la citation dans les réponses de l'IA générative. Les deux se complètent, et je les mène ensemble dans un même accompagnement.",
+        "Les modèles de langage (LLM) qui alimentent ChatGPT, Gemini ou Perplexity s'appuient souvent sur des pages déjà visibles dans les moteurs de recherche. Une stratégie GEO sans base SEO reste fragile. À l'inverse, un bon référencement ne garantit pas d'être cité par l'IA : la marque, les sources et le contenu comptent aussi."
+      ]
+    },
   ],
   faq: [
+    {
+      "q": "Un consultant GEO freelance suffit-il pour une PME ?",
+      "a": "Oui, dans la plupart des cas. Le GEO demande surtout de l'analyse, des contenus précis et un suivi régulier. Un consultant GEO freelance mène ce travail seul, à un prix plus bas qu'une agence, avec un seul interlocuteur."
+    },
     {
       "q": "Le GEO remplace-t-il le SEO ?",
       "a": "Non. Les moteurs génératifs puisent largement dans les pages bien référencées par les moteurs de recherche classiques. Le GEO complète le référencement naturel : il vérifie ce que les IA disent de votre marque et adapte vos contenus pour qu'elles puissent les citer."

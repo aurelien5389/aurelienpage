@@ -228,8 +228,21 @@ const data: OffreData = {
         "Une formation rend votre équipe autonome sur le référencement de votre site. Un consultant SEO prend en charge la stratégie et le travail à votre place. Les deux se combinent souvent : une journée de formation, puis un point régulier avec un expert pour vérifier que les bonnes pratiques sont appliquées. Je propose les deux, aux mêmes prix affichés."
       ]
     },
+    {
+      "type": "section",
+      "id": "formation-referencement-naturel",
+      "titre": "Une formation au référencement naturel, pensée pour le marketing web",
+      "paragraphes": [
+        "Cette formation SEO s'adresse aux équipes marketing et aux dirigeants qui veulent comprendre le référencement naturel de leur site web, sans devenir experts. Elle complète les formations en ligne : au lieu d'exemples génériques, nous travaillons sur votre contenu, vos mots-clés et vos outils.",
+        "À la fin de la journée, chaque participant sait lire une Search Console, choisir les mots-clés d'une page et écrire un contenu optimisé. Les compétences acquises servent aussi en SEA et en marketing digital : mieux comprendre les recherches de vos clients améliore toutes vos campagnes."
+      ]
+    },
   ],
   faq: [
+    {
+      "q": "Quelle différence entre une formation SEO en ligne et une formation en entreprise ?",
+      "a": "Une formation SEO en ligne présente des techniques générales. Une formation en entreprise, dans vos locaux, applique ces techniques à votre site web, à vos mots-clés et à vos contenus. Vous repartez avec des actions concrètes pour votre référencement naturel."
+    },
     {
       "q": "Faut-il des connaissances techniques pour suivre la formation SEO ?",
       "a": "Non. La formation part des bases du référencement naturel et s'appuie sur votre propre site web. Il suffit de savoir modifier une page de votre site, ou de travailler avec la personne qui le fait."

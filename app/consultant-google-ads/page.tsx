@@ -228,8 +228,21 @@ const data: OffreData = {
         "Vous avez déjà des campagnes ? Je commence par un audit du compte : structure des campagnes, mots-clés, annonces, ciblage, suivi des conversions. En tant que consultant freelance, je vous dis franchement ce qui peut rester, ce qui doit changer, et si la publicité est rentable pour votre activité."
       ]
     },
+    {
+      "type": "section",
+      "id": "consultant-google-ads-freelance",
+      "titre": "Pourquoi un consultant Google Ads freelance ?",
+      "paragraphes": [
+        "Un consultant Google Ads freelance gère vos campagnes lui-même, de la stratégie à l'optimisation des annonces. Vous parlez à l'expert qui règle les enchères, choisit les mots-clés et lit les conversions. Une agence SEA répartit ce travail entre plusieurs personnes et facture en conséquence.",
+        "Pour une PME, les leviers les plus rentables sont souvent simples : une campagne Search sur les mots-clés à forte intention, un ciblage géographique précis, un tracking fiable des leads. La gestion de campagne consiste ensuite à couper ce qui coûte sans rapporter et à renforcer ce qui apporte des clients."
+      ]
+    },
   ],
   faq: [
+    {
+      "q": "Faut-il un consultant Google Ads certifié Google Partner ?",
+      "a": "Le badge Google Partner est attribué aux agences et aux comptes qui remplissent des critères de dépenses et de certification. Il ne dit rien de vos résultats. Regardez plutôt comment le consultant mesure les conversions et ce qu'il vous montre chaque mois."
+    },
     {
       "q": "Quelle différence entre SEA et Google Ads ?",
       "a": "Le SEA (Search Engine Advertising) désigne la publicité sur les moteurs de recherche. Google Ads est la plateforme publicitaire de Google, la plus utilisée en France pour le SEA. Un consultant SEA gère vos campagnes Google Ads, et parfois Microsoft Advertising."

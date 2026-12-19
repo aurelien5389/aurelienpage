@@ -220,6 +220,15 @@ const data: OffreData = {
         "Les résultats d'un accompagnement SEO se mesurent en clients, pas seulement en positions. C'est pourquoi le rapport mensuel suit aussi les conversions."
       ]
     },
+    {
+      "type": "section",
+      "id": "accompagnement-seo-pme",
+      "titre": "Un accompagnement SEO pour les PME, sans agence",
+      "paragraphes": [
+        "Beaucoup de PME pensent qu'un accompagnement SEO passe forcément par une agence. Une agence SEO propose des équipes et du volume ; un consultant apporte une stratégie de référencement naturel et un suivi personnel. Pour un site de quelques dizaines de pages, c'est souvent suffisant pour gagner en visibilité dans les moteurs de recherche.",
+        "L'accompagnement fixe des objectifs clairs : trafic qualifié, positionnement sur les mots-clés de vos clients, demandes de contact. Les résultats se lisent chaque mois dans le rapport, avec les outils que vous avez déjà, comme la Search Console et Google Analytics."
+      ]
+    },
   ],
   faq: [
     {

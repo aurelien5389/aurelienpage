@@ -272,6 +272,25 @@ export default function Page() {
           </div>
         </section>
 
+        {/* 4 ter. Audit GEO et audit SEO */}
+        <section className={`${styles.bloc} ${styles.blocPale}`} aria-labelledby="audit-geo-seo">
+          <div className={`${styles.inner} ${styles.etroit}`}>
+            <h2 id="audit-geo-seo" className={styles.h2}>Audit GEO ou audit SEO : quelle différence ?</h2>
+            <p className={styles.para}>
+              Un audit SEO analyse votre visibilité dans les moteurs de recherche : technique, contenu, requêtes et
+              liens. Un audit GEO analyse votre visibilité dans les moteurs génératifs : ce que ChatGPT, Perplexity,
+              Gemini, Claude et les AI Overviews de Google disent de votre marque, et les sources qu’ils citent. Les deux
+              audits se recoupent, car les IA s’appuient largement sur les pages bien référencées.
+            </p>
+            <p className={styles.para}>
+              C’est pourquoi mon audit GEO comprend un audit SEO, pour le même prix. Les outils de mesure changent : la
+              Search Console et Google Analytics pour le trafic, un relevé des réponses des IA pour la visibilité
+              générative. Les données des deux côtés aboutissent à une seule liste de recommandations, avec
+              l’optimisation du contenu en tête.
+            </p>
+          </div>
+        </section>
+
         {/* 5. Déroulé */}
         <section className={`${styles.bloc} ${styles.blocPale}`} aria-labelledby="deroule">
           <div className={styles.inner}>
