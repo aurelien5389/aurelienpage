@@ -24,7 +24,7 @@ const data: OffreData = {
   h1: 'Consultant SEO à Laval (Mayenne)',
   sousTitre: 'SEO et GEO : Google et réponses des IA',
   resume:
-    "Vous dirigez une entreprise à Laval ou en Mayenne et votre site n'apporte pas assez de demandes ? Je suis consultant SEO à Laval. J'analyse votre site internet, vos concurrents et les mots-clés que tapent vos clients. Je bâtis ensuite une stratégie de référencement naturel : optimisation technique, contenu, netlinking. Vous gagnez un trafic qualifié sur Google et vous êtes cité par les IA. Audit SEO et GEO à 290 €, suivi mensuel dès 390 €. Premier échange de 30 minutes offert.",
+    "Vous dirigez une entreprise à Laval ou en Mayenne et votre site n'apporte pas assez de demandes ? Je suis consultant SEO à Laval. J'analyse votre site internet, vos concurrents et les mots-clés que tapent vos clients. Je bâtis ensuite une stratégie de référencement naturel : optimisation technique, contenu, netlinking. Vous gagnez un trafic qualifié sur Google et vous êtes cité par les IA. Audit SEO et GEO à 290 €, suivi mensuel dès 149 €. Premier échange de 30 minutes offert.",
   secondaire: LIEU_ECRIRE,
   presence:
     'Mon siège est à Laval, et je travaille aussi depuis Rennes. Rendez-vous dans vos locaux, ici et dans toute la Mayenne, sans frais de déplacement.',
@@ -175,8 +175,30 @@ const data: OffreData = {
         '[Consultant SEO à Rennes](/consultant-seo-rennes) · [Consultant SEO à Mayenne](/consultant-seo-mayenne) · [Consultant SEO à Château-Gontier](/consultant-seo-chateau-gontier) · [Consultant SEO à Vitré](/consultant-seo-vitre) · [Consultant SEO à distance](/consultant-seo-a-distance)',
       ],
     },
+    {
+      "type": "section",
+      "id": "referencement-local-laval",
+      "titre": "Référencement local à Laval : être trouvé par les clients lavallois",
+      "paragraphes": [
+        "Quand un client cherche un plombier, un expert-comptable ou une entreprise de transport à Laval, Google affiche d'abord la carte et les fiches d'établissement, puis les sites. Le référencement local consiste à travailler ces deux résultats en même temps : votre fiche Google et les pages de votre site.",
+        "Je suis consultant SEO freelance, avec mon siège à Laval. Je travaille pour les entreprises lavalloises et mayennaises, de l'artisan à la PME industrielle ou agroalimentaire. Le référencement naturel de votre site, vos contenus et vos liens locaux forment une seule stratégie, suivie mois après mois."
+      ],
+      "liste": [
+        "**Fiche Google** : catégories, services, photos, avis et réponses aux avis.",
+        "**Pages locales** : une page par service, qui cite les communes que vous desservez, sans pages copiées en série.",
+        "**Contenus** : les questions que posent vos clients lavallois, avec des réponses précises.",
+        "**Netlinking local** : des liens depuis des sites de la Mayenne, comme des partenaires, des associations ou la presse locale."
+      ],
+      "suite": [
+        "Mes prix sont affichés : pas de devis à attendre pour savoir combien coûte un consultant SEO à Laval. Le premier échange de 30 minutes est offert."
+      ]
+    },
   ],
   faq: [
+    {
+      "q": "Combien de temps faut-il pour être visible à Laval ?",
+      "a": "Sur des recherches locales peu disputées, les premiers effets d'une fiche Google et de pages bien construites se voient souvent en quelques semaines. Sur des recherches plus concurrentielles en Mayenne, comptez plusieurs mois de référencement naturel. Je ne garantis aucune position : personne ne contrôle le classement de Google."
+    },
     {
       q: 'Combien coûte un consultant SEO à Laval ?',
       a: "Chez moi, l'audit SEO et GEO coûte 290 € et le suivi mensuel 149 € par mois pour un site vitrine local, 290 € par mois pour un site plus grand ou un marché plus disputé. Le relevé de visibilité, à 49 €, permet de commencer plus petit. Mon siège est à Laval : aucun frais de déplacement en Mayenne. TVA non applicable, article 293 B du CGI. Ce sont des prix bas, assumés, sans date limite.",

@@ -246,6 +246,32 @@ export default function Page() {
           </div>
         </section>
 
+        {/* 4 bis. Contenu de l’audit GEO */}
+        <section className={styles.bloc} aria-labelledby="contenu-audit-geo">
+          <div className={`${styles.inner} ${styles.etroit}`}>
+            <h2 id="contenu-audit-geo" className={styles.h2}>Que vérifie un audit GEO ?</h2>
+            <p className={styles.para}>
+              Le GEO, pour Generative Engine Optimization, mesure et améliore votre visibilité dans les réponses des
+              IA génératives. Ces outils reposent sur des modèles de langage, les LLM, qui rédigent une réponse à partir
+              de sources qu’ils jugent fiables. Un audit GEO commence donc par une analyse de ce que les IA disent de
+              votre marque, puis remonte aux causes.
+            </p>
+            <ul className={styles.liste}>
+              <li><Icon name="check" size={18} /> L’accès des robots des IA à votre site : robots.txt, pare-feu, indexation par Google et par Bing.</li>
+              <li><Icon name="check" size={18} /> Vos réponses dans ChatGPT, Perplexity, Gemini, Claude et les AI Overviews, sur les questions de vos clients.</li>
+              <li><Icon name="check" size={18} /> Les sources que citent les moteurs génératifs, et les concurrents nommés à votre place.</li>
+              <li><Icon name="check" size={18} /> Le contenu de vos pages clés : réponse directe, données à jour, auteur, données structurées.</li>
+              <li><Icon name="check" size={18} /> La présence de votre marque hors de votre site : fiche Google, annuaires, presse, avis.</li>
+              <li><Icon name="check" size={18} /> Les bases SEO dont dépend le GEO : indexation, requêtes visées, maillage interne.</li>
+            </ul>
+            <p className={styles.para}>
+              L’audit se termine par des recommandations classées par effet et par effort, et par un score de départ :
+              la part des questions où votre marque est citée. Ce score sert de repère pour mesurer l’effet des
+              changements, et le trafic venu des IA se suit ensuite dans Google Analytics 4.
+            </p>
+          </div>
+        </section>
+
         {/* 5. Déroulé */}
         <section className={`${styles.bloc} ${styles.blocPale}`} aria-labelledby="deroule">
           <div className={styles.inner}>

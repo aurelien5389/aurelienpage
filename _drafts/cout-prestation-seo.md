@@ -59,6 +59,14 @@ Je travaille au forfait pour le relevé et l'audit, au mois pour le suivi, à la
 
 <!-- bandeau -->
 
+## TJM, forfait ou devis : comment lire le tarif d'un consultant SEO freelance ?
+
+Le tarif d'un consultant SEO freelance s'exprime souvent en TJM, le taux journalier moyen. Sur Malt, la plateforme de freelances, chaque prestataire affiche le sien. Le TJM seul ne dit pas tout : il faut savoir combien de jours prend la mission et ce qui est livré à la fin.
+
+Une agence SEO répond plutôt par un devis, qui regroupe l'audit, la stratégie, la rédaction de contenu et le netlinking. Comparez toujours ces devis ligne par ligne : nombre de pages optimisées, nombre de contenus rédigés, outils fournis, comme un accès à Google Analytics ou à un tableau de suivi.
+
+Chez moi, pas de devis à attendre ni de TJM de conseil : des forfaits au prix affiché pour le relevé et l'audit, et un tarif mensuel pour l'accompagnement en référencement naturel. Pour une PME, c'est le moyen le plus simple de savoir à l'avance ce que coûtera la stratégie SEO.
+
 ## Qu'est-ce qui fait varier le prix d'une prestation SEO ?
 
 - **La taille du site**, premier facteur sur le marché : plus de pages à explorer et à reprendre. Chez moi, l'audit reste à 290 €.

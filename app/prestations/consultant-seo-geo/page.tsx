@@ -183,8 +183,35 @@ const data: OffreData = {
     // Bloc de preuves masqué tant que rien n'est fourni.
     // À fournir : extrait anonymisé d'un rapport d'audit, ou audit d'un site d'Aurélien, avec dates.
     // À fournir : avis Google.
+    {
+      "type": "section",
+      "id": "seo-et-geo-differences",
+      "titre": "SEO et GEO : deux moteurs, une même stratégie",
+      "paragraphes": [
+        "Le SEO, ou référencement naturel, travaille votre visibilité dans les moteurs de recherche comme Google et Bing. Le GEO, pour Generative Engine Optimization, travaille votre présence dans les réponses des IA génératives : ChatGPT, Perplexity, Gemini, Claude et les AI Overviews de Google. Ces outils s'appuient sur des modèles de langage, les LLM, qui citent les sources qu'ils jugent fiables.",
+        "Un consultant SEO et GEO mène les deux de front, car ils reposent sur les mêmes fondations : un site technique sain, un contenu clair et une marque citée par d'autres sites. Ma stratégie de marketing digital part de là, avant toute dépense publicitaire."
+      ],
+      "liste": [
+        "**Optimisation technique** : indexation, vitesse, accès des robots des IA, données structurées.",
+        "**Contenu et sémantique** : des pages qui répondent aux questions de vos clients, avec le vocabulaire qu'ils emploient.",
+        "**Netlinking et marque** : des liens et des mentions sur les sites que lisent Google et les IA.",
+        "**Mesure** : vos positions sur Google et votre part de citations dans les IA, relevées dans le temps."
+      ]
+    },
+    {
+      "type": "section",
+      "id": "consultant-seo-freelance-ou-agence",
+      "titre": "Un consultant SEO freelance plutôt qu'une agence",
+      "paragraphes": [
+        "Je suis consultant SEO freelance, installé entre Rennes et Laval. Je travaille seul, sans commercial ni chef de projet : la personne qui fait l'audit est celle qui vous présente les résultats. Une agence SEO reste un bon choix pour les gros volumes de contenu ; pour une PME, un expert indépendant apporte la même méthode à un prix plus bas, affiché sur cette page."
+      ]
+    },
   ],
   faq: [
+    {
+      "q": "Qu'est-ce qu'un consultant SEO et GEO ?",
+      "a": "C'est un spécialiste du référencement naturel qui travaille aussi la visibilité dans les IA génératives. Il optimise votre site pour Google et vérifie ce que ChatGPT, Perplexity ou Gemini disent de votre marque, puis adapte votre contenu pour être cité."
+    },
     {
       q: 'Combien coûte un audit SEO et GEO ?',
       a: 'Mon audit SEO et GEO coûte 290 €, prix ferme, TVA non applicable (article 293 B du CGI). Il comprend la technique, les contenus, les recherches, la présence locale, un relevé des réponses des IA et une restitution en réunion. Pour commencer plus petit, le relevé de visibilité coûte 49 €, déduit de l\'audit commandé dans les 30 jours.',

@@ -201,8 +201,39 @@ const data: OffreData = {
       texte:
         'Aurélien Page, consultant SEO depuis 2020. Avant cela, journaliste web et rédacteur de 2012 à 2019, avec une équipe de rédacteurs à encadrer : expliquer le SEO à des non-spécialistes fait partie de mon métier depuis longtemps. Je forme sur votre site, pas avec un programme générique.',
     },
+    {
+      "type": "section",
+      "id": "competences-formation-seo",
+      "titre": "Les compétences travaillées pendant la formation SEO",
+      "paragraphes": [
+        "La formation SEO et GEO s'adresse aux équipes marketing, aux dirigeants et aux personnes qui gèrent le site web de l'entreprise. Elle donne les bases du référencement naturel et les techniques pour les appliquer tout de suite sur votre propre site. Selon l'atelier choisi, la journée combine plusieurs modules :"
+      ],
+      "liste": [
+        "**Mots-clés** : trouver les recherches de vos clients et choisir les bonnes cibles.",
+        "**Contenu** : écrire une page qui répond à une recherche, avec une structure claire.",
+        "**Technique** : comprendre l'indexation, la vitesse et les erreurs qui freinent un site.",
+        "**Pilotage** : les indicateurs qui comptent et comment juger le travail d'un prestataire.",
+        "**Outils** : Search Console et Google Analytics 4, sur votre propre compte.",
+        "**GEO** : être cité dans les réponses des IA, en plus des moteurs de recherche."
+      ],
+      "suite": [
+        "Le programme s'adapte à votre niveau. Une équipe qui débute en marketing digital n'a pas les mêmes besoins qu'une équipe qui pratique déjà le SEA ou la rédaction web."
+      ]
+    },
+    {
+      "type": "section",
+      "id": "formation-seo-ou-consultant",
+      "titre": "Formation SEO ou consultant : que choisir ?",
+      "paragraphes": [
+        "Une formation rend votre équipe autonome sur le référencement de votre site. Un consultant SEO prend en charge la stratégie et le travail à votre place. Les deux se combinent souvent : une journée de formation, puis un point régulier avec un expert pour vérifier que les bonnes pratiques sont appliquées. Je propose les deux, aux mêmes prix affichés."
+      ]
+    },
   ],
   faq: [
+    {
+      "q": "Faut-il des connaissances techniques pour suivre la formation SEO ?",
+      "a": "Non. La formation part des bases du référencement naturel et s'appuie sur votre propre site web. Il suffit de savoir modifier une page de votre site, ou de travailler avec la personne qui le fait."
+    },
     {
       q: 'Combien coûte une formation SEO ?',
       a: "Ma formation SEO et GEO coûte 490 € la journée de 7 heures, pour un groupe jusqu'à 6 personnes. Le prix est le même quel que soit le nombre de participants, et la préparation sur votre site est comprise. Les déplacements sont sans frais en Ille-et-Vilaine et en Mayenne. TVA non applicable, article 293 B du CGI.",

@@ -194,8 +194,50 @@ const data: OffreData = {
         '[Mon parcours](/a-propos)',
       ],
     },
+    {
+      "type": "section",
+      "id": "leviers-campagnes-google-ads",
+      "titre": "Quels types de campagnes Google Ads pour une PME ?",
+      "paragraphes": [
+        "Google Ads regroupe plusieurs leviers d'acquisition. Un consultant Google Ads choisit les campagnes selon votre activité, vos clients et votre budget, plutôt que d'activer tout ce que la plateforme propose."
+      ],
+      "liste": [
+        "**Campagnes Search** : vos annonces apparaissent sur les mots-clés que tapent vos clients. C'est le levier le plus direct pour générer des leads et des demandes de devis.",
+        "**Campagnes Shopping** : vos produits, avec photo et prix, pour un site e-commerce.",
+        "**Performance Max** : une campagne automatisée sur tous les espaces de Google, utile quand le suivi des conversions est déjà fiable.",
+        "**Campagnes locales** : un ciblage par zone, autour de Rennes, de Laval ou de vos communes d'intervention."
+      ],
+      "suite": [
+        "Pour la plupart des PME que j'accompagne, une campagne Search bien construite suffit au départ. Les autres campagnes viennent ensuite, quand les données montrent ce qui fonctionne."
+      ]
+    },
+    {
+      "type": "section",
+      "id": "tracking-conversions-performance",
+      "titre": "Tracking et suivi des conversions : la base de la performance",
+      "paragraphes": [
+        "Sans tracking, la gestion d'un compte Google Ads se fait à l'aveugle. Avant de lancer les annonces, je mets en place le suivi des conversions : formulaires envoyés, appels, clics sur l'adresse e-mail. Chaque optimisation s'appuie ensuite sur ces données, et non sur le nombre de clics.",
+        "Ce suivi sert aussi votre stratégie SEA dans la durée : il montre quels mots-clés, quelles annonces et quelles zones de ciblage apportent des clients, et lesquels coûtent sans rapporter."
+      ]
+    },
+    {
+      "type": "section",
+      "id": "audit-compte-google-ads",
+      "titre": "Un audit de votre compte Google Ads existant",
+      "paragraphes": [
+        "Vous avez déjà des campagnes ? Je commence par un audit du compte : structure des campagnes, mots-clés, annonces, ciblage, suivi des conversions. En tant que consultant freelance, je vous dis franchement ce qui peut rester, ce qui doit changer, et si la publicité est rentable pour votre activité."
+      ]
+    },
   ],
   faq: [
+    {
+      "q": "Quelle différence entre SEA et Google Ads ?",
+      "a": "Le SEA (Search Engine Advertising) désigne la publicité sur les moteurs de recherche. Google Ads est la plateforme publicitaire de Google, la plus utilisée en France pour le SEA. Un consultant SEA gère vos campagnes Google Ads, et parfois Microsoft Advertising."
+    },
+    {
+      "q": "Un consultant Google Ads freelance ou une agence ?",
+      "a": "Un consultant freelance gère lui-même vos campagnes, du réglage des annonces au suivi des conversions, avec des honoraires plus bas. Une agence apporte plus de volume, utile pour de très gros comptes ou plusieurs pays."
+    },
     {
       q: 'Combien coûte un consultant Google Ads ?',
       a: "Chez moi, la mise en place d'un compte Google Ads est offerte si vous prenez au moins 3 mois de suivi ; sinon, elle coûte 149 €, une fois. Dans les deux cas, un document écrit vous est remis. Le suivi coûte ensuite 149 € par mois jusqu'à 1 500 € de budget publicitaire mensuel, ou 249 € par mois de 1 500 à 4 000 €. Le budget publicitaire s'ajoute et se paie directement à Google. TVA non applicable, article 293 B du CGI.",

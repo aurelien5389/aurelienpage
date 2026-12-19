@@ -192,8 +192,44 @@ const data: OffreData = {
     // Bloc de preuves masqué tant que rien n'est fourni.
     // À fournir : exemple de rapport mensuel anonymisé, ou rapport réel d'un site d'Aurélien, avec dates.
     // À fournir : avis Google.
+    {
+      "type": "section",
+      "id": "accompagnement-seo-agence-consultant",
+      "titre": "Accompagnement SEO : agence ou consultant ?",
+      "paragraphes": [
+        "Une agence SEO et un consultant proposent tous deux un accompagnement SEO mensuel. La différence tient à l'organisation. L'agence répartit le travail entre un chef de projet, des rédacteurs et des techniciens ; le consultant fait lui-même l'analyse, les recommandations et une partie de l'optimisation.",
+        "Pour une PME, l'accompagnement d'un consultant SEO coûte moins cher, car il n'y a ni commercial ni locaux à financer. En contrepartie, il produit moins de contenus qu'une agence. Si vous avez besoin de dizaines de pages par mois, une agence sera plus adaptée. Si vous voulez une stratégie claire et un interlocuteur unique, le consultant suffit."
+      ]
+    },
+    {
+      "type": "section",
+      "id": "strategie-objectifs-resultats",
+      "titre": "Stratégie, objectifs, résultats : comment se construit l'accompagnement",
+      "paragraphes": [
+        "Un accompagnement de référencement naturel commence par des objectifs écrits : quelles pages doivent remonter, sur quels mots-clés, pour quels clients. La stratégie en découle. Chaque mois, j'agis sur les leviers qui comptent le plus pour votre visibilité dans les moteurs de recherche et dans les réponses des IA."
+      ],
+      "liste": [
+        "**Analyse** des positions, du trafic et des performances de vos pages.",
+        "**Optimisation** des pages existantes : titres, contenu, maillage interne.",
+        "**Positionnement** sur de nouveaux mots-clés, avec les pages à créer.",
+        "**Backlinks** : quelques liens choisis, quand votre budget le permet.",
+        "**Conversions** : les demandes de devis et les appels venus du site, mesurés avec vos outils.",
+        "**Recommandations** classées, que vous pouvez appliquer vous-même ou me confier."
+      ],
+      "suite": [
+        "Les résultats d'un accompagnement SEO se mesurent en clients, pas seulement en positions. C'est pourquoi le rapport mensuel suit aussi les conversions."
+      ]
+    },
   ],
   faq: [
+    {
+      "q": "Quelle différence entre un accompagnement SEO et un audit ?",
+      "a": "L'audit est un état des lieux ponctuel, avec un plan d'action. L'accompagnement SEO applique ce plan dans la durée : optimisation des pages, nouveaux contenus, liens, mesure des résultats. Beaucoup de clients commencent par l'audit, puis choisissent de continuer avec un accompagnement mensuel."
+    },
+    {
+      "q": "Faut-il passer par une agence pour un accompagnement SEO ?",
+      "a": "Pas forcément. Une agence convient aux gros volumes de contenus. Pour un site de PME, un consultant SEO apporte la même stratégie à un budget plus bas, avec un seul interlocuteur."
+    },
     {
       q: 'Combien coûte un accompagnement SEO mensuel ?',
       a: 'Mon accompagnement SEO mensuel coûte 149 € par mois pour un site vitrine local, 290 € par mois pour un site plus grand ou un marché plus disputé. Il n\'y a pas d\'engagement : préavis d\'un mois. TVA non applicable, article 293 B du CGI.',

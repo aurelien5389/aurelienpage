@@ -30,7 +30,7 @@ const data: OffreData = {
   etiquette: 'Référencement · Google et IA',
   h1: 'Consultant SEO freelance à Rennes',
   resume:
-    "Vous cherchez un consultant SEO à Rennes pour gagner des clients avec votre site ? Freelance, je travaille en direct avec vous, sans intermédiaire. Je commence par une analyse de votre site, de votre secteur et de la concurrence. Nous fixons ensemble des objectifs mesurables. Je déroule ensuite la stratégie : audit technique, mots-clés, optimisation des contenus, netlinking. Vous gagnez du trafic qualifié depuis Google et les réponses des IA. Audit SEO et GEO à 290 €, suivi dès 390 € par mois.",
+    "Vous cherchez un consultant SEO à Rennes pour gagner des clients avec votre site ? Freelance, je travaille en direct avec vous, sans intermédiaire. Je commence par une analyse de votre site, de votre secteur et de la concurrence. Nous fixons ensemble des objectifs mesurables. Je déroule ensuite la stratégie : audit technique, mots-clés, optimisation des contenus, netlinking. Vous gagnez du trafic qualifié depuis Google et les réponses des IA. Audit SEO et GEO à 290 €, suivi dès 149 € par mois.",
   secondaire: { href: '/contact?besoin=seo-geo#ecrire', label: 'Écrire en deux lignes' },
   presence:
     "Consultant SEO indépendant basé entre Rennes et Laval (siège à Laval, Mayenne), je travaille votre site internet et votre SEO local. Je ne promets pas la première page de Google : je mesure ce qui change. Rendez-vous dans vos locaux à Rennes et en Ille-et-Vilaine, sans frais de déplacement.",
@@ -99,7 +99,7 @@ const data: OffreData = {
       id: 'services',
       titre: 'Quels services propose un consultant SEO à Rennes ?',
       paragraphes: [
-        "Je couvre toute la chaîne du référencement naturel. [L'audit SEO et GEO](/prestations/consultant-seo-geo) (290 €) analyse la technique, les contenus et la concurrence de votre site. [L'accompagnement mensuel](/accompagnement-seo) (dès 390 €) applique le plan : optimisation des pages, nouveaux contenus, [netlinking](/netlinking-relations-presse), suivi du trafic. [La rédaction web](/redaction-web) vous fournit des textes écrits pour vos mots-clés. [Google Ads](/consultant-google-ads) (dès 149 € par mois de suivi) apporte des demandes rapides. [La formation SEO et GEO](/formation-seo) (490 € la journée) rend votre équipe autonome.",
+        "Je couvre toute la chaîne du référencement naturel. [L'audit SEO et GEO](/prestations/consultant-seo-geo) (290 €) analyse la technique, les contenus et la concurrence de votre site. [L'accompagnement mensuel](/accompagnement-seo) (dès 149 € par mois) applique le plan : optimisation des pages, nouveaux contenus, [netlinking](/netlinking-relations-presse), suivi du trafic. [La rédaction web](/redaction-web) vous fournit des textes écrits pour vos mots-clés. [Google Ads](/consultant-google-ads) (dès 149 € par mois de suivi) apporte des demandes rapides. [La formation SEO et GEO](/formation-seo) (490 € la journée) rend votre équipe autonome.",
       ],
     },
     {
@@ -238,8 +238,30 @@ const data: OffreData = {
         '[Consultant SEO et GEO à Laval (Mayenne)](/consultant-seo-laval) · [Consultant GEO à Rennes](/consultant-geo-rennes) · [Consultant SEO à Saint-Malo](/consultant-seo-saint-malo) · [Consultant SEO à Dinard](/consultant-seo-dinard) · [Consultant SEO en Bretagne](/consultant-seo-bretagne) · [Consultant SEO à distance, partout en France](/consultant-seo-a-distance)',
       ],
     },
+    {
+      "type": "section",
+      "id": "referencement-naturel-rennes",
+      "titre": "Référencement naturel à Rennes : ce que fait un consultant SEO freelance",
+      "paragraphes": [
+        "Le référencement naturel regroupe tout ce qui aide un site à remonter dans les moteurs de recherche sans payer chaque clic. Un consultant SEO freelance à Rennes travaille trois leviers : la technique du site, le contenu des pages et la popularité, c'est-à-dire les liens et les mentions venus d'autres sites.",
+        "Pour une PME rennaise, le référencement local compte autant que le reste. Votre fiche d'établissement, vos avis et vos pages de services décident souvent de qui apparaît quand un client cherche un artisan, un cabinet ou un commerce près de chez lui. C'est aussi ce que reprennent les IA quand elles recommandent une entreprise en Bretagne."
+      ],
+      "liste": [
+        "**Optimisation technique** : vitesse, indexation, structure des pages, erreurs à corriger en priorité.",
+        "**Contenu** : une page par service et par besoin, écrite pour les mots que tapent vos clients, et la création des pages qui manquent.",
+        "**Popularité** : quelques liens choisis et des citations de votre marque, sans achat massif.",
+        "**Marketing digital** : le lien avec vos autres canaux, comme Google Ads, les réseaux sociaux ou l'emailing, pour ne pas payer deux fois le même client."
+      ],
+      "suite": [
+        "Les consultants SEO à Rennes ne travaillent pas tous de la même façon. Je vous donne mes prix avant le premier appel : pas de devis à attendre, pas de surprise. [Le relevé à 49 €](/prestations/consultant-seo-geo#releve) suffit pour commencer."
+      ]
+    },
   ],
   faq: [
+    {
+      "q": "Faut-il un consultant SEO local pour une entreprise de Rennes ?",
+      "a": "Ce n'est pas obligatoire, mais c'est utile. Un consultant installé à Rennes connaît les recherches locales, les quartiers et les communes de la métropole, et peut venir dans vos locaux sans frais de déplacement. Le travail de référencement naturel reste le même, que le consultant soit à Rennes ou ailleurs en Bretagne."
+    },
     {
       q: 'Combien coûte un consultant SEO à Rennes ?',
       a: "Chez moi, l'audit SEO et GEO coûte 290 € et le suivi mensuel 149 € par mois pour un site vitrine local, 290 € par mois pour un site plus grand ou un marché plus disputé, sans engagement. Le relevé de visibilité, à 49 €, permet de commencer plus petit. Les rendez-vous à Rennes et en Ille-et-Vilaine sont sans frais de déplacement. TVA non applicable, article 293 B du CGI. Ces prix sont les mêmes partout.",

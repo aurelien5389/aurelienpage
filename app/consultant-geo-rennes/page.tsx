@@ -163,8 +163,31 @@ const data: OffreData = {
       ],
       suite: ['[Consultant SEO à Rennes](/consultant-seo-rennes) · [Consultant SEO et GEO à Laval (Mayenne)](/consultant-seo-laval) · [Consultant SEO à distance](/consultant-seo-a-distance)'],
     },
+    {
+      "type": "section",
+      "id": "geo-generative-engine-optimization",
+      "titre": "Generative Engine Optimization : le GEO expliqué simplement",
+      "paragraphes": [
+        "Le GEO, pour Generative Engine Optimization, désigne l'optimisation de votre visibilité dans les moteurs génératifs : ChatGPT, Perplexity, Gemini, Claude et les AI Overviews de Google. Ces outils s'appuient sur des modèles de langage, les LLM, qui rédigent une réponse à partir de sources qu'ils jugent fiables.",
+        "Le travail d'un consultant GEO prolonge celui d'un consultant SEO. Les IA génératives citent surtout des pages déjà bien référencées, claires et à jour. Le GEO ajoute une analyse de ce que les IA disent de votre marque, des sources qu'elles citent et des questions où vous êtes absent."
+      ],
+      "liste": [
+        "**Analyse** : les questions de vos clients posées aux IA, et les marques citées à votre place.",
+        "**Contenu** : des réponses courtes et sourcées, faciles à reprendre par un moteur génératif.",
+        "**Technique** : l'accès des robots des IA à votre site et les données structurées.",
+        "**Marque** : votre présence sur les sites que les IA lisent, comme les annuaires, la presse ou Wikidata.",
+        "**Outils de mesure** : un relevé répété dans le temps, avec [Balise](/ressources), pour suivre l'évolution."
+      ],
+      "suite": [
+        "En freelance, je mène cet accompagnement GEO seul, de l'analyse à la stratégie de contenu. Avant de signer avec un consultant GEO, demandez toujours comment la visibilité dans les IA est mesurée."
+      ]
+    },
   ],
   faq: [
+    {
+      "q": "Le GEO remplace-t-il le SEO ?",
+      "a": "Non. Les moteurs génératifs puisent largement dans les pages bien référencées par les moteurs de recherche classiques. Le GEO complète le référencement naturel : il vérifie ce que les IA disent de votre marque et adapte vos contenus pour qu'elles puissent les citer."
+    },
     {
       q: 'Combien coûte un consultant GEO à Rennes ?',
       a: "Le GEO est compris dans mes offres de référencement. Le relevé de visibilité coûte 49 € : 10 questions posées à 3 IA, 20 recherches locales, 5 actions. L'audit SEO et GEO coûte 290 €. Le suivi mensuel, qui mesure vos citations chaque mois, coûte 149 € ou 290 € par mois. TVA non applicable, article 293 B du CGI. Ce sont des prix bas, assumés, sans date limite. Rendez-vous à Rennes sans frais.",
