@@ -11,6 +11,7 @@ import { CONTACT } from '@/config/contact'
 import { TVA } from '@/lib/fiche-commun'
 import styles from '@/app/audit-geo-ia/page.module.css'
 import local from './page.module.css'
+import Illustration from '@/components/Illustration'
 
 // Page d'atterrissage Google Ads, campagne « Site clé en main » (décembre 2026).
 // Règles : noindex et hors sitemap (lib/indexation.ts), pas de menu ni de lien de navigation,
@@ -302,7 +303,18 @@ export default function Page() {
             </p>
             <ul className={styles.cartes}>
               {REALISATIONS.map((r) => (
-                <li key={r.nom} className={styles.carte}>
+                <li key={r.nom} className={`${styles.carte} ${local.realisation}`}>
+                  <a href={r.url} target="_blank" rel="noopener" className={local.capture} tabIndex={-1} aria-hidden="true">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={`/realisations/${r.nom.replace(/\.(fr|com)$/, '')}.webp`}
+                      alt=""
+                      width={800}
+                      height={413}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </a>
                   <p className={styles.carteTitre}>
                     <a href={r.url} target="_blank" rel="noopener">{r.nom}</a>
                   </p>
@@ -332,6 +344,12 @@ export default function Page() {
         <section className={styles.bloc} aria-labelledby="deroule">
           <div className={styles.inner}>
             <h2 id="deroule" className={styles.h2}>{`Comment ça se passe${NBSP}?`}</h2>
+            <Illustration
+              nom="diagnostic-offert"
+              alt="Dessin : Aurélien Page, casque sur les oreilles, échange en visio avec une boulangère pour préparer son site. Il prend des notes."
+              sizes="(min-width: 1100px) 1100px, 100vw"
+              className={local.dessinEtapes}
+            />
             <ol className={styles.etapes}>
               {ETAPES.map((e, i) => (
                 <li key={e.titre} className={styles.etape}>
