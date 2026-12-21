@@ -78,7 +78,7 @@ export function useAntiRobot() {
   const donnees = useCallback(async () => {
     if (CLE) {
       await demarrer()
-      for (let i = 0; i < 40 && !jeton.current; i++) await new Promise((r) => setTimeout(r, 250))
+      for (let i = 0; i < 120 && !jeton.current; i++) await new Promise((r) => setTimeout(r, 250))
     }
     const envoi = { dureeMs: Date.now() - ouvertA.current, turnstile: jeton.current }
     jeton.current = ''

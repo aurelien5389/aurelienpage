@@ -2,24 +2,26 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import { robotsFor } from '@/lib/indexation'
 import { seoTitle } from '@/lib/titles'
-import { CALENDLY_URL, REASSURANCE } from '@/components/DiagnosticCTA'
+import { CALENDLY_URL } from '@/components/DiagnosticCTA'
 import Contact from '@/components/Contact'
+import DemandeExpress from '@/components/DemandeExpress'
 import Icon from '@/components/Icon'
-import Illustration from '@/components/Illustration'
 import { GererCookies } from '@/components/Consentement'
 import { CONTACT } from '@/config/contact'
 import { TVA } from '@/lib/fiche-commun'
 import styles from '@/app/audit-geo-ia/page.module.css'
+import local from './page.module.css'
 
 // Page d'atterrissage Google Ads, campagne « Site clé en main » (décembre 2026).
 // Règles : noindex et hors sitemap (lib/indexation.ts), pas de menu ni de lien de navigation,
-// un seul objectif (diagnostic offert), formulaire en second choix.
+// un seul objectif : la demande de devis gratuit (formulaire court en premier écran, décembre 2026),
+// le rendez-vous de 30 minutes et le téléphone en second choix.
 // Aucun prix, délai, nombre de pages ni témoignage inventé : le prix est donné dans le devis.
 
 const PATH = '/site-cle-en-main'
 const TITLE = 'Site internet clé en main, optimisé SEO et GEO'
 const DESCRIPTION =
-  'Site internet clé en main pour artisans, thérapeutes, indépendants et associations : un site qui fonctionne, un design qui fait le job, optimisé pour Google et les IA. Partout en France en visio. Diagnostic offert.'
+  'Site internet clé en main pour artisans, thérapeutes, indépendants et associations : un site qui fonctionne, un design qui fait le job, optimisé pour Google et les IA. Partout en France en visio. Devis gratuit sous 48 h.'
 
 export const metadata: Metadata = {
   title: seoTitle(TITLE),
@@ -31,6 +33,7 @@ export const metadata: Metadata = {
 const NBSP = ' '
 const q = (s: string) => s.replace(/ \?$/, `${NBSP}?`)
 const CALENDRIER = ' (ouvre le calendrier de réservation)'
+const DEVIS = 'Devis gratuit · réponse sous 48 h ouvrées · sans engagement'
 
 const PREUVES = [
   'Un site prêt à recevoir des clients',
@@ -103,13 +106,28 @@ const REALISATIONS = [
     url: 'https://www.sommetduvelo.com',
     texte: 'Un site de contenu sur les cols mythiques à vélo : une fiche par col, avec ses chiffres, son profil et son histoire.',
   },
+  {
+    nom: 'one-shot.fr',
+    url: 'https://www.one-shot.fr',
+    texte: 'Une offre de sites vitrines clés en main pour artisans, professions libérales et praticiens du bien-être, avec ses guides pratiques.',
+  },
+  {
+    nom: 'sessioncomplete.fr',
+    url: 'https://sessioncomplete.fr',
+    texte: 'Le site d’une agence de référencement pour organismes de formation : offres, parcours du stagiaire, formulaire de demande.',
+  },
+  {
+    nom: 'devenir-formateur-prevention.fr',
+    url: 'https://devenir-formateur-prevention.fr',
+    texte: 'Un blog pour les futurs formateurs en prévention : une rubrique par spécialité, des articles et des outils pour se lancer.',
+  },
 ]
 
 const ETAPES = [
   {
-    titre: 'Diagnostic offert',
-    duree: '30 minutes, en visio ou par téléphone',
-    texte: 'Vous me parlez de votre activité, de vos clients et de ce que le site doit vous apporter.',
+    titre: 'Premier échange',
+    duree: 'par téléphone ou en visio',
+    texte: 'Après votre demande, je vous rappelle. Vous me parlez de votre activité, de vos clients et de ce que le site doit vous apporter.',
   },
   {
     titre: 'Devis',
@@ -126,7 +144,7 @@ const ETAPES = [
 const FAQ = [
   {
     q: q('Combien coûte un site clé en main ?'),
-    a: 'Le prix dépend de ce dont vous avez besoin : nombre de pages, textes à rédiger, site à reprendre ou à créer. Je vous l’annonce dans le devis, avant tout engagement. Le diagnostic de 30 minutes est offert.',
+    a: 'Le prix dépend de ce dont vous avez besoin : nombre de pages, textes à rédiger, site à reprendre ou à créer. Je vous l’annonce dans le devis, gratuit et envoyé avant tout engagement.',
   },
   {
     q: q('Que veut dire « clé en main » ?'),
@@ -142,28 +160,13 @@ const FAQ = [
   },
   {
     q: q('J’ai déjà un site. Faut-il tout refaire ?'),
-    a: 'Pas forcément. Le diagnostic sert justement à voir s’il vaut mieux corriger votre site actuel ou en créer un nouveau.',
+    a: 'Pas forcément. Le premier échange sert justement à voir s’il vaut mieux corriger votre site actuel ou en créer un nouveau.',
   },
   {
     q: q('Pouvez-vous garantir la première place sur Google ?'),
     a: 'Non. Personne ne peut garantir une position sur Google ni une citation dans une IA. Je construis un site qui donne à Google et aux IA les bonnes informations, et je vous dis ce qui peut encore l’aider ensuite.',
   },
 ]
-
-function BoutonDiagnostic({ principal = false }: { principal?: boolean }) {
-  return (
-    <a
-      href={CALENDLY_URL}
-      target="_blank"
-      rel="noopener noreferrer"
-      className="btn btn-primaire"
-      {...(principal ? { 'data-cta-principal': '' } : {})}
-    >
-      Réserver mon diagnostic offert
-      <span className={styles.srOnly}>{CALENDRIER}</span>
-    </a>
-  )
-}
 
 export default function Page() {
   return (
@@ -189,31 +192,38 @@ export default function Page() {
               <h1 id="titre" className={styles.h1}>
                 Votre site internet clé en main, optimisé pour Google et les IA
               </h1>
+              <p className={local.metiers}>
+                Plombier, électricien, menuisier, sophrologue, ostéopathe : un site qui fait sonner votre téléphone.
+              </p>
               <p className={styles.resume}>
                 Un site qui fonctionne, un design qui fait le job, et des clients qui vous trouvent. Je m’occupe de
-                tout, de la première page à la mise en ligne. Vous n’avez rien de technique à faire. Premier
-                échange : un diagnostic offert de 30 minutes.
+                tout, de la première page à la mise en ligne. Vous n’avez rien de technique à faire.
               </p>
               <div className={styles.actions}>
-                <BoutonDiagnostic principal />
-                <a href="#demande" className="btn btn-secondaire">
-                  Écrire en deux lignes
+                <a href="#devis-express" className={`btn btn-primaire ${local.versFormulaire}`} data-cta-principal="">
+                  Recevoir mon devis gratuit
+                </a>
+                <a href={CONTACT.telHref} className="btn btn-secondaire">
+                  <Icon name="phone" size={18} /> {CONTACT.telAffiche}
                 </a>
               </div>
-              <p className={styles.reassurance}>{REASSURANCE}</p>
+              <p className={styles.reassurance}>{DEVIS}</p>
               <ul className={styles.preuves} aria-label="En bref">
                 {PREUVES.map((p) => (
                   <li key={p}><Icon name="check" size={18} /> {p}</li>
                 ))}
               </ul>
             </div>
-            <Illustration
-              nom="diagnostic-offert"
-              alt="Dessin : Aurélien Page, casque sur les oreilles, échange en visio avec une boulangère pendant un diagnostic de 30 minutes. Il prend des notes."
-              prioritaire
-              sizes="(min-width: 900px) 520px, 100vw"
-              className={styles.heroDessin}
-            />
+            <div className={local.formulaireHero}>
+              <DemandeExpress besoin="site" />
+              <p className={local.rendezVous}>
+                Vous préférez en parler d’abord ?{' '}
+                <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer">
+                  Réservez 30 minutes
+                  <span className={styles.srOnly}>{CALENDRIER}</span>
+                </a>
+              </p>
+            </div>
           </div>
         </section>
 
@@ -278,7 +288,7 @@ export default function Page() {
               Le contenu exact, le prix et le délai figurent dans le devis, envoyé avant tout engagement. {TVA}
             </p>
             <div className={styles.centre}>
-              <BoutonDiagnostic />
+              <a href="#devis-express" className="btn btn-primaire">Recevoir mon devis gratuit</a>
             </div>
           </div>
         </section>
@@ -373,14 +383,21 @@ export default function Page() {
         {/* 8. Appel final et formulaire */}
         <section id="demande" className={styles.final} aria-labelledby="final">
           <div className={`${styles.inner} ${styles.etroit}`}>
-            <h2 id="final" className={styles.h2Final}>Commençons par 30 minutes</h2>
+            <h2 id="final" className={styles.h2Final}>Votre devis gratuit, sous 48 h</h2>
             <p className={styles.chapeauFinal}>
-              Un échange offert pour parler de votre activité, de ce que votre site doit vous apporter, et de ce que
-              cela coûterait.
+              Dites-moi en deux lignes ce que vous faites et où. Je vous rappelle, puis je vous envoie le contenu du
+              site, son prix et son délai, avant tout engagement.
             </p>
             <div className={styles.centre}>
-              <BoutonDiagnostic />
-              <p className={styles.reassuranceFinal}>{REASSURANCE}</p>
+              <a href="#devis-express" className="btn btn-primaire">Recevoir mon devis gratuit</a>
+              <p className={styles.reassuranceFinal}>{DEVIS}</p>
+              <p className={styles.reassuranceFinal}>
+                Vous préférez un rendez-vous ?{' '}
+                <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer">
+                  Réservez 30 minutes en visio ou par téléphone
+                  <span className={styles.srOnly}>{CALENDRIER}</span>
+                </a>
+              </p>
               <p className={styles.reassuranceFinal}>
                 Ou appelez-moi : <a href={CONTACT.telHref}>{CONTACT.telAffiche}</a>
               </p>
@@ -391,6 +408,15 @@ export default function Page() {
           </div>
         </section>
       </main>
+
+      <div className={local.espaceBarre} aria-hidden="true" />
+      {/* Barre fixe sur mobile : appeler ou demander le devis, toujours à portée de pouce */}
+      <div className={local.barreMobile}>
+        <a href={CONTACT.telHref} className={local.barreAppel}>
+          <Icon name="phone" size={18} /> Appeler
+        </a>
+        <a href="#devis-express" className={local.barreDevis}>Devis gratuit</a>
+      </div>
 
       <footer className={styles.pied}>
         <div className={styles.inner}>

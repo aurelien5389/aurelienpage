@@ -1,0 +1,78 @@
+/* Éléments propres à la page d'annonce Site clé en main (décembre 2026).
+   Le reste de la mise en page vient de app/audit-geo-ia/page.module.css. */
+
+.metiers {
+  margin: -0.25rem 0 1rem;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--color-encre);
+}
+
+.formulaireHero {
+  display: grid;
+  gap: 0.75rem;
+  scroll-margin-top: 1.5rem;
+}
+
+.rendezVous {
+  margin: 0;
+  font-size: 15px;
+  text-align: center;
+  color: var(--color-encre-2);
+}
+
+.rendezVous a {
+  color: var(--color-encre);
+  text-decoration: underline;
+}
+
+/* Sur grand écran le formulaire est à côté du texte : le bouton du héros devient inutile */
+@media (min-width: 900px) {
+  .versFormulaire {
+    display: none;
+  }
+}
+
+/* ---------- Barre fixe mobile ---------- */
+.barreMobile {
+  display: none;
+}
+
+@media (max-width: 899px) {
+  .barreMobile {
+    position: fixed;
+    inset: auto 0 0 0;
+    z-index: 50;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+    padding: 0.6rem 0.75rem calc(0.6rem + env(safe-area-inset-bottom));
+    background: #fff;
+    border-top: 1px solid var(--color-bord);
+    box-shadow: 0 -6px 18px -12px rgba(20, 38, 58, 0.35);
+  }
+  .barreAppel,
+  .barreDevis {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    min-height: 48px;
+    border-radius: 10px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .barreAppel {
+    border: 1px solid var(--color-encre);
+    color: var(--color-encre);
+  }
+  .barreDevis {
+    background: var(--color-accent);
+    color: #fff;
+  }
+  /* Place pour la barre en bas de page */
+  .espaceBarre {
+    height: 76px;
+  }
+}

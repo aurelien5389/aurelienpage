@@ -134,7 +134,7 @@ export default function Contact({ besoinInitial }: { besoinInitial?: string } = 
     setEtat('loading')
     const facultatif = (s: string) => s.trim() || undefined
     try {
-      const res = await fetch('/api/contact', {
+      const envoyer = async () => fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -153,6 +153,12 @@ export default function Contact({ besoinInitial }: { besoinInitial?: string } = 
           ...(await antiRobot.donnees()),
         }),
       })
+      let res = await envoyer()
+      // Un nouvel essai si la vérification anti-robot échoue (jeton pas encore prêt)
+      if (res.status === 403) {
+        const data = (await res.clone().json().catch(() => ({}))) as { error?: string }
+        if (/anti-robot/i.test(data.error || '')) res = await envoyer()
+      }
       if (res.ok) {
         suivre('generate_lead', { methode: 'formulaire', besoin: valeurs.besoin })
         // Ancien événement clé GA4, gardé en parallèle pour ne pas casser l'historique

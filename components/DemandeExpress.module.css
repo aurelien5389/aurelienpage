@@ -1,0 +1,46 @@
+/* Formulaire court du premier écran (components/DemandeExpress.tsx) */
+.carte {
+  display: grid;
+  gap: 0.9rem;
+  padding: 1.5rem;
+  border: 1px solid var(--color-bord);
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: var(--ombre-carte);
+}
+
+.titre {
+  margin: 0;
+  font-family: var(--font-titre);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--color-encre);
+}
+
+.sousTitre {
+  margin: -0.4rem 0 0.2rem;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--color-encre-2);
+}
+
+.bouton {
+  width: 100%;
+  justify-content: center;
+  margin-top: 0.25rem;
+}
+
+.mention {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--color-encre-2);
+}
+
+.piege {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
