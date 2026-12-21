@@ -10,9 +10,9 @@ import { S } from '@/lib/reponses/sources'
 
 const PATH = '/accompagnement-seo'
 const URL = `https://aurelienpage.fr${PATH}`
-const TITLE = 'Accompagnement SEO mensuel : dès 149 € par mois'
+const TITLE = 'Accompagnement SEO mensuel : suivi SEO dès 149 € par mois'
 const DESCRIPTION =
-  'Suivi SEO et GEO au mois, sans engagement : fiche Google, pages, technique, positions et citations dans les IA, compte rendu mensuel. Laval, Rennes ou à distance.'
+  'Suivi mensuel SEO et GEO, sans engagement : positions, fiche Google, pages, citations dans les IA et compte rendu chaque mois. Dès 149 €, Laval, Rennes ou à distance.'
 
 export const metadata: Metadata = {
   title: seoTitle(TITLE),
@@ -27,7 +27,7 @@ const data: OffreData = {
   nom: 'Accompagnement SEO mensuel',
   h1: 'Accompagnement SEO mensuel',
   resume:
-    'Mon accompagnement SEO mensuel coûte 149 € par mois pour un site vitrine local (suivi local), 290 € par mois pour un site plus grand ou un marché plus disputé (suivi complet), sans engagement. Chaque mois, je travaille sur votre site, vos contenus et votre fiche Google, je relève ce que les IA disent de vous, puis je vous rends compte. Un seul interlocuteur, depuis Rennes et Laval ou à distance.',
+    'Mon accompagnement SEO mensuel coûte 149 € par mois pour un site vitrine local (suivi local), 290 € par mois pour un site plus grand ou un marché plus disputé (suivi complet), sans engagement. Ce suivi mensuel SEO se déroule ainsi : chaque mois, je travaille sur votre site, vos contenus et votre fiche Google, je relève ce que les IA disent de vous, puis je vous rends compte. Un seul interlocuteur, depuis Rennes et Laval ou à distance.',
   etiquette: 'Référencement · Google et IA',
   secondaire: { href: '/contact?besoin=seo-geo#ecrire', label: 'Écrire en deux lignes' },
   carte: {
@@ -156,7 +156,7 @@ const data: OffreData = {
     {
       type: 'deroule',
       id: 'deroule',
-      titre: "Déroulé de l'accompagnement",
+      titre: 'Suivi mensuel SEO : ce que je fais chaque mois',
       etapes: [
         {
           titre: 'Point de départ',
@@ -248,6 +248,10 @@ const data: OffreData = {
       a: 'Le suivi local, à 149 € par mois, convient à un site vitrine local : fiche Google tenue à jour (2 publications par mois, photos, réponses aux avis), une page de service ou de ville créée ou réécrite chaque mois, contrôle technique mensuel et corrections simples, suivi de 15 recherches Google et de 5 questions posées aux IA, compte rendu écrit et appel de 30 minutes. Le suivi complet, à 290 € par mois, convient à un site plus grand ou à un marché plus disputé. Il reprend tout le suivi local et ajoute 2 contenus nouveaux et 2 pages existantes améliorées par mois, 3 heures de travail technique, le suivi de 40 recherches Google et de 15 questions aux IA avec la part de voix, des démarches pour obtenir des liens locaux (annuaires, partenaires, presse locale), un point sur 3 concurrents chaque trimestre, un rendez-vous mensuel de 45 minutes et un tableau de bord.',
     },
     {
+      q: 'Combien coûte un suivi SEO mensuel ?',
+      a: "Chez moi, le suivi SEO mensuel coûte 149 € par mois (suivi local) ou 290 € par mois (suivi complet), sans engagement. Ailleurs, les prix varient beaucoup selon ce qui est compris chaque mois : le détail et les repères sont dans la réponse [Combien coûte un suivi SEO ?](/reponses/combien-coute-un-suivi-seo).",
+    },
+    {
       q: 'Y a-t-il un engagement de durée ?',
       a: "Non. L'accompagnement SEO se résilie avec un préavis d'un mois, sans pénalité, et vous pouvez passer d'un niveau à l'autre d'un mois sur l'autre. Je vous conseille tout de même 3 mois de suivi pour juger des premiers effets, parce que Google et les IA mettent du temps à prendre en compte les changements faits sur un site.",
     },
@@ -276,6 +280,7 @@ const data: OffreData = {
     { href: '/reponses/combien-de-temps-resultats-seo', label: 'Combien de temps pour voir les résultats du SEO ?' },
     { href: '/prestations/consultant-seo-geo', label: 'Audit SEO et GEO : le point de départ' },
     { href: '/reponses/combien-coute-un-audit-seo', label: 'Combien coûte un audit SEO ?' },
+    { href: '/reponses/combien-coute-un-suivi-seo', label: 'Combien coûte un suivi SEO ?' },
     { href: '/redaction-web', label: 'Rédaction web SEO : pages de service et articles' },
   ],
   renvoi:
