@@ -87,6 +87,24 @@ const SEO_GEO = [
   'Votre fiche Google reliée à votre site',
 ]
 
+const REALISATIONS = [
+  {
+    nom: 'audiaa.fr',
+    url: 'https://www.audiaa.fr',
+    texte: 'Le site de mon activité de formateur IA. Offres et prix, demande de devis, prise de rendez-vous en ligne, un simulateur de temps gagné.',
+  },
+  {
+    nom: 'rekonversion.fr',
+    url: 'https://www.rekonversion.fr',
+    texte: 'Un questionnaire de reconversion en ligne. Paiement par carte, bilan en PDF envoyé par e-mail dès la fin du parcours.',
+  },
+  {
+    nom: 'sommetduvelo.com',
+    url: 'https://www.sommetduvelo.com',
+    texte: 'Un site de contenu sur les cols mythiques à vélo : une fiche par col, avec ses chiffres, son profil et son histoire.',
+  },
+]
+
 const ETAPES = [
   {
     titre: 'Diagnostic offert',
@@ -265,6 +283,26 @@ export default function Page() {
           </div>
         </section>
 
+        {/* 3 bis. Réalisations */}
+        <section className={styles.bloc} aria-labelledby="realisations">
+          <div className={styles.inner}>
+            <h2 id="realisations" className={styles.h2}>Des sites que j’ai construits</h2>
+            <p className={styles.para}>
+              Chacun est en ligne : ouvrez-le sur votre téléphone, c’est là que vos clients le verront.
+            </p>
+            <ul className={styles.cartes}>
+              {REALISATIONS.map((r) => (
+                <li key={r.nom} className={styles.carte}>
+                  <p className={styles.carteTitre}>
+                    <a href={r.url} target="_blank" rel="noopener">{r.nom}</a>
+                  </p>
+                  <p className={styles.para}>{r.texte}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
         {/* 4. Zone */}
         <section className={`${styles.bloc} ${styles.blocPale}`} aria-labelledby="zone">
           <div className={`${styles.inner} ${styles.etroit}`}>
@@ -309,7 +347,7 @@ export default function Page() {
                   seul, entre Rennes et Laval : vous avez un seul interlocuteur, du premier échange à la mise en ligne.
                 </p>
                 <p className={styles.para}>
-                  J’ai conçu mes propres sites de cette façon, dont celui-ci, audiaa.fr et rekonversion.fr. Mon métier
+                  J’ai conçu mes propres sites de cette façon, dont celui-ci, audiaa.fr, rekonversion.fr et sommetduvelo.com. Mon métier
                   de départ, c’est le référencement : votre site est pensé pour être trouvé dès le premier jour.
                 </p>
               </div>
