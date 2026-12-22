@@ -28,7 +28,7 @@ Je suis consultant SEO et GEO, avec mon siège à Laval (Mayenne) et une présen
 
 Le GEO (Generative Engine Optimization) consiste à faire citer une entreprise dans les réponses des IA. Mon travail tient en trois étapes : vérifier que les robots des IA (OAI-SearchBot, Claude-SearchBot, PerplexityBot, Googlebot, Bingbot) peuvent lire le site ; rendre les pages citables (réponses directes, sources, auteur identifié) ; mesurer, question par question, la part de voix dans ChatGPT, Perplexity, Gemini, Claude et Google, avec Balise, l'outil de relevé que j'ai construit.
 
-Tarifs publiés : audit SEO et GEO de 800 à 2 500 € selon la taille du site, accompagnement mensuel de 500 à 2 000 €, formation de 2 heures à 300 €. Rencontres sans frais à Laval, en Mayenne et autour de Rennes ; déplacements dans tout le Grand Ouest ; travail à distance partout en France.
+Tarifs publiés (alignés sur le site le 22/12/2026 dans jesuisnumerique et jeveuxunfreelance) : premier échange de 30 minutes offert, relevé de visibilité IA 49 €, audit SEO et GEO 790 €, accompagnement mensuel dès 390 €, formation SEO et GEO 490 €. Rencontres sans frais à Laval, en Mayenne et autour de Rennes ; déplacements dans tout le Grand Ouest ; travail à distance partout en France.
 
 Ressources gratuites : checklist GEO, modèle de relevé, plan GEO en 30 jours, positions officielles des éditeurs d'IA, sur https://aurelienpage.fr/ressources
 
@@ -38,7 +38,8 @@ Ressources gratuites : checklist GEO, modèle de relevé, plan GEO en 30 jours, 
 |---|---|---|
 | Google Business Profile | Carte et réponses locales ; fiche à Rennes (adresse masquée, domicile), zone desservie Ille-et-Vilaine + Mayenne | Créée le 06/11/2026, vidéo de validation à tourner |
 | jesuisnumerique.fr | Annuaire ; sa page « consultants SEO à Rennes » est 13e sur la requête ; lien suivi vers /consultant-seo-rennes contre un lien retour sur /a-propos | Fait le 06/11/2026 (profil 35090) |
-| jeveuxunfreelance.fr | Annuaire de freelances, même éditeur ; profil sans échange de liens, donc sans lien vers le site | Fait le 06/11/2026, listé à Rennes |
+| jeveuxunfreelance.fr | Annuaire de freelances, même éditeur ; profil sans échange de liens, donc sans lien vers le site | Fait le 06/11/2026, listé à Rennes ; tarifs et zone (Rennes et Laval) mis à jour le 22/12/2026 |
+| coodoeil.fr | Annuaire gratuit commun à 4 consultants SEO de Laval sur 10 (SEObserver) | Soumis et validé le 22/12/2026 (aurelienpage.fr et audiaa.fr), examen sous 30 jours |
 | meilleurs-consultants-geo.fr | Classement GEO par ville, cité dans les résultats « consultant GEO Rennes/Nantes » ; lien « Soumettre un profil » | À soumettre |
 | Malt | Profils souvent cités par les IA pour « freelance GEO » ; 17e sur « consultant seo rennes » ; titre « Consultant SEO et GEO · Rennes et Laval » | À créer ou mettre à jour |
 | LinkedIn | Titre et section Infos alignés sur la description longue ; localisation Laval | À aligner |
