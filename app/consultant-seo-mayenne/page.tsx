@@ -81,6 +81,7 @@ const data: OffreData = {
       titre: 'Consultant SEO ou agence pour une entreprise de Mayenne ?',
       paragraphes: [
         "Pour un commerce ou un artisan, une agence SEO est souvent trop grande : elle produit du volume dont vous n'avez pas besoin. Une agence web vous sert si votre site est à refaire. Un consultant vous dit ce qui manque sur votre fiche Google et sur vos pages, et vous aide à le corriger. Je travaille seul, et je vous dis pendant le diagnostic si mon offre vous convient. Les critères pour trancher : [Consultant SEO ou agence : comment choisir ?](/pourquoi-consultant-seo)",
+        "En Mayenne, les agences web et de communication créent des sites vitrines, mènent des refontes, gèrent les réseaux sociaux et parfois des campagnes SEA. Je travaille sur le référencement : audit, fiche Google, pages locales, contenus, Google Ads et visibilité dans les IA, pour les artisans, commerçants et PME mayennais, de Mayenne à Ernée et Évron. Votre site actuel peut rester tel quel, sur WordPress ou ailleurs. Si vous partez de zéro, mon [site clé en main](/site-cle-en-main) sert de base.",
       ],
     },
     { type: 'bandeau', texte: 'Que montre Google quand on cherche votre métier à Mayenne ? On le regarde ensemble en 30 minutes.' },

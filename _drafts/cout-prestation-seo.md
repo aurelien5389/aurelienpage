@@ -38,7 +38,7 @@ Je travaille seul, sans locaux ni commercial : ce sont des prix bas, assumés, s
 
 Voici les tarifs publiés par des consultants et des agences, tels qu'ils les affichent. La plupart facturent la TVA : leurs prix s'entendent hors taxes. Une entreprise qui ne récupère pas la TVA paie 20 % de plus que le prix affiché.
 
-- **Journée de consultant SEO** : 498 € en moyenne pour 8 à 15 ans d'expérience, de 281 € (0 à 2 ans) à 581 € (15 ans et plus), selon le [baromètre des tarifs 2026 de Malt](https://www.malt.fr/t/barometre-tarifs/marketing/consultant-seo), consulté le 9 décembre 2026. Je ne vends pas la journée de conseil ; ma formation coûte 490 € la journée, pour le groupe.
+- **Journée de consultant SEO** : 498 € en moyenne pour 8 à 15 ans d'expérience, de 281 € (0 à 2 ans, profil junior) à 581 € (15 ans et plus, profil senior), selon le [baromètre des tarifs 2026 de Malt](https://www.malt.fr/t/barometre-tarifs/marketing/consultant-seo), consulté le 9 décembre 2026. Je ne vends pas la journée de conseil ; ma formation coûte 490 € la journée, pour le groupe.
 - **Audit SEO, agences** : de 600 € à 6 000 € hors taxes chez [SeoMix](https://www.seomix.fr/combien-coute-un-audit-seo/) ; de 800 € à 5 000 € pour une agence, autour de 2 000 € en moyenne en 2026, selon [SEO Monkey](https://www.seo-monkey.fr/tarif-audit-seo/) (pages consultées en décembre 2026). Mon audit : 290 €, audit GEO compris.
 - **Suivi SEO mensuel** : les prix publiés varient selon le volume de travail et la durée d'engagement. Mon suivi : 149 € ou 290 € par mois, sans engagement.
 
@@ -63,7 +63,7 @@ Je travaille au forfait pour le relevé et l'audit, au mois pour le suivi, à la
 
 Le tarif d'un consultant SEO freelance s'exprime souvent en TJM, le taux journalier moyen. Sur Malt, la plateforme de freelances, chaque prestataire affiche le sien. Le TJM seul ne dit pas tout : il faut savoir combien de jours prend la mission et ce qui est livré à la fin.
 
-Une agence SEO répond plutôt par un devis, qui regroupe l'audit, la stratégie, la rédaction de contenu et le netlinking. Comparez toujours ces devis ligne par ligne : nombre de pages optimisées, nombre de contenus rédigés, outils fournis, comme un accès à Google Analytics ou à un tableau de suivi.
+Une agence SEO répond plutôt par un devis, qui regroupe l'audit, la stratégie, la rédaction de contenu et le netlinking. Comparez toujours ces devis ligne par ligne : nombre de pages optimisées, nombre de contenus rédigés, outils fournis, comme un accès à Google Analytics, à la Search Console ou à un tableau de suivi des positions.
 
 Chez moi, pas de devis à attendre ni de TJM de conseil : des forfaits au prix affiché pour le relevé et l'audit, et un tarif mensuel pour l'accompagnement en référencement naturel. Pour une PME, c'est le moyen le plus simple de savoir à l'avance ce que coûtera la stratégie SEO.
 

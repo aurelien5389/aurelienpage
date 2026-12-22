@@ -81,6 +81,24 @@ const data: OffreData = {
     },
     {
       type: 'section',
+      id: 'competences',
+      titre: 'Mes compétences de consultant SEO freelance',
+      chapeau: "Le référencement naturel couvre plusieurs métiers. Voici ceux que j'exerce moi-même, pour les clients de mes missions.",
+      liste: [
+        "**SEO technique** : exploration, indexation, vitesse, données structurées, avec la Search Console et Google Analytics.",
+        '**Stratégie de mots-clés et sémantique** : les recherches de vos clients, relevées dans Semrush, Ahrefs ou Ranxplorer, puis rangées par intention.',
+        '**Contenus et maillage interne** : pages de service, articles, liens entre les pages, rédigés ou relus par un ancien journaliste web.',
+        '**SEO local** : fiche Google, pages par ville, avis, pour les entreprises qui cherchent des clients près de chez elles.',
+        '**GEO** : la visibilité dans les réponses de ChatGPT, Perplexity et Gemini, mesurée avec Balise, l\'outil que j\'ai construit.',
+        '**Analyse du netlinking** : les liens qui pointent vers votre site et vers vos concurrents, lus dans la Search Console et dans Ahrefs.',
+        '**Google Ads** : des campagnes payantes, quand il faut des demandes plus vite que le référencement naturel.',
+      ],
+      suite: [
+        "Je travaille sur WordPress, Shopify et les sites sur mesure. Comme consultant indépendant, je facture des prix fermes plutôt qu'un TJM : vous savez ce que coûte la mission avant de commencer.",
+      ],
+    },
+    {
+      type: 'section',
       id: 'questions-a-poser',
       titre: 'Quelles questions poser à un consultant SEO freelance avant de signer ?',
       chapeau: 'Trois questions suffisent à comparer deux freelances, ou un freelance et une agence. Mes réponses sont sur cette page.',
