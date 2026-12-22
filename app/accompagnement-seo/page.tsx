@@ -27,7 +27,7 @@ const data: OffreData = {
   nom: 'Accompagnement SEO mensuel',
   h1: 'Accompagnement SEO mensuel',
   resume:
-    'Mon accompagnement SEO mensuel coûte 149 € par mois pour un site vitrine local (suivi local), 290 € pour un site plus grand ou un marché plus disputé (suivi complet), sans engagement. Ce suivi mensuel SEO suit une stratégie écrite avec vous : je travaille sur votre site, vos contenus et votre fiche Google, je relève ce que les IA disent de vous, puis je vous rends compte. Un seul interlocuteur, avec l'expérience d'un consultant SEO depuis 2020, depuis Rennes et Laval ou à distance.',
+    'Mon accompagnement SEO mensuel coûte 149 € par mois pour un site vitrine local (suivi local), 290 € pour un site plus grand ou un marché plus disputé (suivi complet), sans engagement. Ce suivi mensuel SEO suit une stratégie écrite avec vous : je travaille sur votre site, vos contenus et votre fiche Google, je relève ce que les IA disent de vous, puis je vous rends compte. Un seul interlocuteur, avec l\'expérience d\'un consultant SEO depuis 2020, depuis Rennes et Laval ou à distance.',
   etiquette: 'Référencement · Google et IA',
   secondaire: { href: '/contact?besoin=seo-geo#ecrire', label: 'Écrire en deux lignes' },
   carte: {
