@@ -1,7 +1,7 @@
 ---
 slug: "/ressources/questions-geo-par-secteur"
 title: "Questions à suivre dans les IA, secteur par secteur"
-meta-description: "Exemples de questions que les clients posent à ChatGPT, Perplexity et Google, pour sept secteurs : services B2B, formation, cabinets, e-commerce, artisans, tourisme, santé et bien-être. Fichier CSV inclus."
+meta-description: "Les questions que vos clients posent à ChatGPT, Perplexity et Google, pour sept secteurs : B2B, formation, cabinets, e-commerce, artisans, tourisme, santé."
 ---
 
 # Questions à suivre dans les IA, secteur par secteur

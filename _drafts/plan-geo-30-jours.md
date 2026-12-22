@@ -1,7 +1,7 @@
 ---
 slug: "/ressources/plan-geo-30-jours"
 title: "Plan GEO en 30 jours : démarrer semaine par semaine"
-meta-description: "Un plan de 30 jours pour commencer le GEO sans prestataire : accès des robots et indexation, liste de questions et premier relevé, pages à reprendre, présence externe et mesure."
+meta-description: "Un plan de 30 jours pour commencer le GEO sans prestataire : robots et indexation, questions et premier relevé, pages à reprendre, présence externe."
 ---
 
 # Plan GEO en 30 jours : démarrer semaine par semaine

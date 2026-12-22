@@ -7,7 +7,7 @@ const r: Reponse = {
   theme: 'Comprendre le GEO',
   titre: 'Quelle différence entre SEO et GEO ?',
   metaDescription:
-    "SEO : apparaître dans les résultats et obtenir des clics. GEO : être cité dans les réponses des IA. Mêmes fondations, objectifs et mesures différents. Comparatif.",
+    "SEO : apparaître dans les résultats et obtenir des clics. GEO : être cité dans les réponses des IA. Mêmes fondations, objectifs et mesures différents.",
   reponse:
     "Le **SEO** vise à faire apparaître vos pages dans les résultats des moteurs de recherche et à obtenir des clics. Le **GEO** vise à faire citer votre site dans les réponses rédigées par les IA. Les deux reposent sur les mêmes fondations : des pages explorables, indexées et utiles. Ils diffèrent surtout par l'objectif et par la mesure.",
   sections: [

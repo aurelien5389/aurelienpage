@@ -1,7 +1,7 @@
 ---
 slug: "/blog/entreprise-locale-recommandee-par-ia"
 title: "AI Overviews et Google Maps : être cité en local"
-meta-description: "Fiche Google Business Profile, pages par ville, avis, annuaires et presse locale : ce qui fait qu'une entreprise est recommandée par ChatGPT, Perplexity et les AI Overviews dans sa ville."
+meta-description: "Fiche Google, pages par ville, avis, annuaires, presse locale : ce qui fait qu'une entreprise est recommandée par ChatGPT et Perplexity dans sa ville."
 ---
 
 # Comment être cité dans les AI Overviews de Google pour une recherche locale ?

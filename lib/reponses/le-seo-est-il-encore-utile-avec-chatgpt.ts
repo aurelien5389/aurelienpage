@@ -7,7 +7,7 @@ const r: Reponse = {
   theme: 'Comprendre le GEO',
   titre: 'Le SEO est-il encore utile avec ChatGPT ?',
   metaDescription:
-    "Oui : ChatGPT, Perplexity et les AI Overviews s'appuient sur des pages trouvées par une recherche web. Ce que disent Google et OpenAI, ce qui change pour votre site.",
+    "Oui : ChatGPT, Perplexity et les AI Overviews s'appuient sur des pages trouvées par une recherche web. Ce que disent Google et OpenAI, ce qui change.",
   reponse:
     "Oui. ChatGPT, Perplexity et les AI Overviews de Google s'appuient sur des pages trouvées par une recherche web. Google l'écrit : les bonnes pratiques SEO restent valables pour ses fonctionnalités d'IA. Un site mal indexé ou peu clair a donc peu de chances d'être cité. Le **SEO reste la base**, et le **GEO** s'y ajoute.",
   sections: [

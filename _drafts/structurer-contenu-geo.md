@@ -1,7 +1,7 @@
 ---
 slug: "/blog/structurer-contenu-geo"
 title: "Comment rédiger un contenu que les IA reprennent ?"
-meta-description: "Passages autonomes, réponse en tête, intertitres en questions, sources primaires, auteur identifié : la méthode pour écrire des pages que ChatGPT, Perplexity et Google citent."
+meta-description: "Passages autonomes, réponse en tête, intertitres en questions, sources, auteur identifié : écrire des pages que ChatGPT, Perplexity et Google citent."
 ---
 
 # Comment rédiger un contenu que les IA reprennent ?

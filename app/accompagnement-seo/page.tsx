@@ -12,7 +12,7 @@ const PATH = '/accompagnement-seo'
 const URL = `https://aurelienpage.fr${PATH}`
 const TITLE = 'Accompagnement SEO mensuel : suivi SEO dès 149 € par mois'
 const DESCRIPTION =
-  'Suivi mensuel SEO et GEO, sans engagement : positions, fiche Google, pages, citations dans les IA et compte rendu chaque mois. Dès 149 €, Laval, Rennes ou à distance.'
+  'Suivi mensuel SEO et GEO sans engagement : positions, fiche Google, pages, citations dans les IA, compte rendu. Dès 149 €, Laval, Rennes ou à distance.'
 
 export const metadata: Metadata = {
   title: seoTitle(TITLE),

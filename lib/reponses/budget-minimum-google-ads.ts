@@ -7,7 +7,7 @@ const r: Reponse = {
   theme: 'Google Ads',
   titre: 'Quel budget minimum pour une campagne Google Ads ?',
   metaDescription:
-    "Google n'impose pas de budget minimum. Comment fonctionne le budget quotidien moyen, combien une campagne peut dépenser en un jour, et comment fixer un budget utile.",
+    "Google n'impose pas de budget minimum. Le budget quotidien moyen, ce qu'une campagne peut dépenser en un jour, et comment fixer un budget utile.",
   reponse:
     "Google n'impose **pas de montant minimum** : vous fixez un **budget quotidien moyen** par campagne. Une campagne peut dépenser jusqu'à deux fois ce budget un jour donné, dans la limite de 30,4 fois sur le mois. Le vrai minimum est celui qui permet d'obtenir assez de clics pour apprendre ce qui convertit.",
   sections: [

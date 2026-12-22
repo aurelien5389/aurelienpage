@@ -1,7 +1,7 @@
 ---
 slug: "/blog/ia-search-moteurs-reponses"
 title: "Comment adapter sa stratégie SEO à la recherche par IA ?"
-meta-description: "Ce qui change avec ChatGPT, Perplexity et les AI Overviews, ce qui ne change pas, et comment adapter audit technique, contenus et reporting. D'après les sources officielles."
+meta-description: "Ce qui change avec ChatGPT, Perplexity et les AI Overviews, ce qui ne change pas, et comment adapter audit, contenus et reporting. Sources officielles."
 ---
 
 # Comment adapter sa stratégie SEO à la recherche par IA ?

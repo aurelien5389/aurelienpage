@@ -1,7 +1,7 @@
 ---
 slug: "/ressources/checklist-geo"
 title: "Checklist GEO : 25 points pour être cité par les IA"
-meta-description: "25 points de contrôle pour être cité par ChatGPT, Perplexity, Claude, Gemini et les AI Overviews : accès des robots, indexation, contenu, crédibilité, présence externe, mesure."
+meta-description: "25 points de contrôle pour être cité par ChatGPT, Perplexity, Claude et Gemini : robots, indexation, contenu, crédibilité, présence externe, mesure."
 ---
 
 # Checklist GEO : 25 points pour être cité par les IA

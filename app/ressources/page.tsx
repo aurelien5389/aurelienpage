@@ -14,7 +14,7 @@ import styles from './page.module.css'
 const PATH = '/ressources'
 const TITLE = 'Outils et ressources GEO gratuits : checklist, plan, modèles · Aurélien PAGE'
 const DESCRIPTION =
-  "Les outils GEO gratuits pour savoir si les IA vous citent : rapport IA de la Search Console, modèle de relevé, checklist en 25 points, plan en 30 jours. Gratuit et sourcé."
+  "Outils GEO gratuits pour savoir si les IA vous citent : rapport de la Search Console, modèle de relevé, checklist en 25 points, plan en 30 jours."
 
 export const metadata: Metadata = {
   title: seoTitle(TITLE),

@@ -1,7 +1,7 @@
 ---
 slug: "/ressources/positions-officielles-ia"
 title: "GEO : positions officielles de Google, OpenAI et Anthropic"
-meta-description: "Les positions officielles des éditeurs d'IA sur les sites web : robots, conditions pour être cité, contenus rédigés avec l'IA, llms.txt, mesure. Chaque point avec sa source."
+meta-description: "Ce que disent les éditeurs d'IA sur les sites web : robots, conditions pour être cité, contenus écrits avec l'IA, llms.txt, mesure. Chaque point sourcé."
 ---
 
 # GEO : ce que disent officiellement Google, OpenAI, Anthropic, Perplexity et Microsoft

@@ -1,7 +1,7 @@
 ---
 slug: "/blog/audit-netlinking"
 title: "Audit netlinking : analyser ses liens entrants"
-meta-description: "Comment faire un audit netlinking avec la Search Console : lister les sites qui vous lient, lire les ancres, récupérer les liens perdus, repérer les liens à risque selon les règles de Google."
+meta-description: "Audit netlinking avec la Search Console : lister les sites qui vous lient, lire les ancres, récupérer les liens perdus, repérer les liens à risque."
 intention: "audit netlinking (246 impr., pos. 68,9 sur /blog/audit-seo). Dossier Netlinking, mère /netlinking-relations-presse. /blog/audit-seo garde l'audit complet ; cette page détaille la procédure sur les liens entrants seulement."
 ---
 

@@ -12,7 +12,7 @@ const PATH = '/consultant-google-ads'
 const URL = `https://aurelienpage.fr${PATH}`
 const TITLE = 'Consultant Google Ads à Rennes et Laval (Mayenne)'
 const DESCRIPTION =
-  'Google Ads : mise en place offerte avec 3 mois de suivi, sinon 149 €. Suivi dès 149 € par mois, budget publicitaire payé à Google. PME de Rennes et de la Mayenne.'
+  'Google Ads : mise en place offerte avec 3 mois de suivi, sinon 149 €. Suivi dès 149 € par mois, budget payé à Google. PME de Rennes et de la Mayenne.'
 
 export const metadata: Metadata = {
   title: seoTitle(TITLE),

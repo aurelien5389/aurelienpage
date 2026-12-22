@@ -14,7 +14,7 @@ const r: Reponse = {
   theme: 'Comprendre le GEO',
   titre: "Qu'est-ce que le netlinking ?",
   metaDescription:
-    "Le netlinking consiste à obtenir des liens d'autres sites vers le vôtre. Liens naturels, relations presse, articles sponsorisés : les méthodes et la règle de Google.",
+    "Le netlinking, c'est obtenir des liens d'autres sites vers le vôtre. Liens naturels, relations presse, articles sponsorisés : méthodes et règle de Google.",
   reponse:
     "Le **netlinking** consiste à obtenir des **liens d'autres sites vers le vôtre**, aussi appelés backlinks. Ces liens peuvent être naturels, venir de relations presse ou d'articles sponsorisés. Google accepte les liens payés s'ils sont signalés par **rel=\"sponsored\"** ou **rel=\"nofollow\"**. Les mentions de votre marque comptent aussi pour les IA.",
   sections: [

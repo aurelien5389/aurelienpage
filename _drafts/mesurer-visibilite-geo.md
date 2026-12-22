@@ -1,7 +1,7 @@
 ---
 slug: "/blog/mesurer-visibilite-geo"
 title: "Savoir si votre site est cité par les IA : la méthode"
-meta-description: "Aucun outil officiel ne montre les citations dans ChatGPT, Perplexity ou les AI Overviews. La méthode pas à pas : questions à poser, IA à interroger, relevé, limites."
+meta-description: "Aucun outil officiel ne montre les citations dans ChatGPT ou Perplexity. La méthode pas à pas : questions, IA à interroger, relevé et limites."
 ---
 
 # Comment savoir si mon site est cité par les IA ?

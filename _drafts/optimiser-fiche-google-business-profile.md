@@ -1,7 +1,7 @@
 ---
 slug: "/blog/optimiser-fiche-google-business-profile"
 title: "Optimiser sa fiche Google Business Profile : la méthode"
-meta-description: "Nom, catégorie, adresse ou zone, horaires, description, avis, posts : comment remplir chaque champ de votre fiche Google Business Profile selon les règles de Google, et les erreurs qui font suspendre une fiche."
+meta-description: "Nom, catégorie, zone, horaires, avis, posts : remplir chaque champ de votre fiche Google Business Profile selon les règles de Google, sans suspension."
 intention: "comment optimiser sa fiche google my business, comment améliorer sa fiche google (sugg.). Dossier local, mère /consultant-seo-rennes, pilier /consultant-seo-laval. Angle : la fiche champ par champ, d'après les règles de Google. Le lien entre la fiche, le site, les annuaires et les IA reste sur /blog/entreprise-locale-recommandee-par-ia."
 ---
 

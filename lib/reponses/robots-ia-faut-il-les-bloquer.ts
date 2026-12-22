@@ -24,7 +24,7 @@ const r: Reponse = {
   theme: 'Robots et technique',
   titre: "Quels robots d'IA explorent mon site et faut-il les bloquer ?",
   metaDescription:
-    "OAI-SearchBot, GPTBot, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended : rôle de chaque robot d'IA, et lesquels bloquer sans disparaître des réponses.",
+    "OAI-SearchBot, GPTBot, ClaudeBot, PerplexityBot, Google-Extended : le rôle de chaque robot d'IA, et lesquels bloquer sans disparaître des réponses.",
   reponse:
     "Les principaux robots d'IA sont **OAI-SearchBot, ChatGPT-User et GPTBot** (OpenAI), **Claude-SearchBot, Claude-User et ClaudeBot** (Anthropic), **PerplexityBot et Perplexity-User** (Perplexity). Google et Bing passent par leurs robots habituels. Pour être cité, laissez passer les robots de recherche. Bloquer les robots d'entraînement est un choix séparé.",
   sections: [

@@ -7,7 +7,7 @@ const r: Reponse = {
   theme: 'Moteurs et IA',
   titre: 'Comment être cité par ChatGPT, Perplexity et Claude ?',
   metaDescription:
-    "Pour être cité par ChatGPT et Perplexity : laisser passer OAI-SearchBot et PerplexityBot, être indexé par Bing et Google, répondre directement, citer ses sources, mesurer. Méthode sourcée.",
+    "Être cité par ChatGPT et Perplexity : laisser passer leurs robots, être indexé par Bing et Google, répondre directement, citer ses sources. Méthode sourcée.",
   reponse:
     "Pour être cité par ChatGPT et Perplexity, laissez d'abord passer leurs robots de recherche, **OAI-SearchBot** et **PerplexityBot**, et faites indexer vos pages par **Bing** comme par Google. Publiez ensuite des pages qui **répondent directement** à la question posée, avec des sources citées et un auteur identifié. Enfin, soyez présent sur les sites que ces IA consultent, et mesurez vos citations.",
   sections: [

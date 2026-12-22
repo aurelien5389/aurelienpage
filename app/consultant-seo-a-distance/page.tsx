@@ -80,7 +80,7 @@ const data: OffreData = {
           ],
           [
             'À distance',
-            'Paris, Lyon, Lille, Toulouse, Bordeaux, Strasbourg, Marseille, Nice, Montpellier, Caen, et partout en France',
+            'Paris, Lyon, Lille, Toulouse, [Bordeaux](/consultant-seo-bordeaux), Strasbourg, Marseille, Nice, Montpellier, Caen, et partout en France',
             'Visio, documents partagés, accès à vos outils ; déplacement ponctuel possible, frais en plus, au réel',
           ],
         ],

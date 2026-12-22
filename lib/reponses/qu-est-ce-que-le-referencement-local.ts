@@ -17,7 +17,7 @@ const r: Reponse = {
   theme: 'Référencement local',
   titre: 'Référencement local : définition et critères de Google',
   metaDescription:
-    "Le référencement local fait apparaître une entreprise quand on cherche son métier près de chez soi. Définition, les 3 critères de Google (pertinence, distance, proéminence) et par où commencer.",
+    "Le référencement local fait apparaître une entreprise quand on cherche son métier près de chez soi. Définition, les 3 critères de Google, par où commencer.",
   reponse:
     "Le **référencement local** est le travail qui fait apparaître une entreprise quand un client cherche son métier près de chez lui, dans Google Maps, dans le bloc de fiches de Google et dans les résultats classiques. Google classe ces résultats selon **trois critères** : la pertinence de la fiche, la distance avec la personne qui cherche et la proéminence de l'établissement.",
   sections: [

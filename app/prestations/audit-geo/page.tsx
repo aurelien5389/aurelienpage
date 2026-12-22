@@ -12,7 +12,7 @@ const URL = `https://aurelienpage.fr${PATH}`
 // Title et meta sans prix (prix susceptibles d'évoluer).
 const TITLE = 'Audit GEO : votre entreprise est-elle citée par les IA ?'
 const DESCRIPTION =
-  'ChatGPT, Perplexity et Gemini citent-ils votre entreprise ? Relevé de visibilité ou audit complet : 10 questions aux IA, recherches locales, concurrents, actions classées.'
+  'ChatGPT, Perplexity et Gemini citent-ils votre entreprise ? Audit GEO : 10 questions aux IA, recherches locales, concurrents et actions classées.'
 
 export const metadata: Metadata = {
   title: seoTitle(TITLE),
@@ -28,7 +28,7 @@ const data: OffreData = {
   etiquette: 'Référencement · Google et IA',
   h1: 'Audit GEO : votre entreprise est-elle citée par les IA ?',
   resume:
-    "Le relevé de visibilité coûte 49 €. Je pose 10 questions de vos clients à 3 IA, je vérifie vos positions sur 20 recherches locales et votre fiche Google, puis je vous compare à 3 concurrents. Vous recevez un PDF, 5 actions classées et un appel de 30 minutes. L'audit GEO complet est compris dans l'audit SEO et GEO à 290 €.",
+    "Mon audit GEO commence par un relevé de visibilité à 49 €. Je pose 10 questions de vos clients à 3 IA, je vérifie vos positions sur 20 recherches locales et votre fiche Google, puis je vous compare à 3 concurrents. Vous recevez un PDF, 5 actions classées et un appel de 30 minutes. L'audit GEO complet est compris dans l'audit SEO et GEO à 290 €.",
   // La page vend l'audit : le formulaire s'ouvre sur « seo-geo » (le relevé garde son propre lien plus bas)
   secondaire: { href: '/contact?besoin=seo-geo#ecrire', label: 'Écrire en deux lignes' },
   carte: {

@@ -16,7 +16,7 @@ const URL = `https://aurelienpage.fr${PATH}`
 // Title et meta sans prix (prix susceptibles d'évoluer).
 const TITLE = 'Formation SEO et GEO à Rennes et Laval, dans vos locaux'
 const DESCRIPTION =
-  "Formation SEO et GEO d'une journée dans vos locaux, sur votre propre site, pour un groupe jusqu'à 6 personnes. Trois ateliers au choix, à Rennes, Laval ou plus loin."
+  "Formation SEO et GEO d'une journée dans vos locaux, sur votre propre site, jusqu'à 6 personnes. Trois ateliers au choix, à Rennes, Laval ou plus loin."
 
 const L6316 = 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048600506'
 const L6323 = 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054337187'
@@ -105,7 +105,7 @@ const data: OffreData = {
   etiquette: 'Formation · dans vos locaux, sur votre site',
   h1: 'Formation SEO et GEO à Rennes et Laval : quelle formation pour une équipe en entreprise ?',
   resume:
-    "Ma formation SEO et GEO coûte 490 € la journée, pour un groupe jusqu'à 6 personnes. Je viens dans vos locaux et nous travaillons sur votre propre site : comment Google le trouve, comment les IA choisissent leurs sources, quoi corriger d'abord. Vous repartez avec une liste d'actions classées. La formation se paie sur le budget de l'entreprise.",
+    "Ma formation SEO et GEO à Rennes et Laval coûte 490 € la journée, pour un groupe jusqu'à 6 personnes. Je viens dans vos locaux et nous travaillons sur votre propre site : comment Google le trouve, comment les IA choisissent leurs sources, quoi corriger d'abord. Vous repartez avec une liste d'actions classées. La formation se paie sur le budget de l'entreprise.",
   secondaire: { href: '/contact?besoin=formation#ecrire', label: 'Écrire en deux lignes' },
   carte: {
     titre: 'Formation SEO et GEO',

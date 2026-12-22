@@ -7,7 +7,7 @@ const r: Reponse = {
   theme: 'Robots et technique',
   titre: 'Les données structurées aident-elles à être cité par les IA ?',
   metaDescription:
-    "Google dit qu'aucun balisage Schema.org n'est requis pour ses fonctionnalités IA, mais qu'il s'en sert pour comprendre les pages. Ce qu'il faut en attendre, et ce qu'il ne faut pas.",
+    "Aucun balisage Schema.org n'est requis pour les fonctions IA de Google, qui s'en sert pour comprendre les pages. Ce qu'il faut en attendre, ou pas.",
   reponse:
     "Elles aident à être **compris**, pas à être **choisi**. Google indique qu'aucune donnée structurée particulière n'est nécessaire pour apparaître dans ses fonctionnalités IA, mais qu'il utilise les données structurées pour comprendre le contenu des pages. Elles clarifient qui vous êtes et ce que vous proposez ; elles ne remplacent pas une page qui répond bien.",
   sections: [
