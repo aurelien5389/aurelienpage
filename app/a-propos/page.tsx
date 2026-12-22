@@ -222,11 +222,7 @@ export default function AProposPage() {
               <a href="https://www.jesuisnumerique.fr" className={styles.apLien} target="_blank" rel="noopener">
                 jesuisnumerique.fr
               </a>
-              , à la rubrique des consultants SEO de Rennes, et sur{' '}
-              <a href="https://www.pickanagency.com/agencies/aurelien-page-consultant-seo-et-google-ads?ref=pa-863c45c9f67c9ec72fadd2a69b9d3441" className={styles.apLien} target="_blank" rel="noopener">
-                Pick an Agency
-              </a>
-              , pour le SEO et Google Ads.
+              , à la rubrique des consultants SEO de Rennes.
             </p>
           </section>
 

@@ -191,7 +191,7 @@ const data: OffreData = {
       paragraphes: [
         "J'ai géré des campagnes Google Ads, avec un budget réel chaque mois, dans un poste salarié de chargé de web marketing. Je suis formé au media buying (Ades Bootcamp). Je travaille aussi le référencement depuis 2020 : je sais quelles recherches valent un clic payé et lesquelles se gagnent en naturel.",
         // À fournir : premier cas client en publicité, avec accord écrit de publication.
-        '[Mon parcours](/a-propos)',
+        '[Mon parcours](/a-propos) · Profil vérifié sur [Pick an Agency](https://www.pickanagency.com/agencies/aurelien-page-consultant-seo-et-google-ads?ref=pa-863c45c9f67c9ec72fadd2a69b9d3441)',
       ],
     },
     {
