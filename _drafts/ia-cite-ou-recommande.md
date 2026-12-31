@@ -30,7 +30,7 @@ Parce que la source et la recommandation ne viennent pas du même endroit. L'IA 
 
 Deux chercheurs de l'université de Toronto ont étudié 158 099 réponses de ChatGPT, Gemini et Perplexity sur des questions commerciales. ChatGPT n'y cite que des pages remontées par sa propre recherche. Il ajoute pourtant à ses recherches les marques qu'il connaît. Et 46 % des marques qu'il nomme ne s'appuient sur aucune page citée ([Chen et Koudas, université de Toronto](https://arxiv.org/abs/2610.15033)).
 
-Cette étude porte sur deux marchés américains : l'accès à Internet par la fibre et un logiciel B2B de niche. Elle ne dit pas ce qui se passe à Laval ou à Rennes. Elle montre un mécanisme : être connu de l'IA compte autant qu'avoir une bonne page.
+Cette étude porte sur deux marchés américains : l'accès à Internet par la fibre et un logiciel B2B de niche. Elle ne dit pas ce qui se passe à [Laval](/consultant-seo-laval) ou à [Rennes](/consultant-seo-rennes). Elle montre un mécanisme : être connu de l'IA compte autant qu'avoir une bonne page.
 
 Concrètement, votre site peut nourrir l'explication pendant que l'IA puise ses recommandations dans ce que d'autres sites disent de vos concurrents. Ce sont les avis, les comparatifs, la presse locale et les annuaires de votre métier.
 

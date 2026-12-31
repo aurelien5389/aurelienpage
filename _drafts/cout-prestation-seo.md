@@ -72,7 +72,7 @@ Chez moi, pas de devis à attendre ni de TJM de conseil : des forfaits au prix a
 - **La taille du site**, premier facteur sur le marché : plus de pages à explorer et à reprendre. Chez moi, l'audit reste à 290 €.
 - **Le volume de travail mensuel** : pages produites, heures de technique, recherches suivies. Il fixe le niveau de mon suivi, 149 € ou 290 € par mois.
 - **Le volet GEO**, souvent vendu à part. Il est compris dans mon relevé et dans mon audit.
-- **Le lieu** : je me déplace sans frais en Ille-et-Vilaine et en Mayenne ; plus loin, frais au réel annoncés avant.
+- **Le lieu** : je me déplace sans frais en Ille-et-Vilaine et en Mayenne, comme [consultant SEO à Rennes](/consultant-seo-rennes) et [à Laval](/consultant-seo-laval) ; plus loin, frais au réel annoncés avant.
 - **Le financement** : une formation n'est finançable que par un organisme qui a la certification Qualiopi. Mes prestations se paient sur le budget de l'entreprise.
 
 <!-- qui-repond -->

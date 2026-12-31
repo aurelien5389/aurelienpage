@@ -31,7 +31,7 @@ const data: OffreData = {
   accroche: '« Je veux des demandes dès le mois prochain, sans attendre le référencement. »',
   h1: 'Consultant Google Ads pour les PME de Rennes et de Laval (Mayenne)',
   resume:
-    'Je mets en place votre compte Google Ads, gratuitement si vous prenez au moins 3 mois de suivi, sinon pour 149 €. Je le suis ensuite pour 149 € par mois, jusqu\'à 1 500 € de budget publicitaire mensuel. Le budget publicitaire n\'est pas compris : vous le payez directement à Google, sur votre propre compte. Sans durée minimale, préavis d\'un mois.',
+    "Consultant Google Ads freelance à Rennes et à Laval, je crée et je gère les campagnes des PME d'Ille-et-Vilaine et de Mayenne. La mise en place est offerte avec au moins 3 mois de suivi, sinon elle coûte 149 €. Le suivi coûte 149 € par mois, jusqu'à 1 500 € de budget publicitaire mensuel. Ce budget est à part : vous le payez directement à Google, sur votre propre compte. Sans durée minimale, préavis d'un mois.",
   sousBouton: 'Vous avez déjà un compte ? Nous l\'ouvrons ensemble pendant les 30 minutes.',
   secondaire: { href: '/contact?besoin=google-ads#ecrire', label: 'Écrire en deux lignes' },
   carte: {

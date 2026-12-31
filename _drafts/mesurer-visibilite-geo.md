@@ -27,7 +27,7 @@ Pour chaque question, notez la **page de votre site qui devrait être citée**. 
 
 ### Formuler comme un client, ville comprise
 
-Écrivez une phrase complète, comme votre client la taperait : « Quel consultant SEO choisir à Laval ? » plutôt que « consultant SEO Laval ». Si vous travaillez sur une zone, mettez la ville dans la question. Puis **gelez la liste** : changer les questions d'un mois sur l'autre rend toute comparaison impossible. Ajoutez-en, mais gardez le socle.
+Écrivez une phrase complète, comme votre client la taperait : « Quel consultant SEO choisir à Laval ? » plutôt que « consultant SEO Laval ». Je suis une question très proche pour ma propre page [consultant SEO à Laval](/consultant-seo-laval). Si vous travaillez sur une zone, mettez la ville dans la question. Puis **gelez la liste** : changer les questions d'un mois sur l'autre rend toute comparaison impossible. Ajoutez-en, mais gardez le socle.
 
 ## Quelles IA interroger, et comment ?
 

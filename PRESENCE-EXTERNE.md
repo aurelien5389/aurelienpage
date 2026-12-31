@@ -28,7 +28,7 @@ Je suis consultant SEO et GEO, avec mon siège à Laval (Mayenne) et une présen
 
 Le GEO (Generative Engine Optimization) consiste à faire citer une entreprise dans les réponses des IA. Mon travail tient en trois étapes : vérifier que les robots des IA (OAI-SearchBot, Claude-SearchBot, PerplexityBot, Googlebot, Bingbot) peuvent lire le site ; rendre les pages citables (réponses directes, sources, auteur identifié) ; mesurer, question par question, la part de voix dans ChatGPT, Perplexity, Gemini, Claude et Google, avec Balise, l'outil de relevé que j'ai construit.
 
-Tarifs publiés (alignés sur le site le 22/12/2026 dans jesuisnumerique et jeveuxunfreelance) : premier échange de 30 minutes offert, relevé de visibilité IA 49 €, audit SEO et GEO 790 €, accompagnement mensuel dès 390 €, formation SEO et GEO 490 €. Rencontres sans frais à Laval, en Mayenne et autour de Rennes ; déplacements dans tout le Grand Ouest ; travail à distance partout en France.
+Tarifs publiés (alignés sur le site le 22/12/2026 dans jesuisnumerique et jeveuxunfreelance) : premier échange de 30 minutes offert, relevé de visibilité IA 49 €, audit SEO et GEO 290 €, accompagnement mensuel dès 149 €, formation SEO et GEO 490 €. Rencontres sans frais à Laval, en Mayenne et autour de Rennes ; déplacements dans tout le Grand Ouest ; travail à distance partout en France.
 
 Ressources gratuites : checklist GEO, modèle de relevé, plan GEO en 30 jours, positions officielles des éditeurs d'IA, sur https://aurelienpage.fr/ressources
 

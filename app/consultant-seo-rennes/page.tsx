@@ -30,7 +30,7 @@ const data: OffreData = {
   etiquette: 'Référencement · Google et IA',
   h1: 'Consultant SEO freelance à Rennes',
   resume:
-    "Vous cherchez un consultant SEO à Rennes pour gagner des clients avec votre site ? Freelance, je travaille en direct avec vous, sans intermédiaire. Je commence par une analyse de votre site, de votre secteur et de la concurrence. Nous fixons ensemble des objectifs mesurables. Je déroule ensuite la stratégie : audit technique, mots-clés, optimisation des contenus, netlinking. Vous gagnez du trafic qualifié depuis Google et les réponses des IA. Audit SEO et GEO à 290 €, suivi dès 149 € par mois.",
+    "Vous hésitez entre un consultant SEO freelance et une agence à Rennes ? Je suis Aurélien Page, consultant SEO et GEO indépendant. Vous travaillez en direct avec moi, sans intermédiaire : analyse de votre site et de la concurrence, mots-clés, contenus, netlinking. L'objectif : du trafic qualifié depuis Google et les réponses des IA. Audit SEO et GEO à 290 €, suivi dès 149 € par mois, rendez-vous à Rennes sans frais. Premier échange de 30 minutes offert.",
   secondaire: { href: '/contact?besoin=seo-geo#ecrire', label: 'Écrire en deux lignes' },
   presence:
     "Consultant SEO indépendant basé entre Rennes et Laval (siège à Laval, Mayenne), je travaille votre site internet et votre SEO local. Je ne promets pas la première page de Google : je mesure ce qui change. Rendez-vous dans vos locaux à Rennes et en Ille-et-Vilaine, sans frais de déplacement.",

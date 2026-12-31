@@ -10,7 +10,7 @@ const r: Reponse = {
   metaDescription:
     "Mon audit SEO et GEO coûte 290 €. Ce qu'il contient, ce qui fait varier les prix du marché, et quand un relevé à 49 € suffit pour commencer.",
   reponse:
-    "Pour le site d'une PME, mon **audit SEO et GEO coûte 290 €**, restitution comprise. Il vérifie comment Google explore et comprend vos pages, puis ce que les IA répondent sur votre métier. Pour commencer plus petit, le **relevé de visibilité coûte 49 €**, déduit de l'audit commandé dans les 30 jours. TVA non applicable, article 293 B du CGI.",
+    "Pour le site d'une PME, mon **audit SEO et GEO coûte 290 €**. C'est un tarif fixe, restitution comprise, quelle que soit la taille du site. Il vérifie comment Google explore et comprend vos pages, puis ce que les IA répondent sur votre métier. Pour commencer plus petit, le **relevé de visibilité coûte 49 €**, déduit de l'audit commandé dans les 30 jours. TVA non applicable, article 293 B du CGI.",
   sections: [
     {
       h2: "Qu'est-ce qui fait varier le prix d'un audit SEO ?",

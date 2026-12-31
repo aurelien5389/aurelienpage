@@ -5,7 +5,7 @@
  },
  "_drafts/audit-netlinking.md": {
   "created": "2026-12-02",
-  "modified": "2026-12-02"
+  "modified": "2026-12-22"
  },
  "_drafts/audit-seo.md": {
   "created": "2026-07-29",
@@ -17,7 +17,7 @@
  },
  "_drafts/checklist-geo.md": {
   "created": "2026-10-28",
-  "modified": "2026-12-02"
+  "modified": "2026-12-22"
  },
  "_drafts/choisir-plateforme-netlinking.md": {
   "created": "2026-12-02",
@@ -61,15 +61,15 @@
  },
  "_drafts/cout-prestation-seo.md": {
   "created": "2026-07-29",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "_drafts/entreprise-absente-google-chatgpt.md": {
   "created": "2026-12-02",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "_drafts/entreprise-locale-recommandee-par-ia.md": {
   "created": "2026-10-28",
-  "modified": "2026-12-09"
+  "modified": "2026-12-22"
  },
  "_drafts/etudes-geo-fiables.md": {
   "created": "2026-12-16",
@@ -89,15 +89,15 @@
  },
  "_drafts/google-ads-ou-seo.md": {
   "created": "2026-12-02",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "_drafts/ia-cite-ou-recommande.md": {
   "created": "2026-12-16",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "_drafts/ia-search-moteurs-reponses.md": {
   "created": "2026-07-29",
-  "modified": "2026-12-02"
+  "modified": "2026-12-22"
  },
  "_drafts/information-originale.md": {
   "created": "2026-12-16",
@@ -117,7 +117,7 @@
  },
  "_drafts/mentions-marque-citations-ia.md": {
   "created": "2026-12-02",
-  "modified": "2026-12-02"
+  "modified": "2026-12-31"
  },
  "_drafts/mesurer-demandes-devis-formation.md": {
   "created": "2026-12-02",
@@ -125,11 +125,11 @@
  },
  "_drafts/mesurer-visibilite-geo.md": {
   "created": "2026-07-29",
-  "modified": "2026-12-09"
+  "modified": "2026-12-31"
  },
  "_drafts/optimiser-fiche-google-business-profile.md": {
   "created": "2026-12-02",
-  "modified": "2026-12-02"
+  "modified": "2026-12-22"
  },
  "_drafts/organisme-formation-cite-par-ia.md": {
   "created": "2026-12-02",
@@ -137,7 +137,7 @@
  },
  "_drafts/plan-geo-30-jours.md": {
   "created": "2026-10-28",
-  "modified": "2026-12-02"
+  "modified": "2026-12-22"
  },
  "_drafts/plateforme-microtaches-francais-comparatif.md": {
   "created": "2026-12-03",
@@ -145,7 +145,7 @@
  },
  "_drafts/positions-officielles-ia.md": {
   "created": "2026-10-28",
-  "modified": "2026-12-02"
+  "modified": "2026-12-22"
  },
  "_drafts/pourquoi-consultant-seo.md": {
   "created": "2026-07-29",
@@ -157,7 +157,7 @@
  },
  "_drafts/questions-geo-par-secteur.md": {
   "created": "2026-10-28",
-  "modified": "2026-12-02"
+  "modified": "2026-12-22"
  },
  "_drafts/questions-suivre-ia.md": {
   "created": "2026-12-16",
@@ -173,7 +173,7 @@
  },
  "_drafts/structurer-contenu-geo.md": {
   "created": "2026-07-29",
-  "modified": "2026-12-02"
+  "modified": "2026-12-22"
  },
  "_drafts/suivi-conversions-google-ads.md": {
   "created": "2026-12-02",
@@ -185,35 +185,35 @@
  },
  "app/a-propos/page.tsx": {
   "created": "2026-10-04",
-  "modified": "2026-12-09"
+  "modified": "2026-12-22"
  },
  "app/accompagnement-seo/page.tsx": {
   "created": "2026-07-29",
-  "modified": "2026-12-16"
+  "modified": "2026-12-22"
  },
  "app/audit-geo-ia/page.tsx": {
   "created": "2026-12-02",
-  "modified": "2026-12-16"
- },
- "app/blog/page.tsx": {
-  "created": "2026-07-29",
-  "modified": "2026-12-16"
+  "modified": "2026-12-19"
  },
  "app/blog/[slug]/page.tsx": {
   "created": "2026-07-29",
   "modified": "2026-12-03"
  },
- "app/consultant-geo-rennes/page.tsx": {
+ "app/blog/page.tsx": {
   "created": "2026-07-29",
   "modified": "2026-12-16"
  },
+ "app/consultant-geo-rennes/page.tsx": {
+  "created": "2026-07-29",
+  "modified": "2026-12-19"
+ },
  "app/consultant-google-ads/page.tsx": {
   "created": "2026-12-02",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "app/consultant-seo-a-distance/page.tsx": {
   "created": "2026-10-28",
-  "modified": "2026-12-16"
+  "modified": "2026-12-22"
  },
  "app/consultant-seo-bordeaux/page.tsx": {
   "created": "2026-07-29",
@@ -237,19 +237,19 @@
  },
  "app/consultant-seo-freelance/page.tsx": {
   "created": "2026-07-29",
-  "modified": "2026-12-16"
+  "modified": "2026-12-22"
  },
  "app/consultant-seo-laval/page.tsx": {
   "created": "2026-07-29",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "app/consultant-seo-mayenne/page.tsx": {
   "created": "2026-07-29",
-  "modified": "2026-12-16"
+  "modified": "2026-12-22"
  },
  "app/consultant-seo-rennes/page.tsx": {
   "created": "2026-07-29",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "app/consultant-seo-saint-malo/page.tsx": {
   "created": "2026-07-29",
@@ -269,7 +269,7 @@
  },
  "app/formation-seo/page.tsx": {
   "created": "2026-07-29",
-  "modified": "2026-12-16"
+  "modified": "2026-12-22"
  },
  "app/mentions-legales/page.tsx": {
   "created": "2026-04-06",
@@ -297,11 +297,11 @@
  },
  "app/prestations/audit-geo/page.tsx": {
   "created": "2026-10-04",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "app/prestations/consultant-seo-geo/page.tsx": {
   "created": "2026-04-06",
-  "modified": "2026-12-16"
+  "modified": "2026-12-19"
  },
  "app/prestations/page.tsx": {
   "created": "2026-04-03",
@@ -311,21 +311,21 @@
   "created": "2026-07-29",
   "modified": "2026-12-16"
  },
- "app/reponses/page.tsx": {
-  "created": "2026-10-04",
-  "modified": "2026-12-02"
- },
  "app/reponses/[slug]/page.tsx": {
   "created": "2026-10-04",
   "modified": "2026-12-02"
  },
- "app/ressources/page.tsx": {
-  "created": "2026-10-28",
+ "app/reponses/page.tsx": {
+  "created": "2026-10-04",
   "modified": "2026-12-02"
  },
  "app/ressources/[slug]/page.tsx": {
   "created": "2026-10-28",
   "modified": "2026-11-06"
+ },
+ "app/ressources/page.tsx": {
+  "created": "2026-10-28",
+  "modified": "2026-12-22"
  },
  "app/seo-laval/page.tsx": {
   "created": "2026-12-09",
@@ -345,7 +345,7 @@
  },
  "app/site-cle-en-main/page.tsx": {
   "created": "2026-12-10",
-  "modified": "2026-12-10"
+  "modified": "2026-12-21"
  },
  "app/visibilite-organisme-de-formation/page.tsx": {
   "created": "2026-12-03",
@@ -373,7 +373,11 @@
  },
  "components/Contact.tsx": {
   "created": "2026-03-29",
-  "modified": "2026-12-16"
+  "modified": "2026-12-21"
+ },
+ "components/DemandeExpress.tsx": {
+  "created": "2026-12-21",
+  "modified": "2026-12-21"
  },
  "components/DiagnosticCTA.tsx": {
   "created": "2026-04-06",
@@ -381,7 +385,7 @@
  },
  "components/EnBref.tsx": {
   "created": "2026-12-04",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "components/FicheLayout.tsx": {
   "created": "2026-10-04",
@@ -457,7 +461,7 @@
  },
  "lib/reponses/budget-minimum-google-ads.ts": {
   "created": "2026-10-04",
-  "modified": "2026-12-02"
+  "modified": "2026-12-22"
  },
  "lib/reponses/chatgpt-utilise-t-il-bing.ts": {
   "created": "2026-10-04",
@@ -469,7 +473,7 @@
  },
  "lib/reponses/combien-coute-un-audit-seo.ts": {
   "created": "2026-10-28",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "lib/reponses/combien-coute-un-backlink.ts": {
   "created": "2026-12-02",
@@ -501,7 +505,7 @@
  },
  "lib/reponses/comment-etre-cite-par-chatgpt-et-perplexity.ts": {
   "created": "2026-10-28",
-  "modified": "2026-12-02"
+  "modified": "2026-12-22"
  },
  "lib/reponses/comment-etre-cite-par-claude.ts": {
   "created": "2026-10-28",
@@ -521,11 +525,11 @@
  },
  "lib/reponses/difference-seo-geo.ts": {
   "created": "2026-10-04",
-  "modified": "2026-12-02"
+  "modified": "2026-12-22"
  },
  "lib/reponses/donnees-structurees-ia.ts": {
   "created": "2026-10-04",
-  "modified": "2026-12-02"
+  "modified": "2026-12-22"
  },
  "lib/reponses/faut-il-creer-un-fichier-llms-txt.ts": {
   "created": "2026-10-04",
@@ -541,7 +545,7 @@
  },
  "lib/reponses/le-seo-est-il-encore-utile-avec-chatgpt.ts": {
   "created": "2026-12-09",
-  "modified": "2026-12-09"
+  "modified": "2026-12-22"
  },
  "lib/reponses/lien-dofollow-nofollow-sponsored.ts": {
   "created": "2026-12-02",
@@ -557,15 +561,15 @@
  },
  "lib/reponses/qu-est-ce-que-le-netlinking.ts": {
   "created": "2026-12-02",
-  "modified": "2026-12-02"
+  "modified": "2026-12-22"
  },
  "lib/reponses/qu-est-ce-que-le-referencement-local.ts": {
   "created": "2026-12-02",
-  "modified": "2026-12-02"
+  "modified": "2026-12-22"
  },
  "lib/reponses/robots-ia-faut-il-les-bloquer.ts": {
   "created": "2026-10-04",
-  "modified": "2026-12-02"
+  "modified": "2026-12-22"
  },
  "lib/reponses/sources.ts": {
   "created": "2026-10-04",

@@ -28,7 +28,7 @@ const data: OffreData = {
   etiquette: 'Référencement · Google et IA',
   h1: 'Audit GEO : votre entreprise est-elle citée par les IA ?',
   resume:
-    "Mon audit GEO commence par un relevé de visibilité à 49 €. Je pose 10 questions de vos clients à 3 IA, je vérifie vos positions sur 20 recherches locales et votre fiche Google, puis je vous compare à 3 concurrents. Vous recevez un PDF, 5 actions classées et un appel de 30 minutes. L'audit GEO complet est compris dans l'audit SEO et GEO à 290 €.",
+    "Un audit GEO (Generative Engine Optimization) mesure si ChatGPT, Perplexity ou Gemini citent votre entreprise, et qui passe devant vous. Je le réalise moi-même, sans passer par une agence. Il commence par un relevé de visibilité à 49 € : 10 questions de vos clients posées à 3 IA, 20 recherches locales, votre fiche Google et 3 concurrents. Vous recevez un PDF, 5 actions classées et un appel de 30 minutes. L'audit SEO et GEO complet coûte 290 €.",
   // La page vend l'audit : le formulaire s'ouvre sur « seo-geo » (le relevé garde son propre lien plus bas)
   secondaire: { href: '/contact?besoin=seo-geo#ecrire', label: 'Écrire en deux lignes' },
   carte: {

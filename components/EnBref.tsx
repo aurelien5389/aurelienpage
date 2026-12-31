@@ -17,9 +17,9 @@ export interface EnBrefProps {
 
 export default function EnBref({ ville, zone }: EnBrefProps) {
   const lignes: [string, string][] = [
-    ['Audit SEO et GEO', `790${NBSP}€`],
-    ['Suivi mensuel', `dès 390${NBSP}€ par mois`],
-    ['Relevé de visibilité', `190${NBSP}€, livré sous 5${NBSP}jours ouvrés`],
+    ['Audit SEO et GEO', `290${NBSP}€`],
+    ['Suivi mensuel', `dès 149${NBSP}€ par mois`],
+    ['Relevé de visibilité', `49${NBSP}€, livré sous 5${NBSP}jours ouvrés`],
     ['Premier échange', `30${NBSP}minutes, offert`],
     ['Réponse', `sous 48${NBSP}h ouvrées`],
     ['Zone', zone ?? `${ville} et ses environs, déplacement sans frais en Mayenne et en Ille-et-Vilaine`],

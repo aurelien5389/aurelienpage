@@ -66,7 +66,7 @@ Ne confondez pas avec les annuaires sans lecteurs. Google range les liens d'annu
 
 ### Les médias de votre région
 
-En Bretagne et en Mayenne comme ailleurs, pour une entreprise locale, la presse quotidienne régionale, les hebdomadaires, les sites d'information de votre ville et les magazines économiques régionaux valent souvent plus qu'un média national. Ils parlent de votre zone. Ils répondent aux questions qui contiennent le nom de votre ville. Et les IA les citent, comme le montre la place d'Ouest-France dans l'étude d'Ahrefs.
+En Bretagne et en Mayenne comme ailleurs, pour une entreprise locale, la presse quotidienne régionale, les hebdomadaires, les sites d'information de votre ville et les magazines économiques régionaux valent souvent plus qu'un média national. Ils parlent de votre zone. Ils répondent aux questions qui contiennent le nom de votre ville. Et les IA les citent, comme le montre la place d'Ouest-France dans l'étude d'Ahrefs. Pour une entreprise mayennaise, je commence par ces sources locales : voir [consultant SEO et GEO à Laval](/consultant-seo-laval).
 ## Que doit contenir une mention pour être reprise ?
 
 Des phrases qu'une IA peut citer telles quelles. Une mention floue (« une entreprise du coin ») ne vous rattache à rien.

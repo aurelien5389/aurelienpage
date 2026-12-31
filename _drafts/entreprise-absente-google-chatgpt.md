@@ -51,7 +51,7 @@ Le test : dans votre navigateur, affichez le code source de la page (clic droit,
 
 Google classe d'abord selon la pertinence : la page doit correspondre à ce que la personne cherche. Une page d'accueil qui parle de « solutions sur mesure » sans écrire « plombier à Laval » ne répond pas à la recherche « plombier Laval ».
 
-Le test : lisez les premières lignes de votre page d'accueil et de vos pages de service. Le métier, la ville et la zone desservie sont-ils écrits en toutes lettres ? Chaque service a-t-il sa page, avec une réponse directe en tête ? Si non, c'est la correction la plus simple et souvent la plus utile. La méthode est dans [comment rédiger un contenu que les IA reprennent](/blog/structurer-contenu-geo).
+Le test : lisez les premières lignes de votre page d'accueil et de vos pages de service. Le métier, la ville et la zone desservie sont-ils écrits en toutes lettres ? Chaque service a-t-il sa page, avec une réponse directe en tête ? Si non, c'est la correction la plus simple et souvent la plus utile. Vous pouvez comparer avec ma page [consultant SEO à Laval, en Mayenne](/consultant-seo-laval) : le métier, la ville, la zone et les prix y sont dès les premières lignes. La méthode est dans [comment rédiger un contenu que les IA reprennent](/blog/structurer-contenu-geo).
 
 ## La question déclenche-t-elle une recherche dans ChatGPT ?
 

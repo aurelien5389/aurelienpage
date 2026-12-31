@@ -24,7 +24,7 @@ const data: OffreData = {
   h1: 'Consultant SEO à Laval (Mayenne)',
   sousTitre: 'SEO et GEO : Google et réponses des IA',
   resume:
-    "Vous dirigez une entreprise à Laval ou en Mayenne et votre site n'apporte pas assez de demandes ? Je suis consultant SEO à Laval. J'analyse votre site internet, vos concurrents et les mots-clés que tapent vos clients. Je bâtis ensuite une stratégie de référencement naturel : optimisation technique, contenu, netlinking. Vous gagnez un trafic qualifié sur Google et vous êtes cité par les IA. Audit SEO et GEO à 290 €, suivi mensuel dès 149 €. Premier échange de 30 minutes offert.",
+    "Vous cherchez un consultant ou un expert SEO à Laval, en Mayenne ? Je suis Aurélien Page, consultant SEO et GEO indépendant, et mon siège est à Laval. J'aide les entreprises mayennaises à être trouvées sur Google et citées par ChatGPT, Gemini ou Perplexity : technique, contenus, liens locaux. Audit SEO et GEO à 290 €, suivi mensuel dès 149 €, rendez-vous sans frais dans tout le département. Premier échange de 30 minutes offert.",
   secondaire: LIEU_ECRIRE,
   presence:
     'Mon siège est à Laval, et je travaille aussi depuis Rennes. Rendez-vous dans vos locaux, ici et dans toute la Mayenne, sans frais de déplacement.',
