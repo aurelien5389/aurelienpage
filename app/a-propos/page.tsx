@@ -77,7 +77,7 @@ export default function AProposPage() {
     '@type': 'ProfilePage',
     url: `${SITE_URL}${PATH}`,
     name: 'À propos d’Aurélien Page',
-    dateModified: dates.modified,
+    dateModified: `${dates.modified}T08:00:00Z`,
     mainEntity: { '@id': PERSON_ID },
   }
 

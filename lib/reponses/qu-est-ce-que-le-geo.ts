@@ -99,7 +99,7 @@ Ensuite, reprenez les pages qui devraient être citées : une question par page,
       a: 'Non. Google écrit qu’aucun fichier spécial n’est nécessaire pour ses fonctionnalités IA. Le détail est dans [quels robots d’IA explorent mon site](/reponses/robots-ia-faut-il-les-bloquer).',
     },
   ],
-  voirAussi: ['difference-seo-geo', 'comment-etre-cite-par-chatgpt-et-perplexity', 'robots-ia-faut-il-les-bloquer'],
+  voirAussi: ['difference-seo-geo', 'comment-etre-cite-par-chatgpt-et-perplexity', 'robots-ia-faut-il-les-bloquer', 'le-seo-est-il-encore-utile-avec-chatgpt'],
   publie: '2026-10-04',
 }
 

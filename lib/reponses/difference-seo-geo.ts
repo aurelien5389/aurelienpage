@@ -73,7 +73,7 @@ La méthode consiste donc à poser une liste de questions aux IA, à relever leu
       a: 'Pas toujours. La différence est détaillée dans [audit SEO ou audit GEO](/reponses/difference-audit-seo-audit-geo).',
     },
   ],
-  voirAussi: ['qu-est-ce-que-le-geo', 'difference-audit-seo-audit-geo', 'robots-ia-faut-il-les-bloquer'],
+  voirAussi: ['qu-est-ce-que-le-geo', 'difference-audit-seo-audit-geo', 'robots-ia-faut-il-les-bloquer', 'le-seo-est-il-encore-utile-avec-chatgpt'],
   publie: '2026-10-04',
 }
 
