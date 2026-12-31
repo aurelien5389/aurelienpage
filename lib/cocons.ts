@@ -81,6 +81,7 @@ export const COCONS: Cocon[] = [
       { href: '/reponses/comment-etre-cite-par-chatgpt-et-perplexity', label: 'Comment être cité par ChatGPT, Perplexity et Claude ?' },
       { href: '/blog/mesurer-visibilite-geo', label: 'Comment mesurer la visibilité de sa marque dans les IA ?' },
       { href: '/blog/outils-geo', label: 'Outils GEO : comparatif des prix et des IA suivies' },
+      { href: '/blog/ia-qui-cite-le-plus-de-sources', label: 'Quelle IA cite le plus de sources ? 6 IA comparées' },
       { href: '/reponses/difference-audit-seo-audit-geo', label: 'Quelle différence entre un audit SEO et un audit GEO ?' },
       { href: '/reponses/combien-coute-un-audit-geo', label: 'Combien coûte un audit GEO ?' },
       { href: '/reponses/part-de-voix-dans-les-ia', label: "Qu'est-ce que la part de voix dans les IA ?" },

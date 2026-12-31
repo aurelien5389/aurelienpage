@@ -42,7 +42,12 @@ const BLOG_RELATED: Record<string, InternalLink[]> = {
     { href: '/blog/mesurer-visibilite-geo', label: 'Comment mesurer la visibilité de sa marque dans les IA ?' },
   ],
   // Comparatifs du 31/12/2026
+  'ia-qui-cite-le-plus-de-sources': [
+    { href: '/reponses/comment-etre-cite-par-chatgpt-et-perplexity', label: 'Comment être cité par ChatGPT, Perplexity et Claude ?' },
+    { href: '/blog/outils-geo', label: 'Outils GEO : comparatif des prix et des IA suivies' },
+  ],
   'outils-geo': [
+    { href: '/blog/ia-qui-cite-le-plus-de-sources', label: 'Quelle IA cite le plus de sources ? 6 IA comparées' },
     { href: '/reponses/difference-seo-geo', label: 'Quelle différence entre SEO et GEO ?' },
     { href: '/blog/trouver-consultant-seo', label: 'Où trouver un consultant SEO : plateformes et annuaires comparés' },
   ],

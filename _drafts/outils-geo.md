@@ -64,7 +64,7 @@ Balise a aussi ses limites. Il ne suit ni Copilot ni Grok, et vise les petites e
 
 ## Quels critères vérifier avant de payer ?
 
-1. **Les IA suivies.** C'est le premier critère. Sur mon propre site, en décembre, j'ai relevé 27 citations sur 152 réponses. Vingt-quatre venaient de Perplexity. Un outil limité à ChatGPT m'aurait presque dit que je n'existais pas. Un outil limité à Perplexity m'aurait rassuré à tort.
+1. **Les IA suivies.** C'est le premier critère. Elles [ne citent pas les mêmes sites](/blog/ia-qui-cite-le-plus-de-sources). Sur mon propre site, en décembre, j'ai relevé 27 citations sur 152 réponses. Vingt-quatre venaient de Perplexity. Un outil limité à ChatGPT m'aurait presque dit que je n'existais pas. Un outil limité à Perplexity m'aurait rassuré à tort.
 2. **Le nombre de passages.** Une IA ne donne pas deux fois la même réponse. Demandez combien de fois chaque question est posée.
 3. **La recherche web.** Une IA interrogée sans recherche web répond de mémoire et ne cite pas de source. Vérifiez comment l'outil collecte ses réponses.
 4. **Ce que vous ferez du résultat.** Un tableau de bord ne corrige aucune page. Cherchez les pages citées à votre place et des actions claires.

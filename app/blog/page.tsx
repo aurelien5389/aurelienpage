@@ -86,6 +86,7 @@ const DOSSIERS: Dossier[] = [
       { href: '/blog/audit-seo', label: 'Audit SEO : la méthode complète' },
       { href: '/blog/mesurer-visibilite-geo', label: 'Comment savoir si ChatGPT cite votre entreprise ?' },
       { href: '/blog/outils-geo', label: 'Outils GEO : comparatif des prix et des IA suivies' },
+      { href: '/blog/ia-qui-cite-le-plus-de-sources', label: 'Quelle IA cite le plus de sources ? 6 IA comparées' },
       { href: '/blog/questions-suivre-ia', label: 'Quelles questions suivre dans ChatGPT et les IA ?' },
       { href: '/blog/etudes-geo-fiables', label: 'Comment repérer une étude GEO qui ne tient pas ?' },
       { href: '/blog/changer-nom-site-seo', label: 'Changer de nom ou de site sans disparaître de Google et des IA' },
