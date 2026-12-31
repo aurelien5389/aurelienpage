@@ -3,6 +3,10 @@
   "created": "2026-12-02",
   "modified": "2026-12-02"
  },
+ "_drafts/annuaires-entreprise-gratuits.md": {
+  "created": "2026-12-31",
+  "modified": "2026-12-31"
+ },
  "_drafts/audit-netlinking.md": {
   "created": "2026-12-02",
   "modified": "2026-12-22"
@@ -135,6 +139,10 @@
   "created": "2026-12-02",
   "modified": "2026-12-02"
  },
+ "_drafts/outils-geo.md": {
+  "created": "2026-12-31",
+  "modified": "2026-12-31"
+ },
  "_drafts/plan-geo-30-jours.md": {
   "created": "2026-10-28",
   "modified": "2026-12-22"
@@ -179,6 +187,10 @@
   "created": "2026-12-02",
   "modified": "2026-12-16"
  },
+ "_drafts/trouver-consultant-seo.md": {
+  "created": "2026-12-31",
+  "modified": "2026-12-31"
+ },
  "_drafts/wikidata-entreprise.md": {
   "created": "2026-12-16",
   "modified": "2026-12-16"
@@ -201,7 +213,7 @@
  },
  "app/blog/page.tsx": {
   "created": "2026-07-29",
-  "modified": "2026-12-16"
+  "modified": "2026-12-31"
  },
  "app/consultant-geo-rennes/page.tsx": {
   "created": "2026-07-29",
@@ -325,7 +337,7 @@
  },
  "app/ressources/page.tsx": {
   "created": "2026-10-28",
-  "modified": "2026-12-22"
+  "modified": "2026-12-31"
  },
  "app/seo-laval/page.tsx": {
   "created": "2026-12-09",
@@ -553,7 +565,7 @@
  },
  "lib/reponses/part-de-voix-dans-les-ia.ts": {
   "created": "2026-10-04",
-  "modified": "2026-12-02"
+  "modified": "2026-12-31"
  },
  "lib/reponses/qu-est-ce-que-le-geo.ts": {
   "created": "2026-10-04",
