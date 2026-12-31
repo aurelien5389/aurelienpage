@@ -21,20 +21,18 @@ Référence pour toute page créée ou reprise pendant le chantier GEO. À relir
 - Exemples de missions : uniquement des faits du CV (section Expériences), sans nom de client ni d'employeur.
 - Aucun client ni employeur cité comme référence sans accord écrit d'Aurélien.
 
-### Tarifs (grille de lancement 2027, voir refonte/_contexte.md, partie 2)
-Valables pour les 10 premiers clients ou jusqu'au 31/03/2027, au premier des deux termes. Prix sans TVA : toujours suivis de « TVA non applicable, article 293 B du CGI », jamais « HT », jamais « sur devis », pas de prix barré. Le diagnostic de 30 minutes reste offert.
+### Tarifs (grille permanente du 16/12/2026, remplace la grille de lancement 2027)
+Source unique : `lib/fiche-commun.ts` et `/cout-prestation-seo`. Prix sans date limite, toujours suivis de « TVA non applicable, article 293 B du CGI », jamais « HT », jamais « sur devis », pas de prix barré. Diagnostic de 30 minutes offert. Le tableau « En bref » des pages villes est dans `components/EnBref.tsx` : à changer en même temps que la grille.
 
 | Prestation | Formulation |
 |---|---|
-| Relevé de visibilité (Google et IA) | 190 €, déduit de l'audit s'il est commandé dans les 30 jours |
-| Audit SEO et GEO | 790 €. L'audit GEO n'est pas vendu seul : il est compris dans cet audit |
-| Accompagnement SEO mensuel | 390 € par mois (site vitrine local, contenu allégé) ou 790 € par mois, sans engagement |
-| Google Ads, mise en place | offerte avec au moins 3 mois de suivi, sinon 290 € |
-| Google Ads, suivi | 290 € par mois jusqu'à 1 500 € de budget publicitaire, 450 € par mois de 1 500 à 4 000 € ; budget publicitaire à part, payé directement à Google |
-| Formation SEO et GEO | 890 € la journée, par groupe jusqu'à 6 personnes, dans les locaux du client |
-| Organismes de formation | mêmes prix que pour les PME |
-
-Retirés de la grille tant qu'Aurélien ne les a pas validés : demi-journée, formation de 2 h, rédaction d'article, chef de projet digital. Après le 31/03/2027, les pages qui citent ces prix sont à reformuler.
+| Relevé de visibilité | 49 €, déduit de l'audit commandé dans les 30 jours |
+| Audit SEO et GEO | 290 €, audit GEO compris |
+| Suivi SEO mensuel | 149 € (site vitrine local) ou 290 € par mois, sans engagement |
+| Google Ads, mise en place | offerte avec au moins 3 mois de suivi, sinon 149 € |
+| Google Ads, suivi | 149 € par mois jusqu'à 1 500 € de budget publicitaire, 249 € de 1 500 à 4 000 € ; budget à part, payé à Google |
+| Formation SEO et GEO | 490 € la journée, jusqu'à 6 personnes |
+| Liens et citations | plan 390 €, campagne 390 € par mois, prix des articles en plus |
 
 
 ---

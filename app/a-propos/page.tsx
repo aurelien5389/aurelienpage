@@ -43,7 +43,7 @@ const PARCOURS = [
     texte: 'Audits SEO, stratégies de contenu, tableaux de bord de suivi.',
   },
   {
-    periode: 'Depuis 2024',
+    periode: '2024 à 2026',
     role: 'Chargé de web marketing salarié, en organisme de formation',
     texte: 'Plus de 5 ans en organisme de formation au total, avec le poste de 2017 à 2019. Google Ads géré avec un vrai budget, pages d’arrivée, suivi des conversions, reporting. En parallèle : consultant SEO et GEO.',
   },
