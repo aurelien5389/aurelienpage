@@ -31,7 +31,7 @@ Trois points s'ajoutent quand même :
       h2: 'Comment mesure-t-on les résultats ?',
       corps: `Différemment, et c'est la vraie rupture. En SEO, la Search Console donne les positions, les impressions et les clics de chaque page.
 
-En GEO, ces chiffres ne suffisent pas. Google compte le trafic venu des AI Overviews et du AI Mode dans le trafic de recherche web de la Search Console, sans le distinguer ([Google Search Central](${S.googleIa.href})). Et les autres IA ne fournissent pas de tableau de bord aux sites qu'elles citent.
+En GEO, ces chiffres ne suffisent pas. La Search Console a un rapport sur l'IA générative, qui montre les clics et les impressions de vos pages dans les AI Overviews et le mode IA ([aide Google](https://support.google.com/webmasters/answer/16984139?hl=fr)), mais pas les réponses qui citent un concurrent. Et les autres IA ne fournissent pas de tableau de bord aux sites qu'elles citent.
 
 La méthode consiste donc à poser une liste de questions aux IA, à relever leurs réponses et à calculer votre **part de voix** : la proportion de réponses qui vous citent, comparée à celle de vos concurrents.`,
     },

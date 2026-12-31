@@ -149,7 +149,8 @@ export default function RessourcesPage() {
               <Link href="/blog/mesurer-visibilite-geo" className={styles.resLien}>Le modèle de relevé à télécharger</Link>{' '}
               sert à noter chaque mois si ChatGPT, Perplexity, Claude ou Gemini vous citent sur vos questions clients.{' '}
               <Link href="/ressources/checklist-geo" className={styles.resLien}>La checklist en 25 points</Link>{' '}
-              vérifie que vos pages sont lisibles et citables par les robots d&apos;IA.
+              vérifie que vos pages sont lisibles et citables par les robots d&apos;IA. Pour un suivi automatique, comparez les{' '}
+              <Link href="/blog/outils-geo" className={styles.resLien}>outils GEO, leurs prix et les IA suivies</Link>.
             </p>
           </section>
 

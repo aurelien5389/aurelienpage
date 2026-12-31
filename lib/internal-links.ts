@@ -41,6 +41,19 @@ const BLOG_RELATED: Record<string, InternalLink[]> = {
     { href: '/blog/optimiser-fiche-google-business-profile', label: 'Comment optimiser sa fiche Google Business Profile ?' },
     { href: '/blog/mesurer-visibilite-geo', label: 'Comment mesurer la visibilité de sa marque dans les IA ?' },
   ],
+  // Comparatifs du 31/12/2026
+  'outils-geo': [
+    { href: '/reponses/difference-seo-geo', label: 'Quelle différence entre SEO et GEO ?' },
+    { href: '/blog/trouver-consultant-seo', label: 'Où trouver un consultant SEO : plateformes et annuaires comparés' },
+  ],
+  'trouver-consultant-seo': [
+    { href: '/blog/audit-seo', label: 'Audit SEO : la méthode complète, étape par étape' },
+    { href: '/blog/outils-geo', label: 'Outils GEO : comparatif des prix et des IA suivies' },
+  ],
+  'annuaires-entreprise-gratuits': [
+    { href: '/blog/liens-locaux-pme', label: 'Comment obtenir des liens locaux quand on est une PME ?' },
+    { href: '/blog/mentions-marque-citations-ia', label: 'Comment être cité dans les médias que reprennent les IA ?' },
+  ],
   'liens-locaux-pme': [
     { href: '/reponses/qu-est-ce-que-le-referencement-local', label: "Qu'est-ce que le référencement local ?" },
     { href: '/blog/optimiser-fiche-google-business-profile', label: 'Comment optimiser sa fiche Google Business Profile ?' },

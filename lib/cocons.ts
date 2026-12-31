@@ -57,6 +57,7 @@ export const COCONS: Cocon[] = [
       { href: '/blog/entreprise-absente-google-chatgpt', label: "Pourquoi mon entreprise n'apparaît pas sur Google ni dans ChatGPT ?" },
       { href: '/reponses/qu-est-ce-que-le-referencement-local', label: "Qu'est-ce que le référencement local ?" },
       { href: '/blog/optimiser-fiche-google-business-profile', label: 'Comment optimiser sa fiche Google Business Profile ?' },
+      { href: '/blog/annuaires-entreprise-gratuits', label: 'Dans quels annuaires inscrire son entreprise gratuitement ?' },
       { href: '/consultant-geo-rennes', label: 'Consultant GEO à Rennes : être cité par ChatGPT et les IA' },
       { href: '/consultant-seo-vitre', label: 'Consultant SEO à Vitré' },
       { href: '/consultant-seo-fougeres', label: 'Consultant SEO à Fougères' },
@@ -79,6 +80,7 @@ export const COCONS: Cocon[] = [
     pages: [
       { href: '/reponses/comment-etre-cite-par-chatgpt-et-perplexity', label: 'Comment être cité par ChatGPT, Perplexity et Claude ?' },
       { href: '/blog/mesurer-visibilite-geo', label: 'Comment mesurer la visibilité de sa marque dans les IA ?' },
+      { href: '/blog/outils-geo', label: 'Outils GEO : comparatif des prix et des IA suivies' },
       { href: '/reponses/difference-audit-seo-audit-geo', label: 'Quelle différence entre un audit SEO et un audit GEO ?' },
       { href: '/reponses/combien-coute-un-audit-geo', label: 'Combien coûte un audit GEO ?' },
       { href: '/reponses/part-de-voix-dans-les-ia', label: "Qu'est-ce que la part de voix dans les IA ?" },
@@ -148,6 +150,7 @@ export const COCONS: Cocon[] = [
       { href: '/reponses/comment-choisir-un-consultant-seo-a-rennes', label: 'Comment choisir un consultant SEO à Rennes ?' },
       { href: '/pourquoi-consultant-seo', label: 'Consultant SEO ou agence : comment choisir ?' },
       { href: '/consultant-seo-freelance', label: 'Consultant SEO freelance : prix et déroulé' },
+      { href: '/blog/trouver-consultant-seo', label: 'Où trouver un consultant SEO : plateformes et annuaires comparés' },
     ],
     fiche: AUDIT_SEO_GEO,
     local: [RENNES, LAVAL],

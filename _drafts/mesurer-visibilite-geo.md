@@ -85,14 +85,14 @@ Calculez-la au total, puis par IA et par famille de questions. Définition déta
 |---|---|---|---|
 | Part de voix | Proportion de réponses qui vous citent | Votre relevé | Dépend de la liste de questions |
 | Sites cités à votre place | Qui occupe les réponses où vous êtes absent | Le même relevé | Cité n'est pas recommandé : relire en contexte |
-| Taux de clic | Impressions stables et clics en baisse sur une requête | Search Console, rapport Performances | Google ne sépare pas le trafic des AI Overviews |
+| Taux de clic | Impressions stables et clics en baisse sur une requête | Search Console, rapport Performances | Ouvrez aussi le rapport sur l'IA générative |
 | Visites venues des IA | Clics depuis chatgpt.com, perplexity.ai… | GA4, canal « Assistant IA » | Ne montre que les citations cliquées |
 
 Les limites sont réelles, et il faut les connaître avant de lire les chiffres :
 
 - **Les réponses varient.** La même question, posée deux fois, ne donne pas toujours les mêmes sources. OpenAI précise que le placement dans les réponses n'est pas garanti ([Aide OpenAI](https://help.openai.com/en/articles/9237897-chatgpt-search)).
 - **Les réponses sont personnalisées.** La localisation et l'historique de l'utilisateur peuvent changer la réponse. Votre relevé montre ce que vous voyez, pas ce que voit chaque client.
-- **Il n'existe aucune donnée officielle.** Google compte le trafic des AI Overviews et du AI Mode dans le rapport Performances de la Search Console, avec le reste de la recherche web, sans le distinguer ([Google Search Central](https://developers.google.com/search/docs/appearance/ai-features)). Les autres IA ne fournissent pas de tableau de bord aux sites qu'elles citent.
+- **Les données officielles sont partielles.** La Search Console propose désormais un rapport sur l'IA générative, avec les clics et les impressions de vos pages dans les AI Overviews et le mode IA ([aide Google](https://support.google.com/webmasters/answer/16984139?hl=fr)). Bing Webmaster Tools montre les pages citées par Copilot. ChatGPT, Claude et Perplexity ne fournissent pas de tableau de bord aux sites qu'ils citent. Pour automatiser le relevé, voyez [le comparatif des outils GEO](/blog/outils-geo).
 
 C'est pourquoi une capture d'écran isolée ne prouve rien. Seule une mesure répétée, avec la même méthode, montre une évolution. La recherche le confirme : les auteurs de l'étude qui a nommé le GEO mesurent la visibilité sur de nombreuses requêtes, et observent des effets qui varient selon les domaines ([Aggarwal et al., KDD 2024](https://arxiv.org/abs/2311.09735)).
 
@@ -132,7 +132,7 @@ Ce diagnostic dit quoi corriger, page par page. Il ne garantit pas de citation :
 ## Questions fréquentes
 
 **Existe-t-il un outil officiel pour savoir si mon site est cité par les IA ?**
-Non. Google compte le trafic des AI Overviews et du AI Mode dans le rapport Performances de la Search Console, avec le reste de la recherche web, sans le distinguer. OpenAI, Perplexity et Anthropic ne fournissent pas de tableau de bord aux sites qu'ils citent. La mesure repose donc sur vos propres relevés, répétés avec la même méthode.
+En partie. La Search Console a un rapport sur l'IA générative, qui montre les clics et les impressions de vos pages dans les AI Overviews et le mode IA de Google. OpenAI, Perplexity et Anthropic ne fournissent pas de tableau de bord aux sites qu'ils citent. Pour ces IA, la mesure repose sur vos propres relevés, répétés avec la même méthode.
 
 **Un relevé garantit-il d'être cité ?**
 Non. Un relevé constate ce que les IA répondent à une date donnée. Il montre où vous êtes absent et qui est cité à votre place, ce qui dit quoi corriger. Mais aucune action ne garantit une citation : OpenAI précise lui-même que le placement dans les réponses n'est pas garanti.

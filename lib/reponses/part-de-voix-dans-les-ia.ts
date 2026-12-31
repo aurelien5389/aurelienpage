@@ -15,7 +15,7 @@ const r: Reponse = {
       h2: 'Pourquoi mesurer une part de voix plutôt que des positions ?',
       corps: `Parce que les IA ne donnent pas de positions. Une réponse générée cite quelques sources, dans un ordre qui varie d'une fois à l'autre. Il n'y a pas de « première place » stable à suivre.
 
-Et les outils habituels ne montrent pas ces citations. Google compte le trafic venu des AI Overviews et du AI Mode dans le trafic de recherche web de la Search Console, sans le distinguer ([Google Search Central](${S.googleIa.href})). ChatGPT, de son côté, réécrit souvent la question en plusieurs requêtes avant de répondre ([Aide OpenAI](${S.openaiSearch.href})) : la même question ne produit pas toujours la même réponse.
+Et les outils habituels ne montrent qu'une partie de ces citations. La Search Console a un rapport sur l'IA générative, qui montre les clics et les impressions de vos pages dans les AI Overviews et le mode IA ([aide Google](https://support.google.com/webmasters/answer/16984139?hl=fr)), pas la part de vos concurrents. ChatGPT, de son côté, réécrit souvent la question en plusieurs requêtes avant de répondre ([Aide OpenAI](${S.openaiSearch.href})) : la même question ne produit pas toujours la même réponse.
 
 La part de voix contourne le problème : au lieu de suivre une position, on compte des présences sur un grand nombre de questions.`,
     },

@@ -50,6 +50,8 @@ const DOSSIERS: Dossier[] = [
       { href: '/reponses/combien-de-temps-resultats-seo', label: 'Combien de temps pour voir les résultats du SEO ?' },
       { href: '/pourquoi-consultant-seo', label: 'Consultant SEO ou agence : comment choisir ?' },
       { href: '/blog/liens-locaux-pme', label: 'Comment obtenir des liens locaux quand on est une PME ?' },
+      { href: '/blog/annuaires-entreprise-gratuits', label: 'Dans quels annuaires inscrire son entreprise gratuitement ?' },
+      { href: '/blog/trouver-consultant-seo', label: 'Où trouver un consultant SEO : plateformes et annuaires comparés' },
     ],
     encart: {
       texte: 'Vous voulez savoir où vous sortez dans votre ville, sur Google et dans les IA ? Le relevé de visibilité coûte 49 €, livré sous 5 jours ouvrés.',
@@ -83,6 +85,7 @@ const DOSSIERS: Dossier[] = [
     articles: [
       { href: '/blog/audit-seo', label: 'Audit SEO : la méthode complète' },
       { href: '/blog/mesurer-visibilite-geo', label: 'Comment savoir si ChatGPT cite votre entreprise ?' },
+      { href: '/blog/outils-geo', label: 'Outils GEO : comparatif des prix et des IA suivies' },
       { href: '/blog/questions-suivre-ia', label: 'Quelles questions suivre dans ChatGPT et les IA ?' },
       { href: '/blog/etudes-geo-fiables', label: 'Comment repérer une étude GEO qui ne tient pas ?' },
       { href: '/blog/changer-nom-site-seo', label: 'Changer de nom ou de site sans disparaître de Google et des IA' },
